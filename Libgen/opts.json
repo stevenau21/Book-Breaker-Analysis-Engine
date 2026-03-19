@@ -1,0 +1,96 @@
+{
+  "document_timeout": null,
+  "accelerator_options": {
+    "num_threads": 4,
+    "device": "auto",
+    "cuda_use_flash_attention2": false
+  },
+  "enable_remote_services": false,
+  "allow_external_plugins": false,
+  "artifacts_path": null,
+  "do_picture_classification": false,
+  "picture_classification_options": {
+    "engine_options": {
+      "engine_type": "transformers",
+      "top_k": null
+    },
+    "model_spec": {
+      "name": "document_figure_classifier_v2",
+      "repo_id": "docling-project/DocumentFigureClassifier-v2.0",
+      "revision": "main",
+      "engine_overrides": {}
+    }
+  },
+  "do_picture_description": false,
+  "picture_description_options": {
+    "batch_size": 8,
+    "scale": 2.0,
+    "picture_area_threshold": 0.05,
+    "classification_allow": null,
+    "classification_deny": null,
+    "classification_min_confidence": 0.0
+  },
+  "do_chart_extraction": false,
+  "images_scale": 1.0,
+  "generate_page_images": false,
+  "generate_picture_images": false,
+  "do_table_structure": true,
+  "do_ocr": true,
+  "do_code_enrichment": false,
+  "do_formula_enrichment": false,
+  "force_backend_text": false,
+  "table_structure_options": {},
+  "ocr_options": {
+    "lang": [],
+    "force_full_page_ocr": false,
+    "bitmap_area_threshold": 0.05
+  },
+  "layout_options": {
+    "keep_empty_clusters": false,
+    "skip_cell_assignment": false
+  },
+  "code_formula_options": {
+    "engine_options": {
+      "engine_type": "auto_inline"
+    },
+    "model_spec": {
+      "name": "CodeFormulaV2",
+      "default_repo_id": "docling-project/CodeFormulaV2",
+      "revision": "main",
+      "prompt": "",
+      "response_format": "plaintext",
+      "supported_engines": null,
+      "engine_overrides": {
+        "transformers": {
+          "repo_id": null,
+          "revision": null,
+          "torch_dtype": null,
+          "extra_config": {
+            "transformers_model_type": "automodel-imagetexttotext",
+            "extra_generation_config": {
+              "skip_special_tokens": false
+            }
+          }
+        }
+      },
+      "api_overrides": {},
+      "trust_remote_code": false,
+      "stop_strings": [
+        "</doctag>",
+        "<end_of_utterance>"
+      ],
+      "max_new_tokens": 4096
+    },
+    "scale": 2.0,
+    "max_size": null,
+    "extract_code": true,
+    "extract_formulas": true
+  },
+  "generate_table_images": false,
+  "generate_parsed_pages": false,
+  "ocr_batch_size": 4,
+  "layout_batch_size": 4,
+  "table_batch_size": 4,
+  "batch_polling_interval_seconds": 0.5,
+  "queue_max_size": 100
+}

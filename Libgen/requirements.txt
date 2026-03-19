@@ -1,0 +1,25 @@
+# Core AI & NLP
+torch
+transformers
+spacy
+nltk
+textblob
+wordcloud
+scikit-learn
+pandas
+matplotlib
+
+# File Parsers
+PyPDF2
+ebooklib
+mobi
+html2text
+beautifulsoup4
+
+# Scrapping & Utils (legacy support)
+requests
+selenium
+webdriver-manager
+
+# UI & System
+Pillow

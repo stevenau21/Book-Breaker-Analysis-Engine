@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+.env
+
+# Project specific
+Libgen/output/
+Libgen/books/
+Libgen/chromedriver.exe
+Libgen/error.log
+Libgen/notion test.py
+Libgen/out.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Large files
+*.pdf
+*.zip
+*.tar.gz
