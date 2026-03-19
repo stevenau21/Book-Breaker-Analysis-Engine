@@ -1,0 +1,99 @@
+{
+  "chunk_id": 250,
+  "text": "One of the ways to reduce complexity is to reduce the number of variables, interrelationships, etc. that have to be dealt with at any one time.\nSo when an organization activates too much project work, the ultimate negative effect is that project execution is delayed, resulting in the project benefits being significantly delayed, reduced, or eliminated.\nThe problem is that there is no mechanism in place to prevent this from happening.",
+  "enriched_text": "The Solution\nOne of the ways to reduce complexity is to reduce the number of variables, interrelationships, etc. that have to be dealt with at any one time.\nSo when an organization activates too much project work, the ultimate negative effect is that project execution is delayed, resulting in the project benefits being significantly delayed, reduced, or eliminated.\nThe problem is that there is no mechanism in place to prevent this from happening.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1849",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 167,
+            "bbox": {
+              "l": 54.0,
+              "t": 491.0761,
+              "r": 447.04799999999994,
+              "b": 466.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              143
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1850",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 167,
+            "bbox": {
+              "l": 54.0,
+              "t": 461.0761,
+              "r": 436.27199999999993,
+              "b": 421.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              210
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1851",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 167,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 416.0761,
+              "r": 431.80799999999994,
+              "b": 391.4300090909091,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              82
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Solution"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

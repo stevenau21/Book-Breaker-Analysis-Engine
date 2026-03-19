@@ -1,0 +1,73 @@
+{
+  "chunk_id": 69,
+  "text": "Nineteenth-  century physics, based on Newton's laws of motion, posited a neat correspondence between cause and effect.\nScientists have concluded that this and many others of science's traditional assumptions about the way nature operates are fundamentally wrong. Far from being as predictable as clockwork, nature appears as random as a throw of the dice.",
+  "enriched_text": "The Diffusion of Cause and Effect\nNineteenth-  century physics, based on Newton's laws of motion, posited a neat correspondence between cause and effect.\nScientists have concluded that this and many others of science's traditional assumptions about the way nature operates are fundamentally wrong. Far from being as predictable as clockwork, nature appears as random as a throw of the dice.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/471",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 46,
+            "bbox": {
+              "l": 54.0,
+              "t": 326.0761,
+              "r": 434.868,
+              "b": 301.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              119
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/472",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 46,
+            "bbox": {
+              "l": 54.0,
+              "t": 296.0761,
+              "r": 432.78,
+              "b": 241.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              236
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Diffusion of Cause and Effect"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

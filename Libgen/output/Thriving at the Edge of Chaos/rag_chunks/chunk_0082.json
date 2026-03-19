@@ -1,0 +1,47 @@
+{
+  "chunk_id": 82,
+  "text": "Paradigms are the single most determining factor for any and every outcome.",
+  "enriched_text": "This is when we are given a choice: we can either accept that we reached the end of the line and stay within that paradigm. Or we can shift the paradigm.\nParadigms are the single most determining factor for any and every outcome.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/527",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 53,
+            "bbox": {
+              "l": 54.0,
+              "t": 476.07610000000005,
+              "r": 418.71600000000007,
+              "b": 451.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              75
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "This is when we are given a choice: we can either accept that we reached the end of the line and stay within that paradigm. Or we can shift the paradigm."
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

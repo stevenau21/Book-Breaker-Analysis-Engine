@@ -1,0 +1,73 @@
+{
+  "chunk_id": 155,
+  "text": "Depending on which space you're in you should think differently rather than the one size fits all that has been the tradition of management theory.\nDave Snowden",
+  "enriched_text": "The Domains\nDepending on which space you're in you should think differently rather than the one size fits all that has been the tradition of management theory.\nDave Snowden",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1227",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 101,
+            "bbox": {
+              "l": 78.0,
+              "t": 566.0761,
+              "r": 422.6400000000003,
+              "b": 526.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              147
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1228",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 101,
+            "bbox": {
+              "l": 349.368,
+              "t": 521.0761,
+              "r": 425.99999999999983,
+              "b": 511.3778369033761,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              12
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Domains"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

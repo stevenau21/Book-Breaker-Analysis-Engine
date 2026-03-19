@@ -1,0 +1,281 @@
+{
+  "chunk_id": 273,
+  "text": "Taking a higher level view of system capacity rather than resource capacity leads to the conclusion that it is enough to keep as little as one resource effectively utilized to manage and maximize the throughput of the system. Indeed, in order to do so, it is required that other resources have sufficient protective capacity to protect that throughput.\nTherefore, determining a starting point for synchronizing the flow of work through the system can simply involve identifying an aspect of the multi-  project system that can approximate its throughput potential.\nBear in mind that:\n- ◾ Loss of output on the CCR has a permanent, pervasive effect.\n- ◾ Loss of output on the other resources has a temporary, local effect.\n- ◾ We need to protect the CCR.\nAttempting to schedule all resources across all projects is a losing proposition. It has never proven possible to get enough current information together and processed quick enough to exceed the ongoing variations in all activities. Forecasting resource allocation beyond critically\n◾\nconstrained resources is impossible to predict because task deadlines are impossible to predict. There is also the variability of resource availability outside the control of the project manager, especially in multi-  project environments with shared resources.\nFocusing on reducing the cycle time of projects instead of increasing resource utilization is a major switch. Typically, organizations operate under the assumption that they are resource constrained. The table above contrasts the differences implied by focusing on cycle-  time, not resources.",
+  "enriched_text": "Focus on System Capacity\nTaking a higher level view of system capacity rather than resource capacity leads to the conclusion that it is enough to keep as little as one resource effectively utilized to manage and maximize the throughput of the system. Indeed, in order to do so, it is required that other resources have sufficient protective capacity to protect that throughput.\nTherefore, determining a starting point for synchronizing the flow of work through the system can simply involve identifying an aspect of the multi-  project system that can approximate its throughput potential.\nBear in mind that:\n- ◾ Loss of output on the CCR has a permanent, pervasive effect.\n- ◾ Loss of output on the other resources has a temporary, local effect.\n- ◾ We need to protect the CCR.\nAttempting to schedule all resources across all projects is a losing proposition. It has never proven possible to get enough current information together and processed quick enough to exceed the ongoing variations in all activities. Forecasting resource allocation beyond critically\n◾\nconstrained resources is impossible to predict because task deadlines are impossible to predict. There is also the variability of resource availability outside the control of the project manager, especially in multi-  project environments with shared resources.\nFocusing on reducing the cycle time of projects instead of increasing resource utilization is a major switch. Typically, organizations operate under the assumption that they are resource constrained. The table above contrasts the differences implied by focusing on cycle-  time, not resources.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2050",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 189,
+            "bbox": {
+              "l": 54.0,
+              "t": 615.2502,
+              "r": 443.19599999999986,
+              "b": 545.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              352
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2051",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 189,
+            "bbox": {
+              "l": 54.0,
+              "t": 540.2502,
+              "r": 430.0200000000001,
+              "b": 500.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              211
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2052",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 189,
+            "bbox": {
+              "l": 69.0,
+              "t": 495.2502,
+              "r": 162.69600000000005,
+              "b": 485.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              18
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2053",
+        "parent": {
+          "cref": "#/groups/90"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 189,
+            "bbox": {
+              "l": 54.0,
+              "t": 466.2342,
+              "r": 395.52000000000004,
+              "b": 455.213864921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              62
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2054",
+        "parent": {
+          "cref": "#/groups/90"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 189,
+            "bbox": {
+              "l": 54.0,
+              "t": 451.2342,
+              "r": 426.0,
+              "b": 440.213864921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              70
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2055",
+        "parent": {
+          "cref": "#/groups/90"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 189,
+            "bbox": {
+              "l": 54.0,
+              "t": 436.2342,
+              "r": 226.8000000000001,
+              "b": 425.213864921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              29
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2056",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 189,
+            "bbox": {
+              "l": 54.0,
+              "t": 408.2502,
+              "r": 436.8360000000001,
+              "b": 353.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              282
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2090",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 190,
+            "bbox": {
+              "l": 418.4673,
+              "t": 678.5101000000001,
+              "r": 424.0273,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2091",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 190,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 432.612,
+              "b": 586.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              261
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2092",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 190,
+            "bbox": {
+              "l": 54.0,
+              "t": 581.0761,
+              "r": 439.21200000000005,
+              "b": 511.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              293
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Focus on System Capacity"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

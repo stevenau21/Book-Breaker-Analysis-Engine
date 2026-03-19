@@ -1,0 +1,73 @@
+{
+  "chunk_id": 256,
+  "text": "- Define the boundaries of the system\nObviously, if you have a project with many phases running over multiple years, it doesn't make sense to look for a CCR across the entire project.",
+  "enriched_text": "◾\n- Define the boundaries of the system\nObviously, if you have a project with many phases running over multiple years, it doesn't make sense to look for a CCR across the entire project.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1896",
+        "parent": {
+          "cref": "#/groups/80"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 172,
+            "bbox": {
+              "l": 78.0,
+              "t": 176.0761,
+              "r": 259.52399999999994,
+              "b": 166.37783690337596,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              35
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1897",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 172,
+            "bbox": {
+              "l": 93.996,
+              "t": 161.0761,
+              "r": 441.876,
+              "b": 121.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              145
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "◾"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "chunk_id": 132,
+  "text": "Accept that while complicated work can be automated, complex work cannot. Most work management endeavors of substance typically involve aspects that are complicated as well as complex. Being able to address both in the same solution is what we need.\nDo not apply a complicated solution to a complex problem. It is likely to fail. That's why complex projects that involve instability face constant re-  scheduling and difficulty accommodating change.\nComplexity implies that there is a level of control available; but it is not complete control, and the situation is not completely manageable. This mode of management can be quite stressful if the manager has a complicated mindset that abhors ambiguity and uncertainty.",
+  "enriched_text": "Accept Complexity\nAccept that while complicated work can be automated, complex work cannot. Most work management endeavors of substance typically involve aspects that are complicated as well as complex. Being able to address both in the same solution is what we need.\nDo not apply a complicated solution to a complex problem. It is likely to fail. That's why complex projects that involve instability face constant re-  scheduling and difficulty accommodating change.\nComplexity implies that there is a level of control available; but it is not complete control, and the situation is not completely manageable. This mode of management can be quite stressful if the manager has a complicated mindset that abhors ambiguity and uncertainty.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1076",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 89,
+            "bbox": {
+              "l": 54.0,
+              "t": 615.1291000000001,
+              "r": 430.49999999999994,
+              "b": 560.0502844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              249
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1077",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 89,
+            "bbox": {
+              "l": 54.0,
+              "t": 554.6491000000001,
+              "r": 435.18,
+              "b": 514.6902844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              199
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1078",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 89,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 509.2891,
+              "r": 440.0520000000002,
+              "b": 454.2102844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              269
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Accept Complexity"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

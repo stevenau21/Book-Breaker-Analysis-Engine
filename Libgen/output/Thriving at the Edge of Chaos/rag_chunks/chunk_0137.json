@@ -1,0 +1,99 @@
+{
+  "chunk_id": 137,
+  "text": "the role of facilitation, orchestration, and creating enabling environments. Probably the most significant incentive for engaging in complicated thinking is the fear of non-  control and its effect on our egos and sense of self-  worth. But a project is a living system. Instead of trying to eliminate uncertainty and ambiguity in order to control the project, it's better to embrace uncertainty and better understand the dynamic found in the natural world of constantly evolving systems. A complexity perspective toward project management would focus on evaluating and responding to the evolving conditions throughout the project rather than focusing on complying with a predetermined schedule.\nFor a system to be resilient it must be capable of dynamic reorganization on the fly. That means that it must be capable of rapid coupling and decoupling while maintaining a degree of system coherence. Dynamic reorganization is greatly facilitated by modularity. This means small units that can combine and recombine, or even split off and reform with ease. Not so small that there is no coherence, but small enough for recombination. 19\nThe greater the variety within the system the stronger it is. The ability to offer a broad range of responses to every situation encountered is critical for handling complexity.",
+  "enriched_text": "The role of a grand designer should be avoided in favor of\nthe role of facilitation, orchestration, and creating enabling environments. Probably the most significant incentive for engaging in complicated thinking is the fear of non-  control and its effect on our egos and sense of self-  worth. But a project is a living system. Instead of trying to eliminate uncertainty and ambiguity in order to control the project, it's better to embrace uncertainty and better understand the dynamic found in the natural world of constantly evolving systems. A complexity perspective toward project management would focus on evaluating and responding to the evolving conditions throughout the project rather than focusing on complying with a predetermined schedule.\nFor a system to be resilient it must be capable of dynamic reorganization on the fly. That means that it must be capable of rapid coupling and decoupling while maintaining a degree of system coherence. Dynamic reorganization is greatly facilitated by modularity. This means small units that can combine and recombine, or even split off and reform with ease. Not so small that there is no coherence, but small enough for recombination. 19\nThe greater the variety within the system the stronger it is. The ability to offer a broad range of responses to every situation encountered is critical for handling complexity.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1107",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 92,
+            "bbox": {
+              "l": 53.99999999999997,
+              "t": 626.0761,
+              "r": 442.1399999999998,
+              "b": 481.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              695
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1108",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 92,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 476.07610000000005,
+              "r": 450.65999999999957,
+              "b": 391.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              437
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1109",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 92,
+            "bbox": {
+              "l": 54.0,
+              "t": 386.0761,
+              "r": 444.564,
+              "b": 346.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              177
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The role of a grand designer should be avoided in favor of"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "chunk_id": 41,
+  "text": "If things didn't work out as well as we'd like, maybe we just didn't plan well enough at the start of the project. Maybe the requirements gathering was insufficient, or our estimates weren't good enough. To rectify this, maybe we should spend more time planning - involve more people in the planning process, spend more time reviewing the plans, find the parts that need to be reworked or clarified.\nOf course, poor planning is a recipe for poor outcomes, but planning is one of those things that are subject to the law of diminishing returns. Beyond a certain level, more time and money in planning yields fewer and fewer benefits. There's a limit to predicting the future. Contrast the tactic that 'more planning is the solution' with the way construction engineers use a tactic to protect their high-  rise buildings that takes a different road. Rather than trying to improve earthquake predictability, their focus is on protecting the building from the effects of the earthquake. They accept that predictability is imperfect. But they refuse to accept that this uncertainty cannot be mitigated in a different manner. Their focus instead is to employ tactics that mitigate the effect of uncertainty, rather than to reduce the uncertainty itself. The focus of improving project planning is like focusing on better earthquake prediction which will always still fall short of complete 100 percent predictability.",
+  "enriched_text": "Spend More Time on Planning\nIf things didn't work out as well as we'd like, maybe we just didn't plan well enough at the start of the project. Maybe the requirements gathering was insufficient, or our estimates weren't good enough. To rectify this, maybe we should spend more time planning - involve more people in the planning process, spend more time reviewing the plans, find the parts that need to be reworked or clarified.\nOf course, poor planning is a recipe for poor outcomes, but planning is one of those things that are subject to the law of diminishing returns. Beyond a certain level, more time and money in planning yields fewer and fewer benefits. There's a limit to predicting the future. Contrast the tactic that 'more planning is the solution' with the way construction engineers use a tactic to protect their high-  rise buildings that takes a different road. Rather than trying to improve earthquake predictability, their focus is on protecting the building from the effects of the earthquake. They accept that predictability is imperfect. But they refuse to accept that this uncertainty cannot be mitigated in a different manner. Their focus instead is to employ tactics that mitigate the effect of uncertainty, rather than to reduce the uncertainty itself. The focus of improving project planning is like focusing on better earthquake prediction which will always still fall short of complete 100 percent predictability.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/345",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 34,
+            "bbox": {
+              "l": 54.0,
+              "t": 551.0761,
+              "r": 452.92800000000005,
+              "b": 466.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              399
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/346",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 34,
+            "bbox": {
+              "l": 54.0,
+              "t": 461.07610000000005,
+              "r": 450.4439999999996,
+              "b": 271.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1012
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Spend More Time on Planning"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

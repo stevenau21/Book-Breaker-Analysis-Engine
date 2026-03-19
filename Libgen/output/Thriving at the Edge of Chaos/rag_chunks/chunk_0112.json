@@ -1,0 +1,47 @@
+{
+  "chunk_id": 112,
+  "text": "For example, complexity has improved understanding of world markets, ant colonies, traffic systems, urban planning, airline networks, seismology, virus research, etc. Conceiving these phenomena through a lens of complexity theory has provided a platform for new approaches, processes, and techniques.",
+  "enriched_text": "Definition\nFor example, complexity has improved understanding of world markets, ant colonies, traffic systems, urban planning, airline networks, seismology, virus research, etc. Conceiving these phenomena through a lens of complexity theory has provided a platform for new approaches, processes, and techniques.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/938",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 76,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 176.0761,
+              "r": 443.10000000000014,
+              "b": 106.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              300
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Definition"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

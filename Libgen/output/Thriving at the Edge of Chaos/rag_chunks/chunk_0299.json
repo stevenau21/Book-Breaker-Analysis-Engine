@@ -1,0 +1,73 @@
+{
+  "chunk_id": 299,
+  "text": "Just because a deadline for a task is looming doesn't automatically make it the highest priority. Using deadlines to determine priority often results in time and attention being spent on non-  essential, non-  value-added activities.\nEverything is equal, including critical tasks and non-  critical tasks, so focus is diffused and obscured.",
+  "enriched_text": "Progress measurement by deadlines obscures the relative priority of work\nJust because a deadline for a task is looming doesn't automatically make it the highest priority. Using deadlines to determine priority often results in time and attention being spent on non-  essential, non-  value-added activities.\nEverything is equal, including critical tasks and non-  critical tasks, so focus is diffused and obscured.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2258",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 207,
+            "bbox": {
+              "l": 54.0,
+              "t": 296.1497,
+              "r": 438.5040000000004,
+              "b": 241.43088448883668,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              233
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2259",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 207,
+            "bbox": {
+              "l": 54.012,
+              "t": 236.1497,
+              "r": 423.552,
+              "b": 211.43088448883668,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              106
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Progress measurement by deadlines obscures the relative priority of work"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

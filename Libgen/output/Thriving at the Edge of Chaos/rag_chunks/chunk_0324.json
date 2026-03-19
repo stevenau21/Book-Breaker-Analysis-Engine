@@ -1,0 +1,47 @@
+{
+  "chunk_id": 324,
+  "text": "Subordination means, for example: making sure that the constraint is not waiting for work; helping the constraint to work faster by offloading unnecessary work; and linking the output of other operations to suit the constraint;",
+  "enriched_text": "What is subordination?\nSubordination means, for example: making sure that the constraint is not waiting for work; helping the constraint to work faster by offloading unnecessary work; and linking the output of other operations to suit the constraint;",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2447",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 224,
+            "bbox": {
+              "l": 54.0,
+              "t": 392.297,
+              "r": 430.0680000000001,
+              "b": 336.5701844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              227
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "What is subordination?"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

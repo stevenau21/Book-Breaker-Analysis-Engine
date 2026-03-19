@@ -1,0 +1,255 @@
+{
+  "chunk_id": 309,
+  "text": "One of the key changes is how people are measured and managed.\n- ◾ Individuals  are  not  penalized  or  in  any  way  measured  by  task deadlines. Dates can be set as a guideline, but that's all it is. It is not a commitment, and therefore does not have consequences.\n- ◾ Since uncertainty in projects exists, and fluctuations during task execution depend on the severity of obstacles encountered, among other things.\n- ◾ So, there is no direct way of measuring if a person is underperforming or is faced with uncertainties. Also, through imposing aggressive task duration times, it is expected that not all tasks are performed within the planned estimates of the durations that were made.\n- ◾ Therefore, resources are not asked to report their work progress in percent of completion, since this assumes fixed task durations and focuses on the amount of work done. In the monitoring and\n- control process, the constant question is the amount of work that is left to do for each task.\n- ◾ Since task deadlines are not a true measure of performance, it cannot be used for reporting status. Individual task completion dates and milestones are de-  emphasized to avoid suboptimization. Rather, the team is evaluated as a unit on overall project completion.\n- ◾ Measure based on work packets (typically processes) - reward the team based on their success in meeting the target without going over the buffer. Everyone in the work packet is focused on the buffer consumption. All team members involved in that work packet are notified when a buffer boundary has been crossed.\n- ◾ At any given moment, everyone can see the task causing penetration of the critical path and thus know the effect that early or late delivery is having on the project. Crucially, because the information is logically derived from objective data, everyone knows it is valid, and can thus trust the need to subordinate their own actions to what is best for the whole. Everyone knows where to pay attention - and you can take timely, unified, coursecorrecting action.",
+  "enriched_text": "Measuring People Performance\nOne of the key changes is how people are measured and managed.\n- ◾ Individuals  are  not  penalized  or  in  any  way  measured  by  task deadlines. Dates can be set as a guideline, but that's all it is. It is not a commitment, and therefore does not have consequences.\n- ◾ Since uncertainty in projects exists, and fluctuations during task execution depend on the severity of obstacles encountered, among other things.\n- ◾ So, there is no direct way of measuring if a person is underperforming or is faced with uncertainties. Also, through imposing aggressive task duration times, it is expected that not all tasks are performed within the planned estimates of the durations that were made.\n- ◾ Therefore, resources are not asked to report their work progress in percent of completion, since this assumes fixed task durations and focuses on the amount of work done. In the monitoring and\n- control process, the constant question is the amount of work that is left to do for each task.\n- ◾ Since task deadlines are not a true measure of performance, it cannot be used for reporting status. Individual task completion dates and milestones are de-  emphasized to avoid suboptimization. Rather, the team is evaluated as a unit on overall project completion.\n- ◾ Measure based on work packets (typically processes) - reward the team based on their success in meeting the target without going over the buffer. Everyone in the work packet is focused on the buffer consumption. All team members involved in that work packet are notified when a buffer boundary has been crossed.\n- ◾ At any given moment, everyone can see the task causing penetration of the critical path and thus know the effect that early or late delivery is having on the project. Crucially, because the information is logically derived from objective data, everyone knows it is valid, and can thus trust the need to subordinate their own actions to what is best for the whole. Everyone knows where to pay attention - and you can take timely, unified, coursecorrecting action.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2336",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 213,
+            "bbox": {
+              "l": 54.0,
+              "t": 297.2502,
+              "r": 402.7559999999999,
+              "b": 287.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              62
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2337",
+        "parent": {
+          "cref": "#/groups/113"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 213,
+            "bbox": {
+              "l": 54.0,
+              "t": 268.2342,
+              "r": 429.9000000000001,
+              "b": 227.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              204
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2338",
+        "parent": {
+          "cref": "#/groups/113"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 213,
+            "bbox": {
+              "l": 54.0,
+              "t": 223.2342,
+              "r": 411.12000000000035,
+              "b": 182.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              147
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2339",
+        "parent": {
+          "cref": "#/groups/113"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 213,
+            "bbox": {
+              "l": 54.0,
+              "t": 178.2342,
+              "r": 420.72000000000025,
+              "b": 107.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              269
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2340",
+        "parent": {
+          "cref": "#/groups/113"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 213,
+            "bbox": {
+              "l": 54.0,
+              "t": 103.23419999999999,
+              "r": 418.8000000000002,
+              "b": 62.53138448883669,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              194
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2342",
+        "parent": {
+          "cref": "#/groups/114"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 214,
+            "bbox": {
+              "l": 78.0,
+              "t": 641.0761,
+              "r": 420.96000000000026,
+              "b": 616.2012844888368,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              94
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2343",
+        "parent": {
+          "cref": "#/groups/114"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 214,
+            "bbox": {
+              "l": 54.0,
+              "t": 611.7481,
+              "r": 408.2400000000002,
+              "b": 540.4212844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              266
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2344",
+        "parent": {
+          "cref": "#/groups/114"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 214,
+            "bbox": {
+              "l": 54.0,
+              "t": 535.9681,
+              "r": 422.16000000000014,
+              "b": 464.64128448883673,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              313
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2345",
+        "parent": {
+          "cref": "#/groups/114"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 214,
+            "bbox": {
+              "l": 54.0,
+              "t": 460.1881,
+              "r": 425.76,
+              "b": 343.3932844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              464
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Measuring People Performance"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

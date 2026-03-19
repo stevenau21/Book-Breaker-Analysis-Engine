@@ -1,0 +1,177 @@
+{
+  "chunk_id": 166,
+  "text": "In the context of project management, projects that operate in this space would be ones where the domain of execution is known, regular, predictable, and with very low risk.\nTraditional project management considers a project as a simple structure in a stable environment with a predictable future. Success under this condition ensues from balance and stability. Orientation to stability highlights balance, and therefore assigning all resources to the maintenance of a predictable situation (a world safe from mistakes) becomes especially important in such a scenario.\nThis is the domain of process.\nThere is an unfortunate delineation in the software market that places 'processes' and 'projects' into different categories of software. This makes no sense, because projects clearly have processes that they depend on, and processes obviously have a timeline.\nAll repetitive projects contain well-  understood processes - a series of activities that must take place in sequence, or in parallel, or based on contingencies. Unlike activities in the simple domain, there is no single way to get things done - there may be variations based on circumstances and human decision making. But the process is generally understood and can be easily followed most of the time. Exceptions may arise, but there are usually procedures in place to handle them.\nDesign is complicated. Design is primarily about mapping out what tasks need to be done, and what sequence they need to be done in. Especially for process-  driven projects, this will be relatively stable throughout the project. For example, you know that in order for the installation of equipment to take place you need to have scheduled the installer, the hardware needs to have arrived, etc.",
+  "enriched_text": "The Complicated Domain\nIn the context of project management, projects that operate in this space would be ones where the domain of execution is known, regular, predictable, and with very low risk.\nTraditional project management considers a project as a simple structure in a stable environment with a predictable future. Success under this condition ensues from balance and stability. Orientation to stability highlights balance, and therefore assigning all resources to the maintenance of a predictable situation (a world safe from mistakes) becomes especially important in such a scenario.\nThis is the domain of process.\nThere is an unfortunate delineation in the software market that places 'processes' and 'projects' into different categories of software. This makes no sense, because projects clearly have processes that they depend on, and processes obviously have a timeline.\nAll repetitive projects contain well-  understood processes - a series of activities that must take place in sequence, or in parallel, or based on contingencies. Unlike activities in the simple domain, there is no single way to get things done - there may be variations based on circumstances and human decision making. But the process is generally understood and can be easily followed most of the time. Exceptions may arise, but there are usually procedures in place to handle them.\nDesign is complicated. Design is primarily about mapping out what tasks need to be done, and what sequence they need to be done in. Especially for process-  driven projects, this will be relatively stable throughout the project. For example, you know that in order for the installation of equipment to take place you need to have scheduled the installer, the hardware needs to have arrived, etc.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1287",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 107,
+            "bbox": {
+              "l": 54.0,
+              "t": 480.2502,
+              "r": 427.9440000000001,
+              "b": 440.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              173
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1288",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 107,
+            "bbox": {
+              "l": 54.0,
+              "t": 435.2502,
+              "r": 446.72400000000005,
+              "b": 350.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              394
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1289",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 107,
+            "bbox": {
+              "l": 69.0,
+              "t": 345.2502,
+              "r": 224.44800000000006,
+              "b": 335.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              30
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1290",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 107,
+            "bbox": {
+              "l": 54.0,
+              "t": 330.2502,
+              "r": 445.896,
+              "b": 275.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              259
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1291",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 107,
+            "bbox": {
+              "l": 54.0,
+              "t": 270.2502,
+              "r": 452.3760000000001,
+              "b": 170.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              484
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1292",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 107,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 165.25019999999995,
+              "r": 452.364,
+              "b": 80.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              395
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Complicated Domain"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

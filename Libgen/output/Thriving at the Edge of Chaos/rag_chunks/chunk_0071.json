@@ -1,0 +1,73 @@
+{
+  "chunk_id": 71,
+  "text": "Inherent in the command-  and-control paradigm is the idea that a person or few people in charge give the solution, that it is the only solution, to\nother people who are in charge of implementing it. Thus the organization is heavily dependent upon the limited cognitive and information-  processing capabilities of a few individuals at the top of the hierarchy. This reduces the capacity for the majority of the organization's members to take the initiative, act autonomously, and respond to local-  level information.",
+  "enriched_text": "Limiting Initiative\nInherent in the command-  and-control paradigm is the idea that a person or few people in charge give the solution, that it is the only solution, to\nother people who are in charge of implementing it. Thus the organization is heavily dependent upon the limited cognitive and information-  processing capabilities of a few individuals at the top of the hierarchy. This reduces the capacity for the majority of the organization's members to take the initiative, act autonomously, and respond to local-  level information.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/476",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 46,
+            "bbox": {
+              "l": 54.0,
+              "t": 86.0761,
+              "r": 431.83199999999994,
+              "b": 61.357284488836626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              148
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/478",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 47,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 448.85999999999996,
+              "b": 571.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              369
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Limiting Initiative"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "chunk_id": 23,
+  "text": "Percent complete is a backward-  looking, subjective, essentially meaningless measure of project and task status that leads to a prolonged '90 percent completed' syndrome.",
+  "enriched_text": "Percent complete is the best way to track task and project status.\nPercent complete is a backward-  looking, subjective, essentially meaningless measure of project and task status that leads to a prolonged '90 percent completed' syndrome.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/268",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 28,
+            "bbox": {
+              "l": 54.0,
+              "t": 173.0761,
+              "r": 445.116,
+              "b": 133.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              171
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Percent complete is the best way to track task and project status."
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

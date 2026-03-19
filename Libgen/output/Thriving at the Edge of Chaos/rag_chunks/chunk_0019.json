@@ -1,0 +1,47 @@
+{
+  "chunk_id": 19,
+  "text": "The idea that if every task is on time the project will be on time is burdened with unintended consequences: task estimates will be inflated to consider the variability of task execution; task dates ensure that no task will ever be early, but late tasks will impact the schedule, and multi-  tasking is sure to be rampant.",
+  "enriched_text": "Ensuring tasks complete on time is the best way to ensure that the project completes on time.\nThe idea that if every task is on time the project will be on time is burdened with unintended consequences: task estimates will be inflated to consider the variability of task execution; task dates ensure that no task will ever be early, but late tasks will impact the schedule, and multi-  tasking is sure to be rampant.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/260",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 28,
+            "bbox": {
+              "l": 54.0,
+              "t": 611.0761,
+              "r": 453.32400000000007,
+              "b": 541.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              322
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Ensuring tasks complete on time is the best way to ensure that the project completes on time."
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

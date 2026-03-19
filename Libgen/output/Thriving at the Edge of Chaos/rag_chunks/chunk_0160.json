@@ -1,0 +1,47 @@
+{
+  "chunk_id": 160,
+  "text": "The disorder domain in the center represents situations where there is no clarity about which of the other domains apply. By definition, it is hard to see when this domain applies. According to Snowden, the way out of this realm is to break down the situation into constituent parts and assign each to one of the other four realms. Leaders can then make decisions and intervene in contextually appropriate ways. 4",
+  "enriched_text": "Disorder\nThe disorder domain in the center represents situations where there is no clarity about which of the other domains apply. By definition, it is hard to see when this domain applies. According to Snowden, the way out of this realm is to break down the situation into constituent parts and assign each to one of the other four realms. Leaders can then make decisions and intervene in contextually appropriate ways. 4",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1261",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 103,
+            "bbox": {
+              "l": 54.0,
+              "t": 615.9831999999999,
+              "r": 443.35200000000003,
+              "b": 531.2643844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              413
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Disorder"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

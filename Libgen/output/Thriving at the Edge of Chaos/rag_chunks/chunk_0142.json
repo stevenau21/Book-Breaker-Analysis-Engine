@@ -1,0 +1,47 @@
+{
+  "chunk_id": 142,
+  "text": "Cemex tried to enforce rigid advance reservations through centralized organization, which, when things went wrong (as they always did), only made matters worse ('Sorry, we can't reschedule you until next week').",
+  "enriched_text": "The Complicated Solution\nCemex tried to enforce rigid advance reservations through centralized organization, which, when things went wrong (as they always did), only made matters worse ('Sorry, we can't reschedule you until next week').",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1145",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 94,
+            "bbox": {
+              "l": 54.0,
+              "t": 267.3273,
+              "r": 428.83200000000005,
+              "b": 227.32048448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              211
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Complicated Solution"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

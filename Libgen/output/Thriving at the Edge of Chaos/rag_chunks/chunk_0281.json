@@ -1,0 +1,203 @@
+{
+  "chunk_id": 281,
+  "text": "1. If project progress is measured against task deadlines, you have no protection against problems that will occur later in the project. In any event, given a relay race ethos implementation, task deadlines on the critical path are not tracked, and therefore cannot be used to monitor project progress.\n2. There is no objective measure of risk , and therefore it is difficult to know when it is necessary to take management action and when it is not. In addition, there is no way to track the causes of risk, making ongoing improvement difficult to direct effectively.\n3. Task priorities are driven by task deadlines without regard for the potential impact on the overall success of the project.\n4. Percent complete is a poor measure of task progress - it tells you nothing about the future. It often paints an unrealistic or inaccurate\n◾\n- picture which can lead to a false sense of security. This false sense of security then leads to late-  emerging issues which can cause rescheduling of fundamental deadlines. Most importantly, it doesn't answer the main question: Are we on target?\n5. Measuring resource effectiveness by the ability to meet deadlines is an easily gamed metric and encourages bad behavior, as described in Chapters 7 and 8 on estimates and scheduling. The solution to this problem is to use measurements that are tied to overall contribution to the success of a process or project.",
+  "enriched_text": "The Problem\n1. If project progress is measured against task deadlines, you have no protection against problems that will occur later in the project. In any event, given a relay race ethos implementation, task deadlines on the critical path are not tracked, and therefore cannot be used to monitor project progress.\n2. There is no objective measure of risk , and therefore it is difficult to know when it is necessary to take management action and when it is not. In addition, there is no way to track the causes of risk, making ongoing improvement difficult to direct effectively.\n3. Task priorities are driven by task deadlines without regard for the potential impact on the overall success of the project.\n4. Percent complete is a poor measure of task progress - it tells you nothing about the future. It often paints an unrealistic or inaccurate\n◾\n- picture which can lead to a false sense of security. This false sense of security then leads to late-  emerging issues which can cause rescheduling of fundamental deadlines. Most importantly, it doesn't answer the main question: Are we on target?\n5. Measuring resource effectiveness by the ability to meet deadlines is an easily gamed metric and encourages bad behavior, as described in Chapters 7 and 8 on estimates and scheduling. The solution to this problem is to use measurements that are tied to overall contribution to the success of a process or project.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2149",
+        "parent": {
+          "cref": "#/groups/98"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 195,
+            "bbox": {
+              "l": 63.996,
+              "t": 251.15070000000003,
+              "r": 429.36000000000024,
+              "b": 181.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              302
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2150",
+        "parent": {
+          "cref": "#/groups/98"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 195,
+            "bbox": {
+              "l": 63.996,
+              "t": 176.15070000000003,
+              "r": 419.42400000000004,
+              "b": 121.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              265
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2151",
+        "parent": {
+          "cref": "#/groups/98"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 195,
+            "bbox": {
+              "l": 63.995999999999995,
+              "t": 116.15070000000003,
+              "r": 414.01200000000017,
+              "b": 91.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              126
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2152",
+        "parent": {
+          "cref": "#/groups/98"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 195,
+            "bbox": {
+              "l": 64.116,
+              "t": 86.15070000000003,
+              "r": 423.8519999999998,
+              "b": 61.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              140
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2155",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 196,
+            "bbox": {
+              "l": 418.7353,
+              "t": 678.5101000000001,
+              "r": 424.2953,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2156",
+        "parent": {
+          "cref": "#/groups/99"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 196,
+            "bbox": {
+              "l": 78.0,
+              "t": 641.0761,
+              "r": 420.2399999999998,
+              "b": 586.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              246
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2157",
+        "parent": {
+          "cref": "#/groups/99"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 196,
+            "bbox": {
+              "l": 63.995999999999995,
+              "t": 581.0761,
+              "r": 428.64000000000016,
+              "b": 511.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              315
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Problem"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

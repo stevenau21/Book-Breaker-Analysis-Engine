@@ -1,0 +1,47 @@
+{
+  "chunk_id": 200,
+  "text": "As we will see in the next few chapters, the ideas behind CCPM, when applied properly, can be an incredibly powerful way to significantly improve project production, ease the lives of project managers, improve visibility over project status, and provide an early warning.",
+  "enriched_text": "Conclusion\nAs we will see in the next few chapters, the ideas behind CCPM, when applied properly, can be an incredibly powerful way to significantly improve project production, ease the lives of project managers, improve visibility over project status, and provide an early warning.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1516",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 129,
+            "bbox": {
+              "l": 54.0,
+              "t": 265.4281,
+              "r": 453.6239999999998,
+              "b": 210.7092844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              271
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Conclusion"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

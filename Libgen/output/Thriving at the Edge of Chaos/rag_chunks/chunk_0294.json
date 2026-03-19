@@ -1,0 +1,99 @@
+{
+  "chunk_id": 294,
+  "text": "A fever chart can also help set priorities. Project priority is determined by the status of the project buffer - the less buffer remaining, the higher the priority.\nOf course, this requires management judgment: just because Project A is in the red zone, and Project C is in the green zone doesn't necessarily make Project A more important.\nThe key question is:",
+  "enriched_text": "Task Priorities\nA fever chart can also help set priorities. Project priority is determined by the status of the project buffer - the less buffer remaining, the higher the priority.\nOf course, this requires management judgment: just because Project A is in the red zone, and Project C is in the green zone doesn't necessarily make Project A more important.\nThe key question is:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2232",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 205,
+            "bbox": {
+              "l": 54.0,
+              "t": 536.0761,
+              "r": 434.86799999999994,
+              "b": 496.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              164
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2233",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 205,
+            "bbox": {
+              "l": 54.0,
+              "t": 206.37609999999995,
+              "r": 449.1479999999999,
+              "b": 166.6572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              174
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2234",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 205,
+            "bbox": {
+              "l": 69.0,
+              "t": 161.37609999999995,
+              "r": 176.16000000000005,
+              "b": 151.6572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              20
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Task Priorities"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

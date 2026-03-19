@@ -1,0 +1,47 @@
+{
+  "chunk_id": 291,
+  "text": "- ◾ Whenever buffer penetration or trending thresholds are encountered, then is the time to act, before problems become critical. This is possibly due to the leading nature of these signals. These signals indicate that a risk is about to materialize; or, at least, the materialization's effects are about to impact the overall project schedule negatively. 6",
+  "enriched_text": "What Happens when Trends Penetrate Through the Various Zones of the Buffer?\n- ◾ Whenever buffer penetration or trending thresholds are encountered, then is the time to act, before problems become critical. This is possibly due to the leading nature of these signals. These signals indicate that a risk is about to materialize; or, at least, the materialization's effects are about to impact the overall project schedule negatively. 6",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2214",
+        "parent": {
+          "cref": "#/groups/102"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 203,
+            "bbox": {
+              "l": 54.0,
+              "t": 402.0601,
+              "r": 423.36000000000024,
+              "b": 316.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              355
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "What Happens when Trends Penetrate Through the Various Zones of the Buffer?"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

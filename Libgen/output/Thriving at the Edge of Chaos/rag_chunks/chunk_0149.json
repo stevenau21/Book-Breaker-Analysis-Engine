@@ -1,0 +1,203 @@
+{
+  "chunk_id": 149,
+  "text": "Create a lightly constrained system in which agent (driver) decisions can change very quickly based on circumstances (the system) - decisions about how to interpret the traffic flows, when to go and when to stop, which way to turn, and so on are offloaded to drivers.\nThe result:\n- ◾ No central authority is needed or desired.\n- ◾ No traffic lights.\n- ◾ Continuously flowing traffic.\n- ◾ Since it was introduced it has never jammed up.\n- ◾ Significantly fewer collisions occur and they are typically minor and cause few injuries since they occur at low speeds.",
+  "enriched_text": "The CAS Approach\nCreate a lightly constrained system in which agent (driver) decisions can change very quickly based on circumstances (the system) - decisions about how to interpret the traffic flows, when to go and when to stop, which way to turn, and so on are offloaded to drivers.\nThe result:\n- ◾ No central authority is needed or desired.\n- ◾ No traffic lights.\n- ◾ Continuously flowing traffic.\n- ◾ Since it was introduced it has never jammed up.\n- ◾ Significantly fewer collisions occur and they are typically minor and cause few injuries since they occur at low speeds.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1179",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 96,
+            "bbox": {
+              "l": 54.0,
+              "t": 373.8145,
+              "r": 446.268,
+              "b": 318.9516844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              267
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1180",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 96,
+            "bbox": {
+              "l": 69.0,
+              "t": 313.6225,
+              "r": 123.17999999999998,
+              "b": 303.9036844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1181",
+        "parent": {
+          "cref": "#/groups/34"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 96,
+            "bbox": {
+              "l": 54.0,
+              "t": 288.55449999999996,
+              "r": 294.0000000000001,
+              "b": 277.53416492146596,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              44
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1182",
+        "parent": {
+          "cref": "#/groups/34"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 96,
+            "bbox": {
+              "l": 63.324,
+              "t": 273.50649999999996,
+              "r": 160.32000000000005,
+              "b": 262.48616492146596,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1183",
+        "parent": {
+          "cref": "#/groups/34"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 96,
+            "bbox": {
+              "l": 63.324,
+              "t": 258.4585,
+              "r": 224.88000000000005,
+              "b": 247.43816492146595,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              31
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1184",
+        "parent": {
+          "cref": "#/groups/34"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 96,
+            "bbox": {
+              "l": 63.324,
+              "t": 243.4105,
+              "r": 328.08,
+              "b": 232.39016492146595,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              49
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1185",
+        "parent": {
+          "cref": "#/groups/34"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 96,
+            "bbox": {
+              "l": 63.324,
+              "t": 228.3625,
+              "r": 410.64000000000004,
+              "b": 202.61168448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              122
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The CAS Approach"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

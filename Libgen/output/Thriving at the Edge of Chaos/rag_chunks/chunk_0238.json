@@ -1,0 +1,177 @@
+{
+  "chunk_id": 238,
+  "text": "1.    Why We Stopped Assigning Deadlines - And What Happened. https:// meetedgar.com/blog/why-  we-stopped-  assigning-deadlines-  andstarted-  getting-more-  done-because-  of-it/.\n2.    Why We Stopped Assigning Deadlines - And What Happened. https:// meetedgar.com/blog/why-  we-stopped-  assigning-deadlines-  and-startedgetting-more-  done-because-  of-it/.\n3.    In Most Projects Estimates are Turned into a Project. www.coursehero.com/ file/p3hgp5/In-  most-projects-  estimates-are-  turned-into-  a-project-  schedulealist-  of/.\n4.    Critical Chain Project Management - NPD Solutions. www.npd-  solutions. com/critical.html.\n5.    CiteSeerX - CriticalChain and RiskManv/DvD. http://citeseerx.ist.psu.edu/ viewdoc/summary?doi=10.1.1.5.8093.\n6.    Program Management - TOC Multi-  project Management. www. projectsmart.co.uk/white-  papers/turning-  many-projects-  into-few-  projectpriorities-  with-toc.pdf.",
+  "enriched_text": "Notes\n1.    Why We Stopped Assigning Deadlines - And What Happened. https:// meetedgar.com/blog/why-  we-stopped-  assigning-deadlines-  andstarted-  getting-more-  done-because-  of-it/.\n2.    Why We Stopped Assigning Deadlines - And What Happened. https:// meetedgar.com/blog/why-  we-stopped-  assigning-deadlines-  and-startedgetting-more-  done-because-  of-it/.\n3.    In Most Projects Estimates are Turned into a Project. www.coursehero.com/ file/p3hgp5/In-  most-projects-  estimates-are-  turned-into-  a-project-  schedulealist-  of/.\n4.    Critical Chain Project Management - NPD Solutions. www.npd-  solutions. com/critical.html.\n5.    CiteSeerX - CriticalChain and RiskManv/DvD. http://citeseerx.ist.psu.edu/ viewdoc/summary?doi=10.1.1.5.8093.\n6.    Program Management - TOC Multi-  project Management. www. projectsmart.co.uk/white-  papers/turning-  many-projects-  into-few-  projectpriorities-  with-toc.pdf.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1790",
+        "parent": {
+          "cref": "#/groups/76"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 161,
+            "bbox": {
+              "l": 76.0,
+              "t": 611.482,
+              "r": 426.823,
+              "b": 574.5670857814335,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              181
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1791",
+        "parent": {
+          "cref": "#/groups/76"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 161,
+            "bbox": {
+              "l": 76.0,
+              "t": 569.473,
+              "r": 430.12299999999993,
+              "b": 532.5580857814336,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              179
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1792",
+        "parent": {
+          "cref": "#/groups/76"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 161,
+            "bbox": {
+              "l": 76.0,
+              "t": 527.4639999999999,
+              "r": 453.443,
+              "b": 490.54908578143363,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              175
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1793",
+        "parent": {
+          "cref": "#/groups/76"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 161,
+            "bbox": {
+              "l": 76.0,
+              "t": 485.45500000000004,
+              "r": 436.5030000000001,
+              "b": 462.54308578143366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              96
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1794",
+        "parent": {
+          "cref": "#/groups/76"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 161,
+            "bbox": {
+              "l": 76.0,
+              "t": 457.449,
+              "r": 445.5230000000001,
+              "b": 434.53708578143363,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              114
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1795",
+        "parent": {
+          "cref": "#/groups/76"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 161,
+            "bbox": {
+              "l": 76.0,
+              "t": 429.44300000000004,
+              "r": 432.763,
+              "b": 392.5280857814336,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              168
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Notes"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

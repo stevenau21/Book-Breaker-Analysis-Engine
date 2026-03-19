@@ -1,0 +1,151 @@
+{
+  "chunk_id": 274,
+  "text": "If your goal is to maximize the flow of work, you need idle resources ready and waiting. Maximizing flow and 100 percent resource utilization are in direct conflict.\n- ◾ You can have a highway where the traffic flows, or you can have a highway where all the lanes are full of vehicles, but you cannot have both at the same time.\n- ◾ You can have a restaurant with fast service, or you can have a restaurant where all the waitpersons are always busy, but you cannot have both at the same time.\n- ◾ You can have busy people, or you can deliver projects quickly, but you cannot have both at the same time.\nThe little savings realized by reducing excess capacities will inevitably be rewarded with a major reduction in the enterprise's overall capacity.",
+  "enriched_text": "Is the Goal of the Organization Faster Throughput or Better Resource Utilization?\nIf your goal is to maximize the flow of work, you need idle resources ready and waiting. Maximizing flow and 100 percent resource utilization are in direct conflict.\n- ◾ You can have a highway where the traffic flows, or you can have a highway where all the lanes are full of vehicles, but you cannot have both at the same time.\n- ◾ You can have a restaurant with fast service, or you can have a restaurant where all the waitpersons are always busy, but you cannot have both at the same time.\n- ◾ You can have busy people, or you can deliver projects quickly, but you cannot have both at the same time.\nThe little savings realized by reducing excess capacities will inevitably be rewarded with a major reduction in the enterprise's overall capacity.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2094",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 190,
+            "bbox": {
+              "l": 54.0,
+              "t": 446.0761,
+              "r": 447.87600000000003,
+              "b": 406.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              165
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2095",
+        "parent": {
+          "cref": "#/groups/92"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 190,
+            "bbox": {
+              "l": 54.0,
+              "t": 387.0601,
+              "r": 453.8160000000001,
+              "b": 346.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              160
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2096",
+        "parent": {
+          "cref": "#/groups/92"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 190,
+            "bbox": {
+              "l": 54.0,
+              "t": 342.0601,
+              "r": 405.35999999999996,
+              "b": 301.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              161
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2097",
+        "parent": {
+          "cref": "#/groups/92"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 190,
+            "bbox": {
+              "l": 54.0,
+              "t": 297.0601,
+              "r": 411.36,
+              "b": 271.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              107
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2098",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 190,
+            "bbox": {
+              "l": 54.0,
+              "t": 254.0761,
+              "r": 433.9199999999999,
+              "b": 214.4300090909091,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              146
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Is the Goal of the Organization Faster Throughput or Better Resource Utilization?"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

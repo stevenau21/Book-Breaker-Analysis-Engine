@@ -1,0 +1,203 @@
+{
+  "chunk_id": 314,
+  "text": "- ◾ Remaining duration, rather than typical status monitoring which provides a rear-  view look into the project rather than a forwardlooking one, gives a more realistic picture of a project's progress, and focuses the task worker by requiring evaluation of time remaining.\n- ◾ Buffers can be used to manage a project through simple numerical measurements, which can be compared across projects. Buffers also provide a simple means for communication both within and between projects. This can provide a global metric and help managers to apply their limited resources to the tasks that will have the greatest impact on the money-  making ability of the company.\n- ◾ It takes very little energy to understand what's relevant because BBR boils down the current status of a project to a highly visual one page of information. Time doesn't need to be spent bringing people up to speed, or gathering status updates.\n- ◾ This allows meetings to be not only shorter, but to more effectively engage the team in an analysis and communication of the job flow status and diagnosis of issues, such as bottlenecks, unresolved problems, etc.\n- ◾ The team then collaborates on the actions needed to take corrective action, such as resource assignments during the day, issue follow-  up, etc.\n- ◾ Analysis of buffer consumption allows project managers to focus their energies on the highest leverage tasks. This allows critical management time to be used more efficiently and helps avoid\ndemoralizing micro-  management. Management is encouraged not to micro-  manage by the 'green' buffer management area and to manage only high leverage tasks.",
+  "enriched_text": "Buffer Management Measures are Fact-  based and Objective\n- ◾ Remaining duration, rather than typical status monitoring which provides a rear-  view look into the project rather than a forwardlooking one, gives a more realistic picture of a project's progress, and focuses the task worker by requiring evaluation of time remaining.\n- ◾ Buffers can be used to manage a project through simple numerical measurements, which can be compared across projects. Buffers also provide a simple means for communication both within and between projects. This can provide a global metric and help managers to apply their limited resources to the tasks that will have the greatest impact on the money-  making ability of the company.\n- ◾ It takes very little energy to understand what's relevant because BBR boils down the current status of a project to a highly visual one page of information. Time doesn't need to be spent bringing people up to speed, or gathering status updates.\n- ◾ This allows meetings to be not only shorter, but to more effectively engage the team in an analysis and communication of the job flow status and diagnosis of issues, such as bottlenecks, unresolved problems, etc.\n- ◾ The team then collaborates on the actions needed to take corrective action, such as resource assignments during the day, issue follow-  up, etc.\n- ◾ Analysis of buffer consumption allows project managers to focus their energies on the highest leverage tasks. This allows critical management time to be used more efficiently and helps avoid\ndemoralizing micro-  management. Management is encouraged not to micro-  manage by the 'green' buffer management area and to manage only high leverage tasks.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2370",
+        "parent": {
+          "cref": "#/groups/117"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 216,
+            "bbox": {
+              "l": 54.0,
+              "t": 447.0601,
+              "r": 420.71999999999997,
+              "b": 376.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              271
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2371",
+        "parent": {
+          "cref": "#/groups/117"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 216,
+            "bbox": {
+              "l": 54.0,
+              "t": 372.0601,
+              "r": 428.4,
+              "b": 271.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              385
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2372",
+        "parent": {
+          "cref": "#/groups/117"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 216,
+            "bbox": {
+              "l": 54.0,
+              "t": 267.0601,
+              "r": 419.76000000000016,
+              "b": 211.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              246
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2373",
+        "parent": {
+          "cref": "#/groups/117"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 216,
+            "bbox": {
+              "l": 54.0,
+              "t": 207.06010000000003,
+              "r": 418.32000000000016,
+              "b": 151.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              214
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2374",
+        "parent": {
+          "cref": "#/groups/117"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 216,
+            "bbox": {
+              "l": 54.0,
+              "t": 147.06010000000003,
+              "r": 408.96000000000015,
+              "b": 106.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              146
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2375",
+        "parent": {
+          "cref": "#/groups/117"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 216,
+            "bbox": {
+              "l": 54.0,
+              "t": 102.06010000000003,
+              "r": 417.6000000000001,
+              "b": 61.357284488836626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              192
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2377",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 217,
+            "bbox": {
+              "l": 77.99999999999999,
+              "t": 641.0761,
+              "r": 421.6800000000001,
+              "b": 601.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              157
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Buffer Management Measures are Fact-  based and Objective"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

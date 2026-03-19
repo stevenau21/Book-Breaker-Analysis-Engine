@@ -1,0 +1,47 @@
+{
+  "chunk_id": 20,
+  "text": "Inflated estimates encourage bad behavior, like Student Syndrome (waiting until the last minute for the task to be started, knowing the task has extra time built into it) and Parkinson's Law (filling the time allotted regardless of need).",
+  "enriched_text": "Adding padding to task estimates helps ensure that they will be completed on time.\nInflated estimates encourage bad behavior, like Student Syndrome (waiting until the last minute for the task to be started, knowing the task has extra time built into it) and Parkinson's Law (filling the time allotted regardless of need).",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/262",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 28,
+            "bbox": {
+              "l": 54.0,
+              "t": 494.07610000000005,
+              "r": 446.0880000000001,
+              "b": 439.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              238
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Adding padding to task estimates helps ensure that they will be completed on time."
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

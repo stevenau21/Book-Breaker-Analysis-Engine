@@ -1,0 +1,73 @@
+{
+  "chunk_id": 199,
+  "text": "A much more accurate definition of CCPM would be something along the lines of the following:\nCritical chain project management (CCPM) is a method of planning and managing projects that significantly increases the speed at which projects can be completed, by reducing the impact of negative behaviors, uncertainty, and limited resource availability.",
+  "enriched_text": "A More Useful Definition of CCPM\nA much more accurate definition of CCPM would be something along the lines of the following:\nCritical chain project management (CCPM) is a method of planning and managing projects that significantly increases the speed at which projects can be completed, by reducing the impact of negative behaviors, uncertainty, and limited resource availability.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1513",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 129,
+            "bbox": {
+              "l": 54.0,
+              "t": 415.4281,
+              "r": 435.42000000000013,
+              "b": 390.70928448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              92
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1514",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 129,
+            "bbox": {
+              "l": 78.0,
+              "t": 370.4281,
+              "r": 426.13200000000006,
+              "b": 315.70928448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              255
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "A More Useful Definition of CCPM"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

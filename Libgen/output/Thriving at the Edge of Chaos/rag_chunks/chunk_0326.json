@@ -1,0 +1,99 @@
+{
+  "chunk_id": 326,
+  "text": "- ◾ Subordination simply means that every decision made and every action taken by the entire organization must be done based on its impact on the constraining resource.\n- ◾ Units of work should be pre-  prepared and pre-  packaged to make sure that the constraint never has to wait around for additional data, content, information, or decisions.\n- ◾ There should be a buffer of work ahead of the constraint so that the constraint never runs out of work and goes idle. This means that the person or team before the constraint must have excess capacity, to be able to build up a buffer (or queue) of work-  in-progress. It also makes sense for the upstream resources to spend time carefully packaging this work for easy 'consumption' by the constraint. 4",
+  "enriched_text": "What does subordination practically mean?\n- ◾ Subordination simply means that every decision made and every action taken by the entire organization must be done based on its impact on the constraining resource.\n- ◾ Units of work should be pre-  prepared and pre-  packaged to make sure that the constraint never has to wait around for additional data, content, information, or decisions.\n- ◾ There should be a buffer of work ahead of the constraint so that the constraint never runs out of work and goes idle. This means that the person or team before the constraint must have excess capacity, to be able to build up a buffer (or queue) of work-  in-progress. It also makes sense for the upstream resources to spend time carefully packaging this work for easy 'consumption' by the constraint. 4",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2458",
+        "parent": {
+          "cref": "#/groups/125"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 225,
+            "bbox": {
+              "l": 54.0,
+              "t": 582.0601,
+              "r": 423.84000000000026,
+              "b": 541.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              166
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2459",
+        "parent": {
+          "cref": "#/groups/125"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 225,
+            "bbox": {
+              "l": 54.0,
+              "t": 537.0601,
+              "r": 422.3999999999999,
+              "b": 496.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              174
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2460",
+        "parent": {
+          "cref": "#/groups/125"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 225,
+            "bbox": {
+              "l": 54.0,
+              "t": 492.06010000000003,
+              "r": 428.76,
+              "b": 406.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              404
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "What does subordination practically mean?"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

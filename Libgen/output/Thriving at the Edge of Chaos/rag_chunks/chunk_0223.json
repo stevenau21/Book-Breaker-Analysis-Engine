@@ -1,0 +1,125 @@
+{
+  "chunk_id": 223,
+  "text": "Task deadline scheduling is a classic example of a complicated solution being applied to a complex problem.\nDates and deadlines are the bedrock for all project and process monitoring. In theory, this makes perfect sense. Because certain tasks throughout your life have built-  in deadlines it's tempting to think that everything needs one. In a way, deadlines are comforting, because they give you a concrete goal. You know what you need to do, and when you need to have it done by.\nIn theory.\nBut the reality is that when you assign deadlines to everything you do, a lot of them are arbitrary. A certain task doesn't need to be completed by a certain time - you just tell yourself that it does as a way of holding yourself accountable. Which might not be a problem, except for the fact that not all deadlines are arbitrary - and fake ones can get in the way of real ones. Separating the things that need to be done on deadline from the things that don't gets confusing, and that's where the problems really start. 1",
+  "enriched_text": "How Do You Eliminate the Need for Constant Scheduling and Rescheduling of Tasks when Task Dates are Meaningless?\nTask deadline scheduling is a classic example of a complicated solution being applied to a complex problem.\nDates and deadlines are the bedrock for all project and process monitoring. In theory, this makes perfect sense. Because certain tasks throughout your life have built-  in deadlines it's tempting to think that everything needs one. In a way, deadlines are comforting, because they give you a concrete goal. You know what you need to do, and when you need to have it done by.\nIn theory.\nBut the reality is that when you assign deadlines to everything you do, a lot of them are arbitrary. A certain task doesn't need to be completed by a certain time - you just tell yourself that it does as a way of holding yourself accountable. Which might not be a problem, except for the fact that not all deadlines are arbitrary - and fake ones can get in the way of real ones. Separating the things that need to be done on deadline from the things that don't gets confusing, and that's where the problems really start. 1",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1664",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 146,
+            "bbox": {
+              "l": 54.0,
+              "t": 383.9203,
+              "r": 424.45199999999994,
+              "b": 359.2014844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              107
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1665",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 146,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 353.9203,
+              "r": 452.95200000000006,
+              "b": 269.2014844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              374
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1666",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 146,
+            "bbox": {
+              "l": 69.0,
+              "t": 263.9203,
+              "r": 118.60800000000003,
+              "b": 254.20148448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1667",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 146,
+            "bbox": {
+              "l": 54.0,
+              "t": 248.9203,
+              "r": 447.8040000000002,
+              "b": 149.20148448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              522
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How Do You Eliminate the Need for Constant Scheduling and Rescheduling of Tasks when Task Dates are Meaningless?"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

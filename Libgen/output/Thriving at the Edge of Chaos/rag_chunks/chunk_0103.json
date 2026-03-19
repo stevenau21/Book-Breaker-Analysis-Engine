@@ -1,0 +1,73 @@
+{
+  "chunk_id": 103,
+  "text": "Our aversion to uncertainty is deep and primordial. It implies the lack of control that is required for our survival, it signals danger. Joss Colchester, Complexity Labs\nUnfortunately, there is a lot of resistance to embracing complexity. Why is this?",
+  "enriched_text": "Beware: The Reluctance to Embrace Complexity Thinking\nOur aversion to uncertainty is deep and primordial. It implies the lack of control that is required for our survival, it signals danger. Joss Colchester, Complexity Labs\nUnfortunately, there is a lot of resistance to embracing complexity. Why is this?",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/847",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 78.0,
+              "t": 593.3415,
+              "r": 426.0,
+              "b": 552.827236903376,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              169
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/848",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 54.00000000000003,
+              "t": 530.1255000000001,
+              "r": 425.12399999999997,
+              "b": 504.9986844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              81
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Beware: The Reluctance to Embrace Complexity Thinking"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

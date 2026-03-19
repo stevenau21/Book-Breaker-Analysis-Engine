@@ -1,0 +1,125 @@
+{
+  "chunk_id": 312,
+  "text": "- ◾ When the team shares an aggregated buffer and is primarily judged on overall project success, it promotes offloading nonessential tasks from constrained resources.\n- ◾ A shared buffer encourages team members to pass on early finishes so that the team can increase project buffer.\n- ◾ Shared buffers promote constructive peer pressure. When a team shares an aggregated buffer, they are much more dependent on\neach other for success and will 'push back' against teammates who unnecessarily waste the buffer. When resources have their own safety time, they feel that it is theirs to use, even if it is not needed. When the safety time is community property, the dynamic is completely different.",
+  "enriched_text": "Project Buffers Encourage Teamwork\n- ◾ When the team shares an aggregated buffer and is primarily judged on overall project success, it promotes offloading nonessential tasks from constrained resources.\n- ◾ A shared buffer encourages team members to pass on early finishes so that the team can increase project buffer.\n- ◾ Shared buffers promote constructive peer pressure. When a team shares an aggregated buffer, they are much more dependent on\neach other for success and will 'push back' against teammates who unnecessarily waste the buffer. When resources have their own safety time, they feel that it is theirs to use, even if it is not needed. When the safety time is community property, the dynamic is completely different.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2362",
+        "parent": {
+          "cref": "#/groups/116"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 215,
+            "bbox": {
+              "l": 54.0,
+              "t": 165.06010000000003,
+              "r": 403.68,
+              "b": 124.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              165
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2363",
+        "parent": {
+          "cref": "#/groups/116"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 215,
+            "bbox": {
+              "l": 54.0,
+              "t": 120.06010000000003,
+              "r": 390.48,
+              "b": 94.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              113
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2364",
+        "parent": {
+          "cref": "#/groups/116"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 215,
+            "bbox": {
+              "l": 54.0,
+              "t": 90.06010000000003,
+              "r": 419.52000000000004,
+              "b": 64.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              125
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2366",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 216,
+            "bbox": {
+              "l": 78.0,
+              "t": 641.0761,
+              "r": 428.88000000000005,
+              "b": 571.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              283
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Project Buffers Encourage Teamwork"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

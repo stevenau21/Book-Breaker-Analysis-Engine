@@ -1,0 +1,281 @@
+{
+  "chunk_id": 219,
+  "text": "Buffers can be used to manage a project through simple numerical measurements, which can be compared across projects. Analysis of buffer consumption allows project managers to focus their energies on the highest leverage tasks. This allows critical management time to be used more efficiently and helps avoid demoralizing micro-  management. Management is encouraged not to micro-  manage by the 'green' buffer management area and to manage only high leverage tasks.\nBuffers provide a simple means for communication both within and between projects. This can provide a global metric and help managers apply their limited resources on the tasks that will have the greatest impact on the money-  making ability of the company.\nAggregated buffers encourage teamwork, which can lead to early task finishes. When the team shares an aggregated buffer and is primarily judged on overall project success, it promotes offloading nonessential tasks from the constrained resources. It also encourages early finishes so that the team can increase the project buffer. In addition, this change promotes constructive peer pressure. When a team shares an aggregated buffer, they are much more dependent on each other for success and will 'push back' against teammates who unnecessarily waste the buffer. When resources have their own safety times, they feel that it is theirs to use, even if not needed. When the safety time is community property, the dynamic is completely different.\n◾\nThe focus on the small stuff is eliminated. We expect things to go wrong - if they never went wrong, we wouldn't need insurance (or a buffer). But because we have the project buffer we can stop worrying about every task, and just focus on how fast you are using up the buffer.\nLess overall protection is needed. Not every task will be late. Individual tasks can be late without impacting the project completion date. With task buffers, if any task is later than its contingency allows, we have a problem. With a project buffer, we only have a problem if the total lateness exceeds the total contingency.\nProjects can take advantage of tasks that come in ahead of time. They will replenish the buffer that was consumed by those that took longer than expected.\nStudent Syndrome is eliminated . There is no extra time available, so tasks must start immediately.\nParkinson's Law is eliminated. Work cannot expand to fit the time available, because there is no extra time to waste.\nThe three-  minute egg syndrome is eliminated . No one will question early finishes. In fact, they will be rewarded.",
+  "enriched_text": "Benefits\nBuffers can be used to manage a project through simple numerical measurements, which can be compared across projects. Analysis of buffer consumption allows project managers to focus their energies on the highest leverage tasks. This allows critical management time to be used more efficiently and helps avoid demoralizing micro-  management. Management is encouraged not to micro-  manage by the 'green' buffer management area and to manage only high leverage tasks.\nBuffers provide a simple means for communication both within and between projects. This can provide a global metric and help managers apply their limited resources on the tasks that will have the greatest impact on the money-  making ability of the company.\nAggregated buffers encourage teamwork, which can lead to early task finishes. When the team shares an aggregated buffer and is primarily judged on overall project success, it promotes offloading nonessential tasks from the constrained resources. It also encourages early finishes so that the team can increase the project buffer. In addition, this change promotes constructive peer pressure. When a team shares an aggregated buffer, they are much more dependent on each other for success and will 'push back' against teammates who unnecessarily waste the buffer. When resources have their own safety times, they feel that it is theirs to use, even if not needed. When the safety time is community property, the dynamic is completely different.\n◾\nThe focus on the small stuff is eliminated. We expect things to go wrong - if they never went wrong, we wouldn't need insurance (or a buffer). But because we have the project buffer we can stop worrying about every task, and just focus on how fast you are using up the buffer.\nLess overall protection is needed. Not every task will be late. Individual tasks can be late without impacting the project completion date. With task buffers, if any task is later than its contingency allows, we have a problem. With a project buffer, we only have a problem if the total lateness exceeds the total contingency.\nProjects can take advantage of tasks that come in ahead of time. They will replenish the buffer that was consumed by those that took longer than expected.\nStudent Syndrome is eliminated . There is no extra time available, so tasks must start immediately.\nParkinson's Law is eliminated. Work cannot expand to fit the time available, because there is no extra time to waste.\nThe three-  minute egg syndrome is eliminated . No one will question early finishes. In fact, they will be rewarded.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1639",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 143,
+            "bbox": {
+              "l": 54.0,
+              "t": 398.2545,
+              "r": 450.7800000000002,
+              "b": 295.0076844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              466
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1640",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 143,
+            "bbox": {
+              "l": 54.0,
+              "t": 289.1385,
+              "r": 439.6679999999998,
+              "b": 232.65568448883664,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              257
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1641",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 143,
+            "bbox": {
+              "l": 54.0,
+              "t": 226.78650000000005,
+              "r": 444.18000000000035,
+              "b": 61.18768448883668,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              743
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1644",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 144,
+            "bbox": {
+              "l": 419.1235,
+              "t": 678.5101000000001,
+              "r": 424.6835,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1645",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 144,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 452.90400000000005,
+              "b": 586.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              276
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1646",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 144,
+            "bbox": {
+              "l": 54.0,
+              "t": 581.0761,
+              "r": 445.19999999999993,
+              "b": 511.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              326
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1647",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 144,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 506.07610000000005,
+              "r": 446.7720000000002,
+              "b": 466.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              154
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1648",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 144,
+            "bbox": {
+              "l": 54.00000000000003,
+              "t": 461.07610000000005,
+              "r": 444.49199999999985,
+              "b": 436.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              99
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1649",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 144,
+            "bbox": {
+              "l": 54.0,
+              "t": 431.07610000000005,
+              "r": 434.28000000000014,
+              "b": 406.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              117
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1650",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 144,
+            "bbox": {
+              "l": 54.0,
+              "t": 401.07610000000005,
+              "r": 450.98400000000004,
+              "b": 376.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              116
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Benefits"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

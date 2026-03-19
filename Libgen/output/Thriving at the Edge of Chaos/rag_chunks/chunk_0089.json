@@ -1,0 +1,229 @@
+{
+  "chunk_id": 89,
+  "text": "- ◾ Every system is an interconnected set of elements which is coherently organized in a way that achieves a purpose. There is a set of necessary conditions that must be satisfied to maximize the achievements of that goal.\n- ◾ Systems live or die as integrated systems, not as a collection of discrete, independent components. A system cannot be understood simply as the sum of its parts.\n◾\n- ◾ Every system is made up of many subsystems and is itself a part of larger systems. Just as we are made up of atoms with molecules and quantum particles, problems are made up of problems within problems. Every system is like a Matryoshka doll, made up of smaller and smaller parts within a larger whole.\n- ◾ A vision of the future is set in advance, an assessment of the present informs you about the current state, and the gap between future vision and current reality generates a creative tension which inspires action. The aim is to start by getting 'the full picture'.\n- ◾ Since everything is interconnected, there are constant feedback loops and flows between elements of a system. We can observe, understand, and intervene in feedback loops once we understand their type and dynamics.\n- ◾ Causality is about deciphering the way things influence each other in a system. Understanding causality leads to a deeper perspective on agency, feedback loops, connections, and relationships, which are all fundamental parts of systems mapping.\n- ◾ Systems mapping identifies and maps the elements of 'things' within a system to understand how they interconnect, relate, and act in a complex system, and from here, unique insights and discoveries can be used to develop interventions, shifts, or policy decisions that will dramatically change the system in the most effective way.",
+  "enriched_text": "Elements of Systems Thinking\n- ◾ Every system is an interconnected set of elements which is coherently organized in a way that achieves a purpose. There is a set of necessary conditions that must be satisfied to maximize the achievements of that goal.\n- ◾ Systems live or die as integrated systems, not as a collection of discrete, independent components. A system cannot be understood simply as the sum of its parts.\n◾\n- ◾ Every system is made up of many subsystems and is itself a part of larger systems. Just as we are made up of atoms with molecules and quantum particles, problems are made up of problems within problems. Every system is like a Matryoshka doll, made up of smaller and smaller parts within a larger whole.\n- ◾ A vision of the future is set in advance, an assessment of the present informs you about the current state, and the gap between future vision and current reality generates a creative tension which inspires action. The aim is to start by getting 'the full picture'.\n- ◾ Since everything is interconnected, there are constant feedback loops and flows between elements of a system. We can observe, understand, and intervene in feedback loops once we understand their type and dynamics.\n- ◾ Causality is about deciphering the way things influence each other in a system. Understanding causality leads to a deeper perspective on agency, feedback loops, connections, and relationships, which are all fundamental parts of systems mapping.\n- ◾ Systems mapping identifies and maps the elements of 'things' within a system to understand how they interconnect, relate, and act in a complex system, and from here, unique insights and discoveries can be used to develop interventions, shifts, or policy decisions that will dramatically change the system in the most effective way.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/584",
+        "parent": {
+          "cref": "#/groups/17"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 57,
+            "bbox": {
+              "l": 54.0,
+              "t": 162.30650000000003,
+              "r": 423.5999999999999,
+              "b": 106.60368448883662,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              220
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/585",
+        "parent": {
+          "cref": "#/groups/17"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 57,
+            "bbox": {
+              "l": 54.0,
+              "t": 102.30650000000003,
+              "r": 393.39599999999996,
+              "b": 61.60368448883662,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              163
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/588",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 58,
+            "bbox": {
+              "l": 423.5965,
+              "t": 678.5101000000001,
+              "r": 429.1565,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/589",
+        "parent": {
+          "cref": "#/groups/18"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 58,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.4121,
+              "r": 427.92000000000013,
+              "b": 570.7092844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              304
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/590",
+        "parent": {
+          "cref": "#/groups/18"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 58,
+            "bbox": {
+              "l": 54.0,
+              "t": 566.4121,
+              "r": 420.8400000000004,
+              "b": 495.7092844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              266
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/591",
+        "parent": {
+          "cref": "#/groups/18"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 58,
+            "bbox": {
+              "l": 54.0,
+              "t": 491.4121,
+              "r": 423.3600000000001,
+              "b": 435.70928448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              215
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/592",
+        "parent": {
+          "cref": "#/groups/18"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 58,
+            "bbox": {
+              "l": 54.0,
+              "t": 431.4121,
+              "r": 427.4400000000002,
+              "b": 375.70928448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              246
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/593",
+        "parent": {
+          "cref": "#/groups/18"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 58,
+            "bbox": {
+              "l": 54.0,
+              "t": 371.4121,
+              "r": 421.44000000000017,
+              "b": 285.70928448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              333
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Elements of Systems Thinking"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

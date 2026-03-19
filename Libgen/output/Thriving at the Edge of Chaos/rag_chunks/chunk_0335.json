@@ -1,0 +1,151 @@
+{
+  "chunk_id": 335,
+  "text": "Bad multi-  tasking is when someone is waiting for the output of your task before they can do their work. So not all multi-  tasking is bad. When nobody is waiting for your output there is nothing wrong with switching between various tasks. It may not be efficient, but it may not matter.\nThis section is focused on reducing the impact of bad multi-  tasking.\n◾\nAllowing team members to focus on their tasks sequentially rather than multi-  tasking is, counter-  intuitively, a very effective solution to most organizations' need to do more with less. 9\nAs is illustrated below, significant improvements can be made by allowing team members to focus on their tasks until completed. When organizations begin to realize the significant productivity improvements that can be gained by simply reducing multi-  tasking, a new level of organizational performance can be achieved, creating a decisive competitive edge over the competition.",
+  "enriched_text": "Good Multi-  tasking vs. Bad Multi-  tasking\nBad multi-  tasking is when someone is waiting for the output of your task before they can do their work. So not all multi-  tasking is bad. When nobody is waiting for your output there is nothing wrong with switching between various tasks. It may not be efficient, but it may not matter.\nThis section is focused on reducing the impact of bad multi-  tasking.\n◾\nAllowing team members to focus on their tasks sequentially rather than multi-  tasking is, counter-  intuitively, a very effective solution to most organizations' need to do more with less. 9\nAs is illustrated below, significant improvements can be made by allowing team members to focus on their tasks until completed. When organizations begin to realize the significant productivity improvements that can be gained by simply reducing multi-  tasking, a new level of organizational performance can be achieved, creating a decisive competitive edge over the competition.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2523",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 229,
+            "bbox": {
+              "l": 53.98799999999994,
+              "t": 131.0761,
+              "r": 451.8840000000001,
+              "b": 76.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              288
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2524",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 229,
+            "bbox": {
+              "l": 69.0,
+              "t": 71.0761,
+              "r": 418.60800000000006,
+              "b": 61.357284488836626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              70
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2527",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 230,
+            "bbox": {
+              "l": 417.8425,
+              "t": 678.5101000000001,
+              "r": 423.4025,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2528",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 230,
+            "bbox": {
+              "l": 53.988,
+              "t": 342.2762,
+              "r": 430.36799999999994,
+              "b": 302.5573844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              191
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2529",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 230,
+            "bbox": {
+              "l": 54.0,
+              "t": 297.2762,
+              "r": 453.468,
+              "b": 227.55738448883665,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              378
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Good Multi-  tasking vs. Bad Multi-  tasking"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

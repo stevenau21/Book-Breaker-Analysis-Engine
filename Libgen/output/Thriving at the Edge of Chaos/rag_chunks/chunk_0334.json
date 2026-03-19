@@ -1,0 +1,47 @@
+{
+  "chunk_id": 334,
+  "text": "Obviously, the more things you have going on at any one time increases the uncertainty and unpredictability of your environment (and therefore the complexity) and quite likely the environment of others who depend on the output of your work.",
+  "enriched_text": "Eliminate Bad Multi-  tasking\nObviously, the more things you have going on at any one time increases the uncertainty and unpredictability of your environment (and therefore the complexity) and quite likely the environment of others who depend on the output of your work.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2521",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 229,
+            "bbox": {
+              "l": 54.0,
+              "t": 236.0761,
+              "r": 446.4480000000001,
+              "b": 181.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              240
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Eliminate Bad Multi-  tasking"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

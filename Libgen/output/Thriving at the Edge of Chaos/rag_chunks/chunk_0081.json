@@ -1,0 +1,125 @@
+{
+  "chunk_id": 81,
+  "text": "You don't see something until you have the right metaphor to let you perceive it.\nJames Gleick, Chaos: Making a New Science\nParadigm shifts are critical to ground-  breaking change.\nBy definition, we believe the existing paradigm to be the right one and therefore cannot imagine anything other than that at that point of time. If you think that something functions like a machine, your solutions will be based on building or fixing the machine. We just operate under that paradigm and try to optimize it. At some point, however, we cannot get better within the paradigm anymore. That's why, for example, all project management systems look the same. Sure, they have some differences, but it's more like painting lipstick on a pig. It's still a pig.",
+  "enriched_text": "Shifting the Paradigm\nYou don't see something until you have the right metaphor to let you perceive it.\nJames Gleick, Chaos: Making a New Science\nParadigm shifts are critical to ground-  breaking change.\nBy definition, we believe the existing paradigm to be the right one and therefore cannot imagine anything other than that at that point of time. If you think that something functions like a machine, your solutions will be based on building or fixing the machine. We just operate under that paradigm and try to optimize it. At some point, however, we cannot get better within the paradigm anymore. That's why, for example, all project management systems look the same. Sure, they have some differences, but it's more like painting lipstick on a pig. It's still a pig.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/520",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 52,
+            "bbox": {
+              "l": 78.0,
+              "t": 141.9203,
+              "r": 420.4800000000001,
+              "b": 117.20148448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              81
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/521",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 52,
+            "bbox": {
+              "l": 200.67600000000002,
+              "t": 111.9203,
+              "r": 425.99999999999994,
+              "b": 102.22203690337597,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              41
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/522",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 52,
+            "bbox": {
+              "l": 54.0,
+              "t": 79.91629999999998,
+              "r": 335.184,
+              "b": 70.19748448883661,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              57
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/525",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 53,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 441.40799999999996,
+              "b": 526.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              566
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Shifting the Paradigm"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

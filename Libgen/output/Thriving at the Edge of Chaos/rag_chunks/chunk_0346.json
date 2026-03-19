@@ -1,0 +1,47 @@
+{
+  "chunk_id": 346,
+  "text": "A CAS cannot be driven by command and control. Instead, a CAS must be influenced by nudging it in the right direction. This includes creating attractors and establishing boundaries, and establishing a common vision that allows self-  organization to flourish.",
+  "enriched_text": "Summary\nA CAS cannot be driven by command and control. Instead, a CAS must be influenced by nudging it in the right direction. This includes creating attractors and establishing boundaries, and establishing a common vision that allows self-  organization to flourish.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2617",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 239,
+            "bbox": {
+              "l": 54.0,
+              "t": 182.95069999999998,
+              "r": 433.3920000000001,
+              "b": 128.2318844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              259
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Summary"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "chunk_id": 30,
+  "text": "The visual quality of color charts means that they gain an implicit credibility. This can result in managers being unwilling to challenge the charts and so they gain a momentum all of their own. They encourage the project manager to over-  control the project rather than to devolve responsibility for the time plan to team members.\nGantt Charts: Photoshop for Projects\nFigure I.1 On the left is how project managers really experience a project, while on the right is a manipulated and distorted version of events. The project has been manipulated to look harmonious, ordered, and in control.\n◾\nThe Gantt chart smooths out the turbulent, emotional, punctuated, messy, and unforgiving real world into smooth, modernist, calming, and confident lines. A Gantt chart is altogether the wrong piece of artwork to represent the work of a project.",
+  "enriched_text": "Ill-  deserved credibility\nThe visual quality of color charts means that they gain an implicit credibility. This can result in managers being unwilling to challenge the charts and so they gain a momentum all of their own. They encourage the project manager to over-  control the project rather than to devolve responsibility for the time plan to team members.\nGantt Charts: Photoshop for Projects\nFigure I.1 On the left is how project managers really experience a project, while on the right is a manipulated and distorted version of events. The project has been manipulated to look harmonious, ordered, and in control.\n◾\nThe Gantt chart smooths out the turbulent, emotional, punctuated, messy, and unforgiving real world into smooth, modernist, calming, and confident lines. A Gantt chart is altogether the wrong piece of artwork to represent the work of a project.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/284",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 29,
+            "bbox": {
+              "l": 78.0,
+              "t": 148.05610000000001,
+              "r": 425.2799999999999,
+              "b": 78.33728448883676,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              332
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/288",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "caption",
+        "prov": [
+          {
+            "page_no": 30,
+            "bbox": {
+              "l": 125.72380000000001,
+              "t": 276.116,
+              "r": 135.3698909090909,
+              "b": 63.5,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              36
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/289",
+        "parent": {
+          "cref": "#/pictures/7"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "caption",
+        "prov": [
+          {
+            "page_no": 30,
+            "bbox": {
+              "l": 355.7984,
+              "t": 640.4119999999995,
+              "r": 377.47995374592836,
+              "b": 63.5,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              222
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/290",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 30,
+            "bbox": {
+              "l": 428.8844,
+              "t": 678.5101000000001,
+              "r": 434.44440000000003,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/292",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 31,
+            "bbox": {
+              "l": 78.0,
+              "t": 641.0761,
+              "r": 427.9200000000002,
+              "b": 586.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              244
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Ill-  deserved credibility"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

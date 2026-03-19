@@ -1,0 +1,281 @@
+{
+  "chunk_id": 190,
+  "text": "The following chapters cover the complex domain of project management.\nThe complex aspects of project management came into focus with the management philosophy of Dr. Eli Goldratt, the business guru behind the Theory of Constraints and Critical Chain Project Management (CCPM).\nAs we will see, many of the solutions offered in the following chapters are based on the ideas proposed by Goldratt.\nGoldratt recognized the futility of trying to control everything in situations that were complex (i.e. that were inherently uncontrollable). His ideas therefore share a lot of similarities with CAS, including selforganization, simple rules, constraints, non-  linearity, and sub-  optimality.\nFor example, the crucial insight of TOC is that only a few elements (constraints) in a system control the results of the entire system. TOC tools identify these constraints, and focus the entire organization on simple, effective solutions to problems that seemed insurmountably complex and unsolvable. A very important corollary to this is that spending time optimizing non-  constraints will not provide significant benefits; only improvements to the constraint will further the goal.\nAnd yet, Critical Chain Project Management (CCPM) as a method of planning and managing projects has been extremely limited. So the obvious question to ask is: CCPM has been around for 30 years - why is it not more popular?\nThe reasons are many, starting with the unfortunate, uninspiring description of CCPM typified by Wikipedia:\nCritical chain project management (CCPM) is a method of planning and managing projects that emphasizes the resources (people, equipment, physical space) required to execute project tasks. It was developed by Eliyahu M. Goldratt. It differs from more traditional methods that derive from critical path and PERT algorithms, which emphasize task order and rigid scheduling. A critical chain project network strives to keep resources levelled, and requires that they be flexible in start times.\nThere is nothing in this definition that would remotely excite anyone, which is a good reason why CCPM is so misunderstood and rarely used. It also emphasizes resource leveling, which is the one thing we don't want from CCPM.\nThere are other reasons for the low impact of CCPM in the general project management world.",
+  "enriched_text": "Sidebar: The Theory of Constraints and CCPM\nThe following chapters cover the complex domain of project management.\nThe complex aspects of project management came into focus with the management philosophy of Dr. Eli Goldratt, the business guru behind the Theory of Constraints and Critical Chain Project Management (CCPM).\nAs we will see, many of the solutions offered in the following chapters are based on the ideas proposed by Goldratt.\nGoldratt recognized the futility of trying to control everything in situations that were complex (i.e. that were inherently uncontrollable). His ideas therefore share a lot of similarities with CAS, including selforganization, simple rules, constraints, non-  linearity, and sub-  optimality.\nFor example, the crucial insight of TOC is that only a few elements (constraints) in a system control the results of the entire system. TOC tools identify these constraints, and focus the entire organization on simple, effective solutions to problems that seemed insurmountably complex and unsolvable. A very important corollary to this is that spending time optimizing non-  constraints will not provide significant benefits; only improvements to the constraint will further the goal.\nAnd yet, Critical Chain Project Management (CCPM) as a method of planning and managing projects has been extremely limited. So the obvious question to ask is: CCPM has been around for 30 years - why is it not more popular?\nThe reasons are many, starting with the unfortunate, uninspiring description of CCPM typified by Wikipedia:\nCritical chain project management (CCPM) is a method of planning and managing projects that emphasizes the resources (people, equipment, physical space) required to execute project tasks. It was developed by Eliyahu M. Goldratt. It differs from more traditional methods that derive from critical path and PERT algorithms, which emphasize task order and rigid scheduling. A critical chain project network strives to keep resources levelled, and requires that they be flexible in start times.\nThere is nothing in this definition that would remotely excite anyone, which is a good reason why CCPM is so misunderstood and rarely used. It also emphasizes resource leveling, which is the one thing we don't want from CCPM.\nThere are other reasons for the low impact of CCPM in the general project management world.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1467",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 126,
+            "bbox": {
+              "l": 54.0,
+              "t": 611.1506999999999,
+              "r": 437.256,
+              "b": 601.4318844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              70
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1468",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 126,
+            "bbox": {
+              "l": 54.0,
+              "t": 596.1506999999999,
+              "r": 437.0640000000002,
+              "b": 556.4318844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              206
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1469",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 126,
+            "bbox": {
+              "l": 54.0,
+              "t": 551.1506999999999,
+              "r": 436.56000000000006,
+              "b": 526.4318844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              116
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1470",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 126,
+            "bbox": {
+              "l": 54.0,
+              "t": 521.1506999999999,
+              "r": 424.06800000000004,
+              "b": 466.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              292
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1471",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 126,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 461.1507,
+              "r": 440.6280000000001,
+              "b": 361.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              485
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1472",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 126,
+            "bbox": {
+              "l": 54.0,
+              "t": 356.1507,
+              "r": 453.44399999999956,
+              "b": 316.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              222
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1473",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 126,
+            "bbox": {
+              "l": 54.0,
+              "t": 311.1507,
+              "r": 404.9880000000003,
+              "b": 286.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              107
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1474",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 126,
+            "bbox": {
+              "l": 78.0,
+              "t": 266.1507,
+              "r": 428.08799999999985,
+              "b": 151.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              490
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1475",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 126,
+            "bbox": {
+              "l": 54.0,
+              "t": 134.15069999999992,
+              "r": 449.14799999999957,
+              "b": 94.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              225
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1476",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 126,
+            "bbox": {
+              "l": 54.0,
+              "t": 89.15070000000003,
+              "r": 416.616,
+              "b": 64.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              91
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Sidebar: The Theory of Constraints and CCPM"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

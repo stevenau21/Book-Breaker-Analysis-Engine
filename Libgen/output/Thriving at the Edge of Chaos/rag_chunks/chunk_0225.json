@@ -1,0 +1,73 @@
+{
+  "chunk_id": 225,
+  "text": "The way to ensure that the project will finish on time is to make sure every task finishes on time. The underlying theory is that if all the tasks completed on time, the project will be completed on time.\nSo projects are managed by carefully watching the calendar, comparing where we are today against some baseline schedule. That schedule typically consists of a series of start and due dates for consecutive tasks, with due dates of predecessors matching start dates of successors. Like a train schedule, if a task arrives at its completion on or before its due date, that portion of the project is considered to be 'on track'.",
+  "enriched_text": "Common Practice\nThe way to ensure that the project will finish on time is to make sure every task finishes on time. The underlying theory is that if all the tasks completed on time, the project will be completed on time.\nSo projects are managed by carefully watching the calendar, comparing where we are today against some baseline schedule. That schedule typically consists of a series of start and due dates for consecutive tasks, with due dates of predecessors matching start dates of successors. Like a train schedule, if a task arrives at its completion on or before its due date, that portion of the project is considered to be 'on track'.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1674",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 147,
+            "bbox": {
+              "l": 54.0,
+              "t": 302.0564,
+              "r": 452.97600000000006,
+              "b": 262.3375844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              204
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1675",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 147,
+            "bbox": {
+              "l": 54.0,
+              "t": 257.0564,
+              "r": 449.388,
+              "b": 172.33758448883668,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              424
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Common Practice"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

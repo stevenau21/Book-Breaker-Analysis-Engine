@@ -1,0 +1,99 @@
+{
+  "chunk_id": 221,
+  "text": "Because traditional project management requires timely task completion to drive timely project completion, task estimates must be achievable regardless of variability. Therefore, the estimate must include a substantial amount of buffer/padding to accommodate this inevitable variability.\nBut not every task will require the task buffer allocated. As a result, much of this buffer is wasted. In addition, because people know there is a buffer built into their task, they may delay the start of the task (Student Syndrome), or delay reporting that it has been completed (Parkinson's Law).\nTherefore, a better approach is to remove the buffers from individual tasks and aggregate them into a project buffer. This buffer pool can then be used by any task that needs it. In addition to reducing wasted buffers, the now aggressive amount of time allocated to tasks eliminates Student Syndrome and Parkinson's Law, among other benefits.",
+  "enriched_text": "Summary\nBecause traditional project management requires timely task completion to drive timely project completion, task estimates must be achievable regardless of variability. Therefore, the estimate must include a substantial amount of buffer/padding to accommodate this inevitable variability.\nBut not every task will require the task buffer allocated. As a result, much of this buffer is wasted. In addition, because people know there is a buffer built into their task, they may delay the start of the task (Student Syndrome), or delay reporting that it has been completed (Parkinson's Law).\nTherefore, a better approach is to remove the buffers from individual tasks and aggregate them into a project buffer. This buffer pool can then be used by any task that needs it. In addition to reducing wasted buffers, the now aggressive amount of time allocated to tasks eliminates Student Syndrome and Parkinson's Law, among other benefits.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1656",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 145,
+            "bbox": {
+              "l": 54.0,
+              "t": 610.8025,
+              "r": 452.1119999999999,
+              "b": 556.0836844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              287
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1657",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 145,
+            "bbox": {
+              "l": 54.0,
+              "t": 550.8025,
+              "r": 452.80800000000005,
+              "b": 496.08368448883664,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              298
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1658",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 145,
+            "bbox": {
+              "l": 54.0,
+              "t": 490.8025,
+              "r": 433.8600000000002,
+              "b": 421.08368448883664,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              342
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Summary"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

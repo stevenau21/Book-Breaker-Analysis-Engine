@@ -1,0 +1,47 @@
+{
+  "chunk_id": 35,
+  "text": "The Gantt chart shows only the planned and actual start and completion dates for each task. It does nothing to warn of potential problems ahead of time so that they can be dealt with before it's too late.",
+  "enriched_text": "It's a Poor Predictor of Risk\nThe Gantt chart shows only the planned and actual start and completion dates for each task. It does nothing to warn of potential problems ahead of time so that they can be dealt with before it's too late.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/303",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 31,
+            "bbox": {
+              "l": 78.0,
+              "t": 221.07610000000005,
+              "r": 412.0800000000001,
+              "b": 166.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              204
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "It's a Poor Predictor of Risk"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

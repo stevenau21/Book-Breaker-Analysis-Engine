@@ -1,0 +1,151 @@
+{
+  "chunk_id": 292,
+  "text": "Buffer management clearly distinguishes between them and provides leading indicators that enable fast risk detection, categorization, and mitigation: the yellow zone is there to absorb common cause variation, while the red zone is there to absorb special cause variation.\nIt is critical to distinguish between two types of variance reasons:\n- ◾ A one-  time occurrence of buffer penetration that is likely due to a special cause, i.e. a one-  time exceptional circumstance;\n- ◾ A recurring reason that indicates a systematic problem due to a common cause . Common cause variation is inherent in the process itself, and provides the opportunity to initiate process improvement.\n◾",
+  "enriched_text": "Common Cause and Special Cause\nBuffer management clearly distinguishes between them and provides leading indicators that enable fast risk detection, categorization, and mitigation: the yellow zone is there to absorb common cause variation, while the red zone is there to absorb special cause variation.\nIt is critical to distinguish between two types of variance reasons:\n- ◾ A one-  time occurrence of buffer penetration that is likely due to a special cause, i.e. a one-  time exceptional circumstance;\n- ◾ A recurring reason that indicates a systematic problem due to a common cause . Common cause variation is inherent in the process itself, and provides the opportunity to initiate process improvement.\n◾",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2216",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 203,
+            "bbox": {
+              "l": 54.0,
+              "t": 266.0761,
+              "r": 453.08400000000006,
+              "b": 211.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              271
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2217",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 203,
+            "bbox": {
+              "l": 69.0,
+              "t": 206.0761,
+              "r": 405.8160000000001,
+              "b": 196.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              68
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2218",
+        "parent": {
+          "cref": "#/groups/103"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 203,
+            "bbox": {
+              "l": 54.0,
+              "t": 177.06010000000003,
+              "r": 429.8640000000002,
+              "b": 151.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              130
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2219",
+        "parent": {
+          "cref": "#/groups/103"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 203,
+            "bbox": {
+              "l": 54.0,
+              "t": 147.06010000000003,
+              "r": 403.0320000000001,
+              "b": 91.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              200
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2222",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 204,
+            "bbox": {
+              "l": 418.7023,
+              "t": 678.5101000000001,
+              "r": 424.2623,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Common Cause and Special Cause"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

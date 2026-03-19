@@ -1,0 +1,177 @@
+{
+  "chunk_id": 109,
+  "text": "The mistake of modern science is to pretend that everything is a clock. … But that approach is doomed to failure. We live in a universe not of clocks but of clouds.\nJonah Lehrer, Imagine: How Creativity Works\nComplexity Science provides a framework to study systems that display perplexing behaviors if looked at through the lens of traditional thinking. What might appear chaotic may really be progressive and adaptive. And what might have been seen to be good because it was stable, orderly, and predictable may in fact be evidence of an impending death spiral.\nComplexity Science provides the language, the metaphors, the conceptual frameworks, the models, and the theories which help make the idiosyncrasies non-  idiosyncratic and the illogical logical.\nUnderstanding CAS concepts allows us to think more innovatively about solutions in general. Adopting a different frame of reference changes one's perspective so that what was remote and unnatural becomes sensible and natural.\nIf we view project management as a Complex Adaptive System, then knowledge of CAS learned elsewhere can be applied to drive a new philosophy of project management.",
+  "enriched_text": "Complex Adaptive Systems (CAS) Theory\nThe mistake of modern science is to pretend that everything is a clock. … But that approach is doomed to failure. We live in a universe not of clocks but of clouds.\nJonah Lehrer, Imagine: How Creativity Works\nComplexity Science provides a framework to study systems that display perplexing behaviors if looked at through the lens of traditional thinking. What might appear chaotic may really be progressive and adaptive. And what might have been seen to be good because it was stable, orderly, and predictable may in fact be evidence of an impending death spiral.\nComplexity Science provides the language, the metaphors, the conceptual frameworks, the models, and the theories which help make the idiosyncrasies non-  idiosyncratic and the illogical logical.\nUnderstanding CAS concepts allows us to think more innovatively about solutions in general. Adopting a different frame of reference changes one's perspective so that what was remote and unnatural becomes sensible and natural.\nIf we view project management as a Complex Adaptive System, then knowledge of CAS learned elsewhere can be applied to drive a new philosophy of project management.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/914",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 74,
+            "bbox": {
+              "l": 78.0,
+              "t": 411.9203,
+              "r": 412.5600000000001,
+              "b": 372.2014844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              164
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/915",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 74,
+            "bbox": {
+              "l": 193.068,
+              "t": 366.9203,
+              "r": 426.00000000000006,
+              "b": 357.222036903376,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              43
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/916",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 74,
+            "bbox": {
+              "l": 54.0,
+              "t": 334.9163,
+              "r": 439.02000000000004,
+              "b": 265.19748448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              354
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/917",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 74,
+            "bbox": {
+              "l": 54.0,
+              "t": 259.9163,
+              "r": 442.96799999999996,
+              "b": 220.19748448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              194
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/918",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 74,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 214.91629999999998,
+              "r": 444.80400000000014,
+              "b": 160.1974844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              225
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/919",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 74,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 154.91629999999998,
+              "r": 425.39999999999986,
+              "b": 115.19748448883661,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              163
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Complex Adaptive Systems (CAS) Theory"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

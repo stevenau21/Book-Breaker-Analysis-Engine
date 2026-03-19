@@ -1,0 +1,125 @@
+{
+  "chunk_id": 90,
+  "text": "Here is an example to help you get into the systems mindset: Say you have a glass of milk. If you add more milk to it, you'll end up with a larger amount of milk. On the other hand, if you have a cow who produces milk and you add a new cow to the other one, you won't get a larger cow - you'll get two cows who can produce more milk. If you pour half of the milk into another glass, you have two separate glasses of milk.\nIf you cut a cow in half, you don't get two cows - in this case the system (the cow!) is dramatically changed, and the cow is no longer able to produce milk. Cut the cow in half, and you'll have two heaps of meat, not two cows. This is because systems function as a whole and 'heaps' do not.\nThe critical thing to know here is that systems are dramatically affected by changes within subsystems. After all, everything is interconnected in a system, and we live in one gigantic eco-  system that sustains life on Earth through its interrelationships, creating the right environment for the grass to grow to feed the cow that makes the milk.\nDraper L. Kauffman, Jr., Systems One: An Introduction to Systems Thinking",
+  "enriched_text": "What Happens When You Saw a Cow in Half?\nHere is an example to help you get into the systems mindset: Say you have a glass of milk. If you add more milk to it, you'll end up with a larger amount of milk. On the other hand, if you have a cow who produces milk and you add a new cow to the other one, you won't get a larger cow - you'll get two cows who can produce more milk. If you pour half of the milk into another glass, you have two separate glasses of milk.\nIf you cut a cow in half, you don't get two cows - in this case the system (the cow!) is dramatically changed, and the cow is no longer able to produce milk. Cut the cow in half, and you'll have two heaps of meat, not two cows. This is because systems function as a whole and 'heaps' do not.\nThe critical thing to know here is that systems are dramatically affected by changes within subsystems. After all, everything is interconnected in a system, and we live in one gigantic eco-  system that sustains life on Earth through its interrelationships, creating the right environment for the grass to grow to feed the cow that makes the milk.\nDraper L. Kauffman, Jr., Systems One: An Introduction to Systems Thinking",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/595",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 58,
+            "bbox": {
+              "l": 78.0,
+              "t": 235.42809999999997,
+              "r": 429.60000000000014,
+              "b": 135.7092844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              421
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/596",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 58,
+            "bbox": {
+              "l": 78.0,
+              "t": 130.42809999999997,
+              "r": 416.40000000000003,
+              "b": 60.709284488836715,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              291
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/598",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 59,
+            "bbox": {
+              "l": 78.0,
+              "t": 641.0761,
+              "r": 429.36,
+              "b": 554.7972844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              347
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/599",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 59,
+            "bbox": {
+              "l": 230.24400000000006,
+              "t": 549.2041000000002,
+              "r": 432.576,
+              "b": 524.1938369033761,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              73
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "What Happens When You Saw a Cow in Half?"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "chunk_id": 270,
+  "text": "You don't want your constrained resource multi-  tasking under any circumstances; instead, you make sure that projects organize their time around the availability of these resources.\nWhen constrained resources are shared among projects, you can focus leveling on the constrained resource(s) and ignore the others. The resources that share their time between projects become the driving force for scheduling, budgeting, and creation of value. Others revolve around them.\nFigure 10.1 There may be many weak links but only one weakest link.\nEnsuring that the CCR is fully utilized becomes a key management objective. It doesn't matter how effective your other resources are - the system will not increase production beyond what the CCR allows.\nAs posited by the Theory of Constraints:\nSo, when it comes to scheduling, effectively prioritizing tasks for the CCR is the primary goal of resource management.",
+  "enriched_text": "Maximize the Constrained Resource\nYou don't want your constrained resource multi-  tasking under any circumstances; instead, you make sure that projects organize their time around the availability of these resources.\nWhen constrained resources are shared among projects, you can focus leveling on the constrained resource(s) and ignore the others. The resources that share their time between projects become the driving force for scheduling, budgeting, and creation of value. Others revolve around them.\nFigure 10.1 There may be many weak links but only one weakest link.\nEnsuring that the CCR is fully utilized becomes a key management objective. It doesn't matter how effective your other resources are - the system will not increase production beyond what the CCR allows.\nAs posited by the Theory of Constraints:\nSo, when it comes to scheduling, effectively prioritizing tasks for the CCR is the primary goal of resource management.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2018",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 184,
+            "bbox": {
+              "l": 54.0,
+              "t": 176.0761,
+              "r": 422.63999999999993,
+              "b": 136.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              182
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2019",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 184,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 131.0761,
+              "r": 453.02399999999994,
+              "b": 61.357284488836626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              286
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2021",
+        "parent": {
+          "cref": "#/pictures/82"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "caption",
+        "prov": [
+          {
+            "page_no": 185,
+            "bbox": {
+              "l": 54.0,
+              "t": 290.2016,
+              "r": 380.78100000000006,
+              "b": 281.01504625407165,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              67
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2022",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 185,
+            "bbox": {
+              "l": 54.0,
+              "t": 251.0761,
+              "r": 423.28799999999995,
+              "b": 211.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              202
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2023",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 185,
+            "bbox": {
+              "l": 69.0,
+              "t": 206.0761,
+              "r": 276.9120000000001,
+              "b": 196.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              40
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2024",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 185,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 191.0761,
+              "r": 448.8239999999999,
+              "b": 166.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              119
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Maximize the Constrained Resource"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

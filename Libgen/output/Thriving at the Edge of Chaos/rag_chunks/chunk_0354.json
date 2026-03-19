@@ -1,0 +1,47 @@
+{
+  "chunk_id": 354,
+  "text": "```\naccidents 35, 71, 107 active projects 141, 152, 154-5, 158 agents 53, 59-60, 70-1, 195 independent 58 individual 51, 58, 60, 64 semi-autonomous 51 synchronizing 53 aggregated buffers 118, 190 AirBnB 16, 29 Al Qaeda in Iraq 43 AQI see Al Qaeda in Iraq artificial intelligence systems 50 165 basic 28 false 126 managerial 63 of project management 2 traditional 21 underlying 8, 10, 28, 138 attractors 36, 54-5, 68, 71, 77 , 195, 214 and boundaries 54, 77, 195 managers use of 46 negative 54 provision of 201 attributes 41, 52, 58, 76-7 availability 161, 167 of experts in particular areas 76 of non-constrained resources 161 of projects 148, 159 of resource management 159\n```",
+  "enriched_text": "A\n```\naccidents 35, 71, 107 active projects 141, 152, 154-5, 158 agents 53, 59-60, 70-1, 195 independent 58 individual 51, 58, 60, 64 semi-autonomous 51 synchronizing 53 aggregated buffers 118, 190 AirBnB 16, 29 Al Qaeda in Iraq 43 AQI see Al Qaeda in Iraq artificial intelligence systems 50 165 basic 28 false 126 managerial 63 of project management 2 traditional 21 underlying 8, 10, 28, 138 attractors 36, 54-5, 68, 71, 77 , 195, 214 and boundaries 54, 77, 195 managers use of 46 negative 54 provision of 201 attributes 41, 52, 58, 76-7 availability 161, 167 of experts in particular areas 76 of non-constrained resources 161 of projects 148, 159 of resource management 159\n```",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/3069",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "code",
+        "prov": [
+          {
+            "page_no": 252,
+            "bbox": {
+              "l": 54.0,
+              "t": 458.0601,
+              "r": 213.68999999999997,
+              "b": 74.06668036677456,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              670
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "A"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

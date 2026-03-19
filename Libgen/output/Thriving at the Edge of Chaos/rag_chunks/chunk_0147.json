@@ -1,0 +1,151 @@
+{
+  "chunk_id": 147,
+  "text": "Enable the continuous movement of traffic despite unpredictable situations. Key parameters:\n- ◾ extreme variable traffic;\n- ◾ the need to allow locals to get to where they need to go quickly;\n- ◾ protect those unfamiliar with the nature of such a roundabout from causing traffic jams and accidents;\n- ◾ overall ensure a very low incidence of traffic accidents.",
+  "enriched_text": "The Goal\nEnable the continuous movement of traffic despite unpredictable situations. Key parameters:\n- ◾ extreme variable traffic;\n- ◾ the need to allow locals to get to where they need to go quickly;\n- ◾ protect those unfamiliar with the nature of such a roundabout from causing traffic jams and accidents;\n- ◾ overall ensure a very low incidence of traffic accidents.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1165",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 95,
+            "bbox": {
+              "l": 54.0,
+              "t": 131.0761,
+              "r": 440.20800000000014,
+              "b": 106.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              91
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1166",
+        "parent": {
+          "cref": "#/groups/30"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 95,
+            "bbox": {
+              "l": 54.0,
+              "t": 87.06010000000003,
+              "r": 199.92000000000004,
+              "b": 76.03976492146592,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              27
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1167",
+        "parent": {
+          "cref": "#/groups/30"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 95,
+            "bbox": {
+              "l": 63.324,
+              "t": 72.06010000000003,
+              "r": 415.9200000000002,
+              "b": 61.03976492146603,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              67
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1170",
+        "parent": {
+          "cref": "#/groups/31"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 96,
+            "bbox": {
+              "l": 63.324,
+              "t": 641.4121,
+              "r": 403.2000000000002,
+              "b": 615.6612844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              104
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1171",
+        "parent": {
+          "cref": "#/groups/31"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 96,
+            "bbox": {
+              "l": 63.324,
+              "t": 611.3161,
+              "r": 364.3200000000001,
+              "b": 600.295764921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              59
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Goal"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

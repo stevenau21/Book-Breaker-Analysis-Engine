@@ -1,0 +1,99 @@
+{
+  "chunk_id": 100,
+  "text": "On the other hand, a complex system is one in which you cannot get a firm handle on the parts, and there are no rules, algorithms, or natural laws. Things that are complex have no such degree of order, control, or predictability. A complex system is much more challenging - and different than the sum of its parts, because its parts interact in unpredictable ways.\nManaging people is a complex challenge. So is integrating the two merging companies or figuring out how the market will react to a new product or strategy. Maybe you'll get lucky and figure it out once, but whatever you did this time won't generate the same result next time.\nComplex systems are nuanced and require a nuanced approach. The one thing that will not work is a rigid, rules-  based, complicated approach. Complex systems defy attempts to be created in an engineering effort, and the components in the system co-  evolve through their relationships with other components.",
+  "enriched_text": "Complex Systems\nOn the other hand, a complex system is one in which you cannot get a firm handle on the parts, and there are no rules, algorithms, or natural laws. Things that are complex have no such degree of order, control, or predictability. A complex system is much more challenging - and different than the sum of its parts, because its parts interact in unpredictable ways.\nManaging people is a complex challenge. So is integrating the two merging companies or figuring out how the market will react to a new product or strategy. Maybe you'll get lucky and figure it out once, but whatever you did this time won't generate the same result next time.\nComplex systems are nuanced and require a nuanced approach. The one thing that will not work is a rigid, rules-  based, complicated approach. Complex systems defy attempts to be created in an engineering effort, and the components in the system co-  evolve through their relationships with other components.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/766",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 65,
+            "bbox": {
+              "l": 54.0,
+              "t": 345.2502,
+              "r": 448.77600000000007,
+              "b": 275.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              364
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/767",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 65,
+            "bbox": {
+              "l": 54.0,
+              "t": 270.2502,
+              "r": 421.1639999999999,
+              "b": 215.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              275
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/768",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 65,
+            "bbox": {
+              "l": 54.0,
+              "t": 210.2502,
+              "r": 441.78000000000014,
+              "b": 140.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              307
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Complex Systems"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

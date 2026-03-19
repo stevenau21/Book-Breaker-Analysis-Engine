@@ -1,0 +1,463 @@
+{
+  "chunk_id": 139,
+  "text": "Uber is a perfect example of an organization that took the complexity of their industry and turned its complexity into simplicity.\nUber provides us with a simple example of CAS properties in action self-  managing participants, following a set of simple rules, organize themselves to solve incredibly complex problems.\nUber is the master of work management.\nSimple rules. Uber based their entire implementation on simple rules:\n- ◾ Drivers can work whenever they want.\n- ◾ Uber takes 20 percent of all fares.\n- ◾ Riders pay automatically through their registered credit card.\n- ◾ Riders can rate drivers and vice versa.\nNote that the rules are not only simple, they are also unchangeable. That's what keeps them simple.\nAttractors. The cost of a ride, and therefore payment to the driver, increases when it rains, thereby encouraging more drivers to be available to meet the inevitable increase in demand. In addition, surge pricing is used as an incentive to get more drivers to a specific area.\nEmergence. Drivers will learn to congregate around areas that are most likely to give them the most pick-  ups.\nSynchronization. Drivers synchronize their routes to ensure there is not too much overlap, which would reduce the chance of them getting a call.\nFeedback. Quality is self-  managing through ratings. Drivers with better ratings are given precedence over those with lower ratings. Drivers rating passengers ensures good behavior on the part of the passenger, who could lose the use of the service if their rating gets too low.\nRequisite variety. There are multiple types of rides available, like UberX and Black Car services.\nSelf-  organization. Self-  organization is prevalent throughout the system, from drivers keeping their own schedules and deciding where to go, to being responsible for the state of their vehicle.\nSub-  optimality. Cars may not be available in certain areas at certain times. It's an accepted part of the system.\nChunking. Uber treats its drivers as modules that can be used in different ways. For example, they can deliver food with Uber Eats. They could be used to deliver Amazon packages. The drivers and their vehicles are simply autonomous entities that can be used in different ways by providing a different framework - like Lego blocks.",
+  "enriched_text": "Uber\nUber is a perfect example of an organization that took the complexity of their industry and turned its complexity into simplicity.\nUber provides us with a simple example of CAS properties in action self-  managing participants, following a set of simple rules, organize themselves to solve incredibly complex problems.\nUber is the master of work management.\nSimple rules. Uber based their entire implementation on simple rules:\n- ◾ Drivers can work whenever they want.\n- ◾ Uber takes 20 percent of all fares.\n- ◾ Riders pay automatically through their registered credit card.\n- ◾ Riders can rate drivers and vice versa.\nNote that the rules are not only simple, they are also unchangeable. That's what keeps them simple.\nAttractors. The cost of a ride, and therefore payment to the driver, increases when it rains, thereby encouraging more drivers to be available to meet the inevitable increase in demand. In addition, surge pricing is used as an incentive to get more drivers to a specific area.\nEmergence. Drivers will learn to congregate around areas that are most likely to give them the most pick-  ups.\nSynchronization. Drivers synchronize their routes to ensure there is not too much overlap, which would reduce the chance of them getting a call.\nFeedback. Quality is self-  managing through ratings. Drivers with better ratings are given precedence over those with lower ratings. Drivers rating passengers ensures good behavior on the part of the passenger, who could lose the use of the service if their rating gets too low.\nRequisite variety. There are multiple types of rides available, like UberX and Black Car services.\nSelf-  organization. Self-  organization is prevalent throughout the system, from drivers keeping their own schedules and deciding where to go, to being responsible for the state of their vehicle.\nSub-  optimality. Cars may not be available in certain areas at certain times. It's an accepted part of the system.\nChunking. Uber treats its drivers as modules that can be used in different ways. For example, they can deliver food with Uber Eats. They could be used to deliver Amazon packages. The drivers and their vehicles are simply autonomous entities that can be used in different ways by providing a different framework - like Lego blocks.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1117",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 92,
+            "bbox": {
+              "l": 54.0,
+              "t": 87.0761,
+              "r": 431.4000000000001,
+              "b": 62.357284488836626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              130
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1119",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 93,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 433.2959999999999,
+              "b": 601.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              187
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1120",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 93,
+            "bbox": {
+              "l": 69.0,
+              "t": 596.0761,
+              "r": 279.456,
+              "b": 586.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              38
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1121",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 93,
+            "bbox": {
+              "l": 69.0,
+              "t": 581.0761,
+              "r": 435.34799999999996,
+              "b": 571.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              69
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1122",
+        "parent": {
+          "cref": "#/groups/28"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 93,
+            "bbox": {
+              "l": 54.0,
+              "t": 552.0601,
+              "r": 280.0800000000001,
+              "b": 541.039764921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              38
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1123",
+        "parent": {
+          "cref": "#/groups/28"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 93,
+            "bbox": {
+              "l": 63.324,
+              "t": 537.0601,
+              "r": 252.9600000000001,
+              "b": 526.039764921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              37
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1124",
+        "parent": {
+          "cref": "#/groups/28"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 93,
+            "bbox": {
+              "l": 63.324,
+              "t": 522.0601,
+              "r": 391.68000000000006,
+              "b": 511.03976492146603,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              64
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1125",
+        "parent": {
+          "cref": "#/groups/28"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 93,
+            "bbox": {
+              "l": 63.324,
+              "t": 507.0601,
+              "r": 274.32000000000005,
+              "b": 496.039764921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              41
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1126",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 93,
+            "bbox": {
+              "l": 54.0,
+              "t": 479.07610000000005,
+              "r": 439.548,
+              "b": 454.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              99
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1127",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 93,
+            "bbox": {
+              "l": 53.999999999999986,
+              "t": 449.07610000000005,
+              "r": 450.57599999999996,
+              "b": 394.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              276
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1128",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 93,
+            "bbox": {
+              "l": 54.000000000000014,
+              "t": 389.07610000000005,
+              "r": 445.752,
+              "b": 364.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              111
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1129",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 93,
+            "bbox": {
+              "l": 54.0,
+              "t": 359.07610000000005,
+              "r": 451.0560000000001,
+              "b": 334.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              144
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1130",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 93,
+            "bbox": {
+              "l": 54.0,
+              "t": 329.07610000000005,
+              "r": 444.15599999999995,
+              "b": 274.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              279
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1131",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 93,
+            "bbox": {
+              "l": 54.0,
+              "t": 269.07610000000005,
+              "r": 453.81599999999986,
+              "b": 244.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              98
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1132",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 93,
+            "bbox": {
+              "l": 54.0,
+              "t": 239.07610000000005,
+              "r": 447.16800000000006,
+              "b": 199.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              196
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1133",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 93,
+            "bbox": {
+              "l": 54.0,
+              "t": 194.0761,
+              "r": 430.84799999999984,
+              "b": 169.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              115
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1134",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 93,
+            "bbox": {
+              "l": 54.000000000000014,
+              "t": 164.0761,
+              "r": 437.5799999999999,
+              "b": 94.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              330
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Uber"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

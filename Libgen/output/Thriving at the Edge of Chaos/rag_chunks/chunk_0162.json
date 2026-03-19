@@ -1,0 +1,99 @@
+{
+  "chunk_id": 162,
+  "text": "Our entire education is confined to the simple and the complicated domains. That is after all how school is designed - the teacher looks for the right answer and there always is a right answer in that framework. At work, we have also mainly lived in stable environments where there was a lot of predictability and where doing better was a process of optimization of known rules and known outcomes. We could use engineering precepts to plan. Above all we sought to find the right answer and we tested it against the knowns of cause and effect.\n◾\n◾",
+  "enriched_text": "The Role of Cause and Effect for Each Domain\nOur entire education is confined to the simple and the complicated domains. That is after all how school is designed - the teacher looks for the right answer and there always is a right answer in that framework. At work, we have also mainly lived in stable environments where there was a lot of predictability and where doing better was a process of optimization of known rules and known outcomes. We could use engineering precepts to plan. Above all we sought to find the right answer and we tested it against the knowns of cause and effect.\n◾\n◾",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1269",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 104,
+            "bbox": {
+              "l": 54.0,
+              "t": 176.712,
+              "r": 450.68399999999997,
+              "b": 61.99318448883662,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              542
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1270",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 104,
+            "bbox": {
+              "l": 423.5609,
+              "t": 678.5101000000001,
+              "r": 429.1209,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1273",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 105,
+            "bbox": {
+              "l": 75.21,
+              "t": 678.5101000000001,
+              "r": 80.77,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Role of Cause and Effect for Each Domain"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

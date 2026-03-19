@@ -1,0 +1,229 @@
+{
+  "chunk_id": 104,
+  "text": "Given managers' desire for control, complexity is far from a convenient reality. Rather than face the brutal reality of the system they are working to sustain, managers often work in silos, creating models and mechanisms that impose a veneer of certainty.\nBBVA INNOVATION, Order from Chaos: How to Apply Complexity Theory at Work\nWe often implicitly describe complex problems as complicated, and hence employ solutions that are wedded to rational planning approaches. These often lead to inappropriate solutions because they neglect many aspects of complexity. This is like the old joke about the drunk who is stumbling around near a lamp post. He is asked what he is doing and he says he is looking for his car keys:\n'Oh, where do you think you lost them?' 'Down the block near my car,' he says. 'So why are you looking for them here?' 'Because the light is better.'\nThe sophistication of our models, theories, and language for complicated problems can be as seductive as the lamplight. They provide better 'light' and clarity, and yet can lead to investigations that are ill-  equipped to address Complex Adaptive Systems. We still attempt to cure problems in complex systems with a naïve understanding of cause and effect.\nIt is easier to spend time refining a blueprint than it is to accept that there is much uncertainty about what action is required and what outcomes will be achieved. When dealing with a complex system, it is better to conduct a\n◾\nrange of smaller innovations and find ways to constantly evaluate and learn from the results and adjust the next steps rather than to work to a set plan. 2",
+  "enriched_text": "Complicated Solutions are Appealing\nGiven managers' desire for control, complexity is far from a convenient reality. Rather than face the brutal reality of the system they are working to sustain, managers often work in silos, creating models and mechanisms that impose a veneer of certainty.\nBBVA INNOVATION, Order from Chaos: How to Apply Complexity Theory at Work\nWe often implicitly describe complex problems as complicated, and hence employ solutions that are wedded to rational planning approaches. These often lead to inappropriate solutions because they neglect many aspects of complexity. This is like the old joke about the drunk who is stumbling around near a lamp post. He is asked what he is doing and he says he is looking for his car keys:\n'Oh, where do you think you lost them?' 'Down the block near my car,' he says. 'So why are you looking for them here?' 'Because the light is better.'\nThe sophistication of our models, theories, and language for complicated problems can be as seductive as the lamplight. They provide better 'light' and clarity, and yet can lead to investigations that are ill-  equipped to address Complex Adaptive Systems. We still attempt to cure problems in complex systems with a naïve understanding of cause and effect.\nIt is easier to spend time refining a blueprint than it is to accept that there is much uncertainty about what action is required and what outcomes will be achieved. When dealing with a complex system, it is better to conduct a\n◾\nrange of smaller innovations and find ways to constantly evaluate and learn from the results and adjust the next steps rather than to work to a set plan. 2",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/850",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 78.0,
+              "t": 453.9137,
+              "r": 427.92000000000013,
+              "b": 397.97088448883665,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              255
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/851",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 215.124,
+              "t": 392.28169999999994,
+              "r": 432.57600000000014,
+              "b": 367.17543690337595,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              73
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/852",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 54.0,
+              "t": 344.47369999999995,
+              "r": 439.34399999999994,
+              "b": 257.71488448883656,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              387
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/853",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 78.0,
+              "t": 237.02569999999992,
+              "r": 429.792,
+              "b": 196.4908844888365,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              149
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/854",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 54.0,
+              "t": 178.80169999999987,
+              "r": 452.61600000000004,
+              "b": 107.45088448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              357
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/855",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 101.76170000000002,
+              "r": 453.048,
+              "b": 61.22688448883673,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              227
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/858",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 70,
+            "bbox": {
+              "l": 423.5005,
+              "t": 678.5101000000001,
+              "r": 429.0605,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/859",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 70,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 446.448,
+              "b": 616.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              155
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Complicated Solutions are Appealing"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

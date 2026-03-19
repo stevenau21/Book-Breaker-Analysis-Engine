@@ -1,0 +1,125 @@
+{
+  "chunk_id": 119,
+  "text": "A deterministic system is a system that will produce the same results if you start with the same conditions. The outcome can be reliably predicted if you know the starting conditions. For example, if you fire a rifle several times at a target, the hits on the target will be closely grouped if all the initial conditions are almost identical. 7\nOn the other hand, a CAS can produce wildly different results even if the starting conditions are almost exactly the same. If today's weather pattern is almost exactly the same as it was on a previous date, the weather a week later could be entirely different.\nSensitive dependence on initial conditions means that the further one goes into the future the more inaccurate predictions become. A consequence of sensitivity to initial conditions is that if we start with a limited amount of information about the system (as is usually the case in practice), then beyond a certain time the system is no longer predictable. Long-  term and even some short-  term predictions are meaningless in systems that are sensitive to initial conditions.\nWeather systems are an obvious example of this phenomenon of nonlinearity and sensitivity to initial conditions. This is also known as the butterfly effect , because it suggests that a butterfly that beats its wings in Peking today can transform a storm system next month in New York.",
+  "enriched_text": "Sensitivity to Initial Conditions\nA deterministic system is a system that will produce the same results if you start with the same conditions. The outcome can be reliably predicted if you know the starting conditions. For example, if you fire a rifle several times at a target, the hits on the target will be closely grouped if all the initial conditions are almost identical. 7\nOn the other hand, a CAS can produce wildly different results even if the starting conditions are almost exactly the same. If today's weather pattern is almost exactly the same as it was on a previous date, the weather a week later could be entirely different.\nSensitive dependence on initial conditions means that the further one goes into the future the more inaccurate predictions become. A consequence of sensitivity to initial conditions is that if we start with a limited amount of information about the system (as is usually the case in practice), then beyond a certain time the system is no longer predictable. Long-  term and even some short-  term predictions are meaningless in systems that are sensitive to initial conditions.\nWeather systems are an obvious example of this phenomenon of nonlinearity and sensitivity to initial conditions. This is also known as the butterfly effect , because it suggests that a butterfly that beats its wings in Peking today can transform a storm system next month in New York.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/996",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 81,
+            "bbox": {
+              "l": 54.0,
+              "t": 431.0761,
+              "r": 450.99599999999987,
+              "b": 361.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              344
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/997",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 81,
+            "bbox": {
+              "l": 54.0,
+              "t": 356.0761,
+              "r": 450.8160000000001,
+              "b": 301.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              260
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/998",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 81,
+            "bbox": {
+              "l": 54.0,
+              "t": 296.0761,
+              "r": 453.72,
+              "b": 196.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              477
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/999",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 81,
+            "bbox": {
+              "l": 54.0,
+              "t": 191.0761,
+              "r": 433.94399999999996,
+              "b": 136.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              284
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Sensitivity to Initial Conditions"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

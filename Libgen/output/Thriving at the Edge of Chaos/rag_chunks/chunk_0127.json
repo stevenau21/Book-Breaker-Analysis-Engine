@@ -1,0 +1,47 @@
+{
+  "chunk_id": 127,
+  "text": "A phase transition takes place when some small change to a system causes a qualitative change in the system's state. Examples include the transition of ice to steam, the last drop of sand that causes the sand hill to collapse, the straw that breaks the camel's back.",
+  "enriched_text": "Phase Transition\nA phase transition takes place when some small change to a system causes a qualitative change in the system's state. Examples include the transition of ice to steam, the last drop of sand that causes the sand hill to collapse, the straw that breaks the camel's back.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1043",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 85,
+            "bbox": {
+              "l": 54.0,
+              "t": 206.91100000000006,
+              "r": 446.8560000000001,
+              "b": 151.79618448883662,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              266
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Phase Transition"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

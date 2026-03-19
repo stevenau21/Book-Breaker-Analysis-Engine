@@ -1,0 +1,99 @@
+{
+  "chunk_id": 40,
+  "text": "The level of lateness is sometimes hard to identify clearly, because when it is clear that dates will be missed, they often change. We're no longer considered late if the date is moved out . There are many justifications for this 'moving finish line' syndrome: changes to scope, acts of God, vendor problems, and so on. Given the emphasis on deadlines, it isn't surprising that people would want to point fingers away from themselves when deadlines are in jeopardy.\nDeadline systems tend to be homeostatic relative to their deadline dates. They seek equilibrium around those dates. If a project or task is late, people work hard to get it back on track, sometimes working weekends and evenings to make it happen. If a project or task is early, people relax, maybe shuffling resources to something more urgent. There are pressures that move\nthings earlier and later. Most project organizations are self-  correcting as they try to hit their dates. Speed - above whatever is needed to hit deadlines - is agonizingly difficult. 2",
+  "enriched_text": "Moving the Finishing Line\nThe level of lateness is sometimes hard to identify clearly, because when it is clear that dates will be missed, they often change. We're no longer considered late if the date is moved out . There are many justifications for this 'moving finish line' syndrome: changes to scope, acts of God, vendor problems, and so on. Given the emphasis on deadlines, it isn't surprising that people would want to point fingers away from themselves when deadlines are in jeopardy.\nDeadline systems tend to be homeostatic relative to their deadline dates. They seek equilibrium around those dates. If a project or task is late, people work hard to get it back on track, sometimes working weekends and evenings to make it happen. If a project or task is early, people relax, maybe shuffling resources to something more urgent. There are pressures that move\nthings earlier and later. Most project organizations are self-  correcting as they try to hit their dates. Speed - above whatever is needed to hit deadlines - is agonizingly difficult. 2",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/340",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 33,
+            "bbox": {
+              "l": 54.0,
+              "t": 235.42809999999997,
+              "r": 439.46399999999994,
+              "b": 135.7092844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              465
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/341",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 33,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 130.42809999999997,
+              "r": 452.9519999999999,
+              "b": 60.709284488836715,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              373
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/343",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 34,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 449.856,
+              "b": 601.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              186
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Moving the Finishing Line"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

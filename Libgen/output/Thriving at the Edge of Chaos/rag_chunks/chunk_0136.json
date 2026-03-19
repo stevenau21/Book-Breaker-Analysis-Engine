@@ -1,0 +1,177 @@
+{
+  "chunk_id": 136,
+  "text": "Reduce the number of variables. Since everything affects everything else in a CAS, the more you have going on, the more chance you have of encountering complexity. Therefore, reduce the amount of work-  inprogress (WIP) by limiting the amount of work in production, even if it means keeping some resources idle. This obviously reduces the amount of management that needs to take place at one time.\nFocus, focus, focus! Complexity theory does not embrace the holism of Systems Theory (i.e. the notion that everything matters and everything has to be taken into account). Therefore, it is enough to find the elements of the system that really matter and focus on those.\nFocus on leverage points. If you can, find a leverage point where you can make a small change and have a big impact. Find the constraints (bottlenecks) in the organization and focus on them. Just a few resources are critical in a project - typically less than 5 percent. Worry about their schedule - the others are likely to have enough capacity since they are not constrained. The project manager's job is not to keep everyone busy.\nFocus on critical tasks. The same is true for tasks. Only a small percentage, maybe 20 percent of tasks in a project, is critical. Any task on the critical path is by definition critical, because if it is delayed the project completion will be delayed.\nFocus and finish. Focusing on finishing instead of multi-  tasking reduces complexity in scheduling, reduces multi-  tasking, reduces wait times, etc. Concentrating resources on fewer projects at a time not only allows them to be executed faster, but it also reveals the overall capacity to undertake more projects. 18\n◾",
+  "enriched_text": "Simplify!\nReduce the number of variables. Since everything affects everything else in a CAS, the more you have going on, the more chance you have of encountering complexity. Therefore, reduce the amount of work-  inprogress (WIP) by limiting the amount of work in production, even if it means keeping some resources idle. This obviously reduces the amount of management that needs to take place at one time.\nFocus, focus, focus! Complexity theory does not embrace the holism of Systems Theory (i.e. the notion that everything matters and everything has to be taken into account). Therefore, it is enough to find the elements of the system that really matter and focus on those.\nFocus on leverage points. If you can, find a leverage point where you can make a small change and have a big impact. Find the constraints (bottlenecks) in the organization and focus on them. Just a few resources are critical in a project - typically less than 5 percent. Worry about their schedule - the others are likely to have enough capacity since they are not constrained. The project manager's job is not to keep everyone busy.\nFocus on critical tasks. The same is true for tasks. Only a small percentage, maybe 20 percent of tasks in a project, is critical. Any task on the critical path is by definition critical, because if it is delayed the project completion will be delayed.\nFocus and finish. Focusing on finishing instead of multi-  tasking reduces complexity in scheduling, reduces multi-  tasking, reduces wait times, etc. Concentrating resources on fewer projects at a time not only allows them to be executed faster, but it also reveals the overall capacity to undertake more projects. 18\n◾",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1098",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 91,
+            "bbox": {
+              "l": 54.0,
+              "t": 461.0761,
+              "r": 440.71200000000016,
+              "b": 376.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              397
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1099",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 91,
+            "bbox": {
+              "l": 54.0,
+              "t": 371.0761,
+              "r": 450.384,
+              "b": 316.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              269
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1100",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 91,
+            "bbox": {
+              "l": 54.0,
+              "t": 311.0761,
+              "r": 442.40399999999994,
+              "b": 226.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              433
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1101",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 91,
+            "bbox": {
+              "l": 54.0,
+              "t": 221.0761,
+              "r": 437.7479999999999,
+              "b": 166.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              252
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1102",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 91,
+            "bbox": {
+              "l": 54.0,
+              "t": 161.0761,
+              "r": 452.25600000000003,
+              "b": 91.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              318
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1105",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 92,
+            "bbox": {
+              "l": 423.6782,
+              "t": 678.5101000000001,
+              "r": 429.2382,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Simplify!"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

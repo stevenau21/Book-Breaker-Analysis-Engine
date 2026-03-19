@@ -1,0 +1,99 @@
+{
+  "chunk_id": 316,
+  "text": "Looking at individual elements of a CAS tells you nothing about the state of the whole. Neither does the focus on a particular point in time because the environment is constantly changing. You need a holistic metric that is able to discern patterns over time and provide an early warning that things may be headed in the wrong direction.\nBecause buffers have been aggregated, it is assumed that the percentage of buffer consumed at any point in time should be less than or equal to the percentage of the critical path being completed. If the buffer is being consumed faster than the project is progressing, it is possible that the project may not complete in time.\nBy focusing on buffer consumption, you get a holistic, objective measure of how well the project is doing, allowing you to act before it becomes too late. This is much more effective than the typical use of 'task percent complete' as a measure of project status.",
+  "enriched_text": "Summary\nLooking at individual elements of a CAS tells you nothing about the state of the whole. Neither does the focus on a particular point in time because the environment is constantly changing. You need a holistic metric that is able to discern patterns over time and provide an early warning that things may be headed in the wrong direction.\nBecause buffers have been aggregated, it is assumed that the percentage of buffer consumed at any point in time should be less than or equal to the percentage of the critical path being completed. If the buffer is being consumed faster than the project is progressing, it is possible that the project may not complete in time.\nBy focusing on buffer consumption, you get a holistic, objective measure of how well the project is doing, allowing you to act before it becomes too late. This is much more effective than the typical use of 'task percent complete' as a measure of project status.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2394",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 218,
+            "bbox": {
+              "l": 54.0,
+              "t": 611.1506999999999,
+              "r": 447.3000000000002,
+              "b": 541.4318844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              337
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2395",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 218,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 536.1506999999999,
+              "r": 452.30400000000003,
+              "b": 466.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              326
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2396",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 218,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 461.1507,
+              "r": 447.58799999999997,
+              "b": 406.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              262
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Summary"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "chunk_id": 95,
+  "text": "Complexity theory does not embrace the radical holism of systems theory, the notion that everything matters and everything has to be taken into account.\nSteven Phelan, What is complexity science, really?\nThe quest to gain insight into and make use of the order that emerges from chaotic systems leads us to Complexity Science.\nWhile Systems Thinking seeks to define an ideal future and then define strategies to 'close the gap', Complexity Science works with the evolutionary potential of the present, i.e. it seeks to understand the 'now', find out what can be changed (in a measurable way), and then take small evolutionary steps in a more positive direction without any assumption of the end destination.\nSystems Theory deals with 'complicated' systems: there are input and output flows and straightforward cause and effect (as in machines) where the pieces can be understood in isolation and the whole can be reassembled\nfrom the parts. One problem can bring down the system, since complicated systems cannot adapt.",
+  "enriched_text": "Complexity Science\nComplexity theory does not embrace the radical holism of systems theory, the notion that everything matters and everything has to be taken into account.\nSteven Phelan, What is complexity science, really?\nThe quest to gain insight into and make use of the order that emerges from chaotic systems leads us to Complexity Science.\nWhile Systems Thinking seeks to define an ideal future and then define strategies to 'close the gap', Complexity Science works with the evolutionary potential of the present, i.e. it seeks to understand the 'now', find out what can be changed (in a measurable way), and then take small evolutionary steps in a more positive direction without any assumption of the end destination.\nSystems Theory deals with 'complicated' systems: there are input and output flows and straightforward cause and effect (as in machines) where the pieces can be understood in isolation and the whole can be reassembled\nfrom the parts. One problem can bring down the system, since complicated systems cannot adapt.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/623",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 61,
+            "bbox": {
+              "l": 78.0,
+              "t": 299.0761,
+              "r": 429.84000000000015,
+              "b": 259.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              152
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/624",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 61,
+            "bbox": {
+              "l": 170.712,
+              "t": 254.0761,
+              "r": 425.99999999999994,
+              "b": 244.37783690337602,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              50
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/625",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 61,
+            "bbox": {
+              "l": 53.99999999999997,
+              "t": 222.07209999999998,
+              "r": 446.5319999999999,
+              "b": 197.3532844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              122
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/626",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 61,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 192.07209999999998,
+              "r": 452.53200000000004,
+              "b": 107.35328448883661,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              380
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/627",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 61,
+            "bbox": {
+              "l": 54.0,
+              "t": 102.07209999999998,
+              "r": 452.76000000000005,
+              "b": 62.35328448883661,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              216
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/630",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 62,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 447.23999999999995,
+              "b": 616.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              94
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Complexity Science"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

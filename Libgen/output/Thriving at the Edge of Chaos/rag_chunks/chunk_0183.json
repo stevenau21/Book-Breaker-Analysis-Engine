@@ -1,0 +1,281 @@
+{
+  "chunk_id": 183,
+  "text": "Plans are worthless, but planning is everything. There is a very great distinction because when you are planning for an emergency you must start with this one thing: the very definition of 'emergency' is that it is unexpected, therefore it is not going to happen the way you are planning.\nDwight D. Eisenhower\nOne of the most difficult challenges companies face today is how to be more flexible, agile, and adaptive in a dynamic, volatile business environment. How do you build a company that can identify and capitalize on opportunities, navigate around risks and other challenges, and respond quickly to changes in the environment? 1\nFor a system to do this, it must be capable of dynamic reorganization on the fly. That means it must be capable of rapid coupling and decoupling while maintaining a degree of system coherence.\nDesign is in the complicated domain. If you find the right subject matter expert, you should be able to find a way to design a process that provides the 'right' way to get things done.\nBut it doesn't end there. While it is 'complicated' to come up with a process, the execution of a process or series of processes is often complex. How the processes are strung together at run time may be different depending on different sometimes unforeseen circumstances. Therefore, the design phase of project management must account not\nonly for the complicated sequences of tasks, it must also account for the sequence in which the processes are executed, which may be different every time.\nFor example, if you offered 100 different services, and each service was mapped out carefully in how to deliver that service, the client may choose a combination of services unique to their needs. In this case, the project plan may be dynamically constructed, based on decisions made during execution and dependencies among the processes behind the services.\nIt is therefore critical to account for the complex nature of execution in the design process.\n(Note : Modularization is the opposite of reductionism. With reductionism you start with the whole, and then break down the whole into its constituent parts. With modularization you start with the parts, and the whole emerges and can only be seen in retrospect.)",
+  "enriched_text": "How Do We Create a Project Environment that Can Effectively Absorb Complexity?\nPlans are worthless, but planning is everything. There is a very great distinction because when you are planning for an emergency you must start with this one thing: the very definition of 'emergency' is that it is unexpected, therefore it is not going to happen the way you are planning.\nDwight D. Eisenhower\nOne of the most difficult challenges companies face today is how to be more flexible, agile, and adaptive in a dynamic, volatile business environment. How do you build a company that can identify and capitalize on opportunities, navigate around risks and other challenges, and respond quickly to changes in the environment? 1\nFor a system to do this, it must be capable of dynamic reorganization on the fly. That means it must be capable of rapid coupling and decoupling while maintaining a degree of system coherence.\nDesign is in the complicated domain. If you find the right subject matter expert, you should be able to find a way to design a process that provides the 'right' way to get things done.\nBut it doesn't end there. While it is 'complicated' to come up with a process, the execution of a process or series of processes is often complex. How the processes are strung together at run time may be different depending on different sometimes unforeseen circumstances. Therefore, the design phase of project management must account not\nonly for the complicated sequences of tasks, it must also account for the sequence in which the processes are executed, which may be different every time.\nFor example, if you offered 100 different services, and each service was mapped out carefully in how to deliver that service, the client may choose a combination of services unique to their needs. In this case, the project plan may be dynamically constructed, based on decisions made during execution and dependencies among the processes behind the services.\nIt is therefore critical to account for the complex nature of execution in the design process.\n(Note : Modularization is the opposite of reductionism. With reductionism you start with the whole, and then break down the whole into its constituent parts. With modularization you start with the parts, and the whole emerges and can only be seen in retrospect.)",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1419",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 120,
+            "bbox": {
+              "l": 78.0,
+              "t": 403.9203,
+              "r": 425.5200000000002,
+              "b": 334.2014844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              288
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1420",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 120,
+            "bbox": {
+              "l": 312.12,
+              "t": 328.9203,
+              "r": 426.00000000000006,
+              "b": 319.222036903376,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1421",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 120,
+            "bbox": {
+              "l": 54.0,
+              "t": 296.9163,
+              "r": 445.1639999999999,
+              "b": 227.1974844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              325
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1422",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 120,
+            "bbox": {
+              "l": 54.0,
+              "t": 221.9203,
+              "r": 445.596,
+              "b": 182.20148448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              192
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1423",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 120,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 176.9203,
+              "r": 444.624,
+              "b": 137.20148448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              184
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1424",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 120,
+            "bbox": {
+              "l": 54.0,
+              "t": 131.9203,
+              "r": 432.2640000000003,
+              "b": 62.20148448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              339
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1427",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 121,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 442.3800000000003,
+              "b": 601.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              154
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1428",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 121,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 596.0761,
+              "r": 451.29600000000016,
+              "b": 526.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              358
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1429",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 121,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 521.0761,
+              "r": 437.232,
+              "b": 496.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              94
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1430",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 121,
+            "bbox": {
+              "l": 54.0,
+              "t": 491.07610000000005,
+              "r": 453.7200000000002,
+              "b": 436.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              262
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How Do We Create a Project Environment that Can Effectively Absorb Complexity?"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

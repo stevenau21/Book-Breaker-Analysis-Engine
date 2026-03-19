@@ -1,0 +1,47 @@
+{
+  "chunk_id": 39,
+  "text": "Instead of questioning the underlying assumptions, the response to these problems usually comes down to one or more of the following.",
+  "enriched_text": "Typical Responses to Project Management Challenges\nInstead of questioning the underlying assumptions, the response to these problems usually comes down to one or more of the following.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/338",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 33,
+            "bbox": {
+              "l": 54.0,
+              "t": 310.4281,
+              "r": 433.6440000000001,
+              "b": 285.70928448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              133
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Typical Responses to Project Management Challenges"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

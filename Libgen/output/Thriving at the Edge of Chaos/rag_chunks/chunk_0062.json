@@ -1,0 +1,177 @@
+{
+  "chunk_id": 62,
+  "text": "[Reductionism] is the sin of modern life … reducing things to their components and thereby, too often, missing the meaning and message of the forest in a minute examination of its trees.\nCharles Handy\nProject management, like every other kind of management, is based on an accepted worldview, or paradigm.\nThe underlying paradigm of project management adopts a perspective which is primarily mechanistic, focusing on well-  structured, centralized command and control. If what we are dealing with is a machine, then we just need to specify the parts well, and make sure that each part does what it is designed to do. If things get out of line, we need to get them 'back on track'.\nCurrent project management tools and techniques are thus based on the assumption that with enough preplanning and control we are able to ensure that processes and projects will meet their objectives and complete on time. But this approach provides managers with unrealistic expectations of their ability to control outcomes.\nSo how did we get here?",
+  "enriched_text": "The Current Paradigm\n[Reductionism] is the sin of modern life … reducing things to their components and thereby, too often, missing the meaning and message of the forest in a minute examination of its trees.\nCharles Handy\nProject management, like every other kind of management, is based on an accepted worldview, or paradigm.\nThe underlying paradigm of project management adopts a perspective which is primarily mechanistic, focusing on well-  structured, centralized command and control. If what we are dealing with is a machine, then we just need to specify the parts well, and make sure that each part does what it is designed to do. If things get out of line, we need to get them 'back on track'.\nCurrent project management tools and techniques are thus based on the assumption that with enough preplanning and control we are able to ensure that processes and projects will meet their objectives and complete on time. But this approach provides managers with unrealistic expectations of their ability to control outcomes.\nSo how did we get here?",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/413",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 41,
+            "bbox": {
+              "l": 78.0,
+              "t": 329.0761,
+              "r": 425.76000000000016,
+              "b": 289.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              186
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/414",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 41,
+            "bbox": {
+              "l": 348.9,
+              "t": 284.0761,
+              "r": 425.9999999999999,
+              "b": 274.377836903376,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/415",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 41,
+            "bbox": {
+              "l": 54.0,
+              "t": 252.07209999999998,
+              "r": 441.82800000000003,
+              "b": 227.35328448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              104
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/416",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 41,
+            "bbox": {
+              "l": 54.0,
+              "t": 222.07209999999998,
+              "r": 449.36399999999975,
+              "b": 152.3532844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              374
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/417",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 41,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 147.07209999999998,
+              "r": 450.56399999999996,
+              "b": 77.35328448883661,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              324
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/418",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 41,
+            "bbox": {
+              "l": 69.0,
+              "t": 72.07209999999998,
+              "r": 195.552,
+              "b": 62.35328448883661,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              23
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Current Paradigm"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

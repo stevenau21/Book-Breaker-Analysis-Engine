@@ -1,0 +1,125 @@
+{
+  "chunk_id": 303,
+  "text": "This will provide the remaining duration for the task. This is the only data element you need to collect.\nAsking for remaining duration is a much harder question to answer than percent complete. It requires consideration of all sorts of issues. Managed properly, the estimate to complete (remaining duration) becomes a fresh\n◾\ncommitment from the task owner to the project as a whole to achieve a specific, short-  term, and measurable result. It prompts asking: What can we do to help?",
+  "enriched_text": "When Will This Task be Completed?\nThis will provide the remaining duration for the task. This is the only data element you need to collect.\nAsking for remaining duration is a much harder question to answer than percent complete. It requires consideration of all sorts of issues. Managed properly, the estimate to complete (remaining duration) becomes a fresh\n◾\ncommitment from the task owner to the project as a whole to achieve a specific, short-  term, and measurable result. It prompts asking: What can we do to help?",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2275",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 208,
+            "bbox": {
+              "l": 54.0,
+              "t": 131.19900000000007,
+              "r": 440.7360000000001,
+              "b": 106.4801844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              105
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2276",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 208,
+            "bbox": {
+              "l": 54.0,
+              "t": 101.19899999999996,
+              "r": 445.5720000000001,
+              "b": 61.4801844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              218
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2277",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 208,
+            "bbox": {
+              "l": 418.4273,
+              "t": 678.5101000000001,
+              "r": 423.9873,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2279",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 209,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 444.86399999999986,
+              "b": 601.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              159
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "When Will This Task be Completed?"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

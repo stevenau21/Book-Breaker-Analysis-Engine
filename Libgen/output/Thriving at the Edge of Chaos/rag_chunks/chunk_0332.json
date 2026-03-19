@@ -1,0 +1,203 @@
+{
+  "chunk_id": 332,
+  "text": "A checklist might be the best way to model complex, unstructured, ad hoc processes. When a process is not predictable, putting a lot of work into an elaborate diagram is not worthwhile.\nUsers can create dynamic checklists based on what has occurred previously. Issues that have come up repeatedly with a step can be noted, along with a sub-  checklist of what the user must do if such an issue arises.\nChecklists verify that the necessary minimum gets done. With increasing complexity comes the temptation to skip over the stupid simple stuff and instead focus on the 'sexy' parts of one's work. Because the stupid simple stuff is so stupid and simple, we often fool ourselves that it's not important in the grand scheme of things. But it's often our most basic tasks that can spell the difference between success and disaster. Checklists remind us to make sure that the stupid, simple, but absolutely necessary stuff gets done.\nChecklists free up think time. Offloading the need to remember basic tasks frees up the brain to concentrate on the important stuff. For surgeons, this means that they're left with more time to focus on handling unforeseen problems that often come up when you're slicing someone open.\nChecklists instill discipline. Because checklists provide a binary yes/no answer, they instill discipline in the person who uses it. Research\nshows that giving someone a checklist for a task increases their chances of completing it. There's something about having a checklist that spurs people to get stuff done. Perhaps it's the dopamine rush that comes with checking something off, or the concreteness which checklists provide, or a combination of the two.\nChecklists save time. A common complaint about checklists is that they take too much time to go through. But running through a checklist need not take very long, and research shows that doing so will actually save you time in the long run. Because checklists can prevent errors caused by skipping basic steps, you spend less time fixing mistakes and more time doing constructive work.",
+  "enriched_text": "The Benefits of Checklists 8\nA checklist might be the best way to model complex, unstructured, ad hoc processes. When a process is not predictable, putting a lot of work into an elaborate diagram is not worthwhile.\nUsers can create dynamic checklists based on what has occurred previously. Issues that have come up repeatedly with a step can be noted, along with a sub-  checklist of what the user must do if such an issue arises.\nChecklists verify that the necessary minimum gets done. With increasing complexity comes the temptation to skip over the stupid simple stuff and instead focus on the 'sexy' parts of one's work. Because the stupid simple stuff is so stupid and simple, we often fool ourselves that it's not important in the grand scheme of things. But it's often our most basic tasks that can spell the difference between success and disaster. Checklists remind us to make sure that the stupid, simple, but absolutely necessary stuff gets done.\nChecklists free up think time. Offloading the need to remember basic tasks frees up the brain to concentrate on the important stuff. For surgeons, this means that they're left with more time to focus on handling unforeseen problems that often come up when you're slicing someone open.\nChecklists instill discipline. Because checklists provide a binary yes/no answer, they instill discipline in the person who uses it. Research\nshows that giving someone a checklist for a task increases their chances of completing it. There's something about having a checklist that spurs people to get stuff done. Perhaps it's the dopamine rush that comes with checking something off, or the concreteness which checklists provide, or a combination of the two.\nChecklists save time. A common complaint about checklists is that they take too much time to go through. But running through a checklist need not take very long, and research shows that doing so will actually save you time in the long run. Because checklists can prevent errors caused by skipping basic steps, you spend less time fixing mistakes and more time doing constructive work.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2510",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 228,
+            "bbox": {
+              "l": 54.0,
+              "t": 370.4281,
+              "r": 449.484,
+              "b": 330.70928448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              185
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2511",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 228,
+            "bbox": {
+              "l": 54.0,
+              "t": 325.4281,
+              "r": 453.4920000000003,
+              "b": 270.70928448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              215
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2512",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 228,
+            "bbox": {
+              "l": 54.0,
+              "t": 265.4281,
+              "r": 452.38799999999947,
+              "b": 165.7092844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              526
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2513",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 228,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 160.42809999999997,
+              "r": 429.7800000000004,
+              "b": 90.7092844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              284
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2514",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 228,
+            "bbox": {
+              "l": 54.0,
+              "t": 85.42809999999997,
+              "r": 431.2680000000001,
+              "b": 60.7092844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              141
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2516",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 229,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 441.672,
+              "b": 571.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              316
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2517",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 229,
+            "bbox": {
+              "l": 54.0,
+              "t": 566.0761,
+              "r": 450.372,
+              "b": 481.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              384
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Benefits of Checklists 8"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

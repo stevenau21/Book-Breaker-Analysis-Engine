@@ -1,0 +1,255 @@
+{
+  "chunk_id": 323,
+  "text": "How should we manage the constraints, the things that we do not have enough of? At least, let's not waste them. Let's squeeze the maximum out of them. For example, if the constraint is a specific internal resource, it means ensuring that it is productive all of the time.\nTo maximize the constraint, make certain:\n- ◾ it is doing what it should be doing; it stops doing what it should not be doing;\n- ◾ it is not being wasted by, for example, doing things that can be done by someone else, or doing more than is needed;\n- ◾ it has the right amount of work to be effective;\n- ◾ it has what is needed to do the job (may include skills/ information/data/knowledge, or reliability of partners/vendors);\n- ◾ it is protected from delays in other parts of the system (remove limitations that constrain the flow, and reduce non-  productive time, so that the constraint is used in the most effective way possible);\n- ◾ there aren't rules or business practices that inhibit the maximization of the constraint;\n- ◾ non-  constraints are not in the way of the constraint.",
+  "enriched_text": "Step 2: Maximize the Constraint\nHow should we manage the constraints, the things that we do not have enough of? At least, let's not waste them. Let's squeeze the maximum out of them. For example, if the constraint is a specific internal resource, it means ensuring that it is productive all of the time.\nTo maximize the constraint, make certain:\n- ◾ it is doing what it should be doing; it stops doing what it should not be doing;\n- ◾ it is not being wasted by, for example, doing things that can be done by someone else, or doing more than is needed;\n- ◾ it has the right amount of work to be effective;\n- ◾ it has what is needed to do the job (may include skills/ information/data/knowledge, or reliability of partners/vendors);\n- ◾ it is protected from delays in other parts of the system (remove limitations that constrain the flow, and reduce non-  productive time, so that the constraint is used in the most effective way possible);\n- ◾ there aren't rules or business practices that inhibit the maximization of the constraint;\n- ◾ non-  constraints are not in the way of the constraint.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2434",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 223,
+            "bbox": {
+              "l": 54.0,
+              "t": 176.78319999999997,
+              "r": 447.8279999999999,
+              "b": 122.0643844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              271
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2435",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 223,
+            "bbox": {
+              "l": 69.0,
+              "t": 116.78319999999997,
+              "r": 285.5880000000002,
+              "b": 107.0643844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              41
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2436",
+        "parent": {
+          "cref": "#/groups/122"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 223,
+            "bbox": {
+              "l": 54.0,
+              "t": 87.7672,
+              "r": 453.84000000000026,
+              "b": 62.06438448883671,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              82
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2439",
+        "parent": {
+          "cref": "#/groups/123"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 224,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.4121,
+              "r": 411.60000000000014,
+              "b": 615.3732844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              118
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2440",
+        "parent": {
+          "cref": "#/groups/123"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 224,
+            "bbox": {
+              "l": 54.0,
+              "t": 610.7401,
+              "r": 321.1200000000001,
+              "b": 599.719764921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              50
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2441",
+        "parent": {
+          "cref": "#/groups/123"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 224,
+            "bbox": {
+              "l": 54.0,
+              "t": 595.4041,
+              "r": 408.4800000000002,
+              "b": 569.3652844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              123
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2442",
+        "parent": {
+          "cref": "#/groups/123"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 224,
+            "bbox": {
+              "l": 54.0,
+              "t": 564.7321000000001,
+              "r": 409.67999999999995,
+              "b": 508.0212844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              205
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2443",
+        "parent": {
+          "cref": "#/groups/123"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 224,
+            "bbox": {
+              "l": 54.0,
+              "t": 503.3881,
+              "r": 359.7600000000002,
+              "b": 477.3492844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              91
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2444",
+        "parent": {
+          "cref": "#/groups/123"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 224,
+            "bbox": {
+              "l": 54.0,
+              "t": 472.7161,
+              "r": 347.0400000000002,
+              "b": 461.695764921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              57
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Step 2: Maximize the Constraint"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

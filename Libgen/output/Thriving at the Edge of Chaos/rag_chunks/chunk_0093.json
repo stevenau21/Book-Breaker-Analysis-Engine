@@ -1,0 +1,125 @@
+{
+  "chunk_id": 93,
+  "text": "But this is not to say that chaotic systems don't have any patterns. While the idea that nature is fundamentally random is counter-  intuitive, chaos theory's second basic insight is even more so: that patterns do lurk beneath the seemingly random behavior of these systems. In fact, systems don't end up just anywhere; certain paths apparently make more sense - or at least occur much more frequently - and chaos theorists call such paths 'strange attractors'.\nWe actually find hidden regularities within the complex variety of a system's behavior. That's why chaos has now become a very broad theory that is used to study everything from the stock market, to rioting crowds, to brain waves during epilepsy - any sort of complex system where there\nis confusion and unpredictability. We can find an underlying order. An underlying order is essentially characterized by the movement of the system within phase space.\nThus, while meteorologists cannot say with certainty what the weather will be on a particular day in the future, they can estimate the probability of the kind of weather likely to occur. In other words, strange attractors allow scientists to determine within broad statistical parameters what a system is likely to do - but never exactly when a system is likely to do it.",
+  "enriched_text": "Chaos Theory\nBut this is not to say that chaotic systems don't have any patterns. While the idea that nature is fundamentally random is counter-  intuitive, chaos theory's second basic insight is even more so: that patterns do lurk beneath the seemingly random behavior of these systems. In fact, systems don't end up just anywhere; certain paths apparently make more sense - or at least occur much more frequently - and chaos theorists call such paths 'strange attractors'.\nWe actually find hidden regularities within the complex variety of a system's behavior. That's why chaos has now become a very broad theory that is used to study everything from the stock market, to rioting crowds, to brain waves during epilepsy - any sort of complex system where there\nis confusion and unpredictability. We can find an underlying order. An underlying order is essentially characterized by the movement of the system within phase space.\nThus, while meteorologists cannot say with certainty what the weather will be on a particular day in the future, they can estimate the probability of the kind of weather likely to occur. In other words, strange attractors allow scientists to determine within broad statistical parameters what a system is likely to do - but never exactly when a system is likely to do it.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/615",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 60,
+            "bbox": {
+              "l": 54.0,
+              "t": 221.89210000000003,
+              "r": 445.78800000000007,
+              "b": 121.66928448883664,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              461
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/616",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 60,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 116.30410000000006,
+              "r": 438.38399999999996,
+              "b": 61.333284488836625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              286
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/618",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 61,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 448.344,
+              "b": 601.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              166
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/619",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 61,
+            "bbox": {
+              "l": 54.0,
+              "t": 596.0761,
+              "r": 452.88000000000045,
+              "b": 511.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              371
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Chaos Theory"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,385 @@
+{
+  "chunk_id": 226,
+  "text": "Task deadlines cause a significant number of problems, many of which are underestimated in their impact.\n- ◾ Due dates add another thing to manage, add rigidity, and take constant energy to hold.\n- ◾ Due dates are an added stress - the weight of a looming deadline\n- ◾ Due dates allow us to pretend that reality is more predictable and controllable than it actually is.\n- ◾ Due dates cause people to relax in a sense of certainty.\nSince task scheduling is a fundamental component of traditional project management, it is worth delving into the problems it causes.\nTask deadlines change. Right from the start, in attempting to impose a rigid construct on a variable situation, we have in effect planned to fail. Why? Because actual dates will always change. Task deadlines are based on estimates and are therefore impossible to predict with accuracy. They are also dependent on factors like resource availability and predecessors not completing on time. Therefore, attempting to run a project by task scheduling is not possible and doing so by trying to keep task deadlines constantly updated is an exercise in futility. Not only is the amount of time dedicated by project managers to this activity excessive, it also distracts them from focusing on far more important things in managing the project.\nTime spent on deadline scheduling has rapidly diminishing returns. It's tempting to believe the mantra 'plan, plan, plan'. Since it's\n◾\n◾\nimpossible to account for every possible contingency for every single task at a certain point, it becomes counter-  productive to keep planning.\nGiving task deadlines that cannot be met wastes project managers' time and encourages wrong behavior. Due dates introduce the risk that I will end up working on something so as to meet a commitment - often an artificial commitment - regardless of whether it is the most important thing I should be working on, given the project's broader purpose.\nDue dates lead to unconsciously chasing deadline commitments instead of consciously selecting and working on the most important action in every moment. Giving someone a due date does not make that action the most important thing to do.\nThere is no potential for early delivery. While it is important for trains to arrive at and depart from their stations (their milestones) at appointed times, the value of a project is more often tied to the absolute speed from beginning to end. The sooner the entire project is completed, the sooner project benefits can be accrued.",
+  "enriched_text": "The Problem\nTask deadlines cause a significant number of problems, many of which are underestimated in their impact.\n- ◾ Due dates add another thing to manage, add rigidity, and take constant energy to hold.\n- ◾ Due dates are an added stress - the weight of a looming deadline\n- ◾ Due dates allow us to pretend that reality is more predictable and controllable than it actually is.\n- ◾ Due dates cause people to relax in a sense of certainty.\nSince task scheduling is a fundamental component of traditional project management, it is worth delving into the problems it causes.\nTask deadlines change. Right from the start, in attempting to impose a rigid construct on a variable situation, we have in effect planned to fail. Why? Because actual dates will always change. Task deadlines are based on estimates and are therefore impossible to predict with accuracy. They are also dependent on factors like resource availability and predecessors not completing on time. Therefore, attempting to run a project by task scheduling is not possible and doing so by trying to keep task deadlines constantly updated is an exercise in futility. Not only is the amount of time dedicated by project managers to this activity excessive, it also distracts them from focusing on far more important things in managing the project.\nTime spent on deadline scheduling has rapidly diminishing returns. It's tempting to believe the mantra 'plan, plan, plan'. Since it's\n◾\n◾\nimpossible to account for every possible contingency for every single task at a certain point, it becomes counter-  productive to keep planning.\nGiving task deadlines that cannot be met wastes project managers' time and encourages wrong behavior. Due dates introduce the risk that I will end up working on something so as to meet a commitment - often an artificial commitment - regardless of whether it is the most important thing I should be working on, given the project's broader purpose.\nDue dates lead to unconsciously chasing deadline commitments instead of consciously selecting and working on the most important action in every moment. Giving someone a due date does not make that action the most important thing to do.\nThere is no potential for early delivery. While it is important for trains to arrive at and depart from their stations (their milestones) at appointed times, the value of a project is more often tied to the absolute speed from beginning to end. The sooner the entire project is completed, the sooner project benefits can be accrued.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1679",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 148,
+            "bbox": {
+              "l": 54.0,
+              "t": 611.1506999999999,
+              "r": 442.7519999999999,
+              "b": 586.4318844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              104
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1680",
+        "parent": {
+          "cref": "#/groups/70"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 148,
+            "bbox": {
+              "l": 54.0,
+              "t": 567.1347,
+              "r": 453.85200000000026,
+              "b": 541.4318844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              88
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1681",
+        "parent": {
+          "cref": "#/groups/70"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 148,
+            "bbox": {
+              "l": 54.0,
+              "t": 537.1347,
+              "r": 420.0000000000002,
+              "b": 526.114364921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              66
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1682",
+        "parent": {
+          "cref": "#/groups/70"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 148,
+            "bbox": {
+              "l": 54.0,
+              "t": 522.1347,
+              "r": 423.59999999999997,
+              "b": 496.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              102
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1683",
+        "parent": {
+          "cref": "#/groups/70"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 148,
+            "bbox": {
+              "l": 54.0,
+              "t": 492.13469999999995,
+              "r": 365.7600000000001,
+              "b": 481.11436492146595,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              58
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1684",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 148,
+            "bbox": {
+              "l": 54.0,
+              "t": 464.1507,
+              "r": 426.036,
+              "b": 439.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              132
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1685",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 148,
+            "bbox": {
+              "l": 54.0,
+              "t": 434.1507,
+              "r": 453.636,
+              "b": 289.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              735
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1686",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 148,
+            "bbox": {
+              "l": 54.0,
+              "t": 284.1507,
+              "r": 425.8199999999999,
+              "b": 259.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              133
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1687",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 148,
+            "bbox": {
+              "l": 418.6172,
+              "t": 678.5101000000001,
+              "r": 424.1772,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1690",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 149,
+            "bbox": {
+              "l": 79.82,
+              "t": 678.5101000000001,
+              "r": 85.38,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1691",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 149,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 449.02799999999996,
+              "b": 616.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              144
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1692",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 149,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 611.0761,
+              "r": 453.708,
+              "b": 526.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              346
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1693",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 149,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 521.0761,
+              "r": 450.64799999999997,
+              "b": 466.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              235
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1694",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 149,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 461.07610000000005,
+              "r": 436.3439999999999,
+              "b": 391.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              332
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Problem"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

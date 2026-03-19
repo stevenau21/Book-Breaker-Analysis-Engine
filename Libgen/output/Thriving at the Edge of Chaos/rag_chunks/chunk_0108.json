@@ -1,0 +1,99 @@
+{
+  "chunk_id": 108,
+  "text": "1.    The Critical Difference between Complex and Complicated. https://sloan review.mit.edu/article/the-  critical-difference-  between-complex-  andcomplicated/.\n2.    Complicated or complex - knowing the difference is important, Learning for sustainability.\n3. eXtreme Project Management™: The What & Why, Doug DeCarlo , www. projectconnections.com/articles/040203-decarlo.html.",
+  "enriched_text": "Notes\n1.    The Critical Difference between Complex and Complicated. https://sloan review.mit.edu/article/the-  critical-difference-  between-complex-  andcomplicated/.\n2.    Complicated or complex - knowing the difference is important, Learning for sustainability.\n3. eXtreme Project Management™: The What & Why, Doug DeCarlo , www. projectconnections.com/articles/040203-decarlo.html.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/909",
+        "parent": {
+          "cref": "#/groups/24"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 72,
+            "bbox": {
+              "l": 76.0,
+              "t": 521.4501,
+              "r": 432.433,
+              "b": 484.5351857814337,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              162
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/910",
+        "parent": {
+          "cref": "#/groups/24"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 72,
+            "bbox": {
+              "l": 76.0,
+              "t": 479.4411,
+              "r": 440.46300000000014,
+              "b": 456.5291857814336,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              96
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/911",
+        "parent": {
+          "cref": "#/groups/24"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 72,
+            "bbox": {
+              "l": 76.0,
+              "t": 451.4351000000001,
+              "r": 432.12499999999994,
+              "b": 428.5231857814337,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              120
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Notes"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

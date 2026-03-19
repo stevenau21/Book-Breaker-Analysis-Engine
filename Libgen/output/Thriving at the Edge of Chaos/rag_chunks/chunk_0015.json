@@ -1,0 +1,47 @@
+{
+  "chunk_id": 15,
+  "text": "1. Systems Practice: How to Act: In Situations of Uncertainty and Complexity in a Climate Change World , Ray Ison, Springer.",
+  "enriched_text": "Note\n1. Systems Practice: How to Act: In Situations of Uncertainty and Complexity in a Climate Change World , Ray Ison, Springer.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/237",
+        "parent": {
+          "cref": "#/groups/8"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 25,
+            "bbox": {
+              "l": 76.0,
+              "t": 236.45010000000002,
+              "r": 441.34299999999996,
+              "b": 213.53818578143364,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              124
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Note"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

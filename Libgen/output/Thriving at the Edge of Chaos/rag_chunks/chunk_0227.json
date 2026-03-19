@@ -1,0 +1,229 @@
+{
+  "chunk_id": 227,
+  "text": "Deadline conformance is not a good measurement of people. If the dates are arbitrary, or negotiated, or conceal a lot of variability, it's far better to measure people based on how they really do (e.g. quality and speed of work, attitude) rather than their ability to hit dates.\nTask deadlines become self-  fulfilling prophecies, at least in terms of expectations of speed. They may still (and often do) take longer due to being derailed by Murphy's Law because they have wasted what might have been early finishes which are now not available to offset tasks that take longer than anticipated.\nDeadline scheduling causes late starts by workers. Even if workers are given a start date for a task, they typically only focus on the end date. The problem occurs when the scheduled start time arrives. It often happens\n◾\nthat there is other 'urgent stuff  ' on one's desk when the task shows up in the in-  box. And in any event, we have until the promised date to finish the work, which at this point looks like a long way off due to the safety time included in the estimate. We are comfortable putting off or 'pacing' the work in favor of other stuff because the due date is out there.\nThe 'urgent stuff  ' takes precedence until we see the due date sneaking up on us, or, as the following graphic shows, the due date is within even the aggressive expected duration of the work itself. Sometimes it sneaks up quietly enough (drowned out by the louder squeaking wheels) so that when we look, we realize that it has now become urgent and gets our attention.\nThe safety time we included was not only for the non-  project distractions but also for the unknowns (the 'Murphy') associated with the task itself. We cannot know what problems will crop up until we start the work. And we've started the work later than planned, after eating up most, if not all, of our safety time attending to other important work. There isn't time left to recover from the problems in time to meet the due date, at least not without heroics, burnout, or loss of quality. 3\nDeadline scheduling encourages project managers to get tasks started before they are ready to be started. Just as adding more workload will not lead to more accomplishment, rushing task initiation will not automatically lead to faster completion. Under pressure to show progress against deadlines, managers will often start tasks before they and their",
+  "enriched_text": "The Problem\nDeadline conformance is not a good measurement of people. If the dates are arbitrary, or negotiated, or conceal a lot of variability, it's far better to measure people based on how they really do (e.g. quality and speed of work, attitude) rather than their ability to hit dates.\nTask deadlines become self-  fulfilling prophecies, at least in terms of expectations of speed. They may still (and often do) take longer due to being derailed by Murphy's Law because they have wasted what might have been early finishes which are now not available to offset tasks that take longer than anticipated.\nDeadline scheduling causes late starts by workers. Even if workers are given a start date for a task, they typically only focus on the end date. The problem occurs when the scheduled start time arrives. It often happens\n◾\nthat there is other 'urgent stuff  ' on one's desk when the task shows up in the in-  box. And in any event, we have until the promised date to finish the work, which at this point looks like a long way off due to the safety time included in the estimate. We are comfortable putting off or 'pacing' the work in favor of other stuff because the due date is out there.\nThe 'urgent stuff  ' takes precedence until we see the due date sneaking up on us, or, as the following graphic shows, the due date is within even the aggressive expected duration of the work itself. Sometimes it sneaks up quietly enough (drowned out by the louder squeaking wheels) so that when we look, we realize that it has now become urgent and gets our attention.\nThe safety time we included was not only for the non-  project distractions but also for the unknowns (the 'Murphy') associated with the task itself. We cannot know what problems will crop up until we start the work. And we've started the work later than planned, after eating up most, if not all, of our safety time attending to other important work. There isn't time left to recover from the problems in time to meet the due date, at least not without heroics, burnout, or loss of quality. 3\nDeadline scheduling encourages project managers to get tasks started before they are ready to be started. Just as adding more workload will not lead to more accomplishment, rushing task initiation will not automatically lead to faster completion. Under pressure to show progress against deadlines, managers will often start tasks before they and their",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1695",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 149,
+            "bbox": {
+              "l": 54.0,
+              "t": 386.07610000000005,
+              "r": 453.8399999999999,
+              "b": 331.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              278
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1696",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 149,
+            "bbox": {
+              "l": 54.0,
+              "t": 326.07610000000005,
+              "r": 453.32400000000007,
+              "b": 256.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              315
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1697",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 149,
+            "bbox": {
+              "l": 54.0,
+              "t": 251.07610000000005,
+              "r": 448.64399999999995,
+              "b": 211.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              219
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1700",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 150,
+            "bbox": {
+              "l": 418.5702,
+              "t": 678.5101000000001,
+              "r": 424.1302,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1701",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 150,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 641.0761,
+              "r": 445.04400000000004,
+              "b": 571.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              366
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1702",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 150,
+            "bbox": {
+              "l": 53.999999999999986,
+              "t": 566.0761,
+              "r": 449.3640000000001,
+              "b": 496.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              369
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1703",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 150,
+            "bbox": {
+              "l": 54.0,
+              "t": 491.07610000000005,
+              "r": 450.144,
+              "b": 391.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              493
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1704",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 150,
+            "bbox": {
+              "l": 54.0,
+              "t": 386.0761,
+              "r": 443.82,
+              "b": 316.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              351
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Problem"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

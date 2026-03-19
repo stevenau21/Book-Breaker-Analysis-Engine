@@ -1,0 +1,125 @@
+{
+  "chunk_id": 134,
+  "text": "Allow the work plan to emerge rather than trying to force a rigid plan up front. This would suggest that you use the CAS concept of 'chunking'. You allow the work to emerge out of the links among simple systems that work well and are capable of operating independently. Allow the exact order and timing of events to emerge. The exact order and timing of events is not preordained before the work begins - it emerges from the interaction of the independent participants through an iterative learning process. Because a CAS can quickly learn and adapt and is capable of efficiently aggregating the collective intelligence of its many participants, it is a far better organizational model for knowledge workers. 16\nFind a workable decision; don't try to find the 'best' decision. Start with something workable, then refine the decision by listening to reality and adapting constantly as new information and understanding arise. Therefore, when we plan we need to consider how planning can simplify execution and management, thereby reducing complexity.\nDon't plan everything in detail , especially when working within an unpredictable and constantly changing environment. Complex situations do not lend themselves to a predetermined solution and it is folly to spend the time and energy even to attempt to. In projects, trying to schedule tasks in detail is a waste of effort.\nUse minimal viable specifications. CAS suggests that the best way to plan is by establishing minimum specifications (what coarsegrained steps need to be done?), a general sense of direction (what is the ultimate objective?), and a few basic principles (e.g., how hand-  offs take place) on how to get there. Once the minimum specifications have been set, individuals self-  organize and adapt as time goes by to a continually changing context. 17",
+  "enriched_text": "Allow Solutions to Emerge\nAllow the work plan to emerge rather than trying to force a rigid plan up front. This would suggest that you use the CAS concept of 'chunking'. You allow the work to emerge out of the links among simple systems that work well and are capable of operating independently. Allow the exact order and timing of events to emerge. The exact order and timing of events is not preordained before the work begins - it emerges from the interaction of the independent participants through an iterative learning process. Because a CAS can quickly learn and adapt and is capable of efficiently aggregating the collective intelligence of its many participants, it is a far better organizational model for knowledge workers. 16\nFind a workable decision; don't try to find the 'best' decision. Start with something workable, then refine the decision by listening to reality and adapting constantly as new information and understanding arise. Therefore, when we plan we need to consider how planning can simplify execution and management, thereby reducing complexity.\nDon't plan everything in detail , especially when working within an unpredictable and constantly changing environment. Complex situations do not lend themselves to a predetermined solution and it is folly to spend the time and energy even to attempt to. In projects, trying to schedule tasks in detail is a waste of effort.\nUse minimal viable specifications. CAS suggests that the best way to plan is by establishing minimum specifications (what coarsegrained steps need to be done?), a general sense of direction (what is the ultimate objective?), and a few basic principles (e.g., how hand-  offs take place) on how to get there. Once the minimum specifications have been set, individuals self-  organize and adapt as time goes by to a continually changing context. 17",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1088",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 90,
+            "bbox": {
+              "l": 54.0,
+              "t": 615.1291000000001,
+              "r": 451.9679999999999,
+              "b": 469.3302844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              711
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1089",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 90,
+            "bbox": {
+              "l": 54.0,
+              "t": 463.9182,
+              "r": 449.0880000000002,
+              "b": 393.7193844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              337
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1090",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 90,
+            "bbox": {
+              "l": 54.0,
+              "t": 388.3182,
+              "r": 445.5480000000001,
+              "b": 318.11938448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              323
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1091",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 90,
+            "bbox": {
+              "l": 53.99999999999997,
+              "t": 312.7182,
+              "r": 433.908,
+              "b": 212.27938448883668,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              446
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Allow Solutions to Emerge"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "chunk_id": 248,
+  "text": "You don't find these resources in the project plan - they are dealing with all the situations that cannot be planned for. They manage and support project work as needed. Therefore, their workload is a function of the number of projects that are active. The greater the WIP, the higher the workload! The best way to exploit the capacity of experts and support resources is to keep the number of active projects low so that these resources can make the rest of the organization productive.",
+  "enriched_text": "Support Resources Become Overloaded\nYou don't find these resources in the project plan - they are dealing with all the situations that cannot be planned for. They manage and support project work as needed. Therefore, their workload is a function of the number of projects that are active. The greater the WIP, the higher the workload! The best way to exploit the capacity of experts and support resources is to keep the number of active projects low so that these resources can make the rest of the organization productive.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1843",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 166,
+            "bbox": {
+              "l": 54.0,
+              "t": 416.0761,
+              "r": 450.216,
+              "b": 316.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              487
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Support Resources Become Overloaded"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

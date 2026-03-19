@@ -1,0 +1,203 @@
+{
+  "chunk_id": 336,
+  "text": "When someone stops doing a task on the critical path and starts doing something else, they are delaying the entire project.\nThe reason for this should be quite intuitive. If you interrupt work on one project prior to handing it off to work on another project, one project sits idle while work is performed on the other. This results in longer lead times for all the individual projects involved.\nWhenever I put down one task and pick up another, I lose productive time:\nIf a resource divides its attention between different tasks before handing off task deliverables, all the projects involved will take longer than necessary because all of that resource's successors on each project will have to wait longer than necessary due to time spent on other projects' work.\nAnd if many resources in the organization become accustomed to working in this manner, then most projects will take significantly longer than necessary in both their promise and their execution.\nThe projects will also be impacted by the variability of not only their own tasks but also of those associated with the other projects that are interleaved within them.\nOne of the key challenges of multi-  project or program management therefore revolves around the avoidance of pressures on resources to multi-  task and the ability to assess and direct the most beneficial use of resources when there is apparent contention for their attention. To the extent that these can be addressed, a multi-  project program will minimize the pain encountered in the interaction of projects fighting for shared resources.",
+  "enriched_text": "The Problem\nWhen someone stops doing a task on the critical path and starts doing something else, they are delaying the entire project.\nThe reason for this should be quite intuitive. If you interrupt work on one project prior to handing it off to work on another project, one project sits idle while work is performed on the other. This results in longer lead times for all the individual projects involved.\nWhenever I put down one task and pick up another, I lose productive time:\nIf a resource divides its attention between different tasks before handing off task deliverables, all the projects involved will take longer than necessary because all of that resource's successors on each project will have to wait longer than necessary due to time spent on other projects' work.\nAnd if many resources in the organization become accustomed to working in this manner, then most projects will take significantly longer than necessary in both their promise and their execution.\nThe projects will also be impacted by the variability of not only their own tasks but also of those associated with the other projects that are interleaved within them.\nOne of the key challenges of multi-  project or program management therefore revolves around the avoidance of pressures on resources to multi-  task and the ability to assess and direct the most beneficial use of resources when there is apparent contention for their attention. To the extent that these can be addressed, a multi-  project program will minimize the pain encountered in the interaction of projects fighting for shared resources.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2531",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 230,
+            "bbox": {
+              "l": 54.0,
+              "t": 177.27620000000002,
+              "r": 421.548,
+              "b": 152.55738448883665,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              123
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2532",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 230,
+            "bbox": {
+              "l": 54.0,
+              "t": 147.27620000000002,
+              "r": 453.5400000000001,
+              "b": 92.55738448883665,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              271
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2533",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 230,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 87.27620000000002,
+              "r": 408.5639999999998,
+              "b": 62.63010909090906,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              73
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2535",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 231,
+            "bbox": {
+              "l": 78.0,
+              "t": 338.6762,
+              "r": 418.84799999999996,
+              "b": 268.9573844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              296
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2536",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 231,
+            "bbox": {
+              "l": 54.0,
+              "t": 251.6762,
+              "r": 441.8160000000001,
+              "b": 211.95738448883662,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              194
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2537",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 231,
+            "bbox": {
+              "l": 54.0,
+              "t": 206.6762,
+              "r": 428.04000000000013,
+              "b": 166.95738448883662,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              168
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2538",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 231,
+            "bbox": {
+              "l": 54.0,
+              "t": 161.6762,
+              "r": 447.17999999999995,
+              "b": 61.957384488836624,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              443
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Problem"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

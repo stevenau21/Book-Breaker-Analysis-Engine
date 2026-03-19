@@ -1,0 +1,99 @@
+{
+  "chunk_id": 87,
+  "text": "The first challenge is to define what a system is.\nA system is a set of related components that work together in a particular environment to perform whatever functions are required to achieve the systems objective.\nDonella Meadows, Thinking in Systems",
+  "enriched_text": "What is a System?\nThe first challenge is to define what a system is.\nA system is a set of related components that work together in a particular environment to perform whatever functions are required to achieve the systems objective.\nDonella Meadows, Thinking in Systems",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/569",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 56,
+            "bbox": {
+              "l": 54.0,
+              "t": 534.8425,
+              "r": 301.404,
+              "b": 525.1236844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              50
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/570",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 56,
+            "bbox": {
+              "l": 78.0,
+              "t": 504.5185,
+              "r": 425.1360000000001,
+              "b": 464.1516844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              163
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/571",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 56,
+            "bbox": {
+              "l": 225.3,
+              "t": 458.5465,
+              "r": 425.99999999999994,
+              "b": 448.848236903376,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              36
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "What is a System?"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

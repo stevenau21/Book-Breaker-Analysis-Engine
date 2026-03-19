@@ -1,0 +1,281 @@
+{
+  "chunk_id": 158,
+  "text": "The complex ('unknowable') domain is characterized by the following attributes:\n- ◾ The links between cause and effect are only clear in retrospect.\n- ◾ Activities function in a fluid, unpredictable environment.\n- ◾ You cannot control events - there are too many interacting variables - so you can only influence the environment.\n- ◾ To do this requires a set of simple principles that guide and shape the system.\n- ◾ These simple principles are established through trial and error, using attractors and boundaries and seeing what happens. An attractor is something that draws the system toward it. A boundary is something that contains the work.\n- ◾ Once you have found a solution that works you continue to monitor it, adjust it as necessary, and extract the heuristics of how it works. 3\n- ◾ Heuristics are experience-  based, operating principles that can be observed and applied across contexts.\n- ◾ When a heuristic has a good result, we amplify it. When it has a poor result, we dampen it. Strategies for amplification and dampening depend on the context and the problem.\n- ◾ Energies must concentrate on flexibility, highlighting the importance of keeping one's options open (a world of 'safe' mistakes). In such a scenario, the basic hypothesis is that the future is unpredictable rather than predictable.",
+  "enriched_text": "The Complex Domain\nThe complex ('unknowable') domain is characterized by the following attributes:\n- ◾ The links between cause and effect are only clear in retrospect.\n- ◾ Activities function in a fluid, unpredictable environment.\n- ◾ You cannot control events - there are too many interacting variables - so you can only influence the environment.\n- ◾ To do this requires a set of simple principles that guide and shape the system.\n- ◾ These simple principles are established through trial and error, using attractors and boundaries and seeing what happens. An attractor is something that draws the system toward it. A boundary is something that contains the work.\n- ◾ Once you have found a solution that works you continue to monitor it, adjust it as necessary, and extract the heuristics of how it works. 3\n- ◾ Heuristics are experience-  based, operating principles that can be observed and applied across contexts.\n- ◾ When a heuristic has a good result, we amplify it. When it has a poor result, we dampen it. Strategies for amplification and dampening depend on the context and the problem.\n- ◾ Energies must concentrate on flexibility, highlighting the importance of keeping one's options open (a world of 'safe' mistakes). In such a scenario, the basic hypothesis is that the future is unpredictable rather than predictable.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1243",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 102,
+            "bbox": {
+              "l": 54.0,
+              "t": 615.3589999999999,
+              "r": 422.01599999999996,
+              "b": 590.0161844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              79
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1244",
+        "parent": {
+          "cref": "#/groups/41"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 102,
+            "bbox": {
+              "l": 54.0,
+              "t": 570.095,
+              "r": 407.2799999999999,
+              "b": 559.0746649214659,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              66
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1245",
+        "parent": {
+          "cref": "#/groups/41"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 102,
+            "bbox": {
+              "l": 54.0,
+              "t": 554.471,
+              "r": 370.8000000000002,
+              "b": 543.450664921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              60
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1246",
+        "parent": {
+          "cref": "#/groups/41"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 102,
+            "bbox": {
+              "l": 54.0,
+              "t": 538.847,
+              "r": 388.8000000000001,
+              "b": 512.5201844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              115
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1247",
+        "parent": {
+          "cref": "#/groups/41"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 102,
+            "bbox": {
+              "l": 54.0,
+              "t": 507.599,
+              "r": 426.48000000000013,
+              "b": 481.2721844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              81
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1248",
+        "parent": {
+          "cref": "#/groups/41"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 102,
+            "bbox": {
+              "l": 54.0,
+              "t": 476.351,
+              "r": 427.20000000000016,
+              "b": 418.77618448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              230
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1249",
+        "parent": {
+          "cref": "#/groups/41"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 102,
+            "bbox": {
+              "l": 54.0,
+              "t": 413.85499999999996,
+              "r": 426.43199999999996,
+              "b": 387.52818448883664,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              141
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1250",
+        "parent": {
+          "cref": "#/groups/41"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 102,
+            "bbox": {
+              "l": 54.0,
+              "t": 382.60569999999996,
+              "r": 417.84,
+              "b": 356.27888448883664,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              107
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1251",
+        "parent": {
+          "cref": "#/groups/41"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 102,
+            "bbox": {
+              "l": 54.0,
+              "t": 351.35769999999997,
+              "r": 405.8400000000001,
+              "b": 309.4068844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              175
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1252",
+        "parent": {
+          "cref": "#/groups/41"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 102,
+            "bbox": {
+              "l": 54.0,
+              "t": 304.4857,
+              "r": 398.1600000000002,
+              "b": 246.91088448883664,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              233
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Complex Domain"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

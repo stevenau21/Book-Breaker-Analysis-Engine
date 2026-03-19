@@ -1,0 +1,73 @@
+{
+  "chunk_id": 333,
+  "text": "Checklists provide an audit trail. By forcing the person responsible for completing a task to actively check off the items in the checklist, they are in effect confirming that they have indeed completed these steps. If a problem occurs later that is a result of missing one of the checklist items, management can go back to the person responsible to find out if they really did complete the checklist item. If they did not, they should not have checked off the item as complete.\nChecklists allow you to you push the power of decision making out to the periphery and away from the center. You give people the room to adapt, based on their experience and expertise, constrained by checklist items that must always be done regardless of the decisions made.",
+  "enriched_text": "The Benefits of Checklists 8\nChecklists provide an audit trail. By forcing the person responsible for completing a task to actively check off the items in the checklist, they are in effect confirming that they have indeed completed these steps. If a problem occurs later that is a result of missing one of the checklist items, management can go back to the person responsible to find out if they really did complete the checklist item. If they did not, they should not have checked off the item as complete.\nChecklists allow you to you push the power of decision making out to the periphery and away from the center. You give people the room to adapt, based on their experience and expertise, constrained by checklist items that must always be done regardless of the decisions made.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2518",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 229,
+            "bbox": {
+              "l": 54.0,
+              "t": 476.07610000000005,
+              "r": 445.2000000000002,
+              "b": 376.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              478
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2519",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 229,
+            "bbox": {
+              "l": 54.0,
+              "t": 371.07610000000005,
+              "r": 449.0640000000006,
+              "b": 301.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              274
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Benefits of Checklists 8"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

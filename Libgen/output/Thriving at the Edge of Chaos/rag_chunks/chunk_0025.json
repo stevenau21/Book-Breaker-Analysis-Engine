@@ -1,0 +1,47 @@
+{
+  "chunk_id": 25,
+  "text": "Starting tasks as soon as possible leads to dilution of focus on the part of the project manager and team if the task does not have all the prerequisites in place. It can also lead to unnecessary multi-  tasking, rework, and poor decision making.",
+  "enriched_text": "Tasks should be started as early as possible to help ensure they are completed on time.\nStarting tasks as soon as possible leads to dilution of focus on the part of the project manager and team if the task does not have all the prerequisites in place. It can also lead to unnecessary multi-  tasking, rework, and poor decision making.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/273",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 29,
+            "bbox": {
+              "l": 54.0,
+              "t": 611.0761,
+              "r": 452.5679999999999,
+              "b": 556.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              246
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Tasks should be started as early as possible to help ensure they are completed on time."
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

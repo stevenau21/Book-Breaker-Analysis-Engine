@@ -1,0 +1,73 @@
+{
+  "chunk_id": 153,
+  "text": "It is of course not as simple as changing one's perspective from seeing project management as a complicated endeavor to one that is seen as a complex problem to be solved.\nIn fact, most projects consist of elements that are simple, complicated, complex, and chaotic. The key is to know which part of the project fits into each category, and approach them in the manner appropriate to the challenges they pose.",
+  "enriched_text": "A Sense-  making Framework for Project Management\nIt is of course not as simple as changing one's perspective from seeing project management as a complicated endeavor to one that is seen as a complex problem to be solved.\nIn fact, most projects consist of elements that are simple, complicated, complex, and chaotic. The key is to know which part of the project fits into each category, and approach them in the manner appropriate to the challenges they pose.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1217",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 100,
+            "bbox": {
+              "l": 54.0,
+              "t": 410.0919,
+              "r": 424.44,
+              "b": 369.14908448883665,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              171
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1218",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 100,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 363.2559,
+              "r": 432.1679999999999,
+              "b": 306.7010844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              237
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "A Sense-  making Framework for Project Management"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

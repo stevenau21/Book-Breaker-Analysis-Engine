@@ -1,0 +1,99 @@
+{
+  "chunk_id": 217,
+  "text": "A potential delay in the critical path can be caused by late running 'feeder' paths. Feeder paths are those tasks that are not on the critical path. A feeder buffer decouples a non-  critical path from the critical path in order to prevent delays or late starts on the critical path due to late deliveries for non-  critical tasks.\nTo protect progress, you can insert a feeder buffer between the last task on a feeder path and the critical path. The feeder buffer is created in exactly the same way as the project buffer.\nIf the feeder buffer looks late, you can reprioritize tasks on the feeder path so as not to delay the critical path.",
+  "enriched_text": "Feeder Buffers\nA potential delay in the critical path can be caused by late running 'feeder' paths. Feeder paths are those tasks that are not on the critical path. A feeder buffer decouples a non-  critical path from the critical path in order to prevent delays or late starts on the critical path due to late deliveries for non-  critical tasks.\nTo protect progress, you can insert a feeder buffer between the last task on a feeder path and the critical path. The feeder buffer is created in exactly the same way as the project buffer.\nIf the feeder buffer looks late, you can reprioritize tasks on the feeder path so as not to delay the critical path.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1630",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 142,
+            "bbox": {
+              "l": 54.0,
+              "t": 401.0761,
+              "r": 452.13599999999985,
+              "b": 331.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              331
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1631",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 142,
+            "bbox": {
+              "l": 54.0,
+              "t": 326.0761,
+              "r": 451.116,
+              "b": 286.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              189
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1632",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 142,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 281.0761,
+              "r": 431.268,
+              "b": 256.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              116
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Feeder Buffers"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

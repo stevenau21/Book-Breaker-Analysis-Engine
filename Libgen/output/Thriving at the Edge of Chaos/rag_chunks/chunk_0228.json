@@ -1,0 +1,359 @@
+{
+  "chunk_id": 228,
+  "text": "teams have all the necessary information, and tools they need to complete the work. These false starts are more than nuisances - they are obstructions with significant consequences:\n- ◾ Deceleration  -  As  partially  finished  work  clogs  the  work  flow,  every project takes longer and longer to fulfill.\n- ◾ False assumptions - When project members don't have all the information they need, they make project decisions based on available data, resulting in poor outcomes.\n- ◾ Rework - If the previous assumptions were indeed incorrect, partially completed work will need to be redone, creating additional costs and delays.\nDeadline scheduling leads to cascading delays. Early finishes are not propagated through the project at all, but delays are always propagated! If just one of the tasks on the critical path is late, the whole schedule gets pushed out.\nSince early task finishes don't materialize, any task that is late has no offset, thereby making project end-  date slip almost inevitable. The cumulative effect of taking away the possibility of finishing tasks early is devastating to the chances of completing a project on time.\nCascading delays are inevitable. In the absence of perfect clarity,and 100 percent predictability, disturbances at one task in a project will ripple into other tasks.\nEarly finishes are rarely reported. Most seasoned project managers know that tasks either finish on time or late, but almost never finish early. A key contributing factor: the system of rewards and punishments and how they are applied. When a worker finishes a task early, what happens? There is no reward for finishing early. When the tasks are ahead of schedule, no one pays attention, so there is no incentive to complete the task early.\nThere are many other reasons that early finishes are not reported:\n- ◾ Eroded  negotiating  position. You  don't  want  the  early  finish  to become the new expectation.\n- ◾ Resentment. Other workers may resent a team member finishing early because it makes their time estimates for similar tasks look bad. The early finisher in effect is taking away others' safety by showing management that the task can be done faster than consensus shows it can be done.\n- ◾ Three-  minute egg rule. It's not quality if it's finished before the time is up. As a result, deadline scheduling does not take advantage of early finishes.\n- ◾ Eroded credibility. You don't want your credibility questioned. As a result, deadline scheduling does not take advantage of early finishes.",
+  "enriched_text": "The Problem\nteams have all the necessary information, and tools they need to complete the work. These false starts are more than nuisances - they are obstructions with significant consequences:\n- ◾ Deceleration  -  As  partially  finished  work  clogs  the  work  flow,  every project takes longer and longer to fulfill.\n- ◾ False assumptions - When project members don't have all the information they need, they make project decisions based on available data, resulting in poor outcomes.\n- ◾ Rework - If the previous assumptions were indeed incorrect, partially completed work will need to be redone, creating additional costs and delays.\nDeadline scheduling leads to cascading delays. Early finishes are not propagated through the project at all, but delays are always propagated! If just one of the tasks on the critical path is late, the whole schedule gets pushed out.\nSince early task finishes don't materialize, any task that is late has no offset, thereby making project end-  date slip almost inevitable. The cumulative effect of taking away the possibility of finishing tasks early is devastating to the chances of completing a project on time.\nCascading delays are inevitable. In the absence of perfect clarity,and 100 percent predictability, disturbances at one task in a project will ripple into other tasks.\nEarly finishes are rarely reported. Most seasoned project managers know that tasks either finish on time or late, but almost never finish early. A key contributing factor: the system of rewards and punishments and how they are applied. When a worker finishes a task early, what happens? There is no reward for finishing early. When the tasks are ahead of schedule, no one pays attention, so there is no incentive to complete the task early.\nThere are many other reasons that early finishes are not reported:\n- ◾ Eroded  negotiating  position. You  don't  want  the  early  finish  to become the new expectation.\n- ◾ Resentment. Other workers may resent a team member finishing early because it makes their time estimates for similar tasks look bad. The early finisher in effect is taking away others' safety by showing management that the task can be done faster than consensus shows it can be done.\n- ◾ Three-  minute egg rule. It's not quality if it's finished before the time is up. As a result, deadline scheduling does not take advantage of early finishes.\n- ◾ Eroded credibility. You don't want your credibility questioned. As a result, deadline scheduling does not take advantage of early finishes.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1706",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 151,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 449.1960000000002,
+              "b": 601.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              181
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1707",
+        "parent": {
+          "cref": "#/groups/71"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 151,
+            "bbox": {
+              "l": 54.0,
+              "t": 582.0601,
+              "r": 453.84000000000026,
+              "b": 556.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              124
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1708",
+        "parent": {
+          "cref": "#/groups/71"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 151,
+            "bbox": {
+              "l": 54.0,
+              "t": 552.0601,
+              "r": 403.68000000000006,
+              "b": 511.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              165
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1709",
+        "parent": {
+          "cref": "#/groups/71"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 151,
+            "bbox": {
+              "l": 63.324,
+              "t": 507.0601,
+              "r": 398.64000000000016,
+              "b": 466.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              148
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1710",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 151,
+            "bbox": {
+              "l": 54.0,
+              "t": 449.07610000000005,
+              "r": 439.608,
+              "b": 394.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              233
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1713",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 152,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 430.8480000000002,
+              "b": 584.9892844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              280
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1714",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 152,
+            "bbox": {
+              "l": 54.0,
+              "t": 579.2521000000002,
+              "r": 444.132,
+              "b": 538.6212844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              166
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1715",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 152,
+            "bbox": {
+              "l": 54.0,
+              "t": 532.8841,
+              "r": 447.8040000000003,
+              "b": 430.42928448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              440
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1716",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 152,
+            "bbox": {
+              "l": 69.0,
+              "t": 194.21659999999997,
+              "r": 407.37600000000003,
+              "b": 184.49778448883671,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              66
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1717",
+        "parent": {
+          "cref": "#/groups/72"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 152,
+            "bbox": {
+              "l": 54.0,
+              "t": 164.7446,
+              "r": 453.8520000000003,
+              "b": 138.58578448883668,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              101
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1718",
+        "parent": {
+          "cref": "#/groups/72"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 152,
+            "bbox": {
+              "l": 54.0,
+              "t": 133.83259999999996,
+              "r": 424.632,
+              "b": 61.30578448883671,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              285
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1720",
+        "parent": {
+          "cref": "#/groups/73"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 153,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.4121,
+              "r": 400.7880000000002,
+              "b": 600.7092844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              159
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1721",
+        "parent": {
+          "cref": "#/groups/73"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 153,
+            "bbox": {
+              "l": 54.0,
+              "t": 596.4121,
+              "r": 419.7600000000001,
+              "b": 555.7092844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              141
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Problem"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

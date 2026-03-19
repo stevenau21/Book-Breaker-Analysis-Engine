@@ -1,0 +1,255 @@
+{
+  "chunk_id": 284,
+  "text": "The buffer burn ratio (BBR) provides a running, leading status indicator. This indicator does not report the amount of work done. This is very different from most other project management methods, which tend to report project status in terms of work done ('We are 90 percent done!'). 2\nThe BBR is based on the ratio between the longest path through the project and the project buffer.\nIt represents work done in relation to how much time has been set aside (the buffer) to absorb unforeseen problems. It is a clear and unambiguous measure of project schedule status.\nThe extent to which this margin is consumed is an indication of the project's health or illness.\nThe BBR is like a feedback mechanism for a surfer, keeping them going while making adjustments as needed. It provides continuous process control and visibility even when the unexpected occurs, and facilitates rapid execution even if you have to take a detour.\n- ◾ The BBR tells us the status of the project at any point in time - not only at a missed or hit milestone of due date.\n- ◾ The BBR tells us when a project is in danger of not being completed on time.\n- ◾ The BBR is a quick and effective measure for identifying work priorities, and can be used by management and staff at all levels without requiring sophisticated statistical analysis. By identifying which tasks are creating the highest buffer burn ratio, the project manager knows which tasks to focus on right now.\n- ◾ Project execution decisions are based on buffer management. If a task takes longer than its aggressive planned duration, the buffer will shrink. If a task completes in less time than planned, the buffer will expand.",
+  "enriched_text": "The Buffer Burn Ratio\nThe buffer burn ratio (BBR) provides a running, leading status indicator. This indicator does not report the amount of work done. This is very different from most other project management methods, which tend to report project status in terms of work done ('We are 90 percent done!'). 2\nThe BBR is based on the ratio between the longest path through the project and the project buffer.\nIt represents work done in relation to how much time has been set aside (the buffer) to absorb unforeseen problems. It is a clear and unambiguous measure of project schedule status.\nThe extent to which this margin is consumed is an indication of the project's health or illness.\nThe BBR is like a feedback mechanism for a surfer, keeping them going while making adjustments as needed. It provides continuous process control and visibility even when the unexpected occurs, and facilitates rapid execution even if you have to take a detour.\n- ◾ The BBR tells us the status of the project at any point in time - not only at a missed or hit milestone of due date.\n- ◾ The BBR tells us when a project is in danger of not being completed on time.\n- ◾ The BBR is a quick and effective measure for identifying work priorities, and can be used by management and staff at all levels without requiring sophisticated statistical analysis. By identifying which tasks are creating the highest buffer burn ratio, the project manager knows which tasks to focus on right now.\n- ◾ Project execution decisions are based on buffer management. If a task takes longer than its aggressive planned duration, the buffer will shrink. If a task completes in less time than planned, the buffer will expand.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2167",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 197,
+            "bbox": {
+              "l": 54.0,
+              "t": 491.0761,
+              "r": 428.48400000000015,
+              "b": 436.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              285
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2168",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 197,
+            "bbox": {
+              "l": 54.0,
+              "t": 431.0761,
+              "r": 425.16000000000014,
+              "b": 406.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              98
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2169",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 197,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 401.0761,
+              "r": 446.65199999999993,
+              "b": 361.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              181
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2170",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 197,
+            "bbox": {
+              "l": 54.0,
+              "t": 356.0761,
+              "r": 422.5320000000002,
+              "b": 331.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              96
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2171",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 197,
+            "bbox": {
+              "l": 54.0,
+              "t": 326.0761,
+              "r": 449.11199999999985,
+              "b": 271.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              259
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2172",
+        "parent": {
+          "cref": "#/groups/100"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 197,
+            "bbox": {
+              "l": 54.0,
+              "t": 252.06010000000003,
+              "r": 429.9000000000001,
+              "b": 226.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              118
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2173",
+        "parent": {
+          "cref": "#/groups/100"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 197,
+            "bbox": {
+              "l": 54.0,
+              "t": 222.06010000000003,
+              "r": 380.88000000000017,
+              "b": 196.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              78
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2174",
+        "parent": {
+          "cref": "#/groups/100"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 197,
+            "bbox": {
+              "l": 54.0,
+              "t": 192.06010000000003,
+              "r": 419.04000000000013,
+              "b": 121.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              315
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2175",
+        "parent": {
+          "cref": "#/groups/100"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 197,
+            "bbox": {
+              "l": 54.0,
+              "t": 117.06010000000003,
+              "r": 421.9200000000001,
+              "b": 61.357284488836626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              217
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Buffer Burn Ratio"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

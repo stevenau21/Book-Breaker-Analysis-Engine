@@ -1,0 +1,307 @@
+{
+  "chunk_id": 152,
+  "text": "11.    A Complexity Science Primer: What is Complexity Science. https:// perfectcustompapers.com/a-  complexity-science-  primer-what-  is-complexityscience-and-  why-should-  i-learn-  about-it-  adapted-from-  edgeware-lessonsfrom-complexity-  science-for-  health-care-  leaders-by-  brenda-zimmerman-  curtlind/ .\n◾\n12.    A Complexity Science Primer: What is Complexity Science. https:// perfectcustompapers.com/a-  complexity-science-  primer-what-  is-complexityscience-and-  why-should-  i-learn-  about-it-  adapted-from-  edgeware-lessonsfrom-complexity-  science-for-  health-care-  leaders-by-  brenda-zimmerman-  curtlind/ .\n13.    Order from Chaos: How to Apply Complexity Theory at Work. www.bbva. com/en/order-  from-chaos-  how-to-  apply-complexitytheory-at-  work/ .\n14.    The Critical Difference between Complex and Complicated. https:// sloanreview.mit.edu/article/the-  critical-difference-  between-complexand-complicated/.\n15.    Order from Chaos: How to Apply Complexity Theory at Work. www.bbva. com/en/order-  from-chaos-  how-to-  apply-complexitytheory-at-  work/ .\n16.    The Real-  world Basis for Situational Process Management. www.work-  relay. com/blog/the-  real-world-  basis-for-  situational-process/ .\n17. Working Paper: Some Emerging Principles for Managers of Complex Adaptive Systems (CAS) by Paul E. Plsek. www.directedcreativity.com/ pages/ComplexityWP.html.\n18.    Improving Focus, Predictability, and Team Morale on Projects. www. slideshare.net/JosephCooperPMP/pmi-  congress-ccpm-  final.\n19. Seven Characteristics of Resilience - Cognitive Edge. http://cognitive-  edge. com/blog/seven-  characteristics-of-  resilience/ .\n20.    Roundabout Benefits | WSDOT. www.wsdot.wa.gov/Safety/roundabouts/ benefits.htm.",
+  "enriched_text": "Notes\n11.    A Complexity Science Primer: What is Complexity Science. https:// perfectcustompapers.com/a-  complexity-science-  primer-what-  is-complexityscience-and-  why-should-  i-learn-  about-it-  adapted-from-  edgeware-lessonsfrom-complexity-  science-for-  health-care-  leaders-by-  brenda-zimmerman-  curtlind/ .\n◾\n12.    A Complexity Science Primer: What is Complexity Science. https:// perfectcustompapers.com/a-  complexity-science-  primer-what-  is-complexityscience-and-  why-should-  i-learn-  about-it-  adapted-from-  edgeware-lessonsfrom-complexity-  science-for-  health-care-  leaders-by-  brenda-zimmerman-  curtlind/ .\n13.    Order from Chaos: How to Apply Complexity Theory at Work. www.bbva. com/en/order-  from-chaos-  how-to-  apply-complexitytheory-at-  work/ .\n14.    The Critical Difference between Complex and Complicated. https:// sloanreview.mit.edu/article/the-  critical-difference-  between-complexand-complicated/.\n15.    Order from Chaos: How to Apply Complexity Theory at Work. www.bbva. com/en/order-  from-chaos-  how-to-  apply-complexitytheory-at-  work/ .\n16.    The Real-  world Basis for Situational Process Management. www.work-  relay. com/blog/the-  real-world-  basis-for-  situational-process/ .\n17. Working Paper: Some Emerging Principles for Managers of Complex Adaptive Systems (CAS) by Paul E. Plsek. www.directedcreativity.com/ pages/ComplexityWP.html.\n18.    Improving Focus, Predictability, and Team Morale on Projects. www. slideshare.net/JosephCooperPMP/pmi-  congress-ccpm-  final.\n19. Seven Characteristics of Resilience - Cognitive Edge. http://cognitive-  edge. com/blog/seven-  characteristics-of-  resilience/ .\n20.    Roundabout Benefits | WSDOT. www.wsdot.wa.gov/Safety/roundabouts/ benefits.htm.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1202",
+        "parent": {
+          "cref": "#/groups/37"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 97,
+            "bbox": {
+              "l": 69.026,
+              "t": 141.72410000000002,
+              "r": 449.7139999999999,
+              "b": 76.80318578143363,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              317
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1205",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 98,
+            "bbox": {
+              "l": 423.5193,
+              "t": 678.5101000000001,
+              "r": 429.0793,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1206",
+        "parent": {
+          "cref": "#/groups/38"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 98,
+            "bbox": {
+              "l": 69.004,
+              "t": 641.1532,
+              "r": 449.69199999999995,
+              "b": 576.2322857814336,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              317
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1207",
+        "parent": {
+          "cref": "#/groups/38"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 98,
+            "bbox": {
+              "l": 68.993,
+              "t": 571.1382,
+              "r": 442.77300000000014,
+              "b": 534.2232857814337,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              147
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1208",
+        "parent": {
+          "cref": "#/groups/38"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 98,
+            "bbox": {
+              "l": 69.004,
+              "t": 529.1292,
+              "r": 413.645,
+              "b": 492.2142857814336,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              161
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1209",
+        "parent": {
+          "cref": "#/groups/38"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 98,
+            "bbox": {
+              "l": 69.004,
+              "t": 487.1202,
+              "r": 442.78400000000016,
+              "b": 450.20528578143364,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              147
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1210",
+        "parent": {
+          "cref": "#/groups/38"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 98,
+            "bbox": {
+              "l": 69.015,
+              "t": 445.1112,
+              "r": 445.45700000000005,
+              "b": 422.1992857814336,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              146
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1211",
+        "parent": {
+          "cref": "#/groups/38"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 98,
+            "bbox": {
+              "l": 69.026,
+              "t": 417.1052,
+              "r": 422.06000000000006,
+              "b": 380.19028578143366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              161
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1212",
+        "parent": {
+          "cref": "#/groups/38"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 98,
+            "bbox": {
+              "l": 69.026,
+              "t": 375.0962,
+              "r": 415.40500000000003,
+              "b": 352.18428578143363,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              133
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1213",
+        "parent": {
+          "cref": "#/groups/38"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 98,
+            "bbox": {
+              "l": 69.037,
+              "t": 347.09020000000004,
+              "r": 441.48600000000005,
+              "b": 324.1782857814336,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              134
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1214",
+        "parent": {
+          "cref": "#/groups/38"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 98,
+            "bbox": {
+              "l": 69.026,
+              "t": 319.0842,
+              "r": 434.4019999999998,
+              "b": 296.17228578143363,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              86
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Notes"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

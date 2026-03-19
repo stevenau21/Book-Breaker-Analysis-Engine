@@ -1,0 +1,151 @@
+{
+  "chunk_id": 7,
+  "text": "My interest in Complex Adaptive Systems (CAS) has taken me on a fascinating journey, from Michal Crichton's books The Lost World and Jurassic Park to the videos provided by the Systems Academy . The bibliography covers just a fraction of what I read over the years, and while my research didn't turn me into an expert on CAS, it provided enough understanding to apply the ideas of CAS to project management.\nThere are a number of people who have contributed to the book, including Mark Woeppel (Pinnacle Strategies), Wolfram Müller (Speed4projects), Michael Clingan (The Claymore Group), Eli Schragenheim (Elyakim Management Systems), Scott Perry (Tegna), and Scott Wilson (Calisto Media).\nI would like to acknowledge my enormously talented team at Work-  Relay for turning the theory into reality.\nMy enormous thanks to Kristine Mednansky for seeing value in the book and getting it published, and to everyone in the Taylor & Francis Group for helping get the book into a publishable state.\nI would especially like to acknowledge Iris Mae for always keeping me amused, Daniel Levi for his persistence in getting me to finish the book, and my wife and family for their love and support.",
+  "enriched_text": "Acknowledgments\nMy interest in Complex Adaptive Systems (CAS) has taken me on a fascinating journey, from Michal Crichton's books The Lost World and Jurassic Park to the videos provided by the Systems Academy . The bibliography covers just a fraction of what I read over the years, and while my research didn't turn me into an expert on CAS, it provided enough understanding to apply the ideas of CAS to project management.\nThere are a number of people who have contributed to the book, including Mark Woeppel (Pinnacle Strategies), Wolfram Müller (Speed4projects), Michael Clingan (The Claymore Group), Eli Schragenheim (Elyakim Management Systems), Scott Perry (Tegna), and Scott Wilson (Calisto Media).\nI would like to acknowledge my enormously talented team at Work-  Relay for turning the theory into reality.\nMy enormous thanks to Kristine Mednansky for seeing value in the book and getting it published, and to everyone in the Taylor & Francis Group for helping get the book into a publishable state.\nI would especially like to acknowledge Iris Mae for always keeping me amused, Daniel Levi for his persistence in getting me to finish the book, and my wife and family for their love and support.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/191",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 18,
+            "bbox": {
+              "l": 54.0,
+              "t": 479.512,
+              "r": 440.8199999999999,
+              "b": 394.7931844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              407
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/192",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 18,
+            "bbox": {
+              "l": 54.0,
+              "t": 389.512,
+              "r": 444.09599999999983,
+              "b": 319.7931844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              281
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/193",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 18,
+            "bbox": {
+              "l": 54.0,
+              "t": 314.512,
+              "r": 449.604,
+              "b": 289.7931844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              108
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/194",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 18,
+            "bbox": {
+              "l": 54.0,
+              "t": 284.512,
+              "r": 449.8920000000002,
+              "b": 244.7931844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              192
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/195",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 18,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 239.512,
+              "r": 452.64000000000027,
+              "b": 199.7931844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              194
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Acknowledgments"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

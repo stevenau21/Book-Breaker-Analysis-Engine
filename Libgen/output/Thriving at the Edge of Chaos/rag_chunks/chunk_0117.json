@@ -1,0 +1,321 @@
+{
+  "chunk_id": 117,
+  "text": "Managing flow in complex systems means you manage the emergence of beneficial coherence within attractors within boundaries. What you're looking to design is a working boundary that, with the right attractors, produces desired behaviors and outcomes.\nLecture by Dave Snowden, Embrace Complexity, Scale Agility\nIn complex systems:\n- ◾ An attractor is something that draws the system towards it.\n- ◾ A boundary is something that contains the work (e.g. simple rules that ensure policies and procedures are followed).\nWhen we see beneficial attractors - we attempt to stabilize and amplify them. When we see negative attractors - we attempt to dampen or destroy them.\nDavid Snowden, who created Cynefin, a conceptual framework used to aid decision making, uses a child's birthday party to illustrate how attractors and boundaries work for managing self-  organizing teams. You don't take a command-  and-control approach to managing the birthday party, because you are not looking for a direct outcome. What you want is a self-  organizing\n◾\nemergent outcome where people interact, and out of that interaction get the emergence of the children enjoying themselves.\nSo what needs to be done is to create the context that will induce the children to interact and self-  organize. We put toys out, we make a little sports field out back where they can kick a ball around, we get a clown, some balloons, put some music on. All of these attractors create the context . You don't tell the children which ones to play with, but what you will see is that attractors will spontaneously form around some of the things and the children will be drawn into that for some time and, during that time, you will get the emergence of the fun party that you hoped for.\nThe other side of context setting are boundaries, or constraints. Boundaries do not have to be just physical or topological, but are primarily functional, behavioral, and communicational. Like making the garden the boundary of the party, and making inside the house out of bounds.",
+  "enriched_text": "Attractors and Boundaries\nManaging flow in complex systems means you manage the emergence of beneficial coherence within attractors within boundaries. What you're looking to design is a working boundary that, with the right attractors, produces desired behaviors and outcomes.\nLecture by Dave Snowden, Embrace Complexity, Scale Agility\nIn complex systems:\n- ◾ An attractor is something that draws the system towards it.\n- ◾ A boundary is something that contains the work (e.g. simple rules that ensure policies and procedures are followed).\nWhen we see beneficial attractors - we attempt to stabilize and amplify them. When we see negative attractors - we attempt to dampen or destroy them.\nDavid Snowden, who created Cynefin, a conceptual framework used to aid decision making, uses a child's birthday party to illustrate how attractors and boundaries work for managing self-  organizing teams. You don't take a command-  and-control approach to managing the birthday party, because you are not looking for a direct outcome. What you want is a self-  organizing\n◾\nemergent outcome where people interact, and out of that interaction get the emergence of the children enjoying themselves.\nSo what needs to be done is to create the context that will induce the children to interact and self-  organize. We put toys out, we make a little sports field out back where they can kick a ball around, we get a clown, some balloons, put some music on. All of these attractors create the context . You don't tell the children which ones to play with, but what you will see is that attractors will spontaneously form around some of the things and the children will be drawn into that for some time and, during that time, you will get the emergence of the fun party that you hoped for.\nThe other side of context setting are boundaries, or constraints. Boundaries do not have to be just physical or topological, but are primarily functional, behavioral, and communicational. Like making the garden the boundary of the party, and making inside the house out of bounds.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/975",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 79,
+            "bbox": {
+              "l": 78.0,
+              "t": 374.6803,
+              "r": 424.5600000000002,
+              "b": 303.85748448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              250
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/976",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 79,
+            "bbox": {
+              "l": 112.752,
+              "t": 298.30029999999994,
+              "r": 426.0,
+              "b": 288.60203690337596,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              58
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/977",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 79,
+            "bbox": {
+              "l": 54.0,
+              "t": 266.02029999999996,
+              "r": 157.76399999999995,
+              "b": 256.30148448883665,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              19
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/978",
+        "parent": {
+          "cref": "#/groups/27"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 79,
+            "bbox": {
+              "l": 54.0,
+              "t": 236.7283,
+              "r": 388.6080000000002,
+              "b": 225.707964921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              61
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/979",
+        "parent": {
+          "cref": "#/groups/27"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 79,
+            "bbox": {
+              "l": 54.0,
+              "t": 221.45230000000004,
+              "r": 429.8400000000001,
+              "b": 195.47348448883668,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              118
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/980",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 79,
+            "bbox": {
+              "l": 54.0,
+              "t": 177.91629999999998,
+              "r": 425.376,
+              "b": 137.6454844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              149
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/981",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 79,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 132.0883,
+              "r": 451.944,
+              "b": 61.26548448883659,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              371
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/984",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 80,
+            "bbox": {
+              "l": 423.5952,
+              "t": 678.5101000000001,
+              "r": 429.1552,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/985",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 80,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 448.36800000000005,
+              "b": 616.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              122
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/986",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 80,
+            "bbox": {
+              "l": 54.0,
+              "t": 611.0761,
+              "r": 432.0960000000001,
+              "b": 556.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              288
+            ]
+          },
+          {
+            "page_no": 80,
+            "bbox": {
+              "l": 54.0,
+              "t": 551.0761,
+              "r": 449.5800000000002,
+              "b": 496.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              289,
+              584
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/987",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 80,
+            "bbox": {
+              "l": 54.0,
+              "t": 491.07610000000005,
+              "r": 444.6359999999998,
+              "b": 436.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              280
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Attractors and Boundaries"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

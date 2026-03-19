@@ -1,0 +1,177 @@
+{
+  "chunk_id": 318,
+  "text": "8.    Buffer Management and Risk Management in the Theory of. … https://chronologist.com/blog/2012-10-04/buffer-  management-andrisk-management-  in-TOC/ .\n9.    Why Critical Chain 'Works' - Viable Vision. www.myviablevision. com/critical-  chain-works/ .\n10.    Blindsided! - pinnacle-  strategies.com. http://pinnacle-  strategies.com/ wp-  content/uploads/2018/11/blindsided-  five-invisible-  project-threats_ v09.pdf.\n11.    Because We Are Now Getting Updated Estimates of Time to Completion From. www.coursehero.com/file/p6flv0q5/Because-  weare-  now-getting-  updated-estimates-  of-time-  to-completion-  from/ .\n12.    Visual Portfolio Management - The TameFlow Chronologist. https:// chronologist.com/blog/2014-11-25/visual-  portfolio-management/ .\n13.    Why Critical Chain 'Works' - Viable Vision. www.myviablevision. com/critical-  chain-works/ .",
+  "enriched_text": "Notes\n8.    Buffer Management and Risk Management in the Theory of. … https://chronologist.com/blog/2012-10-04/buffer-  management-andrisk-management-  in-TOC/ .\n9.    Why Critical Chain 'Works' - Viable Vision. www.myviablevision. com/critical-  chain-works/ .\n10.    Blindsided! - pinnacle-  strategies.com. http://pinnacle-  strategies.com/ wp-  content/uploads/2018/11/blindsided-  five-invisible-  project-threats_ v09.pdf.\n11.    Because We Are Now Getting Updated Estimates of Time to Completion From. www.coursehero.com/file/p6flv0q5/Because-  weare-  now-getting-  updated-estimates-  of-time-  to-completion-  from/ .\n12.    Visual Portfolio Management - The TameFlow Chronologist. https:// chronologist.com/blog/2014-11-25/visual-  portfolio-management/ .\n13.    Why Critical Chain 'Works' - Viable Vision. www.myviablevision. com/critical-  chain-works/ .",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2407",
+        "parent": {
+          "cref": "#/groups/121"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 219,
+            "bbox": {
+              "l": 69.0,
+              "t": 641.0761,
+              "r": 433.70399999999995,
+              "b": 601.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              155
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2408",
+        "parent": {
+          "cref": "#/groups/121"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 219,
+            "bbox": {
+              "l": 68.988,
+              "t": 596.0761,
+              "r": 428.24400000000014,
+              "b": 571.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              99
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2409",
+        "parent": {
+          "cref": "#/groups/121"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 219,
+            "bbox": {
+              "l": 68.988,
+              "t": 566.0761,
+              "r": 443.28,
+              "b": 526.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              166
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2410",
+        "parent": {
+          "cref": "#/groups/121"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 219,
+            "bbox": {
+              "l": 68.976,
+              "t": 521.0761,
+              "r": 434.604,
+              "b": 481.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              198
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2411",
+        "parent": {
+          "cref": "#/groups/121"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 219,
+            "bbox": {
+              "l": 68.964,
+              "t": 476.07610000000005,
+              "r": 437.89200000000017,
+              "b": 451.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              138
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2412",
+        "parent": {
+          "cref": "#/groups/121"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 219,
+            "bbox": {
+              "l": 68.964,
+              "t": 446.07610000000005,
+              "r": 428.22000000000014,
+              "b": 421.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              100
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Notes"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

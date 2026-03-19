@@ -1,0 +1,47 @@
+{
+  "chunk_id": 287,
+  "text": "It is possible to show the buffer status of paths that are not on the critical path but merge with the critical path at some point. This is important because any delay in the feeder path would cause a delay in the critical path.",
+  "enriched_text": "Include Feeder Paths on the Fever Chart\nIt is possible to show the buffer status of paths that are not on the critical path but merge with the critical path at some point. This is important because any delay in the feeder path would cause a delay in the critical path.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2188",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 200,
+            "bbox": {
+              "l": 54.0,
+              "t": 615.9831999999999,
+              "r": 435.37200000000007,
+              "b": 561.2643844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              228
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Include Feeder Paths on the Fever Chart"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

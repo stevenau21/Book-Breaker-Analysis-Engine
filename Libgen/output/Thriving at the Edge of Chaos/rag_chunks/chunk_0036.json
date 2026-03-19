@@ -1,0 +1,47 @@
+{
+  "chunk_id": 36,
+  "text": "A major flaw is that Gantt charts are task-  focused, so when a new task is discovered the project is guaranteed to be late. Also, tasks will take as much time as they are given: they are rarely completed early, and any time a task is late it will delay the project.",
+  "enriched_text": "It's Task-  Focused\nA major flaw is that Gantt charts are task-  focused, so when a new task is discovered the project is guaranteed to be late. Also, tasks will take as much time as they are given: they are rarely completed early, and any time a task is late it will delay the project.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/305",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 31,
+            "bbox": {
+              "l": 78.0,
+              "t": 131.0761,
+              "r": 416.4000000000002,
+              "b": 61.357284488836626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              266
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "It's Task-  Focused"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

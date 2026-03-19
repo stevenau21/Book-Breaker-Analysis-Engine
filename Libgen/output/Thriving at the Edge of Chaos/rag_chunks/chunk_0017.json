@@ -1,0 +1,229 @@
+{
+  "chunk_id": 17,
+  "text": "A good place to start is to clarify what a project actually is.\n(Note: This book applies primarily to repetitive, as opposed to one-  off, never-  to-be-  done-again projects. It does not apply to software development projects that use agile methodology.)\nThe Project Management Institute (PMI) defines a project as a temporary endeavor undertaken to create a unique product, service, or result. So, if the endeavor is a one-  time occurrence, never to be repeated, it is, according to this definition, a project. Examples include things like a project to move the headquarters of the company to a new location. It's one-  and-done.\nBut most companies have 'projects' that are not temporary, one-  off affairs. Rather, they repeat, like running clinical drug trials, installing equipment for customers, or running marketing campaigns.\nThese types of projects are really not projects in the PMI sense at all they are processes that are managed as projects.\nThis is important because the tools used to manage processes and projects are quite different in their approach. For example, because projects are assumed to run only once, you must plan them every time, and the effort must pay off from the outcome of the one time you execute the project. Repetitive projects, on the other hand, are obviously repeatable. The fact that the activities are repeated means that you can effectively amortize the planning effort over many repetitions.\nRepetitive projects are also typically much more complex to manage than one-  off projects, in that there are many instances of the project running concurrently, and these projects usually share the same resources.\nThe stakes are high for many repetitive projects. They have an important impact on how the organization does business. They create winners and losers. Having the right tools to address these needs is often a missioncritical factor. If your organization runs process-  driven projects, and you are managing them as projects, you are severely limiting your organizations capabilities.",
+  "enriched_text": "What is a Project?\nA good place to start is to clarify what a project actually is.\n(Note: This book applies primarily to repetitive, as opposed to one-  off, never-  to-be-  done-again projects. It does not apply to software development projects that use agile methodology.)\nThe Project Management Institute (PMI) defines a project as a temporary endeavor undertaken to create a unique product, service, or result. So, if the endeavor is a one-  time occurrence, never to be repeated, it is, according to this definition, a project. Examples include things like a project to move the headquarters of the company to a new location. It's one-  and-done.\nBut most companies have 'projects' that are not temporary, one-  off affairs. Rather, they repeat, like running clinical drug trials, installing equipment for customers, or running marketing campaigns.\nThese types of projects are really not projects in the PMI sense at all they are processes that are managed as projects.\nThis is important because the tools used to manage processes and projects are quite different in their approach. For example, because projects are assumed to run only once, you must plan them every time, and the effort must pay off from the outcome of the one time you execute the project. Repetitive projects, on the other hand, are obviously repeatable. The fact that the activities are repeated means that you can effectively amortize the planning effort over many repetitions.\nRepetitive projects are also typically much more complex to manage than one-  off projects, in that there are many instances of the project running concurrently, and these projects usually share the same resources.\nThe stakes are high for many repetitive projects. They have an important impact on how the organization does business. They create winners and losers. Having the right tools to address these needs is often a missioncritical factor. If your organization runs process-  driven projects, and you are managing them as projects, you are severely limiting your organizations capabilities.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/248",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 27,
+            "bbox": {
+              "l": 54.0,
+              "t": 611.1506999999999,
+              "r": 357.528,
+              "b": 601.4318844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              63
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/249",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 27,
+            "bbox": {
+              "l": 53.988,
+              "t": 596.1506999999999,
+              "r": 445.28399999999993,
+              "b": 556.4318844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              191
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/250",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 27,
+            "bbox": {
+              "l": 53.98799999999999,
+              "t": 551.1506999999999,
+              "r": 444.88800000000003,
+              "b": 466.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              376
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/251",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 27,
+            "bbox": {
+              "l": 53.988,
+              "t": 461.1507,
+              "r": 419.37600000000003,
+              "b": 421.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              201
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/252",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 27,
+            "bbox": {
+              "l": 53.988,
+              "t": 416.1507,
+              "r": 435.29999999999995,
+              "b": 391.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              120
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/253",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 27,
+            "bbox": {
+              "l": 53.988,
+              "t": 386.1507,
+              "r": 451.27199999999993,
+              "b": 286.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              480
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/254",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 27,
+            "bbox": {
+              "l": 53.98799999999999,
+              "t": 281.1507,
+              "r": 450.1679999999999,
+              "b": 241.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              214
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/255",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 27,
+            "bbox": {
+              "l": 53.98799999999997,
+              "t": 236.15070000000003,
+              "r": 447.6359999999999,
+              "b": 151.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              382
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "What is a Project?"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

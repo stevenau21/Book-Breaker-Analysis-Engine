@@ -1,0 +1,47 @@
+{
+  "chunk_id": 347,
+  "text": "1.  Nudge Theory | Psynso. https://psynso.com/nudge-  theory/.",
+  "enriched_text": "Note\n1.  Nudge Theory | Psynso. https://psynso.com/nudge-  theory/.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2619",
+        "parent": {
+          "cref": "#/groups/138"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 239,
+            "bbox": {
+              "l": 76.0,
+              "t": 70.3247,
+              "r": 376.44300000000004,
+              "b": 61.415785781433556,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              62
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Note"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

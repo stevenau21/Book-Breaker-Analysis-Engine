@@ -1,0 +1,845 @@
+<!-- image -->
+
+'I'm an avid follower of Jonathan's thoughts and body of work. Jonathan's book Igniting the Phoenix: A New Vision for IT and interviews captured exactly what is now transpiring in terms of business transformation. I have quoted Jonathan on many, many occasions; his insights into understanding emerging key business issues both from the IT perspective and the line-  of-business have been truly visionary.'
+
+Rod Smith, VP Internet Emerging Technology, IBM
+
+'Jon is a wonderfully talented, exceptionally creative, and forwardthinking luminary that would be an asset to any technology team looking to add significant value to their organization and leap-  frog their thinking. Jon has proven time and again that he can think things through, not only at a practical level, but also at a level of fore-  thought that few venture.'
+
+Ron Schmelzer, Principal Analyst, Cognilytica
+
+'Jonathan has a deep understanding of leading edge application development environments and a very practical sense of how best to apply technology for business gain. He is a visionary who has survived the technology wars with valuable experience and insight.'
+
+David Shimberg, Strategic Advisor, iDeliver Technologies LLC
+
+<!-- image -->
+
+## Thriving at the Edge of Chaos
+
+## Books by Jonathan Sapir
+
+| ## Mastering Untamed Business Processes  How to Build Smart Process Applications on the Salesforce Platform (2015)  ## Smart Process App  The Next Breakout Business Advantage (with Peter Fingar and Craig le Clair) (2013)  ## The Executives Guide to Force.com  Enabling Shadow IT and Citizen Developers in the Age of Cloud Computing (2012)  ## Unleash the Power of Force.com  How to Thrive in the New Digital Economy (2011)  ## Power in the Cloud  Using Cloud Computing to Build Information Systems at the Edge of Chaos (2009)  ## Igniting the Phoenix  A New Vision for IT (2003)   |
+|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+## Thriving at the Edge of Chaos Managing Projects as Complex Adaptive Systems
+
+## Jonathan Sapir
+
+<!-- image -->
+
+```
+First edition published in 2020 by Routledge/Productivity Press 52 Vanderbilt Avenue, 11th Floor, New York, NY 10017 2 Park Square, Milton Park, Abingdon, Oxon, OX14 4RN, UK © 2020 by Jonathan Sapir Routledge/Productivity Press is an imprint of Taylor & Francis Group, an Informa business No claim to original U.S. Government works Printed on acid-  free paper International Standard Book Number-  13: 978-0-367-40464-2 (Paperback) International Standard Book Number-  13: 978-0-429-35658-2 (eBook) International Standard Book Number-  13: 978-0-367-40540-3 (Hardback) This book contains information obtained from authentic and highly regarded sources. Reasonable efforts have been made to publish reliable data and information, but the author and publisher cannot assume responsibility for the validity of all materials or the consequences of their use. The authors and publishers have attempted to trace the copyright holders of all material reproduced in this publication and apologize to copyright holders if permission to publish in this form has not been obtained. If any copyright material has not been acknowledged please write and let us know so we may rectify in any future reprint. Except as permitted under U.S. Copyright Law, no part of this book may be reprinted, reproduced, transmitted, or utilized in any form by any electronic, mechanical, or other means, now known or hereafter invented, including photocopying, microfilming, and recording, or in any information storage or retrieval system, without written permission from the publishers. For permission to photocopy or use material electronically from this work, please access www.copyright.com (www.copyright.com/) or contact the Copyright Clearance Center, Inc. (CCC), 222 Rosewood Drive, Danvers, MA 01923, 978-750-8400. CCC is a not-  forprofit organization that provides licenses and registration for a variety of users. For organizations that have been granted a photocopy license by the CCC, a separate system of payment has been arranged. Trademark Notice : Product or corporate names may be trademarks or registered trademarks, and are used only for identification and explanation without intent to infringe. Library of Congress Cataloging-in-Publication Data Names: Sapir, Jonathan, author. Title: Thriving at the edge of chaos : managing projects as complex adaptive systems / Jonathan Sapir. Description: Boca Raton : Taylor & Francis, 2020. | Includes bibliographical references and index. Identifiers: LCCN 2019036884 (print) | LCCN 2019036885 (ebook) | ISBN 9780367404642 (paperback) | ISBN 9780367405403 (hardback) | ISBN 9780429356582 (ebook) Subjects: LCSH: Organizational change. | Project management. | Success in business. Classification: LCC HD58.8 .S267 2020 (print) | LCC HD58.8 (ebook) | DDC 658.4/04-dc23 LC record available at https://lccn.loc.gov/2019036884 LC ebook record available at https://lccn.loc.gov/2019036885
+```
+
+Visit the Taylor &amp; Francis Web site at www.taylorandfrancis.com
+
+## The Edge of Chaos
+
+The term itself suggests something has gone wrong, but operating at the edge of chaos is actually healthy; scientists have shown that all large and complex systems tend to adapt this way. Whether in nature, society, economics, - or project management - systems must find the right balance between order and flexibility. This is because their survival and success depend on being able to constantly sense and adapt to changes in the environment they operate within.
+
+In a business context, operating at the edge of chaos opens up avenues for disruptive innovation, cultural overhaul, and process evolution, all of which help organizations adapt to changing market environments.
+
+BBVA, Order from Chaos: How to Apply Complexity Theory at Work
+
+<!-- image -->
+
+## Contents
+
+| Preface  ............................................................................................ xiii  Acknowledgments ..........................................................................xvii  About the Author  .............................................................................xix  Overview .........................................................................................xxi  Introduction .......................................................................................1  What is a Project?  ........................................................................................2  The Assumptions of Traditional Project Management  ..............................2  Typical Problems with Traditional Project Management  ..........................7  Typical Responses to Project Management Challenges  ............................8  The Need for a New Response  ................................................................10  How the Book is Organized ....................................................................11  PART I  UNDERSTANDING COMPLEXITY ............................................. 13  1  The Current Paradigm ...............................................................15  What is a Paradigm?  ..................................................................................15  A Paradigm Shift is a Powerful Change Accelerator  ...............................16  The Current Paradigm ..............................................................................16  The Current Paradigm Falls Apart ...........................................................20  Why has the Current Paradigm been so Dominant?  ...............................24  2  The Paradigm Shifts ..................................................................27  Changing the Paradigm  ............................................................................30  Systems Thinking  ......................................................................................31  Chaos Theory  ............................................................................................34  Complexity Science ..................................................................................36  Systems Thinking versus Complexity Thinking ......................................37   |
+|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+## x ◾ Contents
+
+| Complicated vs. Complex: An Alternate Reality .....................................38  Beware: The Reluctance to Embrace Complexity Thinking  ...................44  Summary ...................................................................................................46  Sidebar: Old Paradigm/New Paradigm  ....................................................46  3  Complex Adaptive Systems (CAS) Theory .................................49  What is a CAS? ..........................................................................................50  The Properties of a CAS  ...........................................................................52  Adopting a Complexity Mindset ..............................................................62  CAS in Action  ............................................................................................67  4  A Sense-  making Framework for Project Management  ...............75  Cynefin  ......................................................................................................75  Cynefin for Project Management .............................................................80  A Difference in Skill Sets  ..........................................................................85  Summary ...................................................................................................85  5  The DNA of Projects: How Do We Create a Work  Environment that Can Effectively Absorb Complexity?  .............87  A Single Work Management Platform  ......................................................87  The DNA of Work  .....................................................................................88  Summary ...................................................................................................91  PART II  PROJECT MANAGEMENT AS A COMPLEX ADAPTIVE  SYSTEM  ..................................................................................................... 93  6  Design: How Do We Create a Project Environment that  Can Effectively Absorb Complexity?  ..........................................95  Modularity  .................................................................................................96  An Enabling Framework  ...........................................................................98  Benefits of Modularization  .......................................................................99  Summary .................................................................................................100  Sidebar: The Theory of Constraints and CCPM ....................................101  7  Estimates: How Do You Accommodate Unpredictability,  Variability, and Uncertainty in Task Estimates? ......................105  Common Practice  ....................................................................................106  The Problem ...........................................................................................109  The Solution  ............................................................................................113  Benefits  ....................................................................................................118  Summary .................................................................................................120   |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+| 8  Scheduling: How Do You Eliminate the Need for  Constant Scheduling and Rescheduling of Tasks when  Task Dates are Meaningless? ...................................................121  Common Practice  ....................................................................................122  The Problem ...........................................................................................123  The Solution  ............................................................................................130  Implications  .............................................................................................133  Benefits  ....................................................................................................133  Summary .................................................................................................135  9  Execution: How Can You Ensure that Projects are  Completed as Quickly as Possible in a Complex Multi-  project Environment with Shared Resources? .........................137  A Holistic Perspective  .............................................................................137  Common Practice  ....................................................................................138  The Problem ...........................................................................................138  The Solution  ............................................................................................142  The Critically Constrained Resource (CCR)  ...........................................147  Benefits  ....................................................................................................153  Summary .................................................................................................156  10  Resources: How Do You Schedule Resources in a  Complex Environment that is Constantly Changing,  and where Resource Requirements are Impossible to  Effectively Determine Ahead of Time?  .....................................157  Common Practice  ....................................................................................157  The Problem ...........................................................................................158  The Solution  ............................................................................................159  Summary .................................................................................................167  11  Monitoring: How Do You Determine the Status of a  Project when Task Dates are no Longer Important? ...............169  Common Practice  ....................................................................................170  The Problem ...........................................................................................170  The Solution  ............................................................................................171  Benefits  ....................................................................................................189  Summary .................................................................................................193  12  Optimization: How Do You Optimize a Complex  Environment?  ...........................................................................195  Leverage Constraints  ...............................................................................196   |
+|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+## xii ◾
+
+| Integrate Checklists  .................................................................................201  Eliminate Bad Multi-  tasking ...................................................................204  13  Implementation .......................................................................211  Nudging  ...................................................................................................212  A CAS-  aware Project Management System  ............................................214  Summary .................................................................................................214  14  Benefits  ....................................................................................215  Shifting Paradigms ..................................................................................215  Benefits Overview ..................................................................................216  Project Team Member Benefits ..............................................................217  Project Manager Benefits  ........................................................................217  Organizational Benefits ..........................................................................218  Traditional vs. CAS-  aware Project Management Methods ....................219  Conclusion ...............................................................................223  Bibliography  ............................................................................225  Index  ........................................................................................227   |
+|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+## Preface
+
+If I had asked people what they wanted, they would have said faster horses.
+
+Henry Ford
+
+This book describes how applying Complexity Science can dramatically help improve the practice of project management.
+
+The book originated from an idea based on work which my consulting company, SilverTree Systems, did about six years ago for three companies in very different industries: a global Contract Research Organization (CRO) that runs clinical trials across the world for pharmaceutical companies; a Fortune 100 fast-  food franchise company that installs new equipment periodically across thousands of stores worldwide; and a digital marketing company that runs multi-  media projects for global organizations. All three organizations faced similar problems:
+
+- ◾ Planning: It was impossible to map out the complexity of the work to be done in a Gantt chart, resulting in missing tasks and dependencies.
+- ◾ Scheduling: Schedules changed continuously, resulting in an enormous waste of project management time.
+- ◾ Execution: There was no way to get an early warning that a project was potentially in trouble so that action could be taken before it became a problem, resulting in late project delivery.
+- ◾ Status: Status reporting by percent complete was essentially meaningless, as '90 percent complete' frequently persisted for extended periods of time.
+- ◾ Resources: Key resources were often unavailable when needed, resulting in continuously changing priorities and fights over resource assignments.
+
+Along with the ever-  growing need to complete more projects faster with fewer resources these problems were seriously impacting their businesses. It was clear that simply tweaking the way projects were being managed would never produce the kind of leap in production that they were looking for. It required a completely new way of thinking about the problem.
+
+So we set out to build a solution.
+
+It was obvious that unless we found a completely new approach we would end up with another me-  too project management system based on the same ideas that haven't advanced significantly in decades and clearly weren't up to the task faced by these companies.
+
+I started by looking for new ideas in other industries. The obvious examples of radical change were new companies like Uber and AirBnB. What did they do that was so successful in disrupting their industries?
+
+This led me to the relatively new world of Complexity Science.
+
+New business models like Uber show us that the most efficient operations behave like Complex Adaptive Systems (CAS) where self-  managing participants, following a set of simple rules, organize themselves to solve incredibly complex problems. Instead of trying to function like a 'welloiled machine' where things 'work like clockwork', Uber functions more like a living organism, a system constantly changing and adapting. It fully embraces characteristics of a CAS.
+
+A CAS is a complex system that has the capacity to adapt. It is a collection of individual agents with the freedom to act in ways that are not always totally predictable, and whose actions are interconnected so that one agent's actions change the context of other agents. It is adaptive because its activities adjust or react to the events of the environment in a way that facilitates or allows the system to achieve its purpose.
+
+Complexity Science proposes new ways to look at age-  old problems with a fresh perspective. It is based on an appreciation of the unpredictable and interconnected relationships that occur within a complex system - like a project management environment. It completely changes the way managers think about the problems they face.
+
+In fact, what we usually identify as 'problems' to be controlled and avoided (e.g. uncertainty, variability, conflicts) are just evidence of a complex nature. You cannot predict or absolutely control the future, so pretending that you can may feel more comfortable but is ultimately far more dangerous than accepting a degree of unpredictability and being prepared for the unexpected. 1
+
+The question then became: How can CAS thinking be applied to the field of project management?
+
+The objective of this book is to explain how adopting a CAS-  based paradigm can lead to innovative work management solutions that are much better suited to the volatile, uncertain, and rapidly changing world in which we operate our organizations. The result is a comprehensive approach that will power the next generation of work management solutions and give companies a competitive edge.
+
+The book has two objectives:
+
+1. Make these ideas accessible to anyone - executives, business managers, project managers, business analysts - without having to read through reams of books and articles.
+2. Spark questions, critiques, and suggestions to help refine this approach to work management.
+
+I have no doubt that reading this book will radically change how you think about managing projects. I hope you enjoy it and find it illuminating.
+
+I look forward to hearing from you. Please email me at jon@work-  relay.com. And remember to keep an open mind!
+
+Jonathan Sapir
+
+## Note
+
+1.  Complexity Theory, Mosaic Projects.
+
+<!-- image -->
+
+## Acknowledgments
+
+My interest in Complex Adaptive Systems (CAS) has taken me on a fascinating journey, from Michal Crichton's books The Lost World and Jurassic Park to the videos provided by the Systems Academy . The bibliography covers just a fraction of what I read over the years, and while my research didn't turn me into an expert on CAS, it provided enough understanding to apply the ideas of CAS to project management.
+
+There are a number of people who have contributed to the book, including Mark Woeppel (Pinnacle Strategies), Wolfram Müller (Speed4projects), Michael Clingan (The Claymore Group), Eli Schragenheim (Elyakim Management Systems), Scott Perry (Tegna), and Scott Wilson (Calisto Media).
+
+I would like to acknowledge my enormously talented team at Work-  Relay for turning the theory into reality.
+
+My enormous thanks to Kristine Mednansky for seeing value in the book and getting it published, and to everyone in the Taylor &amp; Francis Group for helping get the book into a publishable state.
+
+I would especially like to acknowledge Iris Mae for always keeping me amused, Daniel Levi for his persistence in getting me to finish the book, and my wife and family for their love and support.
+
+<!-- image -->
+
+## About the Author
+
+Jonathan Sapir has over 30 years' experience helping clients leverage information technology to build their businesses. Jonathan is the founder and CEO of SilverTree Systems, Inc., a mid-  sized global software development company. SilverTree clients include Adobe, Docusign, CNA, LifeFitness, and Taco Bell. Jonathan started his career as a systems engineer for IBM South Africa where he was responsible for implementing emerging technologies.
+
+Jonathan is also the founder and CEO of Work-  Relay, an innovative Enterprise Work Management System built on the Salesforce platform. Work-  Relay has been implemented across a wide range of industries, from start-  ups to Fortune 100 companies.
+
+<!-- image -->
+
+## Overview
+
+I think the next century will be the century of complexity. Stephen Hawking, January 2000
+
+Complexity in business is a fast-  growing problem. Inflexibility, and the inability to quickly adapt to changing circumstances, are chronic inhibitors to the success of every organization. In this increasingly dynamic and unpredictable world, workers must respond to constant change and deal with an environment full of exceptions. These problems are becoming more critical as companies face tougher competition, expand globally, increase outsourcing, and need to cope with an increasingly chaotic world.
+
+Companies are operating in vastly more complex conditions than existed just a decade ago, with the emergence of new technologies, greater customer variety, global operations, and shifting regulations. Many are discovering that the frameworks and strategies they commonly turn to are no longer effective. Companies need fresh insights.
+
+The organization pays for this complexity in delayed time-  to-market, slow customer response, and decreased productivity.
+
+For many organizations, the way in which projects are managed is a fundamental factor in how well they can prosper in today's marketplace. By improving efficiency, driving productivity, and reducing costs, organizations can increase throughput, improve service, and bring new products to market faster.
+
+Unfortunately, the current solutions available to companies for managing projects in this environment have limited capacity to meet these challenges effectively and are unlikely to have the kind of impact they need. Tweaking the current project environment may provide some minimal gains, but to have a real impact requires a change in mindset.
+
+## The Impact of Paradigms
+
+Every kind of management is based on an accepted worldview, or paradigm. We just operate under that paradigm and try to optimize it by, for example, sending more people to training, or hiring better project managers. These things may give you a small boost in production, but they are not going to be game changers for your organization.
+
+At some point, we cannot get better within the paradigm anymore. That's why, for example, all project management systems look so much the same.
+
+This is when we are given a choice: we can either accept that we have reached the end of the line and stay within that paradigm. Or we can shift the paradigm.
+
+## Shifting the Paradigm
+
+There's nothing physical or expensive about paradigm change. In a single individual, it can happen in a millisecond. All it takes is a click in the mind, a new way of seeing. Of course, individuals and societies do resist challenges to their paradigm harder than they resist any other kind of change. 1
+
+But if you can intervene at the level of paradigm you can totally transform the system. This is basically the story of Uber and AirBnB. The concept of getting a ride in some stranger's car or sleeping at some stranger's apartment seemed ludicrous at first. But once people changed their thinking from 'that seems unsafe' to 'why not?' the paradigm shift was complete.
+
+Uber is a perfect example of a company that understood the impact of shifting paradigms. Uber wasn't interested in a 10 to 15 percent improvement in the functioning of its industry - Uber wanted to disrupt the industry. They weren't going to get this by tinkering with the current paradigm. For example, Uber didn't try to come up with a better algorithm for scheduling taxi drivers. It just eliminated scheduling (and taxi drivers!) altogether. This is the kind of paradigm shift we need if we are to radically increase process and project production.
+
+New business models like Uber show us that the most efficient operations behave like Complex Adaptive Systems (CAS) where self-  managing participants, following a set of simple rules, organize themselves to solve incredibly complex problems. Instead of trying to function like a 'well-  oiled machine' where things 'work like clockwork', Uber functions more like
+
+a living organism that is alive and constantly changing. It fully embraces characteristics of a CAS.
+
+## Applying a Complexity Mindset
+
+CAS thinking is a way of challenging taken-  for-granted assumptions about how people, organizations, and systems interact. Viewing an organization as a Complex Adaptive System drives a new philosophy of project management.
+
+So, to get the quantum leap improvement in work and project production that we are looking for, we need to question the underlying assumptions that support the paradigm and replace them with something that is more likely to give us the results we are looking for. This requires killing the sacred cows upon which traditional project management is based, and indeed, by establishing a different mindset or worldview - by shifting paradigms.
+
+For example, instead of constantly scheduling and re-  scheduling task deadlines, what if we do away with task deadlines altogether? What if we eliminate the need to match resources with constantly changing schedules and priorities? What if we dispensed with Gantt charts, a 100-plus-  year-old invention designed for a different time and a different purpose, as a way to plan and manage projects? What if we recognize that percent complete is a subjective, backward-  looking metric that isn't much better than a set of random numbers?
+
+Only by asking questions like these will we be able to shift the paradigm that governs how we currently manage projects in the enterprise and replace it with a radically different solution that is much better suited to the needs of the twenty-  first-century organization.
+
+## The Impact of Complexity Thinking
+
+Adopting a different frame of reference changes one's perspective so that what was remote and unnatural becomes sensible and natural. If the world you work in is complex, then acting congruently with that complexity can be simpler than trying to control it like a machine that doesn't exist.
+
+What we usually identify as 'problems' to be controlled and avoided (uncertainty, variability, conflicts) are just evidence of a complex nature. You
+
+cannot predict or absolutely control the future, so pretending you can feel more comfortable is ultimately far more dangerous than accepting a degree of unpredictability and being prepared for the unexpected.
+
+## Conclusion
+
+To adopt complexity thinking, you first need to understand the basics of Complexity Science. If you don't understand how complexity works, you cannot understand how your management approach impacts the complexity of your work environment.
+
+We can then apply this knowledge to the management of projects.
+
+This book exposes the assumptions underlying the accepted paradigm of project management, describes the common practices that are based on those assumptions, analyzes why these practices are unhelpful and even harmful, and proposes alternative, sometimes seemingly counter-  intuitive approaches to work management.
+
+By the end of the book, you will have a completely new perspective on the way projects can be managed in your organization, and how you can quickly start reaping the benefits provided by a project management methodology and supporting toolset that is more in tune with the demands of the twenty-  first century, and turns complexity into a competitive advantage.
+
+## Note
+
+1. Systems Practice: How to Act: In Situations of Uncertainty and Complexity in a Climate Change World , Ray Ison, Springer.
+
+## Introduction
+
+Our Age of Anxiety is, in a great part, the result of trying to do today's job with yesterday's tools and yesterday's concepts.
+
+Marshall McLuhan
+
+The number of project management systems currently flooding the marketplace is nothing short of astounding. Sadly, they all tend to be variations of the same tired thinking that hasn't changed much in decades. Most of the solutions just prop up the status quo, doing more of the same, just trying harder rather than thinking of fresh underlying assumptions.
+
+But what used to be accepted wisdom no longer applies in an accelerated business world that has grown significantly more complex.
+
+And yet, for many organizations, the need to elevate project performance is critical for competitive strategy. In project-  based businesses, doing more projects faster is the way to increase revenues, profit margins, and rate of return on investments. For new product development organizations, shrinking life cycles require more projects to be done quicker with the same assets. In companies doing things like equipment installation and maintenance, cutting turnaround time and lowering manpower resources allows organizations to complete more projects on time at reduced costs. 1  And there are also many companies that are not primarily project-  based that run repetitive projects. For example, a food franchise company like Taco Bell periodically needs to install new equipment in all its thousands of stores. All of these organizations are heavily dependent on managing projects as efficiently and effectively as possible.
+
+And, now that rapid technological advancements are driving our world to higher and higher magnitudes of interconnectivity, organizations are encountering complex systems with even greater frequency and consequence. So it is more important than ever for organizations to understand complexity and consider ways in which Complexity Science can help.
+
+## What is a Project?
+
+A good place to start is to clarify what a project actually is.
+
+(Note: This book applies primarily to repetitive, as opposed to one-  off, never-  to-be-  done-again projects. It does not apply to software development projects that use agile methodology.)
+
+The Project Management Institute (PMI) defines a project as a temporary endeavor undertaken to create a unique product, service, or result. So, if the endeavor is a one-  time occurrence, never to be repeated, it is, according to this definition, a project. Examples include things like a project to move the headquarters of the company to a new location. It's one-  and-done.
+
+But most companies have 'projects' that are not temporary, one-  off affairs. Rather, they repeat, like running clinical drug trials, installing equipment for customers, or running marketing campaigns.
+
+These types of projects are really not projects in the PMI sense at all they are processes that are managed as projects.
+
+This is important because the tools used to manage processes and projects are quite different in their approach. For example, because projects are assumed to run only once, you must plan them every time, and the effort must pay off from the outcome of the one time you execute the project. Repetitive projects, on the other hand, are obviously repeatable. The fact that the activities are repeated means that you can effectively amortize the planning effort over many repetitions.
+
+Repetitive projects are also typically much more complex to manage than one-  off projects, in that there are many instances of the project running concurrently, and these projects usually share the same resources.
+
+The stakes are high for many repetitive projects. They have an important impact on how the organization does business. They create winners and losers. Having the right tools to address these needs is often a missioncritical factor. If your organization runs process-  driven projects, and you are managing them as projects, you are severely limiting your organizations capabilities.
+
+## The Assumptions of Traditional Project Management
+
+Like any type of management, project management is based on a common set of assumptions.
+
+## Ensuring tasks complete on time is the best way to ensure that the project completes on time.
+
+The idea that if every task is on time the project will be on time is burdened with unintended consequences: task estimates will be inflated to consider the variability of task execution; task dates ensure that no task will ever be early, but late tasks will impact the schedule, and multi-  tasking is sure to be rampant.
+
+## Adding padding to task estimates helps ensure that they will be completed on time.
+
+Inflated estimates encourage bad behavior, like Student Syndrome (waiting until the last minute for the task to be started, knowing the task has extra time built into it) and Parkinson's Law (filling the time allotted regardless of need).
+
+## The future is essentially controllable.
+
+It is possible to 'predict' failure and mitigate it through big upfront planning. Management has control over the worker's actions, and consequently the project outcome can be achieved through developing accurate schedules and cost plans with adequate levels of detail and proper risk assessments incorporated into the plans; and then diligently managing in accordance with those plans. The natural extension of these ideas is that if adequate control cannot be achieved at the current level of decomposition, adding more detail will bring 'better control' and that human destiny is controllable. This incorrectly assumes that all is knowable beforehand.
+
+## It's possible to manage or eliminate 'all risk'.
+
+If adequate effort is applied to risk management, all risks can be transferred, mitigated or identified for acceptance, and appropriate contingencies and risk response plans can be calculated for all of the accepted risks.
+
+## Percent complete is the best way to track task and project status.
+
+Percent complete is a backward-  looking, subjective, essentially meaningless measure of project and task status that leads to a prolonged '90 percent completed' syndrome.
+
+## Projects should be started as early as possible to help ensure they are completed on time.
+
+Starting projects as soon as possible slows everything down if the system doesn't have the capacity to handle them.
+
+## Tasks should be started as early as possible to help ensure they are completed on time.
+
+Starting tasks as soon as possible leads to dilution of focus on the part of the project manager and team if the task does not have all the prerequisites in place. It can also lead to unnecessary multi-  tasking, rework, and poor decision making.
+
+## 100 percent resource utilization is an appropriate goal for the organization.
+
+Managers worry about keeping individuals 'busy' in their project planning. Nothing else matters as long as they are optimizing at a functional level. But keeping people busy is not the objective of the project, and trying to achieve 100 percent resource utilization for all resources is worse than a waste of time - it robs managers of precious management and with no buffer, guarantees that 100 percent of your projects will be late.
+
+## Multi-  tasking is a good way to make progress on multiple projects.
+
+Multi-  tasking to get multiple projects completed as quickly as possible is highly inefficient when someone is waiting for the output of your task before they can start theirs.
+
+## If we optimize each area involved in the project, we can increase project throughput.
+
+Trying to optimize anything other than the constraint for improving overall project throughput diffuses the resources and energy available for improvement.
+
+## Gantt charts are the best way to plan and manage a project.
+
+The core of every project management system is a Gantt chart. Gantt charts are used for managing all aspects of project management: planning, scheduling, execution, and monitoring.
+
+Unfortunately, Gantt charts are littered with minefields, many of which most project managers are barely aware of:
+
+## Ill-  deserved credibility
+
+The visual quality of color charts means that they gain an implicit credibility. This can result in managers being unwilling to challenge the charts and so they gain a momentum all of their own. They encourage the project manager to over-  control the project rather than to devolve responsibility for the time plan to team members.
+
+Gantt Charts: Photoshop for Projects
+
+Figure I.1 On the left is how project managers really experience a project, while on the right is a manipulated and distorted version of events. The project has been manipulated to look harmonious, ordered, and in control.
+
+<!-- image -->
+
+◾
+
+The Gantt chart smooths out the turbulent, emotional, punctuated, messy, and unforgiving real world into smooth, modernist, calming, and confident lines. A Gantt chart is altogether the wrong piece of artwork to represent the work of a project.
+
+## It's Work Intensive
+
+Every task must be given a start and end date.
+
+Scheduling by task date is a mind-  numbing exercise in futility given that the dates will always change, guaranteeing that the project manager will spend an inordinate amount of time maintaining the schedule and thereby diffusing management attention.
+
+## It's Unable to Handle Complex Dependencies
+
+Visualizing dependencies across multiple pages becomes impossible. When projects are full of dependencies, a missed dependency can mean that the entire schedule is wrong.
+
+## It Doesn't Show Holes
+
+If there are gaps between tasks because the dependencies weren't specified, you are not going to know this from the Gantt chart.
+
+## It Doesn't Show Integration Points
+
+For example, if a milestone has multiple tasks required for its completion, and each of those tasks has sub-  tasks, the Gantt chart cannot depict this well.
+
+## It's a Poor Predictor of Risk
+
+The Gantt chart shows only the planned and actual start and completion dates for each task. It does nothing to warn of potential problems ahead of time so that they can be dealt with before it's too late.
+
+## It's Task-  Focused
+
+A major flaw is that Gantt charts are task-  focused, so when a new task is discovered the project is guaranteed to be late. Also, tasks will take as much time as they are given: they are rarely completed early, and any time a task is late it will delay the project.
+
+## It Doesn't Reveal Conditional Paths
+
+If a project can go down different paths (with an alternate set of tasks) based on conditions that become apparent as the project progresses, there is no way to depict this on a Gantt chart.
+
+## Typical Problems with Traditional Project Management
+
+These assumptions may have worked in a world that moved slower, but they are wildly lacking for today's business environment.
+
+- ◾ Planning: It was impossible to map out the complexity of the work to be done on a Gantt chart, resulting in missing tasks and dependencies.
+- ◾ Scheduling: Schedules changed continuously, resulting in an enormous waste of project management time.
+- ◾ Execution: There was no way to get an early warning that a project was potentially in trouble so that action could be taken before it became a problem, resulting in late project delivery.
+- ◾ Resources: Key resources were often unavailable when needed, resulting in continuously changing priorities and fights over resource assignments.
+
+As a result, they lead to a plethora of common project management problems, including the following:
+
+- ◾ Task durations padded with contingency still miss their dates.
+- ◾ There are too many schedule changes.
+- ◾ There are fights about priorities between projects.
+- ◾ Resources are not available to work when needed.
+- ◾ Shifting priorities cause widespread multi-  tasking.
+- ◾ More work is pushed into the system than the system can successfully handle.
+- ◾ There are too many status meetings that are too frequent and too long.
+- ◾ Managers over-  react to noise and under-  react to real risks.
+- ◾ Status reporting is painful.
+- ◾ Status reporting by percent complete was essentially meaningless, as '90 percent complete' frequently persisted for extended periods of time.
+
+◾
+
+- ◾ There are tasks that are critical bottlenecks and hurt the entire operation due to their limited capacity.
+- ◾ There is a lot of waiting for all feeding legs of the project to come together at integration points.
+- ◾ There is a lot of waiting for decisions or for issues to be resolved, because managers have too much on their plates.
+- ◾ Not all the necessary information is transitioned among workers upon completion of steps.
+- ◾ Team members forget to do necessary steps, or do them out of sequence.
+- ◾ Project managers fail to take advantage of early task completions.
+- ◾ Team members are measured on metrics that encourage bad behavior.
+- ◾ Solving these types of problems can only be done by challenging the underlying assumptions on which project management systems are built. Without doing this, it is impossible for organizations to make a quantum leap forward in project performance.
+
+## Typical Responses to Project Management Challenges
+
+Instead of questioning the underlying assumptions, the response to these problems usually comes down to one or more of the following.
+
+## Moving the Finishing Line
+
+The level of lateness is sometimes hard to identify clearly, because when it is clear that dates will be missed, they often change. We're no longer considered late if the date is moved out . There are many justifications for this 'moving finish line' syndrome: changes to scope, acts of God, vendor problems, and so on. Given the emphasis on deadlines, it isn't surprising that people would want to point fingers away from themselves when deadlines are in jeopardy.
+
+Deadline systems tend to be homeostatic relative to their deadline dates. They seek equilibrium around those dates. If a project or task is late, people work hard to get it back on track, sometimes working weekends and evenings to make it happen. If a project or task is early, people relax, maybe shuffling resources to something more urgent. There are pressures that move
+
+things earlier and later. Most project organizations are self-  correcting as they try to hit their dates. Speed - above whatever is needed to hit deadlines - is agonizingly difficult. 2
+
+## Spend More Time on Planning
+
+If things didn't work out as well as we'd like, maybe we just didn't plan well enough at the start of the project. Maybe the requirements gathering was insufficient, or our estimates weren't good enough. To rectify this, maybe we should spend more time planning - involve more people in the planning process, spend more time reviewing the plans, find the parts that need to be reworked or clarified.
+
+Of course, poor planning is a recipe for poor outcomes, but planning is one of those things that are subject to the law of diminishing returns. Beyond a certain level, more time and money in planning yields fewer and fewer benefits. There's a limit to predicting the future. Contrast the tactic that 'more planning is the solution' with the way construction engineers use a tactic to protect their high-  rise buildings that takes a different road. Rather than trying to improve earthquake predictability, their focus is on protecting the building from the effects of the earthquake. They accept that predictability is imperfect. But they refuse to accept that this uncertainty cannot be mitigated in a different manner. Their focus instead is to employ tactics that mitigate the effect of uncertainty, rather than to reduce the uncertainty itself. The focus of improving project planning is like focusing on better earthquake prediction which will always still fall short of complete 100 percent predictability.
+
+## Hire 'Great Individuals' Capable of Absorbing the Complexity of Unknowns
+
+Many organizations assume that project problems are due to lack of skill and knowledge among project managers and teams. So the most common approach to the problem is training, education, and employing very experienced project managers.
+
+'Great fire-  fighters' working on projects are the dream of many organizations. If we just had enough of the right people on the team, and enough 'A players' who could 'pull this off  ', then we could keep projects on track. If we've got people capable of juggling all the complexity, and readjusting everything whenever unexpected events occur, then maybe we'll get more certain outcomes.
+
+There's no question that more capable people are better than less capable people at patching and closing the gaps and disturbances in a project. But what do you think would be the outcome if the project system itself rather than the people were better able to absorb that uncertainty and complexity the way a building's seismic dampeners do in an earthquake?
+
+## Minimize the Damage and Make the Best Trade-  offs
+
+The fourth tactic in traditional project management is of course to simply try to minimize the damage. Unexpected events occur, so let's minimize the losses. This usually means negotiating scope, cost, schedule, or quality compromises to the project and trying to find the least damaging trade-  offs.
+
+## The Need for a New Response
+
+It is not necessary to change. Survival is not mandatory.
+
+W. Edwards Deming
+
+Needless to say, these responses are not helpful in resolving the underlying causes of project management dysfunction.
+
+The world is becoming more and more complex, interconnected, and more difficult for even excellent people to mitigate against. The only real choice you have is to evolve your methodologies and systems to better cope with this complexity.
+
+Without questioning the underlying assumptions upon which today's project management is based, the improvements that can be made are limited at best. As we will see, questioning these assumptions and replacing them with a more realistic understanding of how things really work will allow us to take a quantum leap forward in how we manage our projects.
+
+## How the Book is Organized
+
+If you don't understand how complexity works, you cannot understand how your management approach impacts the complexity in your work environment.
+
+So the first part of the book provides a tour through the contributions of Complexity Science, and then analyzes each aspect of project management - planning, scheduling, execution, monitoring, resourcing, and optimization - and shows how you can practically apply Complexity Science to more effectively manage projects in your organization.
+
+## Part I Understanding Complexity
+
+How does Complexity Science help us rethink the traditional ways in which we manage work so that we can better respond to the challenges of work management in the twenty-  first century?
+
+The first thing is to understand what a paradigm is, why it's important, and why it is the key to radical change. Then we'll take a journey through scientific thinking, from Newton's clockwork universe and Frederick Taylor's Scientific Management to the new world of Systems Thinking, Complexity Science and Complex Adaptive Systems (CAS).
+
+The objective is to show how thinking about how the world works has progressed, and to see how project management methodology has been left behind.
+
+The ultimate goal is to learn how to apply this new way of thinking to the problems faced in project management, and get to a point where a practical implementation can take place.
+
+## Part II Project Management as a Complex Adaptive System
+
+Part 2 applies the lessons of Complexity Science to the key areas of project management.
+
+## Platform
+
+How do you design a system capable of handling any type of work?
+
+## Design
+
+How can an organization be more flexible and adaptive in a dynamic, volatile business environment?
+
+## Estimate
+
+How can you manage the inevitable variation in task estimates so that (1) time is not wasted, and (2) that don't cause a project to be late?
+
+## Schedule
+
+How can you eliminate the drain of scheduling and re-  scheduling on the project manager's time?
+
+## Execute
+
+How do you ensure that work can navigate through layers of complexity so that it can move smoothly across the organization as quickly as possible?
+
+## Resource
+
+How can you manage resources effectively when change is constant without spending an inordinate amount of time?
+
+## Monitor
+
+How can you objectively measure how a project is progressing and get an early warning when things need management attention?
+
+## Optimize
+
+How can you maximize your resources to increase throughput?
+
+## Implement
+
+How can you implement these ideas in your organization in an effective and non-  disruptive manner?
+
+## Notes
+
+1.    This book applies primarily to repetitive, as opposed to one-  off, never-  tobe-  done-again projects. It does not apply to software development projects that use agile methodology.
+2. The tyranny of deadline solutions , Rob Newbold, CEO, Prochain Solutions, Inc.
+
+## UNDERSTANDING COMPLEXITY
+
+I
+
+The goal is to thrive at the edge of chaos and surf the emerging wave of reality - and doing it without getting swept away in the tide.
+
+The surfer is constantly getting feedback by taking in information about their present state and constantly making minor corrections in many dimensions (heading, speed, balance, etc.). The weaving is the result of the surfer maintaining dynamic equilibrium while moving toward their goal. Using feedback to stay within the limits of tolerance of the many aspects of their system.
+
+Instead of wasting a lot of time and energy predicting the exact 'right' path up front, surfers instead hold their purpose in mind, stay present in the moment, and find the most natural path to their goal as they go.
+
+<!-- image -->
+
+## Chapter 1
+
+## The Current Paradigm
+
+The greatest challenge facing project management in the 21st Century is managing the shift from the 'command and control' paradigm based in the theories of 'scientific management' developed by Taylor and others in the early 20th Century to a recognition of the inherent uncertainty and complexity involved in managing every project, and in particular, projects focused on the outputs of knowledge workers.
+
+Patrick Weaver , Mosaic Project Services
+
+## What is a Paradigm?
+
+A paradigm is a way of making sense of the world.
+
+If you are going to manage anything, you have to have to have some representation or model of how it works. A paradigm is the fundamental conceptual framework or model we use for interpreting events and a way of understanding the way the world works. Paradigms are the single most determining factor for any and every outcome.
+
+By definition, we believe the existing paradigm to be the right one and therefore cannot imagine anything other than that at that point of time. If you think that something functions like a machine, your solutions will be based on fixing the machine. We just operate under that paradigm and try to optimize it. We try to do the best we can to keep the mindset, thoughts, and skills in place. At some point, however, we cannot get better within the paradigm anymore. That's why all the project management systems out there look the same.
+
+This is when we are given a choice: we can either accept that we have reached the end of the line and stay within that paradigm. Or we can shift the paradigm.
+
+## A Paradigm Shift is a Powerful Change Accelerator
+
+There's nothing physical or expensive or even slow about paradigm change. In a single individual, it can happen in a millisecond. All it takes is a click in the mind, a new way of seeing. Of course, individuals and societies do resist challenges to their paradigm harder than they resist any other kind of change.
+
+But if you are able to intervene in systems at the level of paradigm, you hit a leverage point that totally transforms the systems. This is basically the story of Uber and AirBnB. The concept of getting a ride in some stranger's car or sleeping at some stranger's apartment seemed ludicrous at first. But once people changed their thinking from 'that seems unsafe' to 'why not?', the paradigm shift was complete.
+
+## The Current Paradigm
+
+[Reductionism] is the sin of modern life … reducing things to their components and thereby, too often, missing the meaning and message of the forest in a minute examination of its trees.
+
+Charles Handy
+
+Project management, like every other kind of management, is based on an accepted worldview, or paradigm.
+
+The underlying paradigm of project management adopts a perspective which is primarily mechanistic, focusing on well-  structured, centralized command and control. If what we are dealing with is a machine, then we just need to specify the parts well, and make sure that each part does what it is designed to do. If things get out of line, we need to get them 'back on track'.
+
+Current project management tools and techniques are thus based on the assumption that with enough preplanning and control we are able to ensure that processes and projects will meet their objectives and complete on time. But this approach provides managers with unrealistic expectations of their ability to control outcomes.
+
+So how did we get here?
+
+## Newtonianism
+
+Since the time of the Renaissance, the predominant metaphor of science has been that of the machine. Scientists of the time described the universe as a grand clockwork. The planets spun around the Sun in predictable orbits and physical bodies moved in trajectories that could be described with the precision of mathematics. In this universe, the outcome of an action is predictable and repeatable, and outcomes (outputs) scale in proportion to inputs (i.e. more effort results in a larger or quicker output).
+
+The goal of science was to reduce the world to its piece parts, to understand those parts, and then put them back together in new ways to make new things. And if we worked on the parts of these machines and made each part work better, then the whole would work better. This is called reductionism .
+
+## ISAAC NEWTON AND THE WORLD AS A 'CLOCKWORK UNIVERSE'
+
+- ◾ The world works like a machine - like a clock.
+- ◾ 'Machines' are simple and predictable.
+- ◾ Every observed effect has an observable cause.
+- ◾ Even very complicated phenomena can be understood through analysis. That is, the whole can be understood by taking it apart and studying the pieces.
+- ◾ Sufficient analysis of past events can create the capacity to predict future events.
+- ◾ The outcome of an action is predictable and repeatable.
+- ◾ Outcomes (outputs) scale in proportion to inputs (i.e. more effort results in larger or quicker output).
+- ◾ Change can be focused on specific areas, holding all other things constant.
+
+In this way we can reduce complexity and risk, develop a plan, and then execute and rigorously control changes to the plan. If this is still complex you will need to take your analysis one step further and look at their components. If you continue this subdivision long enough you will end up with the smallest possible parts. The natural extension of these ideas is that if adequate control cannot be achieved at the current level of decomposition,
+
+adding more detail will bring 'better control' and that human destiny is controllable.
+
+These assumptions have proven extremely potent in developing our understanding of the physical world. Newton's 'laws of nature' seemed so perfect and universal that they became the organizing principles of all post-  feudal societies, including armies, churches, and economic institutions. They can be recognized by the continued use of Newtonian principles in the way we talk about, for example, the economy, which is said to 'have momentum', is 'well-  oiled', or is 'gaining steam'.
+
+This thinking pervades our view of leadership and management. Organization charts, job descriptions, corporate policies, detailed strategic and operational plans, and countless other artifacts of modern organizational life are deeply rooted in the machine metaphor. These are our attempts to specify, in increasing detail, the piece parts of organizational systems so that the overall clockwork of the organization can better produce the outcomes we desire.
+
+Thus, Newtonianism accounts for the existence of inappropriate and monumental project management methodologies and explains why organizations develop elaborate systems, procedures, and policies in a futile attempt to get a grip on complex projects.
+
+## NEWTONIAN NEUROSIS 1
+
+Tim Lister, senior consultant and Fellow of the Cutter Consortium, calls the compulsive need to beat a complex project into a straight line Newtonian neurosis . Sufferers of Newtonian neurosis are called Flatliners. Flatliners relentlessly try to bludgeon every squiggly line in a project into submission through the excessive use of project management tools, rules, templates, policies, and procedures.
+
+Sooner or later, Flatliners realize it's not working. They typically complain that the organization is not properly supporting them and does not believe in project management. They also admit their own shortcomings. If you were to peek into the head of a despondent project manager, the self-  talk you hear might go something like this: 'The world is not conforming to my plan. I must not be a good planner or project manager after all. I'd better take more project management courses and get more PDUs [professional development units]. I will do better and promise to use more templates and tools.'
+
+Newtonian neurosis leads to the futile practice of attempting to change the world to fit your plan, which is fiction in the first place. Why would anyone want to change reality to conform to fiction? Newtonian neurosis, that's why.
+
+## Scientific Management
+
+Perhaps the most prominent single element in modern scientific management is the task idea. … The work of every workman is fully planned out by the management at least one day in advance, and each man receives in most cases complete written instructions, describing in detail the task which he is to accomplish, as well as the means to be used in doing the work.
+
+Frederick Winslow Taylor, The Principles of Scientific Management, 1911
+
+The first attempt at management 'science' was based on reductionism. In 1911, Frederick Winslow Taylor published his magnum opus , The Principles of Scientific Management , which laid out his ground rules for efficient industrial organization. Taylor's book is now a classic of managerial literature. His ideas have shaped companies across the industrial spectrum and defined the task of management for generations of managers.
+
+In it, Taylor maintained that it is only through enforced standardization of methods, enforced adoption of the best implements and working conditions, and enforced cooperation that this faster work can be assured. And the duty of enforcing the adoption of standards and enforcing this cooperation rests with the management alone.
+
+Taylor's principles inaugurated a revolution in management and in the organization of work. In the decades following his book's publication, Taylor's ideas contributed to massive increases in productivity and the standard of living.
+
+Taylor believed that you design what is to be produced and then look at each step of production, and break those steps into sub-  steps. He watched workers carefully, and recorded exactly how much time and how much motion was necessary. Reduce the amount of motion and the work gets
+
+easier. Reduce the time and you can be more productive. It is an idea that fits perfectly with industrial age mechanization.
+
+When Henry Ford designed his factory he took all these ideas into account, and the result was the first production automobile that could be mass produced at a price that a large part of the population could afford. What we need to remember is that Ford was in complete control of the factory line. Every aspect of building a car within that environment could be carefully controlled, and outside influences during production could be eliminated. In such a controlled environment, reductionism works fairly well.
+
+But it fails to work in situations where organizations must respond to external pressures.
+
+In fast-  changing markets, the fragmentation of work, the separation of planning from execution, and the isolation of workers from each other create rigid organizations that cannot adapt quickly to change.
+
+## Project Management Manifestation
+
+The key underpinnings of the theory of project management derive from the principles of 'scientific management'.
+
+The core belief of the Project Management Institute (PMI) and many practitioners is that projects are logically deterministic initiatives which can be managed and controlled by a project manager with the appropriate skills. This assumes a perfect world: you create a good plan, track, and projects will get done.
+
+This accounts for the existence of inappropriate and monumental project management methodologies and explains why organizations develop elaborate systems, procedures, and policies in a futile attempt to get a grip on complex projects.
+
+## The Current Paradigm Falls Apart
+
+All problems result from the mismatch between how the realworld systems work and how we think they work.
+
+- Derek Cabrera and Laura Cabrera, Systems Thinking Made Simple
+
+Within a decade of the publication of Taylor's book, new developments in physics - Einstein's relativity theory and quantum mechanics - suggested that at the extremes of space and time, from the universe in its entirety
+
+to subatomic particles, the laws of Newtonian physics broke down. And more recently, scientists have extended that message of uncertainty and unpredictability to the everyday world.
+
+Whether we are talking about stock markets, computer networks, or biological organisms, individual parts only make sense when we remember that they are part of larger wholes. And perhaps more importantly, those wholes can take on behaviors that are strikingly different from those of their pieces.
+
+Thanks to this revolutionary perspective, we can finally transcend the limits of reductionism and discover crucial new ideas. As Donnella Meadows puts it:
+
+Let's face it. The universe is messy. It is nonlinear, turbulent, and chaotic. It is dynamic. It spends its time in transient behavior on its way to somewhere else, not in mathematically neat equilibria. It self-  organizes and evolves. It creates diversity, not uniformity. That's what makes the world interesting, that's what makes it beautiful, and that's what makes it work.
+
+## The Diffusion of Cause and Effect
+
+Nineteenth-  century physics, based on Newton's laws of motion, posited a neat correspondence between cause and effect.
+
+Scientists have concluded that this and many others of science's traditional assumptions about the way nature operates are fundamentally wrong. Far from being as predictable as clockwork, nature appears as random as a throw of the dice.
+
+## Unintended Consequences
+
+Some of the many unintended effects of reductionism in organizations include: silos, poor communication, inadequate levels of cooperation and collaboration, waste, rework, and insufficient organizational capability to support strategy.
+
+## Limiting Initiative
+
+Inherent in the command-  and-control paradigm is the idea that a person or few people in charge give the solution, that it is the only solution, to
+
+other people who are in charge of implementing it. Thus the organization is heavily dependent upon the limited cognitive and information-  processing capabilities of a few individuals at the top of the hierarchy. This reduces the capacity for the majority of the organization's members to take the initiative, act autonomously, and respond to local-  level information.
+
+## The End of Stability
+
+The reductionist model to organization is built on the axiom of a relatively static system in a relatively static environment. The primary focus of this form of control is to remove surprise, to dampen down change, and keep an organization moving stably through time according to the prior intentions of its members. All of these features mean that these systems are resistant to change, innovation, and evolution, and are thus inept at dealing with the dynamic and volatile environment we face today.
+
+## Local Solutions Lead to Global Problems
+
+The best way to understand this is the physician's single, focused approach toward short-  term relief. Treating high blood pressure by prescribing diuretics will impact your kidneys. But hey, the doctor responsible for blood pressure isn't the same person responsible for your kidneys, so it's not their problem. Wise physicians know that treating the whole person is far more helpful to a patient's well-  being.
+
+So when reductionism is applied to anything other than locally contained situations - that is, when applied to complex systems - it will actually create far more problems than the solution of the moment it is intended to address. Placing all one's energy toward minimizing the one cause or maximizing an isolated outcome will ultimately result in the destruction of the system itself.
+
+## Reductionism Diminishes Understanding
+
+Because a system is a set of relationships - deeply nested interdependent relationships - every action will affect multiple relationships throughout the system. Moreover, one action has multiple effects and those effects are nonlocal and non-  linear. Understanding the emergent properties of the system cannot be realized by breaking things apart. Reductionism as an approach to managing systems diminishes understanding and thus reduces the soundness of decisions.
+
+## The Limits of Closed Systems
+
+One reason Newtonian models were so successful in predicting was because they only considered systems, such as the planetary system, that are essentially closed. Open systems, on the other hand, depend on a much larger and more complex environment than the system itself, so that its effect can never be truly controlled or predicted.
+
+## The Feeling of Isolation
+
+If you are treated like a cog in a wheel, you feel lost in the organizations of which you are a part.
+
+'When asked what they do for a living,' Peter Senge writes in The Fifth Dimension , most people describe the tasks they perform every day, not the purpose of the greater enterprise in which they take part. Most see themselves within a 'system' over which they have little or no influence. They 'do their job,' put in their time, and try to cope with the forces outside of their control.
+
+## The Inability to Explain Emergence
+
+The concept that is hardest to explain with a reductionist point of view is that of emergent phenomenon.
+
+The Newtonian perspective assumes that all can be explained by the careful examination of the parts. Yet that does not work for many aspects of human behavior. We have all experienced situations in which the whole is not the sum of the parts - where we cannot explain the outcomes of a situation by studying the individual elements.
+
+For example, when a natural disaster strikes a community, we have seen spontaneous organization where there is no obvious leader, controller, or designer. In these contexts, we find that groups of people create outcomes and have impacts which are far greater than would have been predicted by summing up the resources and skills available within the group. In these cases there is self-  organization in which outcomes emerge which are highly dependent on the relationships and context rather than merely the parts. Stuart Kauffman calls this 'order for free' and Kevin Kelly refers to it as 'creating something out of nothing'.
+
+A whirlpool is a phenomenon that is hard to explain by breaking down into component parts. Instead, the whirlpool depends in a non-  trivial way on the shape of the riverbed that the water is flowing over. It is even hard to describe the exact edge where a whirlpool stops and the regular river begins.
+
+In the nineteenth century some phenomena, like turbulence, were believed to be caused by the 'breakdown' of the normal rules. Somehow, the simple rules exist to a point, and then the rules stop applying.
+
+## Why has the Current Paradigm been so Dominant?
+
+The robustness and endurance of the machine as the predominant metaphor of the 20th century management practice is nothing short of amazing given the mounting evidence that it doesn't work.
+
+Jon Hegel
+
+Our problem in making sense of today when all is complex is that for many of us these are the only skills we have:
+
+Most of us are taught, from a young age, that in order to solve a problem, we simply need to break it down to its core components and solve for x. We learn science experiments that have an aim, method and outcome, a linear process from problem to solution. We are socialized to respond to reward and punishment and by the time we have graduated from 15 to 20+ years of institutionalized education, we have trained our brains to think in clear, ordered and, yes, very linear ways. The problem with this is that the world is not linear. Whilst life may be marked by a start and an end, by birth and death, it is most certainly not a straight ordered line; it is a chaotic mess of experiences that make and define our understanding of the world.
+
+Linear thinking is reductionist, it's all about breaking things down and reducing complexity into manageable order. But the by-  product of reductionist thinking, is that we are very quick to solve a problem with the same thinking that led to its cause. This, according to Einstein, is not the way to solve problems - instead, it just leads to more problems.
+
+Leyla Acaroglu, Medium
+
+## Note
+
+1. eXtreme Project Management: Using Leadership, Principles, and Tools to Deliver Value in the Face of Volatility , Douglas DeCarlo, John Wiley &amp; Sons.
+
+◾
+
+<!-- image -->
+
+## Chapter 2
+
+## The Paradigm Shifts
+
+The alternative is to stop seeing an organization as a machine, and to begin viewing it as a kind of living organism. This requires a holistic approach that reflects chaos theory's focus on the overall behavior of a system. Living systems have integrity. Their character depends on the whole. The same is true for organizations; to understand the most challenging managerial issues requires seeing the whole system that generates the issues.
+
+Peter Senge, The Fifth Discipline
+
+If you want to get a quantum leap increase in project production you have to think differently, kill a lot of sacred cows, and implement different tooling.
+
+A dramatic improvement in project production is not going to happen without a significant paradigm shift.
+
+Shifting a paradigm means leaving behind everything your past worldview was based on. This means changing at a core level and accepting that what you believed to be true might not apply anymore in this new paradigm.
+
+## Shifting the Paradigm
+
+You don't see something until you have the right metaphor to let you perceive it.
+
+James Gleick, Chaos: Making a New Science
+
+Paradigm shifts are critical to ground-  breaking change.
+
+By definition, we believe the existing paradigm to be the right one and therefore cannot imagine anything other than that at that point of time. If you think that something functions like a machine, your solutions will be based on building or fixing the machine. We just operate under that paradigm and try to optimize it. At some point, however, we cannot get better within the paradigm anymore. That's why, for example, all project management systems look the same. Sure, they have some differences, but it's more like painting lipstick on a pig. It's still a pig.
+
+## This is when we are given a choice: we can either accept that we reached the end of the line and stay within that paradigm. Or we can shift the paradigm.
+
+Paradigms are the single most determining factor for any and every outcome.
+
+## Killing Sacred Cows
+
+It's the best possible time to be alive, when almost everything you thought you knew is wrong.
+
+Tom Stoppard, Arcadia, Act 1, Scene four
+
+To shift a paradigm, we need to question the underlying assumptions that support the paradigm and replace them with something that is more likely to give us the results we are looking for. This requires killing the sacred cows upon which traditional project management is based, and indeed, by establishing a different mindset or worldview. If your worldview is based on the assumption that the earth is flat, you would think twice about setting off on an ocean voyage for fear of falling off the edge. You need to change your basic assumptions to change the outcome.
+
+For example, does spending time developing a detailed plan make sense when we know things are going to change? Instead of constantly scheduling and re-  scheduling task deadlines, what if we do away with them altogether? What if we eliminate the need to match resources with constantly changing schedules and priorities, like playing a game of Tetris? What if we dispensed with Gantt charts, a 100-plus-  year-old invention designed for a different time and a different purpose, as a way to plan and manage projects? What if we recognize that percent complete is a subjective, backward-  looking metric that isn't much better than a set of random numbers?
+
+Only by asking questions like these will we be able to shift the paradigm that governs how we currently manage work in the enterprise, and replace
+
+it with a radically different solution that is much better suited to the needs of the twenty-  first-century organization.
+
+## A New Paradigm
+
+New business models like Uber and AirBnB show us that the most efficient operations behave like Complex Adaptive Systems (CAS), where selfmanaging participants, following a set of simple rules, organize themselves to solve incredibly complex problems.
+
+Uber is the perfect example of a company which understood that simply tweaking the way things were being done in their industry would not be able to meet the needs and possibilities of their marketplace. Therefore, Uber looked at how it could shift the paradigm by taking a radically different approach.
+
+Instead of trying to function like a 'well-  oiled machine' where things 'work like clockwork', Uber functions more like a living organism. It fully embraces characteristics of a CAS.
+
+With Uber, order does not come about as a result of careful planning and effective execution, but rather from the inherent capacity of living systems to find new forms of order.
+
+Uber was able to:
+
+- ◾ eliminate the need for centralized command and control;
+- ◾ make transactions between providers and consumers frictionless;
+- ◾ make onboarding of providers and customers effortless;
+- ◾ eliminate the need for complicated regulations to govern collective behavior;
+- ◾ make scheduling irrelevant;
+- ◾ keep the amount of management oversight needed to a bare minimum.
+
+It did this by creating a platform that allows self-  managing participants, following a set of simple rules, to organize themselves to provide the best service possible to its consumers.
+
+◾
+
+## Changing the Paradigm
+
+Our Newtonian worldview has led us to focus our efforts on how to get the machine called an organization to work efficiently. Machines are exactly the wrong metaphor for what we need, since machines have no intelligence - they simply follow the instructions given to them, and only work in the specific conditions predicted by their engineers. Changes in their environment wreak havoc because they have no capacity to adapt.
+
+But if we change our thought paradigm, we will start asking a different set of questions and think of different kinds of solutions. If organizations are living systems, then they have many innate capacities, and we need to learn to harness them.
+
+<!-- image -->
+
+A dramatic improvement in project production is not going to happen without a significant paradigm shift.
+
+Shifting a paradigm means leaving behind everything your past worldview was based on. This means changing at a core level and accepting that what you believed to be true might not apply anymore in this new paradigm.
+
+In the project management world, for example, this includes questioning the assumptions that:
+
+- ◾ Gantt charts are an appropriate tool for planning and managing projects;
+- ◾ the best way to ensure that a project will finish on time is to try to make every task finish on time;
+- ◾ the sooner a project is initiated, the sooner it will be completed;
+- ◾ percent complete is the right way to measure progress;
+- ◾ resources should be fully utilized at all times;
+- ◾ if we plan in more detail, we'll get better results (and/or reduce uncertainty).
+
+## Systems Thinking
+
+The first movement away from Newtonianism and Scientific Management came with the emergence of Systems Thinking.
+
+## What is a System?
+
+The first challenge is to define what a system is.
+
+A system is a set of related components that work together in a particular environment to perform whatever functions are required to achieve the systems objective.
+
+Donella Meadows, Thinking in Systems
+
+## What is Systems Thinking?
+
+Systems Thinking is a way of seeing the world as a series of interconnected and interdependent systems rather than lots of independent parts. As a thinking tool, it seeks to oppose the reductionist view - the idea that a system can be understood by the sum of its isolated parts - and replace it with expansionism, the view that everything is part of a larger whole and that the connections between all elements are critical.
+
+Seeing things in this way helps create a more flexible view of the world and the way it works, and it illuminates opportunities for addressing some of its existing and evolving problem arenas.
+
+Systems Thinking is the process of understanding how things, regarded as systems, influence one another within a whole, and that the only way to fully understand a problem is to understand the parts in relation to the whole.
+
+Take a bicycle, for example. A bicycle is made up of parts, such as chains, wheels, and so on, and these parts are put together or organized in a specific way so as to make them function as a vehicle of transportation.
+
+The human body is highly organized through a complex set of relations between its parts. Out of the arrangement of these parts in a specific way we get the overall functioning of a living organism. Because the parts are so strongly defined by their connections and function within the body as an entirety, to properly describe the parts we need to first understand the functioning of the whole body.
+
+◾
+
+<!-- image -->
+
+Like the story of the blind men and the elephant, the behavior of a system cannot be known just by knowing the elements of which the system is made.
+
+This approach to describing things through understanding their place within the function of the whole of which they are a part is called synthesis, and synthesis is the foundations of systems thinking.
+
+## Elements of Systems Thinking
+
+- ◾ Every system is an interconnected set of elements which is coherently organized in a way that achieves a purpose. There is a set of necessary conditions that must be satisfied to maximize the achievements of that goal.
+- ◾ Systems live or die as integrated systems, not as a collection of discrete, independent components. A system cannot be understood simply as the sum of its parts.
+
+◾
+
+- ◾ Every system is made up of many subsystems and is itself a part of larger systems. Just as we are made up of atoms with molecules and quantum particles, problems are made up of problems within problems. Every system is like a Matryoshka doll, made up of smaller and smaller parts within a larger whole.
+- ◾ A vision of the future is set in advance, an assessment of the present informs you about the current state, and the gap between future vision and current reality generates a creative tension which inspires action. The aim is to start by getting 'the full picture'.
+- ◾ Since everything is interconnected, there are constant feedback loops and flows between elements of a system. We can observe, understand, and intervene in feedback loops once we understand their type and dynamics.
+- ◾ Causality is about deciphering the way things influence each other in a system. Understanding causality leads to a deeper perspective on agency, feedback loops, connections, and relationships, which are all fundamental parts of systems mapping.
+- ◾ Systems mapping identifies and maps the elements of 'things' within a system to understand how they interconnect, relate, and act in a complex system, and from here, unique insights and discoveries can be used to develop interventions, shifts, or policy decisions that will dramatically change the system in the most effective way.
+
+## What Happens When You Saw a Cow in Half?
+
+Here is an example to help you get into the systems mindset: Say you have a glass of milk. If you add more milk to it, you'll end up with a larger amount of milk. On the other hand, if you have a cow who produces milk and you add a new cow to the other one, you won't get a larger cow - you'll get two cows who can produce more milk. If you pour half of the milk into another glass, you have two separate glasses of milk.
+
+If you cut a cow in half, you don't get two cows - in this case the system (the cow!) is dramatically changed, and the cow is no longer able to produce milk. Cut the cow in half, and you'll have two heaps of meat, not two cows. This is because systems function as a whole and 'heaps' do not.
+
+The critical thing to know here is that systems are dramatically affected by changes within subsystems. After all, everything is interconnected in a system, and we live in one gigantic eco-  system that sustains life on Earth through its interrelationships, creating the right environment for the grass to grow to feed the cow that makes the milk.
+
+Draper L. Kauffman, Jr., Systems One: An Introduction to Systems Thinking
+
+## Conclusion
+
+Ultimately, approaching things from a systems perspective is about tackling big, messy, real-  world problems rather than isolating cause and effect down to a single point. In the latter case, 'solutions' are often just Band-  Aids (that may cause unintended consequences) as opposed to real and holistic systemic solutions. Looking for the links and relationships within the bigger picture helps identify the systemic causes and lends itself to innovative, more holistic ideas and solutions. 1
+
+## Chaos Theory
+
+The real advance against reductionism found mathematical basis with the work of chaos theory, which demonstrated that no breakdown is necessary, but showed how regular iterative interactions can produce both smooth and complex phenomena. This brought about researchers in the field of complexity, to ponder the nature of complexity, and why it is that it does not yield to reduction.
+
+'Chaos theory' is the general term for this new model of how things work. In the early 1960s, Edward Lorenz developed a computer program that simulated a weather system. By plugging in numbers representing the initial state of winds and temperatures, Lorenz's program churned out the subsequent weather pattern as it evolved over time. Lorenz, like most scientists, assumed that small changes in the initial conditions he fed into the computer would result in correspondingly small changes in the evolution of the entire system. To his surprise, he discovered that even the most minuscule of changes caused drastic alterations in the weather pattern. In effect, a slight breeze in Idaho or a one-  degree drop in temperature
+
+◾
+
+in Massachusetts could end up changing balmy weather in Florida into a hurricane a month later.
+
+The effect defied both intuition and what meteorologists had previously understood about their science.
+
+This basic insight - that minute changes can lead to radical deviations in the behavior of a natural system - has inaugurated an equally radical shift in how scientists see the world. Put simply, the nineteenth-  century emphasis on predictability and control has given way to a late twentiethcentury appreciation for the power of randomness and chance. For all practical purposes, the behavior of even relatively simple physical systems is fundamentally unpredictable.
+
+This is summed up succinctly by the character Ian Malcolm, in Michael Crichton's book Jurassic Park:
+
+[We] have soothed ourselves into imagining sudden change as something that happens outside the normal order of things. An accident, like a car crash. Or beyond our control, like a fatal illness. We do not conceive of sudden, radical, irrational change as built into the very fabric of existence. Yet it is.
+
+And chaos theory teaches us that straight linearity, which we have come to take for granted in everything from physics to fiction, simply does not exist. Linearity is an artificial way of viewing the world.
+
+Real life isn't a series of interconnected events occurring one after another like beads strung on a necklace. Life is actually a series of encounters in which one event may change those that follow in a wholly unpredictable, even devastating way.
+
+But this is not to say that chaotic systems don't have any patterns. While the idea that nature is fundamentally random is counter-  intuitive, chaos theory's second basic insight is even more so: that patterns do lurk beneath the seemingly random behavior of these systems. In fact, systems don't end up just anywhere; certain paths apparently make more sense - or at least occur much more frequently - and chaos theorists call such paths 'strange attractors'.
+
+We actually find hidden regularities within the complex variety of a system's behavior. That's why chaos has now become a very broad theory that is used to study everything from the stock market, to rioting crowds, to brain waves during epilepsy - any sort of complex system where there
+
+is confusion and unpredictability

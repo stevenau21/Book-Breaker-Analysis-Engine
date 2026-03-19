@@ -1,0 +1,203 @@
+{
+  "chunk_id": 105,
+  "text": "According to an article entitled 'Why Managers Haven't Embraced Complexity' by Richard Straub in the Harvard Business Review :\nComplexity theory has been around for a few decades, but has not lead to major changes in management practices.\nThere are, I think, a few major reasons that it didn't - and that also suggest that the overdue change might now finally take place.\nComplexity isn't a convenient reality given managers' desire for control.\nThe promise of applying complexity science to business has undoubtedly been held up by managers' reluctance to see the world as it is. Where complexity exists, managers have always created models and mechanisms that wish it away. It is much easier to make decisions with fewer variables and a straightforward understanding of cause-  and-effect.\nThe recognition of complexity is at its core a view of the world that that makes us more humble and more open. It is the awareness that too often our interventions will not achieve what we wanted and we will be shocked by unintended consequences. At the same time, it is the acknowledgement that simplistic 'can do' thinking and linear approaches in organizations and markets, which are by definition complex, won't be sufficient. And it is the prod to us to better understand why.\nManagers, I think, should now get ready to face the full complexity of their organizations and economic environments and, if not control them, learn how to intervene with deliberate, positive effect. Embracing complexity will not make their jobs easier, but it is a recognition of reality, and an idea whose time has come.",
+  "enriched_text": "Complex Solutions aren't Convenient\nAccording to an article entitled 'Why Managers Haven't Embraced Complexity' by Richard Straub in the Harvard Business Review :\nComplexity theory has been around for a few decades, but has not lead to major changes in management practices.\nThere are, I think, a few major reasons that it didn't - and that also suggest that the overdue change might now finally take place.\nComplexity isn't a convenient reality given managers' desire for control.\nThe promise of applying complexity science to business has undoubtedly been held up by managers' reluctance to see the world as it is. Where complexity exists, managers have always created models and mechanisms that wish it away. It is much easier to make decisions with fewer variables and a straightforward understanding of cause-  and-effect.\nThe recognition of complexity is at its core a view of the world that that makes us more humble and more open. It is the awareness that too often our interventions will not achieve what we wanted and we will be shocked by unintended consequences. At the same time, it is the acknowledgement that simplistic 'can do' thinking and linear approaches in organizations and markets, which are by definition complex, won't be sufficient. And it is the prod to us to better understand why.\nManagers, I think, should now get ready to face the full complexity of their organizations and economic environments and, if not control them, learn how to intervene with deliberate, positive effect. Embracing complexity will not make their jobs easier, but it is a recognition of reality, and an idea whose time has come.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/861",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 70,
+            "bbox": {
+              "l": 54.0,
+              "t": 566.0761,
+              "r": 396.0479999999999,
+              "b": 541.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              126
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/862",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 70,
+            "bbox": {
+              "l": 78.0,
+              "t": 521.0761,
+              "r": 426.252,
+              "b": 496.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              111
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/863",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 70,
+            "bbox": {
+              "l": 78.0,
+              "t": 491.0761,
+              "r": 425.04000000000013,
+              "b": 466.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              132
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/864",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 70,
+            "bbox": {
+              "l": 78.0,
+              "t": 461.0761,
+              "r": 423.12000000000006,
+              "b": 436.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              73
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/865",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 70,
+            "bbox": {
+              "l": 78.0,
+              "t": 431.0761,
+              "r": 405.11999999999995,
+              "b": 346.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              345
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/866",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 70,
+            "bbox": {
+              "l": 78.0,
+              "t": 341.0761,
+              "r": 425.5200000000003,
+              "b": 226.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              481
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/867",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 70,
+            "bbox": {
+              "l": 78.0,
+              "t": 221.07610000000005,
+              "r": 424.07999999999987,
+              "b": 151.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              322
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Complex Solutions aren't Convenient"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

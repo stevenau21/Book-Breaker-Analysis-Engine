@@ -1,0 +1,99 @@
+{
+  "chunk_id": 123,
+  "text": "CAS have distributed control rather than centralized control. Rather than having a command center which directs all of the agents, control is distributed throughout the system. In a school of fish, there is no 'boss' which directs the other fishes' behavior. The independent agents (or fish) have the capacity to learn new strategies and adaptive techniques.\nThe coherence of a CAS's behavior relates to the interrelationships between the agents. You cannot explain the outcomes or behavior of a CAS from a thorough understanding of all of the individual parts or agents. The school of fish reacts to a stimulus (for example the threat of a predator) faster than any individual fish can react. The school has capacities and attributes which are not explainable by the capacities and attributes of the individual agents.\nThere is not one fish which is smarter than the others who is directing the school. If there was a smart 'boss' fish, this form of centralized control would result in a school of fish reacting at least as slow as the fastest fish could respond. Centralized control would slow down the school's capacity to react and adapt. 10",
+  "enriched_text": "Distributed Control\nCAS have distributed control rather than centralized control. Rather than having a command center which directs all of the agents, control is distributed throughout the system. In a school of fish, there is no 'boss' which directs the other fishes' behavior. The independent agents (or fish) have the capacity to learn new strategies and adaptive techniques.\nThe coherence of a CAS's behavior relates to the interrelationships between the agents. You cannot explain the outcomes or behavior of a CAS from a thorough understanding of all of the individual parts or agents. The school of fish reacts to a stimulus (for example the threat of a predator) faster than any individual fish can react. The school has capacities and attributes which are not explainable by the capacities and attributes of the individual agents.\nThere is not one fish which is smarter than the others who is directing the school. If there was a smart 'boss' fish, this form of centralized control would result in a school of fish reacting at least as slow as the fastest fish could respond. Centralized control would slow down the school's capacity to react and adapt. 10",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1020",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 83,
+            "bbox": {
+              "l": 54.0,
+              "t": 446.0761,
+              "r": 433.41600000000005,
+              "b": 376.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              358
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1021",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 83,
+            "bbox": {
+              "l": 54.0,
+              "t": 371.0761,
+              "r": 451.5479999999997,
+              "b": 286.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              460
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1022",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 83,
+            "bbox": {
+              "l": 54.0,
+              "t": 281.0761,
+              "r": 453.156,
+              "b": 211.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              325
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Distributed Control"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

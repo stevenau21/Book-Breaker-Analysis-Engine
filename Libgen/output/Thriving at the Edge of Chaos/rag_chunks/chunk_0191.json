@@ -1,0 +1,47 @@
+{
+  "chunk_id": 191,
+  "text": "There are some great bools out there on CCPM, but the simple message of CCPM is often drowned out by hundreds of pages of detailed analysis. These are not the kinds of books that the average project manager is going to wade through. Sometimes taking an idea at face value is all that is needed for it to be useful.",
+  "enriched_text": "CCPM Literature is Not Easily Accessible to Typical Project Managers\nThere are some great bools out there on CCPM, but the simple message of CCPM is often drowned out by hundreds of pages of detailed analysis. These are not the kinds of books that the average project manager is going to wade through. Sometimes taking an idea at face value is all that is needed for it to be useful.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1479",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 54.0,
+              "t": 599.0189,
+              "r": 453.5519999999999,
+              "b": 528.8200844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              314
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "CCPM Literature is Not Easily Accessible to Typical Project Managers"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

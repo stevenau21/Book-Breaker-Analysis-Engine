@@ -1,0 +1,99 @@
+{
+  "chunk_id": 202,
+  "text": "Every experienced manager knows that there is a high degree of variability in task durations. What many experienced project managers do not know is how this variability impacts overall project performance, and how the conventional approach of coping with variability unwittingly and unknowingly magnifies the damage.\nAt the root of this is the mistaken belief that variation averages out in projects. Yes, if all projects were linear, and resources were always available to work immediately when required, gains and delays would no doubt average out.\nUnfortunately, most projects are not linear and resources are sometimes not available when needed. This gives rise to the Cascade Effect - every task that is late makes all the downstream tasks late.",
+  "enriched_text": "How Do You Accommodate Unpredictability, Variability, and Uncertainty in Task Estimates?\nEvery experienced manager knows that there is a high degree of variability in task durations. What many experienced project managers do not know is how this variability impacts overall project performance, and how the conventional approach of coping with variability unwittingly and unknowingly magnifies the damage.\nAt the root of this is the mistaken belief that variation averages out in projects. Yes, if all projects were linear, and resources were always available to work immediately when required, gains and delays would no doubt average out.\nUnfortunately, most projects are not linear and resources are sometimes not available when needed. This gives rise to the Cascade Effect - every task that is late makes all the downstream tasks late.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1523",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 130,
+            "bbox": {
+              "l": 54.0,
+              "t": 402.9203,
+              "r": 445.28399999999993,
+              "b": 333.2014844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              316
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1524",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 130,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 327.9203,
+              "r": 448.27199999999993,
+              "b": 273.2014844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              233
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1525",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 130,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 267.9203,
+              "r": 453.79200000000003,
+              "b": 228.20148448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              199
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How Do You Accommodate Unpredictability, Variability, and Uncertainty in Task Estimates?"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

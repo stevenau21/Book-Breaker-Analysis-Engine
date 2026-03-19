@@ -1,0 +1,99 @@
+{
+  "chunk_id": 269,
+  "text": "To support the scheduling and monitoring of projects, however, the required process is far simpler than that usual approach: focus on maximizing flow through the system rather than trying to balance resource capacity.\nPipelining projects using the CCR maximizes throughput and greatly simplifies resource management.\nJust as the critical path provides the focus for management regarding the most critical tasks, the CCR provides the management focus for resource scheduling and utilization.",
+  "enriched_text": "The Solution\nTo support the scheduling and monitoring of projects, however, the required process is far simpler than that usual approach: focus on maximizing flow through the system rather than trying to balance resource capacity.\nPipelining projects using the CCR maximizes throughput and greatly simplifies resource management.\nJust as the critical path provides the focus for management regarding the most critical tasks, the CCR provides the management focus for resource scheduling and utilization.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2014",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 184,
+            "bbox": {
+              "l": 54.0,
+              "t": 356.0761,
+              "r": 452.49600000000044,
+              "b": 301.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              217
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2015",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 184,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 296.0761,
+              "r": 424.5240000000001,
+              "b": 271.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              98
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2016",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 184,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 266.0761,
+              "r": 446.208,
+              "b": 226.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              173
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Solution"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

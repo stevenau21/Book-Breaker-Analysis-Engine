@@ -1,0 +1,73 @@
+{
+  "chunk_id": 79,
+  "text": "1. eXtreme Project Management: Using Leadership, Principles, and Tools to Deliver Value in the Face of Volatility , Douglas DeCarlo, John Wiley & Sons.\n◾",
+  "enriched_text": "Note\n1. eXtreme Project Management: Using Leadership, Principles, and Tools to Deliver Value in the Face of Volatility , Douglas DeCarlo, John Wiley & Sons.\n◾",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/510",
+        "parent": {
+          "cref": "#/groups/14"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 50,
+            "bbox": {
+              "l": 76.0,
+              "t": 611.5246999999999,
+              "r": 426.95500000000004,
+              "b": 574.6097857814335,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              151
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/511",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 50,
+            "bbox": {
+              "l": 423.4366,
+              "t": 678.5101000000001,
+              "r": 428.9966,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Note"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

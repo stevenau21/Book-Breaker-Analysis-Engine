@@ -1,0 +1,229 @@
+{
+  "chunk_id": 263,
+  "text": "Increase predictability. Senior management dislikes unpredictability. It makes everything more difficult, from planning cash flow to scheduling resources effectively.\nThere are many things that can be done to reduce unpredictability:\n- ◾ Reduce multi-  tasking\n- ◾ Reduce WIP to increase flow\n- ◾ Underutilize non-  constrained resources\n- ◾ Use early warning systems.\nSimplifies task management. Improving your organization's flow is critical to creating an organization that can adapt to today's fast-  paced world. Understanding what is limiting your ability to complete projects more quickly will allow you to provide clients and stakeholders with more accurate deadlines.\nBetter prioritization. Spending time optimizing non-  constraints will not provide significant benefits; only improvements to the constraint will further the goal.",
+  "enriched_text": "Pipelining projects reduces WIP:\nIncrease predictability. Senior management dislikes unpredictability. It makes everything more difficult, from planning cash flow to scheduling resources effectively.\nThere are many things that can be done to reduce unpredictability:\n- ◾ Reduce multi-  tasking\n- ◾ Reduce WIP to increase flow\n- ◾ Underutilize non-  constrained resources\n- ◾ Use early warning systems.\nSimplifies task management. Improving your organization's flow is critical to creating an organization that can adapt to today's fast-  paced world. Understanding what is limiting your ability to complete projects more quickly will allow you to provide clients and stakeholders with more accurate deadlines.\nBetter prioritization. Spending time optimizing non-  constraints will not provide significant benefits; only improvements to the constraint will further the goal.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1973",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 180,
+            "bbox": {
+              "l": 54.0,
+              "t": 371.0761,
+              "r": 437.9400000000001,
+              "b": 331.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              166
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1974",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 180,
+            "bbox": {
+              "l": 69.0,
+              "t": 326.0761,
+              "r": 413.7720000000001,
+              "b": 316.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              66
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1975",
+        "parent": {
+          "cref": "#/groups/86"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 180,
+            "bbox": {
+              "l": 54.0,
+              "t": 297.0601,
+              "r": 186.24,
+              "b": 286.039764921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              24
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1976",
+        "parent": {
+          "cref": "#/groups/86"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 180,
+            "bbox": {
+              "l": 54.0,
+              "t": 282.0601,
+              "r": 227.76000000000005,
+              "b": 271.039764921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              29
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1977",
+        "parent": {
+          "cref": "#/groups/86"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 180,
+            "bbox": {
+              "l": 54.0,
+              "t": 267.0601,
+              "r": 280.80000000000007,
+              "b": 256.039764921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              42
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1978",
+        "parent": {
+          "cref": "#/groups/86"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 180,
+            "bbox": {
+              "l": 54.0,
+              "t": 252.06010000000003,
+              "r": 218.40000000000006,
+              "b": 241.03976492146597,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              28
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1979",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 180,
+            "bbox": {
+              "l": 54.0,
+              "t": 224.0761,
+              "r": 440.724,
+              "b": 154.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              307
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1980",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 180,
+            "bbox": {
+              "l": 54.0,
+              "t": 149.0761,
+              "r": 434.3280000000001,
+              "b": 109.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              163
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Pipelining projects reduces WIP:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

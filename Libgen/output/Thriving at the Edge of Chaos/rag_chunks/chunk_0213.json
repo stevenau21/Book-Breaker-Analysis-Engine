@@ -1,0 +1,255 @@
+{
+  "chunk_id": 213,
+  "text": "Applying the idea of aggregation, the padding associated with each task is removed and put into a pool, called a buffer. Creating the pool of time at the end of the project doesn't extend the length of the project, because the pool comes from time removed from the individual tasks.\nA buffer is analogous to a shock absorber in a car. Without suspension, the ride would be jarring and could result in damage to the car and its passengers. The amount of buffer required is a function of:\n- ◾ The desired ride.\n- ◾ The condition of the road.\nSo, if you want to make sure you get a smooth ride (projects are always completed on time), you need to make sure that the size of your buffer is capable of dealing with the condition of the road (the amount of uncertainty in the estimate).\nIn fact, when safety time is aggregated it can be significantly reduced and still provide a greater amount of protection. When risk is pooled, less total coverage is needed than if the risk is spread because not all takes are going to be late. Pooling project contingency typically requires about one-  third less\n◾\ntime contingency in order to stabilize a project timeline against uncertainty than when risk coverage is spread.\nThe project due date is protected as long as the accumulated lateness along any one critical path is less than the completion buffer.",
+  "enriched_text": "Buffers\nApplying the idea of aggregation, the padding associated with each task is removed and put into a pool, called a buffer. Creating the pool of time at the end of the project doesn't extend the length of the project, because the pool comes from time removed from the individual tasks.\nA buffer is analogous to a shock absorber in a car. Without suspension, the ride would be jarring and could result in damage to the car and its passengers. The amount of buffer required is a function of:\n- ◾ The desired ride.\n- ◾ The condition of the road.\nSo, if you want to make sure you get a smooth ride (projects are always completed on time), you need to make sure that the size of your buffer is capable of dealing with the condition of the road (the amount of uncertainty in the estimate).\nIn fact, when safety time is aggregated it can be significantly reduced and still provide a greater amount of protection. When risk is pooled, less total coverage is needed than if the risk is spread because not all takes are going to be late. Pooling project contingency typically requires about one-  third less\n◾\ntime contingency in order to stabilize a project timeline against uncertainty than when risk coverage is spread.\nThe project due date is protected as long as the accumulated lateness along any one critical path is less than the completion buffer.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1604",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 139,
+            "bbox": {
+              "l": 54.0,
+              "t": 615.2502,
+              "r": 443.46000000000004,
+              "b": 560.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              282
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1605",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 139,
+            "bbox": {
+              "l": 54.0,
+              "t": 278.6921,
+              "r": 439.62,
+              "b": 238.9732844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              203
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1606",
+        "parent": {
+          "cref": "#/groups/67"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 139,
+            "bbox": {
+              "l": 54.0,
+              "t": 219.67610000000002,
+              "r": 165.84000000000003,
+              "b": 208.65576492146596,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              19
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1607",
+        "parent": {
+          "cref": "#/groups/67"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 139,
+            "bbox": {
+              "l": 54.0,
+              "t": 204.67610000000002,
+              "r": 214.56000000000003,
+              "b": 193.65576492146602,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              28
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1608",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 139,
+            "bbox": {
+              "l": 54.0,
+              "t": 176.69209999999998,
+              "r": 451.29600000000016,
+              "b": 121.97328448883661,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              240
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1609",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 139,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 116.69209999999998,
+              "r": 453.096,
+              "b": 61.97328448883661,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              313
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1612",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 140,
+            "bbox": {
+              "l": 419.1535,
+              "t": 678.5101000000001,
+              "r": 424.7135,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1613",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 140,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 443.68800000000005,
+              "b": 616.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              112
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1614",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 140,
+            "bbox": {
+              "l": 54.0,
+              "t": 611.0761,
+              "r": 429.13199999999995,
+              "b": 586.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              133
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Buffers"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

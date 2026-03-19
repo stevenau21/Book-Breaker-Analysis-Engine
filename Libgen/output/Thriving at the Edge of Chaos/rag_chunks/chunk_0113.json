@@ -1,0 +1,125 @@
+{
+  "chunk_id": 113,
+  "text": "Never in the history of the world have we faced so much complexity combined with so much incompetence in understanding its properties.\nNassim Taleb, Black Swan\nCAS have a number of linked attributes or properties. Because the attributes are all linked, it is impossible to identify the starting point for the list of attributes. Each attribute can be seen to be both a cause and effect of the other attributes. The attributes listed are all in stark contrast to the implicit assumptions underlying traditional management and Newtonian science. 2\nBy understanding the fundamental properties of a CAS, you are able to come up with solutions that work with the CAS rather than against it.",
+  "enriched_text": "The Properties of a CAS\nNever in the history of the world have we faced so much complexity combined with so much incompetence in understanding its properties.\nNassim Taleb, Black Swan\nCAS have a number of linked attributes or properties. Because the attributes are all linked, it is impossible to identify the starting point for the list of attributes. Each attribute can be seen to be both a cause and effect of the other attributes. The attributes listed are all in stark contrast to the implicit assumptions underlying traditional management and Newtonian science. 2\nBy understanding the fundamental properties of a CAS, you are able to come up with solutions that work with the CAS rather than against it.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/941",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 77,
+            "bbox": {
+              "l": 78.0,
+              "t": 611.1506999999999,
+              "r": 379.44000000000005,
+              "b": 571.4318844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              134
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/942",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 77,
+            "bbox": {
+              "l": 290.664,
+              "t": 566.1506999999999,
+              "r": 425.9999999999999,
+              "b": 556.452436903376,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              24
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/943",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 77,
+            "bbox": {
+              "l": 53.99999999999997,
+              "t": 534.1467,
+              "r": 439.0320000000004,
+              "b": 449.42788448883664,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              385
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/944",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 77,
+            "bbox": {
+              "l": 54.0,
+              "t": 444.1507,
+              "r": 439.2839999999999,
+              "b": 419.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              139
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Properties of a CAS"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "chunk_id": 16,
+  "text": "Our Age of Anxiety is, in a great part, the result of trying to do today's job with yesterday's tools and yesterday's concepts.\nMarshall McLuhan\nThe number of project management systems currently flooding the marketplace is nothing short of astounding. Sadly, they all tend to be variations of the same tired thinking that hasn't changed much in decades. Most of the solutions just prop up the status quo, doing more of the same, just trying harder rather than thinking of fresh underlying assumptions.\nBut what used to be accepted wisdom no longer applies in an accelerated business world that has grown significantly more complex.\nAnd yet, for many organizations, the need to elevate project performance is critical for competitive strategy. In project-  based businesses, doing more projects faster is the way to increase revenues, profit margins, and rate of return on investments. For new product development organizations, shrinking life cycles require more projects to be done quicker with the same assets. In companies doing things like equipment installation and maintenance, cutting turnaround time and lowering manpower resources allows organizations to complete more projects on time at reduced costs. 1  And there are also many companies that are not primarily project-  based that run repetitive projects. For example, a food franchise company like Taco Bell periodically needs to install new equipment in all its thousands of stores. All of these organizations are heavily dependent on managing projects as efficiently and effectively as possible.\nAnd, now that rapid technological advancements are driving our world to higher and higher magnitudes of interconnectivity, organizations are encountering complex systems with even greater frequency and consequence. So it is more important than ever for organizations to understand complexity and consider ways in which Complexity Science can help.",
+  "enriched_text": "Introduction\nOur Age of Anxiety is, in a great part, the result of trying to do today's job with yesterday's tools and yesterday's concepts.\nMarshall McLuhan\nThe number of project management systems currently flooding the marketplace is nothing short of astounding. Sadly, they all tend to be variations of the same tired thinking that hasn't changed much in decades. Most of the solutions just prop up the status quo, doing more of the same, just trying harder rather than thinking of fresh underlying assumptions.\nBut what used to be accepted wisdom no longer applies in an accelerated business world that has grown significantly more complex.\nAnd yet, for many organizations, the need to elevate project performance is critical for competitive strategy. In project-  based businesses, doing more projects faster is the way to increase revenues, profit margins, and rate of return on investments. For new product development organizations, shrinking life cycles require more projects to be done quicker with the same assets. In companies doing things like equipment installation and maintenance, cutting turnaround time and lowering manpower resources allows organizations to complete more projects on time at reduced costs. 1  And there are also many companies that are not primarily project-  based that run repetitive projects. For example, a food franchise company like Taco Bell periodically needs to install new equipment in all its thousands of stores. All of these organizations are heavily dependent on managing projects as efficiently and effectively as possible.\nAnd, now that rapid technological advancements are driving our world to higher and higher magnitudes of interconnectivity, organizations are encountering complex systems with even greater frequency and consequence. So it is more important than ever for organizations to understand complexity and consider ways in which Complexity Science can help.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/239",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 26,
+            "bbox": {
+              "l": 78.0,
+              "t": 479.512,
+              "r": 408.00000000000017,
+              "b": 454.7931844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              127
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/240",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 26,
+            "bbox": {
+              "l": 328.79999999999995,
+              "t": 449.512,
+              "r": 425.99999999999994,
+              "b": 439.813736903376,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/241",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 26,
+            "bbox": {
+              "l": 54.0,
+              "t": 417.508,
+              "r": 441.12000000000006,
+              "b": 347.78918448883667,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              357
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/242",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 26,
+            "bbox": {
+              "l": 54.0,
+              "t": 342.508,
+              "r": 452.6039999999998,
+              "b": 317.78918448883667,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              129
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/243",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 26,
+            "bbox": {
+              "l": 53.99969999999999,
+              "t": 312.508,
+              "r": 452.9039999999997,
+              "b": 137.7931844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              929
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/244",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 26,
+            "bbox": {
+              "l": 53.999700000000004,
+              "t": 132.51199999999994,
+              "r": 450.20369999999974,
+              "b": 62.79318448883669,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              347
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Introduction"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "chunk_id": 230,
+  "text": "The solution is not about removing due dates - it's about improving the way work gets done such that due dates for tasks become irrelevant.",
+  "enriched_text": "The Solution\nThe solution is not about removing due dates - it's about improving the way work gets done such that due dates for tasks become irrelevant.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1736",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 155,
+            "bbox": {
+              "l": 78.0,
+              "t": 536.0761,
+              "r": 415.92000000000013,
+              "b": 496.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              139
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Solution"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

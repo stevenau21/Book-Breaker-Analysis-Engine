@@ -1,0 +1,47 @@
+{
+  "chunk_id": 86,
+  "text": "The first movement away from Newtonianism and Scientific Management came with the emergence of Systems Thinking.",
+  "enriched_text": "Systems Thinking\nThe first movement away from Newtonianism and Scientific Management came with the emergence of Systems Thinking.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/567",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 56,
+            "bbox": {
+              "l": 54.0,
+              "t": 610.8235999999999,
+              "r": 434.09999999999997,
+              "b": 585.7807844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              112
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Systems Thinking"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

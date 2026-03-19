@@ -1,0 +1,503 @@
+{
+  "chunk_id": 175,
+  "text": "We could have had thousands of elements in the periodic table. DNA could have had millions of different bases. We could have designed computers to store files with 0s, 1s and 2s.\nBut that's not what happened. The best-  designed, most elegant systems are simple yet powerful. Simplicity gives them reliability, and a clever arrangement of parts gives them power.\nOther examples of this include the following:\n- ◾ An  infinite  array  of  colors  can  be  constructed  from  just  four:  cyan (a  shade  of  blue),  magenta,  yellow,  and  black  -  what  printers  and designers call 'CMYK'.\n- ◾ Simple self-  locking building bricks (Lego) provide for a vast variety of combinations of the bricks for making structures of many different kinds and shapes.\nBy the same token, a work management platform also comprises a small number of elements that can be combined and recombined in myriad different ways to match the prevailing circumstances.\nIt doesn't matter whether that work is part of a task management, process management, or project management system. It's still just work.\nBecause, after all, what is work?\nThe definition of work is ' an activity involving mental or physical effort done in order to achieve a purpose or result '.\n'Work' is basically about turning intent into reality. If you are given a task like 'Write a report', it may be a stand-  alone task. Or it may be a step\n◾\nin a larger sequence of steps (a process). Or it may be a task in a Gantt chart as part of a project. It doesn't matter - it's still just work. Why not treat it that way?\nWhy adopt all these different approaches to work task management, project management, process management, case management, etc. when the underlying elements are simple and can be combined in any number of ways?\nWork essentially comprises three primary elements:\n1. A unit of work. What needs to be done, how long should it take, and what skills are needed to accomplish it?\n2. The flow of work. What sequence does the work follow?\n3. The timeline of work. When does the work need to be completed?\nLet's investigate these elements in more detail.",
+  "enriched_text": "The DNA of Work\nWe could have had thousands of elements in the periodic table. DNA could have had millions of different bases. We could have designed computers to store files with 0s, 1s and 2s.\nBut that's not what happened. The best-  designed, most elegant systems are simple yet powerful. Simplicity gives them reliability, and a clever arrangement of parts gives them power.\nOther examples of this include the following:\n- ◾ An  infinite  array  of  colors  can  be  constructed  from  just  four:  cyan (a  shade  of  blue),  magenta,  yellow,  and  black  -  what  printers  and designers call 'CMYK'.\n- ◾ Simple self-  locking building bricks (Lego) provide for a vast variety of combinations of the bricks for making structures of many different kinds and shapes.\nBy the same token, a work management platform also comprises a small number of elements that can be combined and recombined in myriad different ways to match the prevailing circumstances.\nIt doesn't matter whether that work is part of a task management, process management, or project management system. It's still just work.\nBecause, after all, what is work?\nThe definition of work is ' an activity involving mental or physical effort done in order to achieve a purpose or result '.\n'Work' is basically about turning intent into reality. If you are given a task like 'Write a report', it may be a stand-  alone task. Or it may be a step\n◾\nin a larger sequence of steps (a process). Or it may be a task in a Gantt chart as part of a project. It doesn't matter - it's still just work. Why not treat it that way?\nWhy adopt all these different approaches to work task management, project management, process management, case management, etc. when the underlying elements are simple and can be combined in any number of ways?\nWork essentially comprises three primary elements:\n1. A unit of work. What needs to be done, how long should it take, and what skills are needed to accomplish it?\n2. The flow of work. What sequence does the work follow?\n3. The timeline of work. When does the work need to be completed?\nLet's investigate these elements in more detail.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1355",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 113,
+            "bbox": {
+              "l": 54.0,
+              "t": 426.4281,
+              "r": 446.17199999999997,
+              "b": 386.70928448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              178
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1356",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 113,
+            "bbox": {
+              "l": 54.0,
+              "t": 381.4281,
+              "r": 439.104,
+              "b": 341.70928448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              183
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1357",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 113,
+            "bbox": {
+              "l": 69.0,
+              "t": 336.4281,
+              "r": 301.3200000000001,
+              "b": 326.70928448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              45
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1358",
+        "parent": {
+          "cref": "#/groups/49"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 113,
+            "bbox": {
+              "l": 54.0,
+              "t": 309.4161,
+              "r": 453.81600000000003,
+              "b": 268.7132844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              180
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1359",
+        "parent": {
+          "cref": "#/groups/49"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 113,
+            "bbox": {
+              "l": 54.0,
+              "t": 264.4161,
+              "r": 399.60000000000014,
+              "b": 223.71328448883662,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              161
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1360",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 113,
+            "bbox": {
+              "l": 54.0,
+              "t": 206.4321,
+              "r": 431.47199999999975,
+              "b": 166.71328448883662,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              187
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1361",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 113,
+            "bbox": {
+              "l": 69.0,
+              "t": 161.4321,
+              "r": 452.29199999999986,
+              "b": 151.71328448883662,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              73
+            ]
+          },
+          {
+            "page_no": 113,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 146.4321,
+              "r": 379.63199999999995,
+              "b": 136.71328448883662,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              74,
+              137
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1362",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 113,
+            "bbox": {
+              "l": 69.0,
+              "t": 131.4321,
+              "r": 233.53199999999998,
+              "b": 121.71328448883662,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              33
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1363",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 113,
+            "bbox": {
+              "l": 54.0,
+              "t": 116.43209999999999,
+              "r": 439.43999999999994,
+              "b": 91.71328448883662,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              123
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1364",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 113,
+            "bbox": {
+              "l": 54.0,
+              "t": 86.43209999999999,
+              "r": 441.8639999999998,
+              "b": 61.71328448883662,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              153
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1367",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 114,
+            "bbox": {
+              "l": 423.3824,
+              "t": 678.5101000000001,
+              "r": 428.9424,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1368",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 114,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 450.37199999999996,
+              "b": 601.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              170
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1369",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 114,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 596.0761,
+              "r": 432.792,
+              "b": 541.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              210
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1370",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 114,
+            "bbox": {
+              "l": 69.0,
+              "t": 536.0761,
+              "r": 333.576,
+              "b": 526.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              50
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1371",
+        "parent": {
+          "cref": "#/groups/50"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 114,
+            "bbox": {
+              "l": 63.995999999999995,
+              "t": 506.07610000000005,
+              "r": 453.8400000000003,
+              "b": 481.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              111
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1372",
+        "parent": {
+          "cref": "#/groups/50"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 114,
+            "bbox": {
+              "l": 63.995999999999995,
+              "t": 476.07610000000005,
+              "r": 382.8840000000002,
+              "b": 466.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              56
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1373",
+        "parent": {
+          "cref": "#/groups/50"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 114,
+            "bbox": {
+              "l": 63.995999999999995,
+              "t": 461.07610000000005,
+              "r": 379.52400000000006,
+              "b": 436.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              65
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1374",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 114,
+            "bbox": {
+              "l": 54.0,
+              "t": 419.07610000000005,
+              "r": 291.09600000000006,
+              "b": 409.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              48
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The DNA of Work"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,359 @@
+{
+  "chunk_id": 305,
+  "text": "The buffer chart is updated automatically as the status is reported, and the manager is alerted automatically if there is a boundary cross-  over in the fever chart. This provides an early warning if there is going to be a potential consumption of buffer.\nIn this example, the estimated completion based on four days more to complete the task will take the project into the red buffer area, so you can begin implementing recovery plans before this happens.\n'Remaining Duration' reporting:\n- ◾ Provides a more accurate/realistic picture.\n- ◾ Focuses the task worker by requiring evaluation of time remaining.\n- ◾ Provides real status - the safety contingency is visible.\nThere are two follow-  up questions that should be asked:\n1. What is holding you up?\n2. What help would be useful?\nThe project buffer, together with the status of current tasks being based on remaining duration, gives us two key measurements:\n- ◾ How much contingency is left? (What is my current project status?)\n- ◾ How far are we in the project? (Is overall progress on the project satisfactory?)\nThe key is to track the only most meaningful measure of project status: When will the project actually be complete? Managed properly, the estimate to complete (remaining duration) becomes a fresh commitment from the task owner to the project as a whole to achieve a specific, short-  term, and measurable result. It prompts asking: What can we do to help?",
+  "enriched_text": "Management Early Warning\nThe buffer chart is updated automatically as the status is reported, and the manager is alerted automatically if there is a boundary cross-  over in the fever chart. This provides an early warning if there is going to be a potential consumption of buffer.\nIn this example, the estimated completion based on four days more to complete the task will take the project into the red buffer area, so you can begin implementing recovery plans before this happens.\n'Remaining Duration' reporting:\n- ◾ Provides a more accurate/realistic picture.\n- ◾ Focuses the task worker by requiring evaluation of time remaining.\n- ◾ Provides real status - the safety contingency is visible.\nThere are two follow-  up questions that should be asked:\n1. What is holding you up?\n2. What help would be useful?\nThe project buffer, together with the status of current tasks being based on remaining duration, gives us two key measurements:\n- ◾ How much contingency is left? (What is my current project status?)\n- ◾ How far are we in the project? (Is overall progress on the project satisfactory?)\nThe key is to track the only most meaningful measure of project status: When will the project actually be complete? Managed properly, the estimate to complete (remaining duration) becomes a fresh commitment from the task owner to the project as a whole to achieve a specific, short-  term, and measurable result. It prompts asking: What can we do to help?",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2291",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 210,
+            "bbox": {
+              "l": 54.0,
+              "t": 290.7832,
+              "r": 451.74000000000007,
+              "b": 236.0643844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              255
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2293",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 211,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 428.0759999999998,
+              "b": 600.7778369033762,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              200
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2294",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 211,
+            "bbox": {
+              "l": 69.0,
+              "t": 595.1761000000001,
+              "r": 234.4080000000002,
+              "b": 585.4572844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              31
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2295",
+        "parent": {
+          "cref": "#/groups/106"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 211,
+            "bbox": {
+              "l": 54.0,
+              "t": 565.8601,
+              "r": 295.2000000000001,
+              "b": 554.839764921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              45
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2296",
+        "parent": {
+          "cref": "#/groups/106"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 211,
+            "bbox": {
+              "l": 54.0,
+              "t": 550.5601,
+              "r": 418.91999999999985,
+              "b": 539.539764921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              68
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2297",
+        "parent": {
+          "cref": "#/groups/106"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 211,
+            "bbox": {
+              "l": 54.0,
+              "t": 535.2601000000001,
+              "r": 358.80000000000024,
+              "b": 524.239764921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              59
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2298",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 211,
+            "bbox": {
+              "l": 54.0,
+              "t": 506.97610000000003,
+              "r": 343.94400000000013,
+              "b": 497.25728448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              57
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2299",
+        "parent": {
+          "cref": "#/groups/107"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 211,
+            "bbox": {
+              "l": 63.996,
+              "t": 476.6761,
+              "r": 204.24000000000004,
+              "b": 466.9572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              26
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2300",
+        "parent": {
+          "cref": "#/groups/107"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 211,
+            "bbox": {
+              "l": 63.996,
+              "t": 461.3761,
+              "r": 222.96000000000004,
+              "b": 451.6572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              29
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2301",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 211,
+            "bbox": {
+              "l": 54.0,
+              "t": 434.07610000000005,
+              "r": 443.5560000000002,
+              "b": 409.05728448883673,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              127
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2302",
+        "parent": {
+          "cref": "#/groups/108"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 211,
+            "bbox": {
+              "l": 54.0,
+              "t": 389.4601,
+              "r": 423.84000000000003,
+              "b": 378.43976492146595,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              68
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2303",
+        "parent": {
+          "cref": "#/groups/108"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 211,
+            "bbox": {
+              "l": 54.0,
+              "t": 374.16010000000006,
+              "r": 418.56,
+              "b": 348.1572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              83
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2304",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 211,
+            "bbox": {
+              "l": 54.0,
+              "t": 330.57610000000005,
+              "r": 447.62399999999997,
+              "b": 259.65728448883675,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              355
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Management Early Warning"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "chunk_id": 9,
+  "text": "I think the next century will be the century of complexity. Stephen Hawking, January 2000\nComplexity in business is a fast-  growing problem. Inflexibility, and the inability to quickly adapt to changing circumstances, are chronic inhibitors to the success of every organization. In this increasingly dynamic and unpredictable world, workers must respond to constant change and deal with an environment full of exceptions. These problems are becoming more critical as companies face tougher competition, expand globally, increase outsourcing, and need to cope with an increasingly chaotic world.\nCompanies are operating in vastly more complex conditions than existed just a decade ago, with the emergence of new technologies, greater customer variety, global operations, and shifting regulations. Many are discovering that the frameworks and strategies they commonly turn to are no longer effective. Companies need fresh insights.\nThe organization pays for this complexity in delayed time-  to-market, slow customer response, and decreased productivity.\nFor many organizations, the way in which projects are managed is a fundamental factor in how well they can prosper in today's marketplace. By improving efficiency, driving productivity, and reducing costs, organizations can increase throughput, improve service, and bring new products to market faster.\nUnfortunately, the current solutions available to companies for managing projects in this environment have limited capacity to meet these challenges effectively and are unlikely to have the kind of impact they need. Tweaking the current project environment may provide some minimal gains, but to have a real impact requires a change in mindset.",
+  "enriched_text": "Overview\nI think the next century will be the century of complexity. Stephen Hawking, January 2000\nComplexity in business is a fast-  growing problem. Inflexibility, and the inability to quickly adapt to changing circumstances, are chronic inhibitors to the success of every organization. In this increasingly dynamic and unpredictable world, workers must respond to constant change and deal with an environment full of exceptions. These problems are becoming more critical as companies face tougher competition, expand globally, increase outsourcing, and need to cope with an increasingly chaotic world.\nCompanies are operating in vastly more complex conditions than existed just a decade ago, with the emergence of new technologies, greater customer variety, global operations, and shifting regulations. Many are discovering that the frameworks and strategies they commonly turn to are no longer effective. Companies need fresh insights.\nThe organization pays for this complexity in delayed time-  to-market, slow customer response, and decreased productivity.\nFor many organizations, the way in which projects are managed is a fundamental factor in how well they can prosper in today's marketplace. By improving efficiency, driving productivity, and reducing costs, organizations can increase throughput, improve service, and bring new products to market faster.\nUnfortunately, the current solutions available to companies for managing projects in this environment have limited capacity to meet these challenges effectively and are unlikely to have the kind of impact they need. Tweaking the current project environment may provide some minimal gains, but to have a real impact requires a change in mindset.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/202",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 22,
+            "bbox": {
+              "l": 78.0,
+              "t": 479.512,
+              "r": 426.012,
+              "b": 454.813736903376,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              89
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/203",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 22,
+            "bbox": {
+              "l": 54.0,
+              "t": 434.512,
+              "r": 450.45599999999985,
+              "b": 334.7931844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              505
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/204",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 22,
+            "bbox": {
+              "l": 54.012,
+              "t": 329.512,
+              "r": 444.168,
+              "b": 259.7931844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              334
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/205",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 22,
+            "bbox": {
+              "l": 54.012,
+              "t": 254.512,
+              "r": 452.2319999999999,
+              "b": 229.7931844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              122
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/206",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 22,
+            "bbox": {
+              "l": 54.01199999999999,
+              "t": 224.512,
+              "r": 452.484,
+              "b": 154.7931844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              302
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/207",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 22,
+            "bbox": {
+              "l": 54.01199999999999,
+              "t": 149.51199999999994,
+              "r": 447.204,
+              "b": 79.79318448883669,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              344
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Overview"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

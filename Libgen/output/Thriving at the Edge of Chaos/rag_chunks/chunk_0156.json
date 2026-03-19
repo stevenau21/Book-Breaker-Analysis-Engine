@@ -1,0 +1,125 @@
+{
+  "chunk_id": 156,
+  "text": "The simple domain is characterized by the following attributes:\n- ◾ There are known cause-  and-effect relationships, and these relationships are repeatable, perceivable, predictable, and can be determined in advance.\n- ◾ Activities can usually be codified and documented into standard operating procedures and work instructions, and may even be automated.\n- ◾ Best suited for command-  and control style of management.",
+  "enriched_text": "The Simple Domain\nThe simple domain is characterized by the following attributes:\n- ◾ There are known cause-  and-effect relationships, and these relationships are repeatable, perceivable, predictable, and can be determined in advance.\n- ◾ Activities can usually be codified and documented into standard operating procedures and work instructions, and may even be automated.\n- ◾ Best suited for command-  and control style of management.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1230",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 101,
+            "bbox": {
+              "l": 54.0,
+              "t": 469.0761,
+              "r": 377.5800000000002,
+              "b": 459.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              63
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1231",
+        "parent": {
+          "cref": "#/groups/39"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 101,
+            "bbox": {
+              "l": 54.0,
+              "t": 440.0601,
+              "r": 453.828,
+              "b": 414.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              151
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1232",
+        "parent": {
+          "cref": "#/groups/39"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 101,
+            "bbox": {
+              "l": 54.0,
+              "t": 410.0601,
+              "r": 414.48000000000025,
+              "b": 369.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              136
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1233",
+        "parent": {
+          "cref": "#/groups/39"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 101,
+            "bbox": {
+              "l": 54.0,
+              "t": 365.0601,
+              "r": 385.20000000000005,
+              "b": 354.039764921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              60
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Simple Domain"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

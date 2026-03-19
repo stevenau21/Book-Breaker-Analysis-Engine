@@ -1,0 +1,73 @@
+{
+  "chunk_id": 169,
+  "text": "The chaotic domain is one that a project manager always hopes to stay out of. You enter the chaotic domain when something happens that is completely out of the ordinary and has an immediate impact on the course of the project, and must therefore be dealt with immediately.\nExamples include a dramatic change in resource availability, a significant change in the requirements, a cataclysmic event of some kind (what insurance companies call an 'Act of God'), etc.",
+  "enriched_text": "The Chaotic Domain\nThe chaotic domain is one that a project manager always hopes to stay out of. You enter the chaotic domain when something happens that is completely out of the ordinary and has an immediate impact on the course of the project, and must therefore be dealt with immediately.\nExamples include a dramatic change in resource availability, a significant change in the requirements, a cataclysmic event of some kind (what insurance companies call an 'Act of God'), etc.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1316",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 110,
+            "bbox": {
+              "l": 54.0,
+              "t": 521.0761,
+              "r": 444.5039999999999,
+              "b": 466.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              272
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1317",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 110,
+            "bbox": {
+              "l": 54.0,
+              "t": 461.07610000000005,
+              "r": 446.55600000000004,
+              "b": 421.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              189
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Chaotic Domain"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

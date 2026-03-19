@@ -1,0 +1,177 @@
+{
+  "chunk_id": 343,
+  "text": "Some of the most helpful 'nudges' to be found in a project management environment include the following:\n- ◾ Instead of insisting that individual tasks finish on time, use measures that drive low work-  in-progress. You'll reduce multi-  tasking and increase ontime delivery.\n- ◾ Create enough buffer (typically 50 percent of total task time) to ensure that work flows without interruption. Placing buffer time\n◾\n- where paths intersect keeps people from waiting for hand-  offs, and allows work to progress unimpeded.\n- ◾ Whereas individual tasks may be late, make the project due date sacrosanct. Analyzing the reasons behind buffer consumption will help managers respond to the root causes of delays and keep the overall project on schedule.",
+  "enriched_text": "Examples of Positive Nudging in a Project Management Environment\nSome of the most helpful 'nudges' to be found in a project management environment include the following:\n- ◾ Instead of insisting that individual tasks finish on time, use measures that drive low work-  in-progress. You'll reduce multi-  tasking and increase ontime delivery.\n- ◾ Create enough buffer (typically 50 percent of total task time) to ensure that work flows without interruption. Placing buffer time\n◾\n- where paths intersect keeps people from waiting for hand-  offs, and allows work to progress unimpeded.\n- ◾ Whereas individual tasks may be late, make the project due date sacrosanct. Analyzing the reasons behind buffer consumption will help managers respond to the root causes of delays and keep the overall project on schedule.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2598",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 237,
+            "bbox": {
+              "l": 54.0,
+              "t": 178.288,
+              "r": 431.3279999999999,
+              "b": 153.18518448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              104
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2599",
+        "parent": {
+          "cref": "#/groups/136"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 237,
+            "bbox": {
+              "l": 54.0,
+              "t": 133.50400000000002,
+              "r": 453.82800000000003,
+              "b": 92.0331844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              168
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2600",
+        "parent": {
+          "cref": "#/groups/136"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 237,
+            "bbox": {
+              "l": 54.0,
+              "t": 87.35199999999998,
+              "r": 414.0000000000001,
+              "b": 61.26518448883667,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              132
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2603",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 238,
+            "bbox": {
+              "l": 418.6845,
+              "t": 678.5101000000001,
+              "r": 424.2445,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2604",
+        "parent": {
+          "cref": "#/groups/137"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 238,
+            "bbox": {
+              "l": 78.0,
+              "t": 641.0761,
+              "r": 409.20000000000005,
+              "b": 616.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              103
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2605",
+        "parent": {
+          "cref": "#/groups/137"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 238,
+            "bbox": {
+              "l": 54.0,
+              "t": 612.0601,
+              "r": 423.3600000000003,
+              "b": 556.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              223
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Examples of Positive Nudging in a Project Management Environment"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

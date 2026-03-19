@@ -1,0 +1,203 @@
+{
+  "chunk_id": 185,
+  "text": "Modularity is ubiquitous in Complex Adaptive Systems. The CAS concept of 'chunking' simply means that a good approach to building complex systems is to start small. Experiment to get pieces that work, and then link the pieces together. Complex systems emerge out of the links among simple systems that work well and are capable of operating independently, but interact with their environment as a single unit. They provide the most widespread means of complexity, in both natural and artificial systems.\nModules are small, simple, stand-  alone processes designed to do one thing well. A module is a self-  contained collection of functionality that delivers a predetermined result, like 'Customer credit history verification', or 'Contract approval'. It is typically made up of multiple tasks performed by multiple people, usually in a predefined sequence, and can include any number of other modules. In work management, a module is a process.\nDynamic reorganization is greatly facilitated by modularity. This means small units that can combine and recombine, or even split off and reform with ease. Not so small that there is no coherence, but small enough for recombination. Processes are componentized as reusable services. So any\nprocess can be a parent, child, or linked process. This allows the system to dynamically organize and reorganize processes on the fly, like Lego blocks. And once combined, it is easy to replace some of the modules without breaking the whole end-  to-end process.\nModularity provides a sense of security instead of having a blueprint , even though it's easier to spend time refining a blueprint than it is to accept that there is much uncertainty about what action is required and what outcomes will be achieved.\nTherefore, modularizing your capabilities is critical. Take your offering - whether a physical good, intangible service, or memorable experience - and break it apart into modular elements like Lego building bricks. With Lego you can build anything you want, thanks to the large number of modules (with different sizes, different shapes, different colors) and the simple and elegant linkage system for snapping them together. And once combined into a system, it is easy to replace some of the modules without breaking the whole system.\nIn CAS terms , a module provides a containing boundary which defines the 'self  ' that develops during the self-  organizing process. The containing boundary has the role to direct self-  organization to value creation.",
+  "enriched_text": "Complex systems emerge out of simple systems that work well.\nModularity is ubiquitous in Complex Adaptive Systems. The CAS concept of 'chunking' simply means that a good approach to building complex systems is to start small. Experiment to get pieces that work, and then link the pieces together. Complex systems emerge out of the links among simple systems that work well and are capable of operating independently, but interact with their environment as a single unit. They provide the most widespread means of complexity, in both natural and artificial systems.\nModules are small, simple, stand-  alone processes designed to do one thing well. A module is a self-  contained collection of functionality that delivers a predetermined result, like 'Customer credit history verification', or 'Contract approval'. It is typically made up of multiple tasks performed by multiple people, usually in a predefined sequence, and can include any number of other modules. In work management, a module is a process.\nDynamic reorganization is greatly facilitated by modularity. This means small units that can combine and recombine, or even split off and reform with ease. Not so small that there is no coherence, but small enough for recombination. Processes are componentized as reusable services. So any\nprocess can be a parent, child, or linked process. This allows the system to dynamically organize and reorganize processes on the fly, like Lego blocks. And once combined, it is easy to replace some of the modules without breaking the whole end-  to-end process.\nModularity provides a sense of security instead of having a blueprint , even though it's easier to spend time refining a blueprint than it is to accept that there is much uncertainty about what action is required and what outcomes will be achieved.\nTherefore, modularizing your capabilities is critical. Take your offering - whether a physical good, intangible service, or memorable experience - and break it apart into modular elements like Lego building bricks. With Lego you can build anything you want, thanks to the large number of modules (with different sizes, different shapes, different colors) and the simple and elegant linkage system for snapping them together. And once combined into a system, it is easy to replace some of the modules without breaking the whole system.\nIn CAS terms , a module provides a containing boundary which defines the 'self  ' that develops during the self-  organizing process. The containing boundary has the role to direct self-  organization to value creation.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1435",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 121,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 267.07210000000003,
+              "r": 453.7320000000001,
+              "b": 167.35328448883672,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              503
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1436",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 121,
+            "bbox": {
+              "l": 53.99999999999997,
+              "t": 162.07209999999998,
+              "r": 453.7920000000002,
+              "b": 62.35328448883661,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              441
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1438",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 122,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 452.328,
+              "b": 586.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              289
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1440",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 123,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 446.29200000000014,
+              "b": 586.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              262
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1441",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 123,
+            "bbox": {
+              "l": 54.0,
+              "t": 581.0761,
+              "r": 451.06800000000015,
+              "b": 526.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              248
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1442",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 123,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 521.0761,
+              "r": 446.5559999999999,
+              "b": 406.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              534
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1443",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 123,
+            "bbox": {
+              "l": 54.0,
+              "t": 401.07610000000005,
+              "r": 447.4560000000002,
+              "b": 361.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              219
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Complex systems emerge out of simple systems that work well."
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

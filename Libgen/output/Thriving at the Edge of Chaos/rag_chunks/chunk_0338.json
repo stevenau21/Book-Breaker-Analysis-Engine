@@ -1,0 +1,151 @@
+{
+  "chunk_id": 338,
+  "text": "Eliminating (or at least reducing) multi-  tasking results in a significant improvement in the ability to predict the duration of a specific task. There are many ways in which multi-  tasking can be reduced, including adopting a relay race ethos, and most importantly by reducing WIP.\nPeople can easily be involved with more than one project without multi-  tasking as long as they complete the individual tasks they are involved in before moving to the other project's task. If, however, they bounce back and forth, both projects suffer due to the time spent on the other one.\n- ◾ When someone starts a task, they stick to it until it's completed.\n- ◾ Each task starts only when the right resource is available and the prerequisite tasks are complete.\n- ◾ Each task is completed as quickly as possible.",
+  "enriched_text": "The Solution\nEliminating (or at least reducing) multi-  tasking results in a significant improvement in the ability to predict the duration of a specific task. There are many ways in which multi-  tasking can be reduced, including adopting a relay race ethos, and most importantly by reducing WIP.\nPeople can easily be involved with more than one project without multi-  tasking as long as they complete the individual tasks they are involved in before moving to the other project's task. If, however, they bounce back and forth, both projects suffer due to the time spent on the other one.\n- ◾ When someone starts a task, they stick to it until it's completed.\n- ◾ Each task starts only when the right resource is available and the prerequisite tasks are complete.\n- ◾ Each task is completed as quickly as possible.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2549",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 232,
+            "bbox": {
+              "l": 53.98799999999997,
+              "t": 461.0761,
+              "r": 448.75200000000007,
+              "b": 406.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              284
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2550",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 232,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 401.0761,
+              "r": 445.4880000000005,
+              "b": 331.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              292
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2551",
+        "parent": {
+          "cref": "#/groups/132"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 232,
+            "bbox": {
+              "l": 54.0,
+              "t": 312.0601,
+              "r": 409.20000000000016,
+              "b": 301.039764921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              68
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2552",
+        "parent": {
+          "cref": "#/groups/132"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 232,
+            "bbox": {
+              "l": 54.0,
+              "t": 297.0601,
+              "r": 418.8000000000001,
+              "b": 271.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              101
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2553",
+        "parent": {
+          "cref": "#/groups/132"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 232,
+            "bbox": {
+              "l": 54.0,
+              "t": 267.0601,
+              "r": 316.3200000000001,
+              "b": 256.039764921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              48
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Solution"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

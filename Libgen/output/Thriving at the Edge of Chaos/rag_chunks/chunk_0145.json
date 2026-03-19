@@ -1,0 +1,203 @@
+{
+  "chunk_id": 145,
+  "text": "Cemex loads its fleets of cement trucks each morning and dispatches them with no preordained destination.\nThe trick lies in how they make their rounds. Like ants scavenging a territory, they are guided to their destination by simple rules.\n- ◾ Rule  #1:  Deliver  as  much  cement  as  rapidly  as  possible  to  as  many costumers as possible.\n- ◾ Rule #2: Avoid duplication of effort by staying as far away from other cement trucks as possible.\nCemex provided GPS real-  time location signals from every truck, massive telecommunications throughout the company, and full information available to drivers and dispatchers, with the authority to act on it.\nThe result:\nAn on-  time delivery rate of 98 percent, with just a two-  hour window, and a promise of a 20 percent discount if your delivery is late, as well as less wastage of hardened cement and much happier customers.",
+  "enriched_text": "How It Works\nCemex loads its fleets of cement trucks each morning and dispatches them with no preordained destination.\nThe trick lies in how they make their rounds. Like ants scavenging a territory, they are guided to their destination by simple rules.\n- ◾ Rule  #1:  Deliver  as  much  cement  as  rapidly  as  possible  to  as  many costumers as possible.\n- ◾ Rule #2: Avoid duplication of effort by staying as far away from other cement trucks as possible.\nCemex provided GPS real-  time location signals from every truck, massive telecommunications throughout the company, and full information available to drivers and dispatchers, with the authority to act on it.\nThe result:\nAn on-  time delivery rate of 98 percent, with just a two-  hour window, and a promise of a 20 percent discount if your delivery is late, as well as less wastage of hardened cement and much happier customers.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1154",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 95,
+            "bbox": {
+              "l": 54.0,
+              "t": 523.0761,
+              "r": 442.42800000000005,
+              "b": 498.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              105
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1155",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 95,
+            "bbox": {
+              "l": 54.0,
+              "t": 493.07610000000005,
+              "r": 424.872,
+              "b": 468.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              133
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1156",
+        "parent": {
+          "cref": "#/groups/29"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 95,
+            "bbox": {
+              "l": 54.0,
+              "t": 449.06010000000003,
+              "r": 453.84000000000015,
+              "b": 423.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              102
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1157",
+        "parent": {
+          "cref": "#/groups/29"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 95,
+            "bbox": {
+              "l": 54.0,
+              "t": 419.06010000000003,
+              "r": 411.59999999999997,
+              "b": 393.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              99
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1158",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 95,
+            "bbox": {
+              "l": 54.0,
+              "t": 376.07610000000005,
+              "r": 446.97600000000006,
+              "b": 336.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              208
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1159",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 95,
+            "bbox": {
+              "l": 69.0,
+              "t": 331.07610000000005,
+              "r": 123.17999999999998,
+              "b": 321.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1160",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 95,
+            "bbox": {
+              "l": 54.0,
+              "t": 316.07610000000005,
+              "r": 451.5240000000001,
+              "b": 276.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              208
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How It Works"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

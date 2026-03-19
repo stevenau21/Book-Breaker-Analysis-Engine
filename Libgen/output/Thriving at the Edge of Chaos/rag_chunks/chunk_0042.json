@@ -1,0 +1,99 @@
+{
+  "chunk_id": 42,
+  "text": "Many organizations assume that project problems are due to lack of skill and knowledge among project managers and teams. So the most common approach to the problem is training, education, and employing very experienced project managers.\n'Great fire-  fighters' working on projects are the dream of many organizations. If we just had enough of the right people on the team, and enough 'A players' who could 'pull this off  ', then we could keep projects on track. If we've got people capable of juggling all the complexity, and readjusting everything whenever unexpected events occur, then maybe we'll get more certain outcomes.\nThere's no question that more capable people are better than less capable people at patching and closing the gaps and disturbances in a project. But what do you think would be the outcome if the project system itself rather than the people were better able to absorb that uncertainty and complexity the way a building's seismic dampeners do in an earthquake?",
+  "enriched_text": "Hire 'Great Individuals' Capable of Absorbing the Complexity of Unknowns\nMany organizations assume that project problems are due to lack of skill and knowledge among project managers and teams. So the most common approach to the problem is training, education, and employing very experienced project managers.\n'Great fire-  fighters' working on projects are the dream of many organizations. If we just had enough of the right people on the team, and enough 'A players' who could 'pull this off  ', then we could keep projects on track. If we've got people capable of juggling all the complexity, and readjusting everything whenever unexpected events occur, then maybe we'll get more certain outcomes.\nThere's no question that more capable people are better than less capable people at patching and closing the gaps and disturbances in a project. But what do you think would be the outcome if the project system itself rather than the people were better able to absorb that uncertainty and complexity the way a building's seismic dampeners do in an earthquake?",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/348",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 34,
+            "bbox": {
+              "l": 54.0,
+              "t": 205.0761,
+              "r": 439.60799999999995,
+              "b": 150.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              236
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/349",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 34,
+            "bbox": {
+              "l": 53.999999999999986,
+              "t": 145.0761,
+              "r": 451.3079999999999,
+              "b": 60.357284488836626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              390
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/351",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 35,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 452.35200000000026,
+              "b": 556.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              358
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Hire 'Great Individuals' Capable of Absorbing the Complexity of Unknowns"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

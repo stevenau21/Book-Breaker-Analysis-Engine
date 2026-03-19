@@ -1,0 +1,73 @@
+{
+  "chunk_id": 61,
+  "text": "There's nothing physical or expensive or even slow about paradigm change. In a single individual, it can happen in a millisecond. All it takes is a click in the mind, a new way of seeing. Of course, individuals and societies do resist challenges to their paradigm harder than they resist any other kind of change.\nBut if you are able to intervene in systems at the level of paradigm, you hit a leverage point that totally transforms the systems. This is basically the story of Uber and AirBnB. The concept of getting a ride in some stranger's car or sleeping at some stranger's apartment seemed ludicrous at first. But once people changed their thinking from 'that seems unsafe' to 'why not?', the paradigm shift was complete.",
+  "enriched_text": "A Paradigm Shift is a Powerful Change Accelerator\nThere's nothing physical or expensive or even slow about paradigm change. In a single individual, it can happen in a millisecond. All it takes is a click in the mind, a new way of seeing. Of course, individuals and societies do resist challenges to their paradigm harder than they resist any other kind of change.\nBut if you are able to intervene in systems at the level of paradigm, you hit a leverage point that totally transforms the systems. This is basically the story of Uber and AirBnB. The concept of getting a ride in some stranger's car or sleeping at some stranger's apartment seemed ludicrous at first. But once people changed their thinking from 'that seems unsafe' to 'why not?', the paradigm shift was complete.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/410",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 41,
+            "bbox": {
+              "l": 54.0,
+              "t": 538.0761,
+              "r": 445.7519999999998,
+              "b": 483.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              313
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/411",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 41,
+            "bbox": {
+              "l": 54.0,
+              "t": 478.07610000000005,
+              "r": 448.6920000000001,
+              "b": 393.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              412
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "A Paradigm Shift is a Powerful Change Accelerator"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

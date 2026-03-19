@@ -1,0 +1,158 @@
+{
+  "chunk_id": 107,
+  "text": "If you are wearing a Newtonian hat and using a Newtonian compass to navigate your way through a Quantum world, you are likely to feel frustrated and under stress most of the time. You are suffering from Newtonian Neurosis. You will not be at ease. You will suffer from dis-  ease because your actions are in conflict with reality. And, reality rules, but only 100 percent of the time.\nByron Katie, Loving What Is 3\n\n\n◾\nBy considering project management (other than planning) as complex can help deal with them, as many of what are usually identified as 'problems' to be controlled and avoided (uncertainty, variability, conflicts) are just evidence of a complex nature.",
+  "enriched_text": "Sidebar: Old Paradigm/New Paradigm\nIf you are wearing a Newtonian hat and using a Newtonian compass to navigate your way through a Quantum world, you are likely to feel frustrated and under stress most of the time. You are suffering from Newtonian Neurosis. You will not be at ease. You will suffer from dis-  ease because your actions are in conflict with reality. And, reality rules, but only 100 percent of the time.\nByron Katie, Loving What Is 3\n\n\n◾\nBy considering project management (other than planning) as complex can help deal with them, as many of what are usually identified as 'problems' to be controlled and avoided (uncertainty, variability, conflicts) are just evidence of a complex nature.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/872",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 71,
+            "bbox": {
+              "l": 77.99999999999999,
+              "t": 503.7959,
+              "r": 425.5200000000001,
+              "b": 418.7770844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              384
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/873",
+        "parent": {
+          "cref": "#/tables/8"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "caption",
+        "prov": [
+          {
+            "page_no": 71,
+            "bbox": {
+              "l": 277.968,
+              "t": 414.18654000000004,
+              "r": 426.00012,
+              "b": 403.737636903376,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              29
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/tables/8",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [
+          {
+            "cref": "#/texts/873"
+          },
+          {
+            "cref": "#/groups/23"
+          }
+        ],
+        "content_layer": "body",
+        "meta": null,
+        "label": "table",
+        "prov": [
+          {
+            "page_no": 71,
+            "bbox": {
+              "l": 52.88869094848633,
+              "t": 389.7238464355469,
+              "r": 450.8420715332031,
+              "b": 62.93597412109375,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/906",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 72,
+            "bbox": {
+              "l": 423.6415,
+              "t": 678.5101000000001,
+              "r": 429.2015,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/907",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 72,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 438.0600000000001,
+              "b": 586.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              250
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Sidebar: Old Paradigm/New Paradigm"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

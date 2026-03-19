@@ -1,0 +1,151 @@
+{
+  "chunk_id": 345,
+  "text": "If you want to teach people a way of thinking, don't bother trying to teach them. Instead, give them a tool, the use of which will lead to new ways of thinking.\nRichard Buckminster Fuller\nAnother type of nudging is implementing a project management system that users adopt.\nBy applying the lessons of CAS, we can build tools that are more robust, more innovative, self-  organizing, and that can quickly adapt to changes in the environment.\nThis is by far the simplest and fastest way to implement the ideas in this book.",
+  "enriched_text": "A CAS-  aware Project Management System\nIf you want to teach people a way of thinking, don't bother trying to teach them. Instead, give them a tool, the use of which will lead to new ways of thinking.\nRichard Buckminster Fuller\nAnother type of nudging is implementing a project management system that users adopt.\nBy applying the lessons of CAS, we can build tools that are more robust, more innovative, self-  organizing, and that can quickly adapt to changes in the environment.\nThis is by far the simplest and fastest way to implement the ideas in this book.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2611",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 239,
+            "bbox": {
+              "l": 78.0,
+              "t": 417.9507,
+              "r": 425.2800000000003,
+              "b": 378.23188448883667,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              160
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2612",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 239,
+            "bbox": {
+              "l": 283.692,
+              "t": 372.9507,
+              "r": 425.99999999999994,
+              "b": 363.252436903376,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              26
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2613",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 239,
+            "bbox": {
+              "l": 54.00000000000003,
+              "t": 340.94669999999996,
+              "r": 449.6279999999999,
+              "b": 316.22788448883665,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              85
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2614",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 239,
+            "bbox": {
+              "l": 54.0,
+              "t": 310.9467,
+              "r": 446.5800000000001,
+              "b": 271.2278844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              166
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2615",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 239,
+            "bbox": {
+              "l": 54.0,
+              "t": 265.9467,
+              "r": 422.304,
+              "b": 241.2278844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              80
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "A CAS-  aware Project Management System"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "chunk_id": 143,
+  "text": "An on-  time delivery rate of less than 35 percent, and lots of unhappy customers.",
+  "enriched_text": "The Result\nAn on-  time delivery rate of less than 35 percent, and lots of unhappy customers.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1147",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 94,
+            "bbox": {
+              "l": 54.0,
+              "t": 176.7427,
+              "r": 413.532,
+              "b": 151.87988448883664,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              82
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Result"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "chunk_id": 120,
+  "text": "Minimal Variety. Until comparatively recently, organizations coped with environmental challenges mainly by measures to reduce the variety with\n◾\nwhich they had to cope. Mass production, for example, reduced the variety of its environment by limiting the range of choice available to consumers: product standardization was essentially an extrapolation of Henry Ford's slogan that customers could have the Model T in any color so long as it was black. 8\nRequisite Variety. The Law of Requisite Variety states that the system/ person with the most flexibility of behavior will control the system - the greater the variety within the system the stronger it is.\nIf a system is to be able to deal successfully with the diversity of challenges that its environment produces, then it needs to have a repertoire of responses which is (at least) as nuanced as the problems thrown up by the environment. So a viable system is one that can handle the variability of its environment. 9\nThis requires the ability to mass customize rather than mass produce. Organizations that retain minimal variety are no longer viable.",
+  "enriched_text": "Requisite Variety\nMinimal Variety. Until comparatively recently, organizations coped with environmental challenges mainly by measures to reduce the variety with\n◾\nwhich they had to cope. Mass production, for example, reduced the variety of its environment by limiting the range of choice available to consumers: product standardization was essentially an extrapolation of Henry Ford's slogan that customers could have the Model T in any color so long as it was black. 8\nRequisite Variety. The Law of Requisite Variety states that the system/ person with the most flexibility of behavior will control the system - the greater the variety within the system the stronger it is.\nIf a system is to be able to deal successfully with the diversity of challenges that its environment produces, then it needs to have a repertoire of responses which is (at least) as nuanced as the problems thrown up by the environment. So a viable system is one that can handle the variability of its environment. 9\nThis requires the ability to mass customize rather than mass produce. Organizations that retain minimal variety are no longer viable.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1001",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 81,
+            "bbox": {
+              "l": 54.0,
+              "t": 86.0761,
+              "r": 435.80400000000003,
+              "b": 61.357284488836626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              142
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1004",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 82,
+            "bbox": {
+              "l": 423.6843,
+              "t": 678.5101000000001,
+              "r": 429.2443,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1005",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 82,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 448.81199999999995,
+              "b": 571.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              306
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1006",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 82,
+            "bbox": {
+              "l": 54.000000000000014,
+              "t": 566.0761,
+              "r": 438.6960000000001,
+              "b": 526.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              204
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1007",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 82,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 521.0761,
+              "r": 449.2320000000001,
+              "b": 451.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              315
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1008",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 82,
+            "bbox": {
+              "l": 54.0,
+              "t": 446.0761,
+              "r": 430.5,
+              "b": 421.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              133
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Requisite Variety"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

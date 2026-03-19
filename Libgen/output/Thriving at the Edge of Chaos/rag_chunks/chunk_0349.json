@@ -1,0 +1,47 @@
+{
+  "chunk_id": 349,
+  "text": "1.    Adapted from Differences between Critical Chain (CCPM) and Traditional. http://pqa.net/ProdServices/ccpm/W05002003.html.",
+  "enriched_text": "Note\n1.    Adapted from Differences between Critical Chain (CCPM) and Traditional. http://pqa.net/ProdServices/ccpm/W05002003.html.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/3028",
+        "parent": {
+          "cref": "#/groups/147"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 246,
+            "bbox": {
+              "l": 76.0,
+              "t": 328.516,
+              "r": 445.08300000000014,
+              "b": 305.60408578143364,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              126
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Note"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

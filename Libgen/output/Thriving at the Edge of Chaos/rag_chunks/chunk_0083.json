@@ -1,0 +1,177 @@
+{
+  "chunk_id": 83,
+  "text": "It's the best possible time to be alive, when almost everything you thought you knew is wrong.\nTom Stoppard, Arcadia, Act 1, Scene four\nTo shift a paradigm, we need to question the underlying assumptions that support the paradigm and replace them with something that is more likely to give us the results we are looking for. This requires killing the sacred cows upon which traditional project management is based, and indeed, by establishing a different mindset or worldview. If your worldview is based on the assumption that the earth is flat, you would think twice about setting off on an ocean voyage for fear of falling off the edge. You need to change your basic assumptions to change the outcome.\nFor example, does spending time developing a detailed plan make sense when we know things are going to change? Instead of constantly scheduling and re-  scheduling task deadlines, what if we do away with them altogether? What if we eliminate the need to match resources with constantly changing schedules and priorities, like playing a game of Tetris? What if we dispensed with Gantt charts, a 100-plus-  year-old invention designed for a different time and a different purpose, as a way to plan and manage projects? What if we recognize that percent complete is a subjective, backward-  looking metric that isn't much better than a set of random numbers?\nOnly by asking questions like these will we be able to shift the paradigm that governs how we currently manage work in the enterprise, and replace\nit with a radically different solution that is much better suited to the needs of the twenty-  first-century organization.",
+  "enriched_text": "Killing Sacred Cows\nIt's the best possible time to be alive, when almost everything you thought you knew is wrong.\nTom Stoppard, Arcadia, Act 1, Scene four\nTo shift a paradigm, we need to question the underlying assumptions that support the paradigm and replace them with something that is more likely to give us the results we are looking for. This requires killing the sacred cows upon which traditional project management is based, and indeed, by establishing a different mindset or worldview. If your worldview is based on the assumption that the earth is flat, you would think twice about setting off on an ocean voyage for fear of falling off the edge. You need to change your basic assumptions to change the outcome.\nFor example, does spending time developing a detailed plan make sense when we know things are going to change? Instead of constantly scheduling and re-  scheduling task deadlines, what if we do away with them altogether? What if we eliminate the need to match resources with constantly changing schedules and priorities, like playing a game of Tetris? What if we dispensed with Gantt charts, a 100-plus-  year-old invention designed for a different time and a different purpose, as a way to plan and manage projects? What if we recognize that percent complete is a subjective, backward-  looking metric that isn't much better than a set of random numbers?\nOnly by asking questions like these will we be able to shift the paradigm that governs how we currently manage work in the enterprise, and replace\nit with a radically different solution that is much better suited to the needs of the twenty-  first-century organization.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/529",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 53,
+            "bbox": {
+              "l": 78.0,
+              "t": 401.0761,
+              "r": 426.24000000000024,
+              "b": 376.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              94
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/530",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 53,
+            "bbox": {
+              "l": 212.904,
+              "t": 371.0761,
+              "r": 425.99999999999994,
+              "b": 361.377836903376,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              40
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/531",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 53,
+            "bbox": {
+              "l": 54.0,
+              "t": 341.0761,
+              "r": 453.50400000000013,
+              "b": 226.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              567
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/532",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 53,
+            "bbox": {
+              "l": 53.999999999999986,
+              "t": 221.0761,
+              "r": 451.65600000000006,
+              "b": 91.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              655
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/533",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 53,
+            "bbox": {
+              "l": 54.0,
+              "t": 86.0761,
+              "r": 450.32400000000007,
+              "b": 61.357284488836626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              146
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/536",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 54,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 452.8080000000001,
+              "b": 616.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              122
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Killing Sacred Cows"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

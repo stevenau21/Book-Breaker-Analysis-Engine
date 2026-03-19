@@ -1,0 +1,177 @@
+{
+  "chunk_id": 252,
+  "text": "If a paper shredder has been designed to handle 5 pages at a time and you have 100 pages to shred, attempting to feed all 100 pages at once is impossible. Feeding anything more than 5 pages at a time will just jam the machine and increase the time each page takes to be shredded, as well as the total time it would take to shred all 100 pages. The fastest way to shred all 100 pages is to control the number of pages you feed into the machine. 5\nNo system (organization, machine, person) has infinite capacity. There is always a constraint; otherwise your production would be limitless. While a shredder will come with instructions that tell you what the shredder constraint is, it's usually not that simple.\nIf we think of the organization's total set of project portfolio resources as a busy stretch of highway, and we think of projects as flowing through the organization like cars traveling on that highway, then maximizing portfolio throughput would be equivalent to maximizing how many cars can travel that stretch of highway over a given period of time.\nThe question is: 'What is the optimal number of cars to allow onto the freeway to achieve peak traffic flow?'\n◾\nThe answer is obvious when seen from above like this:",
+  "enriched_text": "The Concept of Flow\nIf a paper shredder has been designed to handle 5 pages at a time and you have 100 pages to shred, attempting to feed all 100 pages at once is impossible. Feeding anything more than 5 pages at a time will just jam the machine and increase the time each page takes to be shredded, as well as the total time it would take to shred all 100 pages. The fastest way to shred all 100 pages is to control the number of pages you feed into the machine. 5\nNo system (organization, machine, person) has infinite capacity. There is always a constraint; otherwise your production would be limitless. While a shredder will come with instructions that tell you what the shredder constraint is, it's usually not that simple.\nIf we think of the organization's total set of project portfolio resources as a busy stretch of highway, and we think of projects as flowing through the organization like cars traveling on that highway, then maximizing portfolio throughput would be equivalent to maximizing how many cars can travel that stretch of highway over a given period of time.\nThe question is: 'What is the optimal number of cars to allow onto the freeway to achieve peak traffic flow?'\n◾\nThe answer is obvious when seen from above like this:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1859",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 168,
+            "bbox": {
+              "l": 54.0,
+              "t": 326.712,
+              "r": 453.0120000000003,
+              "b": 226.99318448883662,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              445
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1860",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 168,
+            "bbox": {
+              "l": 54.0,
+              "t": 221.712,
+              "r": 444.9120000000002,
+              "b": 166.99318448883662,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              262
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1861",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 168,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 161.712,
+              "r": 447.852,
+              "b": 91.99318448883662,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              351
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1862",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 168,
+            "bbox": {
+              "l": 54.0,
+              "t": 86.71199999999999,
+              "r": 437.25600000000014,
+              "b": 61.99318448883662,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              109
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1863",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 168,
+            "bbox": {
+              "l": 418.7023,
+              "t": 678.5101000000001,
+              "r": 424.2623,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1865",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 169,
+            "bbox": {
+              "l": 69.0,
+              "t": 356.0761,
+              "r": 353.25600000000003,
+              "b": 346.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              53
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Concept of Flow"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

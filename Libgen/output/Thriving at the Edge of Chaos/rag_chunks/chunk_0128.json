@@ -1,0 +1,151 @@
+{
+  "chunk_id": 128,
+  "text": "A system that is rigid isn't capable of rapidly responding to a changing environment, and will eventually die. In addition, nothing novel can be expected from systems that have high degrees of order and stability.\n◾\nOn the other hand, a system in chaos is too formless to coalesce, and ceases to function as a system. The most productive state to be in is at the 'edge of chaos' where there is maximum variety and creativity, leading to new possibilities.\nComplicated systems thrive and depend on order and control. But if any one broken chain can take the whole system down, it is imperative that no risks be taken. Risks can lead to rich rewards, which complicated systems do not allow for.\nCAS thrive on the border between chaos and order. This means that while there must be some order for a system to function, total control cannot be imposed and chaos must thrive in small doses. Operating at the edge of chaos opens up avenues for disruptive innovation, cultural overhaul, and process evolution, all of which help organizations adapt to changing market environments. 13",
+  "enriched_text": "Edge of Chaos\nA system that is rigid isn't capable of rapidly responding to a changing environment, and will eventually die. In addition, nothing novel can be expected from systems that have high degrees of order and stability.\n◾\nOn the other hand, a system in chaos is too formless to coalesce, and ceases to function as a system. The most productive state to be in is at the 'edge of chaos' where there is maximum variety and creativity, leading to new possibilities.\nComplicated systems thrive and depend on order and control. But if any one broken chain can take the whole system down, it is imperative that no risks be taken. Risks can lead to rich rewards, which complicated systems do not allow for.\nCAS thrive on the border between chaos and order. This means that while there must be some order for a system to function, total control cannot be imposed and chaos must thrive in small doses. Operating at the edge of chaos opens up avenues for disruptive innovation, cultural overhaul, and process evolution, all of which help organizations adapt to changing market environments. 13",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1045",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 85,
+            "bbox": {
+              "l": 54.0,
+              "t": 101.26880000000006,
+              "r": 425.1600000000001,
+              "b": 61.285984488836675,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              213
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1048",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 86,
+            "bbox": {
+              "l": 423.9262,
+              "t": 678.5101000000001,
+              "r": 429.4862,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1049",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 86,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 452.652,
+              "b": 586.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              239
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1050",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 86,
+            "bbox": {
+              "l": 54.0,
+              "t": 581.0761,
+              "r": 445.12800000000016,
+              "b": 526.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              236
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1051",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 86,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 521.0761,
+              "r": 451.812,
+              "b": 436.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              383
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Edge of Chaos"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

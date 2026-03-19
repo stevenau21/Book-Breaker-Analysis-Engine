@@ -1,0 +1,125 @@
+{
+  "chunk_id": 293,
+  "text": "By deliberately finding a reason, you are actually identifying a risk that is about to become a problem. Any time you discover a new reason, you have uncovered a new unmanaged risk. Whenever you decide to take action, annotate the corresponding reason code, document the trigger condition, and the action taken (preventive, mitigation, avoidance, etc.). This provides a systematic way to identify where we can improve the process in a more focused way than typical 'process improvement' initiatives, like CMMI and similar ones, where all and everything is 'improved' all the time. 7\n◾\nNot everything is worth improving; only the most common or expensive problems. Focus efforts where they can have the most effect.\nThis is an instance where you can see the Theory of Constraints in action, giving you focus and leveraging power. 8",
+  "enriched_text": "Trigger Conditions and Reason Codes\nBy deliberately finding a reason, you are actually identifying a risk that is about to become a problem. Any time you discover a new reason, you have uncovered a new unmanaged risk. Whenever you decide to take action, annotate the corresponding reason code, document the trigger condition, and the action taken (preventive, mitigation, avoidance, etc.). This provides a systematic way to identify where we can improve the process in a more focused way than typical 'process improvement' initiatives, like CMMI and similar ones, where all and everything is 'improved' all the time. 7\n◾\nNot everything is worth improving; only the most common or expensive problems. Focus efforts where they can have the most effect.\nThis is an instance where you can see the Theory of Constraints in action, giving you focus and leveraging power. 8",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2225",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 204,
+            "bbox": {
+              "l": 54.0,
+              "t": 176.78319999999997,
+              "r": 448.82399999999996,
+              "b": 62.06438448883671,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              582
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2228",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 205,
+            "bbox": {
+              "l": 80.25,
+              "t": 678.5101000000001,
+              "r": 85.81,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2229",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 205,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 446.55600000000004,
+              "b": 616.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              129
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2230",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 205,
+            "bbox": {
+              "l": 54.0,
+              "t": 611.0761,
+              "r": 418.52400000000017,
+              "b": 586.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              115
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Trigger Conditions and Reason Codes"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

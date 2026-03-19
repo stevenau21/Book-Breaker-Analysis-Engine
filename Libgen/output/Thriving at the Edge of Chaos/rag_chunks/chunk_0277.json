@@ -1,0 +1,333 @@
+{
+  "chunk_id": 277,
+  "text": "1. The focus is on the optimal utilization of scarcest resources. Critically constrained resources (CCR) typically represent less than 5 percent of the total number of resources - focus your attention here. They have that combination of skills and knowledge not found anywhere else.\n2. Don't level all tasks for all resources. The level of 'noise' or inherent variability makes trying to level all resources an exercise in futility when it comes to project execution.\n3. Therefore, resource level the work of CCRs and let all the other resources around them be scheduled however they are by the team leaders.\n4. ◾ All project managers use a single effective resource model to plan and execute their projects.\n5. ◾ Resourcing, resource estimates, and resource utilization is consistent across all projects and used to allocate resources across all projects.\n4. Don't assign a percentage of a resource. It makes resource management much more complex and encourages multi-  tasking.\n5. Assign and execute tasks according to the global priority.\n6. Tasks on the critical chain are always done before non-  critical chain tasks.\n7. Within each group, tasks are executed by color (red/yellow/ green).\n8. A new task is assigned to the first available resource (after finishing the previous task).\n◾\nSince the CCR determines system throughput, the project/resource manager needs to focus on ensuring that the CCR is allocated to tasks as efficiently as possible. This is a lot easier than trying to schedule every resource involved in projects.",
+  "enriched_text": "Summary\n1. The focus is on the optimal utilization of scarcest resources. Critically constrained resources (CCR) typically represent less than 5 percent of the total number of resources - focus your attention here. They have that combination of skills and knowledge not found anywhere else.\n2. Don't level all tasks for all resources. The level of 'noise' or inherent variability makes trying to level all resources an exercise in futility when it comes to project execution.\n3. Therefore, resource level the work of CCRs and let all the other resources around them be scheduled however they are by the team leaders.\n4. ◾ All project managers use a single effective resource model to plan and execute their projects.\n5. ◾ Resourcing, resource estimates, and resource utilization is consistent across all projects and used to allocate resources across all projects.\n4. Don't assign a percentage of a resource. It makes resource management much more complex and encourages multi-  tasking.\n5. Assign and execute tasks according to the global priority.\n6. Tasks on the critical chain are always done before non-  critical chain tasks.\n7. Within each group, tasks are executed by color (red/yellow/ green).\n8. A new task is assigned to the first available resource (after finishing the previous task).\n◾\nSince the CCR determines system throughput, the project/resource manager needs to focus on ensuring that the CCR is allocated to tasks as efficiently as possible. This is a lot easier than trying to schedule every resource involved in projects.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2114",
+        "parent": {
+          "cref": "#/groups/95"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 192,
+            "bbox": {
+              "l": 63.996,
+              "t": 460.4281,
+              "r": 424.32000000000005,
+              "b": 390.70928448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              282
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2115",
+        "parent": {
+          "cref": "#/groups/95"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 192,
+            "bbox": {
+              "l": 63.996,
+              "t": 385.4281,
+              "r": 420.96,
+              "b": 345.70928448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              184
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2116",
+        "parent": {
+          "cref": "#/groups/95"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 192,
+            "bbox": {
+              "l": 63.996,
+              "t": 340.4281,
+              "r": 411.8400000000001,
+              "b": 300.70928448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              140
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2117",
+        "parent": {
+          "cref": "#/groups/95"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 192,
+            "bbox": {
+              "l": 76.332,
+              "t": 293.41209999999995,
+              "r": 441.71999999999997,
+              "b": 267.70928448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              96
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2118",
+        "parent": {
+          "cref": "#/groups/95"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 192,
+            "bbox": {
+              "l": 76.332,
+              "t": 260.41209999999995,
+              "r": 441.6480000000003,
+              "b": 234.7092844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              144
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2119",
+        "parent": {
+          "cref": "#/groups/95"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 192,
+            "bbox": {
+              "l": 63.996,
+              "t": 226.42809999999997,
+              "r": 414.4800000000001,
+              "b": 201.7092844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              122
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2120",
+        "parent": {
+          "cref": "#/groups/95"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 192,
+            "bbox": {
+              "l": 63.996,
+              "t": 196.42809999999997,
+              "r": 375.1200000000001,
+              "b": 186.7092844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              61
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2121",
+        "parent": {
+          "cref": "#/groups/95"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 192,
+            "bbox": {
+              "l": 63.996,
+              "t": 181.42809999999997,
+              "r": 403.67999999999995,
+              "b": 156.7092844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              81
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2122",
+        "parent": {
+          "cref": "#/groups/95"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 192,
+            "bbox": {
+              "l": 63.996,
+              "t": 151.42809999999997,
+              "r": 392.1600000000002,
+              "b": 126.7092844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              70
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2123",
+        "parent": {
+          "cref": "#/groups/95"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 192,
+            "bbox": {
+              "l": 63.996,
+              "t": 121.42809999999997,
+              "r": 384.00000000000006,
+              "b": 96.7092844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              94
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2124",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 192,
+            "bbox": {
+              "l": 418.6983,
+              "t": 678.5101000000001,
+              "r": 424.2583,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2126",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 193,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 452.31600000000003,
+              "b": 586.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              244
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Summary"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

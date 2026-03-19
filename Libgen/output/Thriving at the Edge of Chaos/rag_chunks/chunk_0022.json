@@ -1,0 +1,47 @@
+{
+  "chunk_id": 22,
+  "text": "If adequate effort is applied to risk management, all risks can be transferred, mitigated or identified for acceptance, and appropriate contingencies and risk response plans can be calculated for all of the accepted risks.",
+  "enriched_text": "It's possible to manage or eliminate 'all risk'.\nIf adequate effort is applied to risk management, all risks can be transferred, mitigated or identified for acceptance, and appropriate contingencies and risk response plans can be calculated for all of the accepted risks.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/266",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 28,
+            "bbox": {
+              "l": 54.0,
+              "t": 245.07610000000005,
+              "r": 451.48800000000006,
+              "b": 205.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              222
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "It's possible to manage or eliminate 'all risk'."
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

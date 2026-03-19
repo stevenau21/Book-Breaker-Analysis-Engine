@@ -1,0 +1,125 @@
+{
+  "chunk_id": 126,
+  "text": "Closed system. Most organizations think of themselves as closed systems. They believe that every agent and every aspect of the system is within their control, and that if something does go wrong the solution is also within their control. Again, in some rare cases this is true, but it is rarely a realistic mindset for an organization to have.\nOpen system. CAS are open systems, which means that there are inherently parts that are out of the organization's control - it is understood that not all elements can be controlled and therefore flexibility must be built into the system. 12\nAll systems exist within their own environment, and they are also part of that environment. Therefore, as their environment changes, they need to co-  evolve - change to ensure a best fit. But because they are part of their environment, when they change, they change their environment, and as it changes, they need to change again; and so it goes on as a constant process (that's why the most successful systems are ironically those that need to change most often). The systems we build today are not designed to be in constant flux - in fact, quite the opposite.\nCAS are embedded or nested in other CAS. Each individual agent in a CAS is itself a CAS. In an ecosystem, a tree in a forest is a CAS and is also an agent in the CAS of the forest which is an agent in the larger ecosystem of the island, and so on. In health care, a doctor is a CAS and also an agent in the department which is a CAS and an agent in the hospital which is a CAS and an agent in health care which is a CAS and an agent in society. The agents co-  evolve with the CAS of which they are a part.",
+  "enriched_text": "Nested Systems\nClosed system. Most organizations think of themselves as closed systems. They believe that every agent and every aspect of the system is within their control, and that if something does go wrong the solution is also within their control. Again, in some rare cases this is true, but it is rarely a realistic mindset for an organization to have.\nOpen system. CAS are open systems, which means that there are inherently parts that are out of the organization's control - it is understood that not all elements can be controlled and therefore flexibility must be built into the system. 12\nAll systems exist within their own environment, and they are also part of that environment. Therefore, as their environment changes, they need to co-  evolve - change to ensure a best fit. But because they are part of their environment, when they change, they change their environment, and as it changes, they need to change again; and so it goes on as a constant process (that's why the most successful systems are ironically those that need to change most often). The systems we build today are not designed to be in constant flux - in fact, quite the opposite.\nCAS are embedded or nested in other CAS. Each individual agent in a CAS is itself a CAS. In an ecosystem, a tree in a forest is a CAS and is also an agent in the CAS of the forest which is an agent in the larger ecosystem of the island, and so on. In health care, a doctor is a CAS and also an agent in the department which is a CAS and an agent in the hospital which is a CAS and an agent in health care which is a CAS and an agent in society. The agents co-  evolve with the CAS of which they are a part.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1038",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 85,
+            "bbox": {
+              "l": 54.0,
+              "t": 615.1216999999999,
+              "r": 447.68399999999997,
+              "b": 544.8748844888369,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              343
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1039",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 85,
+            "bbox": {
+              "l": 54.0,
+              "t": 539.4617000000001,
+              "r": 450.2640000000002,
+              "b": 484.34688448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              240
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1040",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 85,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 478.9659,
+              "r": 450.228,
+              "b": 363.3230844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              563
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1041",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 85,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 357.9099,
+              "r": 447.852,
+              "b": 257.39908448883665,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              506
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Nested Systems"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "chunk_id": 59,
+  "text": "The greatest challenge facing project management in the 21st Century is managing the shift from the 'command and control' paradigm based in the theories of 'scientific management' developed by Taylor and others in the early 20th Century to a recognition of the inherent uncertainty and complexity involved in managing every project, and in particular, projects focused on the outputs of knowledge workers.\nPatrick Weaver , Mosaic Project Services",
+  "enriched_text": "The Current Paradigm\nThe greatest challenge facing project management in the 21st Century is managing the shift from the 'command and control' paradigm based in the theories of 'scientific management' developed by Taylor and others in the early 20th Century to a recognition of the inherent uncertainty and complexity involved in managing every project, and in particular, projects focused on the outputs of knowledge workers.\nPatrick Weaver , Mosaic Project Services",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/400",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 40,
+            "bbox": {
+              "l": 78.0,
+              "t": 443.9203,
+              "r": 427.6800000000002,
+              "b": 344.2014844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              405
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/401",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 40,
+            "bbox": {
+              "l": 221.124,
+              "t": 338.9203,
+              "r": 425.9999999999999,
+              "b": 329.2014844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              40
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Current Paradigm"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

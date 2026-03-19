@@ -1,0 +1,73 @@
+{
+  "chunk_id": 215,
+  "text": "◾\nProject managers use the overall project buffer at the end of the project between the final task and the completion date to monitor project timeliness. Ideally, delays on the longest chain of dependent tasks will eat away at the buffer but leave the completion date unchanged. Unlike a traditionally managed project that has time buffers built into each task, the total project buffer allocated in a critical path will be smaller than the sum of all individual task buffer times of that traditionally managed project.",
+  "enriched_text": "Example\n◾\nProject managers use the overall project buffer at the end of the project between the final task and the completion date to monitor project timeliness. Ideally, delays on the longest chain of dependent tasks will eat away at the buffer but leave the completion date unchanged. Unlike a traditionally managed project that has time buffers built into each task, the total project buffer allocated in a critical path will be smaller than the sum of all individual task buffer times of that traditionally managed project.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1624",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 141,
+            "bbox": {
+              "l": 79.31,
+              "t": 678.5101000000001,
+              "r": 84.87,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1626",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 142,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 442.5600000000003,
+              "b": 526.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              517
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Example"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

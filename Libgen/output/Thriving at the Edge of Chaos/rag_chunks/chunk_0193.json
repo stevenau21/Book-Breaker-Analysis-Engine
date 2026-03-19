@@ -1,0 +1,47 @@
+{
+  "chunk_id": 193,
+  "text": "People grow comfortable with the old ways of doing things. They have been doing it this way for years. They are very good at doing it this way. Now you want them to change to do it a different way. Even if it's better, it takes them out of their comfort zone and all they see is more work.",
+  "enriched_text": "CCPM Induces Discomfort\nPeople grow comfortable with the old ways of doing things. They have been doing it this way for years. They are very good at doing it this way. Now you want them to change to do it a different way. Even if it's better, it takes them out of their comfort zone and all they see is more work.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1483",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 54.0,
+              "t": 372.7467,
+              "r": 452.8680000000001,
+              "b": 317.66788448883665,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              289
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "CCPM Induces Discomfort"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

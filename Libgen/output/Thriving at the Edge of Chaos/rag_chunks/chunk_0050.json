@@ -1,0 +1,47 @@
+{
+  "chunk_id": 50,
+  "text": "How can you manage the inevitable variation in task estimates so that (1) time is not wasted, and (2) that don't cause a project to be late?",
+  "enriched_text": "Estimate\nHow can you manage the inevitable variation in task estimates so that (1) time is not wasted, and (2) that don't cause a project to be late?",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/377",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 37,
+            "bbox": {
+              "l": 54.0,
+              "t": 616.9831999999999,
+              "r": 434.95200000000006,
+              "b": 592.2643844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              140
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Estimate"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

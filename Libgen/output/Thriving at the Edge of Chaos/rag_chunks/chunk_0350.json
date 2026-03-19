@@ -1,0 +1,203 @@
+{
+  "chunk_id": 350,
+  "text": "Managers, I think, should now get ready to face the full complexity of their organizations and economic environments and, if not control them, learn how to intervene with deliberate, positive effect. Embracing complexity will not make their jobs easier, but it is a recognition of reality, and an idea whose time has come.\nRichard Straub, Managing Uncertainty, Harvard Business Review\nDespite the potential for significantly better outcomes, CAS approaches to project management can be visibly uncomfortable for managers who need to feel in control of a documented project plan, and to organizations that look to traditional practices and certified practitioners to feel more confident in their investments.\nUnfortunately, complexity isn't a convenient reality given managers' desire for control. The promise of applying Complexity Science to business has undoubtedly been held up by managers' reluctance to see the world as it is. Where complexity exists, managers have always created models and mechanisms that wish it away. It is much easier to make decisions with fewer variables and a straightforward understanding of cause and effect. 1\nIn project management, it's much easier to spend time creating and maintaining a detailed schedule than it is to spend time helping make sure that things are done as quickly as possible. We know task deadlines are always going to change - and yet we persist in creating artificial deadlines.\nWith the right attitude and the right software, implementing this new approach is relatively painless when compared to the enormous benefits that can be expected. The key is accepting complexity and the impact of complexity in managing projects.\nIt's an opportunity to gain a competitive advantage with very little investment. Why not give it a try?",
+  "enriched_text": "Conclusion\nManagers, I think, should now get ready to face the full complexity of their organizations and economic environments and, if not control them, learn how to intervene with deliberate, positive effect. Embracing complexity will not make their jobs easier, but it is a recognition of reality, and an idea whose time has come.\nRichard Straub, Managing Uncertainty, Harvard Business Review\nDespite the potential for significantly better outcomes, CAS approaches to project management can be visibly uncomfortable for managers who need to feel in control of a documented project plan, and to organizations that look to traditional practices and certified practitioners to feel more confident in their investments.\nUnfortunately, complexity isn't a convenient reality given managers' desire for control. The promise of applying Complexity Science to business has undoubtedly been held up by managers' reluctance to see the world as it is. Where complexity exists, managers have always created models and mechanisms that wish it away. It is much easier to make decisions with fewer variables and a straightforward understanding of cause and effect. 1\nIn project management, it's much easier to spend time creating and maintaining a detailed schedule than it is to spend time helping make sure that things are done as quickly as possible. We know task deadlines are always going to change - and yet we persist in creating artificial deadlines.\nWith the right attitude and the right software, implementing this new approach is relatively painless when compared to the enormous benefits that can be expected. The key is accepting complexity and the impact of complexity in managing projects.\nIt's an opportunity to gain a competitive advantage with very little investment. Why not give it a try?",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/3030",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 248,
+            "bbox": {
+              "l": 78.0,
+              "t": 472.512,
+              "r": 414.4800000000002,
+              "b": 387.7931844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              322
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3031",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 248,
+            "bbox": {
+              "l": 87.792,
+              "t": 382.512,
+              "r": 425.99999999999983,
+              "b": 372.813736903376,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              61
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3032",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 248,
+            "bbox": {
+              "l": 54.0,
+              "t": 350.508,
+              "r": 453.576,
+              "b": 280.78918448883667,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              322
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3033",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 248,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 275.508,
+              "r": 443.9039999999998,
+              "b": 190.78918448883667,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              434
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3034",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 248,
+            "bbox": {
+              "l": 54.0,
+              "t": 185.51199999999994,
+              "r": 442.51199999999994,
+              "b": 130.7931844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              291
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3035",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 248,
+            "bbox": {
+              "l": 54.0,
+              "t": 125.51199999999994,
+              "r": 432.768,
+              "b": 70.79318448883669,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              245
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3038",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 249,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 412.80000000000007,
+              "b": 616.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              103
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Conclusion"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "chunk_id": 0,
+  "text": "'I'm an avid follower of Jonathan's thoughts and body of work. Jonathan's book Igniting the Phoenix: A New Vision for IT and interviews captured exactly what is now transpiring in terms of business transformation. I have quoted Jonathan on many, many occasions; his insights into understanding emerging key business issues both from the IT perspective and the line-  of-business have been truly visionary.'\nRod Smith, VP Internet Emerging Technology, IBM\n'Jon is a wonderfully talented, exceptionally creative, and forwardthinking luminary that would be an asset to any technology team looking to add significant value to their organization and leap-  frog their thinking. Jon has proven time and again that he can think things through, not only at a practical level, but also at a level of fore-  thought that few venture.'\nRon Schmelzer, Principal Analyst, Cognilytica\n'Jonathan has a deep understanding of leading edge application development environments and a very practical sense of how best to apply technology for business gain. He is a visionary who has survived the technology wars with valuable experience and insight.'\nDavid Shimberg, Strategic Advisor, iDeliver Technologies LLC",
+  "enriched_text": "'I'm an avid follower of Jonathan's thoughts and body of work. Jonathan's book Igniting the Phoenix: A New Vision for IT and interviews captured exactly what is now transpiring in terms of business transformation. I have quoted Jonathan on many, many occasions; his insights into understanding emerging key business issues both from the IT perspective and the line-  of-business have been truly visionary.'\nRod Smith, VP Internet Emerging Technology, IBM\n'Jon is a wonderfully talented, exceptionally creative, and forwardthinking luminary that would be an asset to any technology team looking to add significant value to their organization and leap-  frog their thinking. Jon has proven time and again that he can think things through, not only at a practical level, but also at a level of fore-  thought that few venture.'\nRon Schmelzer, Principal Analyst, Cognilytica\n'Jonathan has a deep understanding of leading edge application development environments and a very practical sense of how best to apply technology for business gain. He is a visionary who has survived the technology wars with valuable experience and insight.'\nDavid Shimberg, Strategic Advisor, iDeliver Technologies LLC",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/0",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 2,
+            "bbox": {
+              "l": 78.0,
+              "t": 529.7162000000001,
+              "r": 420.48000000000013,
+              "b": 429.9973844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              406
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 2,
+            "bbox": {
+              "l": 167.55600000000004,
+              "t": 424.7162,
+              "r": 426.0000000000001,
+              "b": 415.01793690337604,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              47
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 2,
+            "bbox": {
+              "l": 78.0,
+              "t": 389.7122,
+              "r": 424.95599999999996,
+              "b": 304.9933844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              369
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 2,
+            "bbox": {
+              "l": 189.108,
+              "t": 299.7122,
+              "r": 426.01200000000006,
+              "b": 290.013936903376,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              45
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 2,
+            "bbox": {
+              "l": 78.01200000000001,
+              "t": 264.7082,
+              "r": 417.864,
+              "b": 194.98938448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              259
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/5",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 2,
+            "bbox": {
+              "l": 113.92800000000001,
+              "t": 189.70820000000003,
+              "r": 426.012,
+              "b": 180.009936903376,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              60
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": null,
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

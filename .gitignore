@@ -9,7 +9,7 @@ ENV/
 .env
 
 # Project specific
-Libgen/output/
+# Libgen/output/  <-- Removed to allow committing results
 Libgen/books/
 Libgen/chromedriver.exe
 Libgen/error.log

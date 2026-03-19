@@ -1,0 +1,99 @@
+{
+  "chunk_id": 203,
+  "text": "An estimate is not a prediction. We don't know how long anything will take. It is impossible to accurately estimate how long a step in a process or a task in a project takes, because there are so many variables. For example:\n◾\nGiven this uncertainty, if we want an accountable, committed date early on (something with 100 percent confidence that one can commit to), then the best anyone can do is to provide an estimate and then add some serious padding to the task in order to contend with the uncertainty and unknowns.",
+  "enriched_text": "Common Practice\nAn estimate is not a prediction. We don't know how long anything will take. It is impossible to accurately estimate how long a step in a process or a task in a project takes, because there are so many variables. For example:\n◾\nGiven this uncertainty, if we want an accountable, committed date early on (something with 100 percent confidence that one can commit to), then the best anyone can do is to provide an estimate and then add some serious padding to the task in order to contend with the uncertainty and unknowns.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1529",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 131,
+            "bbox": {
+              "l": 54.0,
+              "t": 342.7378,
+              "r": 452.04000000000013,
+              "b": 303.0189844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              224
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1532",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 132,
+            "bbox": {
+              "l": 418.3885,
+              "t": 678.5101000000001,
+              "r": 423.9485,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1533",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 132,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 452.2919999999996,
+              "b": 586.1052844888369,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              293
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Common Practice"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

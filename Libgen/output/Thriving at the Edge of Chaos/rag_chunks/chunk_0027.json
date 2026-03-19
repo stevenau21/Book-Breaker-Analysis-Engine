@@ -1,0 +1,47 @@
+{
+  "chunk_id": 27,
+  "text": "Multi-  tasking to get multiple projects completed as quickly as possible is highly inefficient when someone is waiting for the output of your task before they can start theirs.",
+  "enriched_text": "Multi-  tasking is a good way to make progress on multiple projects.\nMulti-  tasking to get multiple projects completed as quickly as possible is highly inefficient when someone is waiting for the output of your task before they can start theirs.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/277",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 29,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 394.0681000000001,
+              "r": 453.732,
+              "b": 354.34928448883676,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              177
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Multi-  tasking is a good way to make progress on multiple projects."
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

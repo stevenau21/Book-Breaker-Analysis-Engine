@@ -1,0 +1,99 @@
+{
+  "chunk_id": 260,
+  "text": "In a multi-  project environment with shared resources, the effectiveness of individual projects can be threatened if the organization tries to push more projects through its pipeline than it is capable of. Scheduling - the actual promising of individual project completions - must take into account any constraining aspects of that pipeline.\nConcentrating resources on fewer projects at one time allows teams to focus and reduces multi-  tasking. This not only allows projects to be executed faster but creates capacity to undertake more initiatives.\nOrganizations that can successfully focus everyone's attention on the few, critically important goals rather than getting pulled into the tyranny of the urgent can create a significant strategic advantage over their competitors. Organizations that are successful with this strategy can be a highly productive, harmonious, collaborative, and innovative entity that operates within a sustainable, high-  trust environment.",
+  "enriched_text": "Minimizing Risk of Cross-  project Impacts\nIn a multi-  project environment with shared resources, the effectiveness of individual projects can be threatened if the organization tries to push more projects through its pipeline than it is capable of. Scheduling - the actual promising of individual project completions - must take into account any constraining aspects of that pipeline.\nConcentrating resources on fewer projects at one time allows teams to focus and reduces multi-  tasking. This not only allows projects to be executed faster but creates capacity to undertake more initiatives.\nOrganizations that can successfully focus everyone's attention on the few, critically important goals rather than getting pulled into the tyranny of the urgent can create a significant strategic advantage over their competitors. Organizations that are successful with this strategy can be a highly productive, harmonious, collaborative, and innovative entity that operates within a sustainable, high-  trust environment.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1932",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 176,
+            "bbox": {
+              "l": 54.0,
+              "t": 615.9831999999999,
+              "r": 443.67600000000004,
+              "b": 546.2643844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              342
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1933",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 176,
+            "bbox": {
+              "l": 54.0,
+              "t": 540.9831999999999,
+              "r": 419.772,
+              "b": 501.26438448883664,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              208
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1934",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 176,
+            "bbox": {
+              "l": 54.0,
+              "t": 495.9832,
+              "r": 450.1800000000002,
+              "b": 411.26438448883664,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              420
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Minimizing Risk of Cross-  project Impacts"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

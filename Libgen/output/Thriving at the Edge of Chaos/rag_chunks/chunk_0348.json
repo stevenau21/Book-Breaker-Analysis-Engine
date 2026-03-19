@@ -1,0 +1,73 @@
+{
+  "chunk_id": 348,
+  "text": "The difference is subtle, but it completely changes how you manage your projects.\ncontinued",
+  "enriched_text": "Shifting Paradigms\nThe difference is subtle, but it completely changes how you manage your projects.\ncontinued",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2623",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 240,
+            "bbox": {
+              "l": 54.0,
+              "t": 420.9203,
+              "r": 434.63999999999993,
+              "b": 396.2014844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              81
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2658",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 240,
+            "bbox": {
+              "l": 402.77520000000004,
+              "t": 67.82830000000001,
+              "r": 449.99520000000007,
+              "b": 59.07220779363331,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              9
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Shifting Paradigms"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

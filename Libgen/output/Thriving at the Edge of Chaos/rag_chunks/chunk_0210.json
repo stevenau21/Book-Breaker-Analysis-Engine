@@ -1,0 +1,47 @@
+{
+  "chunk_id": 210,
+  "text": "Unfortunately, task padding gives a false sense of security, so the task is put off until the last moment.",
+  "enriched_text": "Task Padding doesn't Accomplish what it's Supposed to do\nUnfortunately, task padding gives a false sense of security, so the task is put off until the last moment.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1581",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 137,
+            "bbox": {
+              "l": 54.0,
+              "t": 615.2502,
+              "r": 448.644,
+              "b": 590.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              106
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Task Padding doesn't Accomplish what it's Supposed to do"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

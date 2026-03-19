@@ -1,0 +1,47 @@
+{
+  "chunk_id": 241,
+  "text": "In multi-  project organizations, projects are often launched without sufficient regard for the capacity of the organization.",
+  "enriched_text": "Common Practice\nIn multi-  project organizations, projects are often launched without sufficient regard for the capacity of the organization.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1811",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 163,
+            "bbox": {
+              "l": 54.0,
+              "t": 491.0761,
+              "r": 447.16800000000023,
+              "b": 466.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              125
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Common Practice"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "chunk_id": 295,
+  "text": "The trend chart helps managers understand the likelihood of different projects being late.\nBy making the actual priorities of all tasks transparent to everyone in the organization, buffer management ensures that task owners know what to work on, and that managers know which tasks to focus on or shift resources to help.\nWhat are the implications if Project A or",
+  "enriched_text": "Project C is late?\nThe trend chart helps managers understand the likelihood of different projects being late.\nBy making the actual priorities of all tasks transparent to everyone in the organization, buffer management ensures that task owners know what to work on, and that managers know which tasks to focus on or shift resources to help.\nWhat are the implications if Project A or",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2236",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 205,
+            "bbox": {
+              "l": 54.0,
+              "t": 131.37609999999995,
+              "r": 432.38400000000024,
+              "b": 106.6572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              90
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2237",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 205,
+            "bbox": {
+              "l": 54.0,
+              "t": 101.37609999999995,
+              "r": 449.5079999999998,
+              "b": 61.657284488836694,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              229
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2238",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 205,
+            "bbox": {
+              "l": 176.16000000000005,
+              "t": 161.37609999999995,
+              "r": 413.7359999999998,
+              "b": 151.7300090909091,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              41
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Project C is late?"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

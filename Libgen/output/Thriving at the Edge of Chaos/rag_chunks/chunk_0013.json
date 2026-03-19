@@ -1,0 +1,99 @@
+{
+  "chunk_id": 13,
+  "text": "Adopting a different frame of reference changes one's perspective so that what was remote and unnatural becomes sensible and natural. If the world you work in is complex, then acting congruently with that complexity can be simpler than trying to control it like a machine that doesn't exist.\nWhat we usually identify as 'problems' to be controlled and avoided (uncertainty, variability, conflicts) are just evidence of a complex nature. You\ncannot predict or absolutely control the future, so pretending you can feel more comfortable is ultimately far more dangerous than accepting a degree of unpredictability and being prepared for the unexpected.",
+  "enriched_text": "The Impact of Complexity Thinking\nAdopting a different frame of reference changes one's perspective so that what was remote and unnatural becomes sensible and natural. If the world you work in is complex, then acting congruently with that complexity can be simpler than trying to control it like a machine that doesn't exist.\nWhat we usually identify as 'problems' to be controlled and avoided (uncertainty, variability, conflicts) are just evidence of a complex nature. You\ncannot predict or absolutely control the future, so pretending you can feel more comfortable is ultimately far more dangerous than accepting a degree of unpredictability and being prepared for the unexpected.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/227",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 24,
+            "bbox": {
+              "l": 54.0,
+              "t": 146.0761,
+              "r": 444.01200000000006,
+              "b": 91.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              291
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/228",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 24,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 86.0761,
+              "r": 450.156,
+              "b": 61.357284488836626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              148
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/230",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 25,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 444.5879999999999,
+              "b": 601.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              208
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Impact of Complexity Thinking"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

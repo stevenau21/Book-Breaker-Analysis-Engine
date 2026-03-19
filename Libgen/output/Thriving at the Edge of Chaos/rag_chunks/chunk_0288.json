@@ -1,0 +1,99 @@
+{
+  "chunk_id": 288,
+  "text": "Managing a portfolio of projects is not simply a question of managing the projects individually. They need to be managed so that each of them maximizes their contribution to the overall success of the company. Note that it is not about maximizing the result of every single project in isolation; it is about maximizing the result of the set of project outcomes as a whole for the company.\nTherefore, it becomes very important to know how they are doing with respect to one another. It is beneficial to know what the buffer status is and how it is trending for all projects at the same time. How can this be achieved without information overload? It can be achieved very simply with a variation of the buffer fever chart. 3\n◾",
+  "enriched_text": "Show Multiple Project Statuses on a Single Fever Chart\nManaging a portfolio of projects is not simply a question of managing the projects individually. They need to be managed so that each of them maximizes their contribution to the overall success of the company. Note that it is not about maximizing the result of every single project in isolation; it is about maximizing the result of the set of project outcomes as a whole for the company.\nTherefore, it becomes very important to know how they are doing with respect to one another. It is beneficial to know what the buffer status is and how it is trending for all projects at the same time. How can this be achieved without information overload? It can be achieved very simply with a variation of the buffer fever chart. 3\n◾",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2190",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 200,
+            "bbox": {
+              "l": 54.0,
+              "t": 249.9832,
+              "r": 448.1280000000001,
+              "b": 165.26438448883664,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              388
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2191",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 200,
+            "bbox": {
+              "l": 54.0,
+              "t": 159.9832,
+              "r": 446.78399999999976,
+              "b": 90.26438448883664,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              333
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2192",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 200,
+            "bbox": {
+              "l": 418.7113,
+              "t": 678.5101000000001,
+              "r": 424.2713,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Show Multiple Project Statuses on a Single Fever Chart"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

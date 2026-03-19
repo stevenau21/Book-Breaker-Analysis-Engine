@@ -1,0 +1,307 @@
+{
+  "chunk_id": 340,
+  "text": "1.    Focus Improvement on the Manufacturing Constraint | Lean Production. www.leanproduction.com/theory-  of-constraints.html.\n2.    Ray Ison, Systems Practice: How to Act in Situations of Uncertainty and Complexity in a Climate-  change World.\n3.    Constraint Management - SlideShare. www.slideshare.net/utkanuluay/ constraint-  management-40285197.\n◾\n4.    Theory of Constraints 108: Optimizing the Constraint. https://medium. com/praxis-  blog/theory-  of-constraints-  108-optimizing-  the-constraint512162cd6548.\n5.    How and Why to Use Checklists | The Art of Manliness. www. artofmanliness.com/articles/the-  power-of-  checklists/ .\n6.    Mindfulness in the Age of Complexity - hbr.org. https://hbr. org/2014/03/mindfulness-  in-the-  age-of-  complexity.\n7.    How and Why to Use Checklists | The Art of Manliness. www. artofmanliness.com/articles/the-  power-of-  checklists/ .\n8.    How and Why to Use Checklists | The Art of Manliness. www. artofmanliness.com/articles/the-  power-of-  checklists/ .\n9.    Improving Focus, Predictability, and Team Morale on Projects. www. slideshare.net/JosephCooperPMP/pmi-  congress-ccpm-  final.\n10.    Improving Focus, Predictability, and Team Morale on Projects. www. slideshare.net/JosephCooperPMP/pmi-  congress-ccpm-  final.",
+  "enriched_text": "Notes\n1.    Focus Improvement on the Manufacturing Constraint | Lean Production. www.leanproduction.com/theory-  of-constraints.html.\n2.    Ray Ison, Systems Practice: How to Act in Situations of Uncertainty and Complexity in a Climate-  change World.\n3.    Constraint Management - SlideShare. www.slideshare.net/utkanuluay/ constraint-  management-40285197.\n◾\n4.    Theory of Constraints 108: Optimizing the Constraint. https://medium. com/praxis-  blog/theory-  of-constraints-  108-optimizing-  the-constraint512162cd6548.\n5.    How and Why to Use Checklists | The Art of Manliness. www. artofmanliness.com/articles/the-  power-of-  checklists/ .\n6.    Mindfulness in the Age of Complexity - hbr.org. https://hbr. org/2014/03/mindfulness-  in-the-  age-of-  complexity.\n7.    How and Why to Use Checklists | The Art of Manliness. www. artofmanliness.com/articles/the-  power-of-  checklists/ .\n8.    How and Why to Use Checklists | The Art of Manliness. www. artofmanliness.com/articles/the-  power-of-  checklists/ .\n9.    Improving Focus, Predictability, and Team Morale on Projects. www. slideshare.net/JosephCooperPMP/pmi-  congress-ccpm-  final.\n10.    Improving Focus, Predictability, and Team Morale on Projects. www. slideshare.net/JosephCooperPMP/pmi-  congress-ccpm-  final.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2566",
+        "parent": {
+          "cref": "#/groups/134"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 233,
+            "bbox": {
+              "l": 69.0,
+              "t": 145.5507,
+              "r": 423.40800000000013,
+              "b": 120.83188448883664,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              127
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2567",
+        "parent": {
+          "cref": "#/groups/134"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 233,
+            "bbox": {
+              "l": 69.0,
+              "t": 115.5507,
+              "r": 433.14,
+              "b": 90.85243690337597,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              117
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2568",
+        "parent": {
+          "cref": "#/groups/134"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 233,
+            "bbox": {
+              "l": 69.0,
+              "t": 85.5507,
+              "r": 448.26000000000016,
+              "b": 60.831884488836636,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              106
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2571",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 234,
+            "bbox": {
+              "l": 417.7665,
+              "t": 678.5101000000001,
+              "r": 423.3265,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2572",
+        "parent": {
+          "cref": "#/groups/135"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 234,
+            "bbox": {
+              "l": 69.0,
+              "t": 641.0761,
+              "r": 453.7800000000002,
+              "b": 601.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              164
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2573",
+        "parent": {
+          "cref": "#/groups/135"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 234,
+            "bbox": {
+              "l": 69.0,
+              "t": 596.0761,
+              "r": 416.4840000000002,
+              "b": 571.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              123
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2574",
+        "parent": {
+          "cref": "#/groups/135"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 234,
+            "bbox": {
+              "l": 69.0,
+              "t": 566.0761,
+              "r": 397.41600000000005,
+              "b": 541.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              122
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2575",
+        "parent": {
+          "cref": "#/groups/135"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 234,
+            "bbox": {
+              "l": 68.988,
+              "t": 536.0761,
+              "r": 416.4720000000002,
+              "b": 511.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              123
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2576",
+        "parent": {
+          "cref": "#/groups/135"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 234,
+            "bbox": {
+              "l": 68.988,
+              "t": 506.07610000000005,
+              "r": 416.4720000000002,
+              "b": 481.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              123
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2577",
+        "parent": {
+          "cref": "#/groups/135"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 234,
+            "bbox": {
+              "l": 68.988,
+              "t": 476.07610000000005,
+              "r": 442.7760000000001,
+              "b": 451.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              132
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2578",
+        "parent": {
+          "cref": "#/groups/135"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 234,
+            "bbox": {
+              "l": 68.988,
+              "t": 446.07610000000005,
+              "r": 442.7760000000001,
+              "b": 421.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              133
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Notes"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

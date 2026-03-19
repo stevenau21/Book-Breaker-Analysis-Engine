@@ -1,0 +1,177 @@
+{
+  "chunk_id": 78,
+  "text": "The robustness and endurance of the machine as the predominant metaphor of the 20th century management practice is nothing short of amazing given the mounting evidence that it doesn't work.\nJon Hegel\nOur problem in making sense of today when all is complex is that for many of us these are the only skills we have:\nMost of us are taught, from a young age, that in order to solve a problem, we simply need to break it down to its core components and solve for x. We learn science experiments that have an aim, method and outcome, a linear process from problem to solution. We are socialized to respond to reward and punishment and by the time we have graduated from 15 to 20+ years of institutionalized education, we have trained our brains to think in clear, ordered and, yes, very linear ways. The problem with this is that the world is not linear. Whilst life may be marked by a start and an end, by birth and death, it is most certainly not a straight ordered line; it is a chaotic mess of experiences that make and define our understanding of the world.\nLinear thinking is reductionist, it's all about breaking things down and reducing complexity into manageable order. But the by-  product of reductionist thinking, is that we are very quick to solve a problem with the same thinking that led to its cause. This, according to Einstein, is not the way to solve problems - instead, it just leads to more problems.\nLeyla Acaroglu, Medium",
+  "enriched_text": "Why has the Current Paradigm been so Dominant?\nThe robustness and endurance of the machine as the predominant metaphor of the 20th century management practice is nothing short of amazing given the mounting evidence that it doesn't work.\nJon Hegel\nOur problem in making sense of today when all is complex is that for many of us these are the only skills we have:\nMost of us are taught, from a young age, that in order to solve a problem, we simply need to break it down to its core components and solve for x. We learn science experiments that have an aim, method and outcome, a linear process from problem to solution. We are socialized to respond to reward and punishment and by the time we have graduated from 15 to 20+ years of institutionalized education, we have trained our brains to think in clear, ordered and, yes, very linear ways. The problem with this is that the world is not linear. Whilst life may be marked by a start and an end, by birth and death, it is most certainly not a straight ordered line; it is a chaotic mess of experiences that make and define our understanding of the world.\nLinear thinking is reductionist, it's all about breaking things down and reducing complexity into manageable order. But the by-  product of reductionist thinking, is that we are very quick to solve a problem with the same thinking that led to its cause. This, according to Einstein, is not the way to solve problems - instead, it just leads to more problems.\nLeyla Acaroglu, Medium",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/501",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 49,
+            "bbox": {
+              "l": 78.0,
+              "t": 463.0761,
+              "r": 417.59999999999997,
+              "b": 408.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              189
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/502",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 49,
+            "bbox": {
+              "l": 377.448,
+              "t": 403.0761,
+              "r": 425.99999999999994,
+              "b": 393.377836903376,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/503",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 49,
+            "bbox": {
+              "l": 54.0,
+              "t": 371.0721,
+              "r": 449.8799999999999,
+              "b": 346.35328448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              114
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/504",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 49,
+            "bbox": {
+              "l": 78.0,
+              "t": 326.0721,
+              "r": 429.67199999999974,
+              "b": 166.3532844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              742
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/505",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 49,
+            "bbox": {
+              "l": 78.0,
+              "t": 161.07209999999998,
+              "r": 424.32000000000016,
+              "b": 76.35328448883661,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              358
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/506",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 49,
+            "bbox": {
+              "l": 300.29999999999995,
+              "t": 71.07209999999998,
+              "r": 425.99999999999983,
+              "b": 61.37383690337606,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              22
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Why has the Current Paradigm been so Dominant?"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

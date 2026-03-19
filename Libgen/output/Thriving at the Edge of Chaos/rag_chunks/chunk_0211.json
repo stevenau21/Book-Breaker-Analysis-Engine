@@ -1,0 +1,307 @@
+{
+  "chunk_id": 211,
+  "text": "Late completion is penalized, causing a vicious circle. There is a tendency in organizations to 'whack' people when they do not comply with their task estimates. If they finish early they are always expected to finish early, and if they finish late they are bad guys. This leads people to not deliver tasks early and to pad their task estimates to protect themselves from being penalized for being late.\nLA FORGE: Yeah, well, I told the Captain I'd have this analysis done in an hour.\nSCOTTY:\nHow long will it really take?\nLA FORGE:\nAn hour!\nSCOTTY:\nOh, you didn't tell him how long it would really take, did ya?\nLA FORGE: Well, of course I did.\nSCOTTY: Oh, laddie. You've got a lot to learn if you want people to think of you as a miracle worker.\nStar Trek: The Next Generation: Relics (1992)",
+  "enriched_text": "Task Padding Becomes Institutionalized\nLate completion is penalized, causing a vicious circle. There is a tendency in organizations to 'whack' people when they do not comply with their task estimates. If they finish early they are always expected to finish early, and if they finish late they are bad guys. This leads people to not deliver tasks early and to pad their task estimates to protect themselves from being penalized for being late.\nLA FORGE: Yeah, well, I told the Captain I'd have this analysis done in an hour.\nSCOTTY:\nHow long will it really take?\nLA FORGE:\nAn hour!\nSCOTTY:\nOh, you didn't tell him how long it would really take, did ya?\nLA FORGE: Well, of course I did.\nSCOTTY: Oh, laddie. You've got a lot to learn if you want people to think of you as a miracle worker.\nStar Trek: The Next Generation: Relics (1992)",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1583",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 137,
+            "bbox": {
+              "l": 54.0,
+              "t": 253.0369,
+              "r": 445.656,
+              "b": 168.3180844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              403
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1584",
+        "parent": {
+          "cref": "#/groups/66"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 137,
+            "bbox": {
+              "l": 78.0,
+              "t": 148.03690000000006,
+              "r": 403.416,
+              "b": 123.31808448883669,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              80
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1585",
+        "parent": {
+          "cref": "#/groups/66"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 137,
+            "bbox": {
+              "l": 78.00000000000003,
+              "t": 118.03690000000006,
+              "r": 122.964,
+              "b": 108.33863690337603,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1586",
+        "parent": {
+          "cref": "#/groups/66"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 137,
+            "bbox": {
+              "l": 122.976,
+              "t": 118.03690000000006,
+              "r": 272.62800000000004,
+              "b": 108.31808448883669,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              29
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1587",
+        "parent": {
+          "cref": "#/groups/66"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 137,
+            "bbox": {
+              "l": 77.99999999999999,
+              "t": 103.03690000000006,
+              "r": 134.69999999999996,
+              "b": 93.33863690337603,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1588",
+        "parent": {
+          "cref": "#/groups/66"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 137,
+            "bbox": {
+              "l": 134.7,
+              "t": 103.03690000000006,
+              "r": 185.712,
+              "b": 93.31808448883669,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1589",
+        "parent": {
+          "cref": "#/groups/66"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 137,
+            "bbox": {
+              "l": 78.0,
+              "t": 88.03690000000006,
+              "r": 122.96399999999997,
+              "b": 78.33863690337603,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1590",
+        "parent": {
+          "cref": "#/groups/66"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 137,
+            "bbox": {
+              "l": 122.004,
+              "t": 88.03690000000006,
+              "r": 407.412,
+              "b": 63.31808448883669,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              62
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1593",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 138,
+            "bbox": {
+              "l": 78.0,
+              "t": 641.0761,
+              "r": 248.25600000000003,
+              "b": 631.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              32
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1594",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 138,
+            "bbox": {
+              "l": 78.0,
+              "t": 626.0761,
+              "r": 417.4079999999999,
+              "b": 601.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              101
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1595",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 138,
+            "bbox": {
+              "l": 192.984,
+              "t": 596.0761,
+              "r": 426.01200000000006,
+              "b": 586.3778369033761,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              45
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Task Padding Becomes Institutionalized"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

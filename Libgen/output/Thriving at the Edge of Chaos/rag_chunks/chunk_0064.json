@@ -1,0 +1,359 @@
+{
+  "chunk_id": 64,
+  "text": "- ◾ The world works like a machine - like a clock.\n- ◾ 'Machines' are simple and predictable.\n- ◾ Every observed effect has an observable cause.\n- ◾ Even very complicated phenomena can be understood through analysis. That is, the whole can be understood by taking it apart and studying the pieces.\n- ◾ Sufficient analysis of past events can create the capacity to predict future events.\n- ◾ The outcome of an action is predictable and repeatable.\n- ◾ Outcomes (outputs) scale in proportion to inputs (i.e. more effort results in larger or quicker output).\n- ◾ Change can be focused on specific areas, holding all other things constant.\nIn this way we can reduce complexity and risk, develop a plan, and then execute and rigorously control changes to the plan. If this is still complex you will need to take your analysis one step further and look at their components. If you continue this subdivision long enough you will end up with the smallest possible parts. The natural extension of these ideas is that if adequate control cannot be achieved at the current level of decomposition,\nadding more detail will bring 'better control' and that human destiny is controllable.\nThese assumptions have proven extremely potent in developing our understanding of the physical world. Newton's 'laws of nature' seemed so perfect and universal that they became the organizing principles of all post-  feudal societies, including armies, churches, and economic institutions. They can be recognized by the continued use of Newtonian principles in the way we talk about, for example, the economy, which is said to 'have momentum', is 'well-  oiled', or is 'gaining steam'.\nThis thinking pervades our view of leadership and management. Organization charts, job descriptions, corporate policies, detailed strategic and operational plans, and countless other artifacts of modern organizational life are deeply rooted in the machine metaphor. These are our attempts to specify, in increasing detail, the piece parts of organizational systems so that the overall clockwork of the organization can better produce the outcomes we desire.\nThus, Newtonianism accounts for the existence of inappropriate and monumental project management methodologies and explains why organizations develop elaborate systems, procedures, and policies in a futile attempt to get a grip on complex projects.",
+  "enriched_text": "ISAAC NEWTON AND THE WORLD AS A 'CLOCKWORK UNIVERSE'\n- ◾ The world works like a machine - like a clock.\n- ◾ 'Machines' are simple and predictable.\n- ◾ Every observed effect has an observable cause.\n- ◾ Even very complicated phenomena can be understood through analysis. That is, the whole can be understood by taking it apart and studying the pieces.\n- ◾ Sufficient analysis of past events can create the capacity to predict future events.\n- ◾ The outcome of an action is predictable and repeatable.\n- ◾ Outcomes (outputs) scale in proportion to inputs (i.e. more effort results in larger or quicker output).\n- ◾ Change can be focused on specific areas, holding all other things constant.\nIn this way we can reduce complexity and risk, develop a plan, and then execute and rigorously control changes to the plan. If this is still complex you will need to take your analysis one step further and look at their components. If you continue this subdivision long enough you will end up with the smallest possible parts. The natural extension of these ideas is that if adequate control cannot be achieved at the current level of decomposition,\nadding more detail will bring 'better control' and that human destiny is controllable.\nThese assumptions have proven extremely potent in developing our understanding of the physical world. Newton's 'laws of nature' seemed so perfect and universal that they became the organizing principles of all post-  feudal societies, including armies, churches, and economic institutions. They can be recognized by the continued use of Newtonian principles in the way we talk about, for example, the economy, which is said to 'have momentum', is 'well-  oiled', or is 'gaining steam'.\nThis thinking pervades our view of leadership and management. Organization charts, job descriptions, corporate policies, detailed strategic and operational plans, and countless other artifacts of modern organizational life are deeply rooted in the machine metaphor. These are our attempts to specify, in increasing detail, the piece parts of organizational systems so that the overall clockwork of the organization can better produce the outcomes we desire.\nThus, Newtonianism accounts for the existence of inappropriate and monumental project management methodologies and explains why organizations develop elaborate systems, procedures, and policies in a futile attempt to get a grip on complex projects.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/425",
+        "parent": {
+          "cref": "#/groups/13"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 42,
+            "bbox": {
+              "l": 66.0,
+              "t": 368.7983,
+              "r": 325.8,
+              "b": 357.777964921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              48
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/426",
+        "parent": {
+          "cref": "#/groups/13"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 42,
+            "bbox": {
+              "l": 66.0,
+              "t": 353.7983,
+              "r": 283.0800000000001,
+              "b": 342.777964921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              40
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/427",
+        "parent": {
+          "cref": "#/groups/13"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 42,
+            "bbox": {
+              "l": 66.0,
+              "t": 338.7983,
+              "r": 325.56,
+              "b": 327.777964921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              48
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/428",
+        "parent": {
+          "cref": "#/groups/13"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 42,
+            "bbox": {
+              "l": 66.0,
+              "t": 323.7983,
+              "r": 441.2400000000002,
+              "b": 283.0954844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              150
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/429",
+        "parent": {
+          "cref": "#/groups/13"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 42,
+            "bbox": {
+              "l": 66.0,
+              "t": 278.7983,
+              "r": 427.55999999999995,
+              "b": 253.09548448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              86
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/430",
+        "parent": {
+          "cref": "#/groups/13"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 42,
+            "bbox": {
+              "l": 66.0,
+              "t": 248.79830000000004,
+              "r": 371.64000000000004,
+              "b": 237.77796492146598,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              57
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/431",
+        "parent": {
+          "cref": "#/groups/13"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 42,
+            "bbox": {
+              "l": 66.0,
+              "t": 233.79830000000004,
+              "r": 424.9200000000002,
+              "b": 208.09548448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              106
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/432",
+        "parent": {
+          "cref": "#/groups/13"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 42,
+            "bbox": {
+              "l": 66.0,
+              "t": 203.79830000000004,
+              "r": 423.72000000000014,
+              "b": 178.09548448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              77
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/433",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 42,
+            "bbox": {
+              "l": 54.0,
+              "t": 146.81029999999998,
+              "r": 453.67199999999997,
+              "b": 62.09148448883661,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              449
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/435",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 43,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 426.9120000000002,
+              "b": 616.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              86
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/436",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 43,
+            "bbox": {
+              "l": 54.0,
+              "t": 611.0761,
+              "r": 445.8120000000002,
+              "b": 511.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              485
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/437",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 43,
+            "bbox": {
+              "l": 54.0,
+              "t": 506.07610000000005,
+              "r": 453.7560000000001,
+              "b": 406.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              457
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/438",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 43,
+            "bbox": {
+              "l": 54.0,
+              "t": 401.07610000000005,
+              "r": 448.61999999999995,
+              "b": 346.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              248
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "ISAAC NEWTON AND THE WORLD AS A 'CLOCKWORK UNIVERSE'"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

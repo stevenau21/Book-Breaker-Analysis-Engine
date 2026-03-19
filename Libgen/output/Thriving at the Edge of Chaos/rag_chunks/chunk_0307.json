@@ -1,0 +1,125 @@
+{
+  "chunk_id": 307,
+  "text": "1. Resource A needs Resource B to do something to help them complete their critical task.\n2. Resource B cannot start the task for another four days.\n3. If the four additional days are still within challenge time for the task, nothing needs to be done.\n4. If not, by reporting that the task will be completed four days later than the expected time (i.e. it needs to consume some project buffer), the appropriate managers are alerted and they can try to negotiate more time.",
+  "enriched_text": "Example\n1. Resource A needs Resource B to do something to help them complete their critical task.\n2. Resource B cannot start the task for another four days.\n3. If the four additional days are still within challenge time for the task, nothing needs to be done.\n4. If not, by reporting that the task will be completed four days later than the expected time (i.e. it needs to consume some project buffer), the appropriate managers are alerted and they can try to negotiate more time.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2318",
+        "parent": {
+          "cref": "#/groups/111"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 212,
+            "bbox": {
+              "l": 63.996,
+              "t": 301.6911,
+              "r": 395.28000000000014,
+              "b": 276.5402844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              89
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2319",
+        "parent": {
+          "cref": "#/groups/111"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 212,
+            "bbox": {
+              "l": 63.996,
+              "t": 270.8271,
+              "r": 360.96000000000015,
+              "b": 261.10828448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              58
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2320",
+        "parent": {
+          "cref": "#/groups/111"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 212,
+            "bbox": {
+              "l": 63.996,
+              "t": 255.3951,
+              "r": 410.8800000000001,
+              "b": 230.24428448883668,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              102
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2321",
+        "parent": {
+          "cref": "#/groups/111"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 212,
+            "bbox": {
+              "l": 63.996,
+              "t": 224.53110000000004,
+              "r": 423.36000000000007,
+              "b": 168.51628448883673,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              220
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Example"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

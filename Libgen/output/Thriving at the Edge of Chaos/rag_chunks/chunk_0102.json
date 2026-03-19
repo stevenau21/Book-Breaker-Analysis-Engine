@@ -1,0 +1,281 @@
+{
+  "chunk_id": 102,
+  "text": "General Stanley McChrystal learned the hard way that fighting a war in a complex environment requires an approach that is quite different from one used in a less complex environment:\n◾\nThe Al Qaeda in Iraq (AQI) that our Task Force confronted in 2004 looked on the surface like a traditional insurgency. But under the surface it operated unlike anything we had seen before. In place of a traditional hierarchy, it took the form of a dispersed network that proved devastatingly effective against our objectively mere qualified force.\nAQI's unorthodox structure allowed it to thrive in an operating environment that diverged radically from what we had traditionally faced: the twenty-  first century is more connected, faster paced, and less predictable than previous eras. Though we encountered this shift on the battlefield similar changes are affecting almost every sector of society.\nTo win we had to change. Surprisingly, that change was less about tactics or new technology than it was about the internal architecture and culture or our force - in other words, our approach to management.\nComplexity produces a fundamentally different situation from the complicated challenges of the past; complicated problems required great effort, but ultimately yielded to prediction. Complexity means that, in spite of our increased abilities to track and measure, the world has become, in many ways, vastly less predictable.\nThis unpredictability is fundamentally incompatible with reductionist managerial models based around planning and prediction. The new environment demands a new approach.\nAlthough we intuitively know the world has changed, most leaders reflect a model and leader development process that are sorely out of date. We often demand unrealistic levels of knowledge in leaders and force them into ineffective attempts to micro-  manage.\nThe temptation to lead as a chess master, controlling each move of the organization, must give way to an approach as a gardener, enabling rather than directing.\nGeneral Stanley McChrystal, US Army, Team of Teams: New Rules of Engagement for a Complex World",
+  "enriched_text": "Example: Fighting Al Qaeda in a Complex World\nGeneral Stanley McChrystal learned the hard way that fighting a war in a complex environment requires an approach that is quite different from one used in a less complex environment:\n◾\nThe Al Qaeda in Iraq (AQI) that our Task Force confronted in 2004 looked on the surface like a traditional insurgency. But under the surface it operated unlike anything we had seen before. In place of a traditional hierarchy, it took the form of a dispersed network that proved devastatingly effective against our objectively mere qualified force.\nAQI's unorthodox structure allowed it to thrive in an operating environment that diverged radically from what we had traditionally faced: the twenty-  first century is more connected, faster paced, and less predictable than previous eras. Though we encountered this shift on the battlefield similar changes are affecting almost every sector of society.\nTo win we had to change. Surprisingly, that change was less about tactics or new technology than it was about the internal architecture and culture or our force - in other words, our approach to management.\nComplexity produces a fundamentally different situation from the complicated challenges of the past; complicated problems required great effort, but ultimately yielded to prediction. Complexity means that, in spite of our increased abilities to track and measure, the world has become, in many ways, vastly less predictable.\nThis unpredictability is fundamentally incompatible with reductionist managerial models based around planning and prediction. The new environment demands a new approach.\nAlthough we intuitively know the world has changed, most leaders reflect a model and leader development process that are sorely out of date. We often demand unrealistic levels of knowledge in leaders and force them into ineffective attempts to micro-  manage.\nThe temptation to lead as a chess master, controlling each move of the organization, must give way to an approach as a gardener, enabling rather than directing.\nGeneral Stanley McChrystal, US Army, Team of Teams: New Rules of Engagement for a Complex World",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/833",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 67,
+            "bbox": {
+              "l": 54.0,
+              "t": 101.0761,
+              "r": 443.3280000000001,
+              "b": 61.357284488836626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              182
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/836",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 68,
+            "bbox": {
+              "l": 423.6015,
+              "t": 678.5101000000001,
+              "r": 429.1615,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/837",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 68,
+            "bbox": {
+              "l": 78.0,
+              "t": 641.0761,
+              "r": 427.404,
+              "b": 556.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              347
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/838",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 68,
+            "bbox": {
+              "l": 78.0,
+              "t": 551.0761,
+              "r": 429.8040000000001,
+              "b": 466.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              352
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/839",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 68,
+            "bbox": {
+              "l": 78.0,
+              "t": 461.0761,
+              "r": 408.48000000000013,
+              "b": 406.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              206
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/840",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 68,
+            "bbox": {
+              "l": 78.0,
+              "t": 401.0761,
+              "r": 419.5200000000001,
+              "b": 316.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              324
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/841",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 68,
+            "bbox": {
+              "l": 78.0,
+              "t": 311.0761,
+              "r": 393.36,
+              "b": 271.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              169
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/842",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 68,
+            "bbox": {
+              "l": 78.0,
+              "t": 266.0761,
+              "r": 417.60000000000014,
+              "b": 196.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              259
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/843",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 68,
+            "bbox": {
+              "l": 78.0,
+              "t": 191.0761,
+              "r": 427.92,
+              "b": 151.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              160
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/844",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 68,
+            "bbox": {
+              "l": 145.272,
+              "t": 146.0761,
+              "r": 432.576,
+              "b": 121.37783690337608,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              95
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Example: Fighting Al Qaeda in a Complex World"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

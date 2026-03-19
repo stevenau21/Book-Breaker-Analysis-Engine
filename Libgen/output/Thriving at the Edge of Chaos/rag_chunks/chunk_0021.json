@@ -1,0 +1,47 @@
+{
+  "chunk_id": 21,
+  "text": "It is possible to 'predict' failure and mitigate it through big upfront planning. Management has control over the worker's actions, and consequently the project outcome can be achieved through developing accurate schedules and cost plans with adequate levels of detail and proper risk assessments incorporated into the plans; and then diligently managing in accordance with those plans. The natural extension of these ideas is that if adequate control cannot be achieved at the current level of decomposition, adding more detail will bring 'better control' and that human destiny is controllable. This incorrectly assumes that all is knowable beforehand.",
+  "enriched_text": "The future is essentially controllable.\nIt is possible to 'predict' failure and mitigate it through big upfront planning. Management has control over the worker's actions, and consequently the project outcome can be achieved through developing accurate schedules and cost plans with adequate levels of detail and proper risk assessments incorporated into the plans; and then diligently managing in accordance with those plans. The natural extension of these ideas is that if adequate control cannot be achieved at the current level of decomposition, adding more detail will bring 'better control' and that human destiny is controllable. This incorrectly assumes that all is knowable beforehand.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/264",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 28,
+            "bbox": {
+              "l": 54.0,
+              "t": 407.07610000000005,
+              "r": 452.6880000000001,
+              "b": 277.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              654
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The future is essentially controllable."
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

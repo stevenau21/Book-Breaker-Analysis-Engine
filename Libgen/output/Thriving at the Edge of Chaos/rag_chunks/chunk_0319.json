@@ -1,0 +1,99 @@
+{
+  "chunk_id": 319,
+  "text": "Because a CAS is non-  linear, optimizing a CAS means finding leverage points within the CAS that can provide non-  linear returns (i.e. where small changes can provide significant results). The obvious focus should be on leveraging the current system constraint. Leveraging the constraint means doing everything possible to ensure that the constraint is as efficient as possible. Then look for the next constraint and repeat.\nA second way to optimize is to take advantage of the lowly checklist as a simple way to implement attractors and boundaries. Checklists can act as soft boundaries and attractors to help ensure that agents in the system (project participants) are always aware of the guidelines they need to apply in any situation so as not to exacerbate the complexity of the environment. Checklists are an excellent way to eliminate easily avoidable errors and omissions, and to 'nudge' people in the direction you want them to go without having to create and enforce rules.\nLastly, we see multi-  tasking as a way to get multiple things done faster. This is of course a myth, and has the impact of creating more complexity through uncertainty and unpredictability. Reducing multi-  tasking where it counts is another simple way to decrease the amount of complexity in your environment.",
+  "enriched_text": "How Do You Optimize a Complex Environment?\nBecause a CAS is non-  linear, optimizing a CAS means finding leverage points within the CAS that can provide non-  linear returns (i.e. where small changes can provide significant results). The obvious focus should be on leveraging the current system constraint. Leveraging the constraint means doing everything possible to ensure that the constraint is as efficient as possible. Then look for the next constraint and repeat.\nA second way to optimize is to take advantage of the lowly checklist as a simple way to implement attractors and boundaries. Checklists can act as soft boundaries and attractors to help ensure that agents in the system (project participants) are always aware of the guidelines they need to apply in any situation so as not to exacerbate the complexity of the environment. Checklists are an excellent way to eliminate easily avoidable errors and omissions, and to 'nudge' people in the direction you want them to go without having to create and enforce rules.\nLastly, we see multi-  tasking as a way to get multiple things done faster. This is of course a myth, and has the impact of creating more complexity through uncertainty and unpredictability. Reducing multi-  tasking where it counts is another simple way to decrease the amount of complexity in your environment.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2416",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 220,
+            "bbox": {
+              "l": 54.0,
+              "t": 424.9203,
+              "r": 442.1399999999999,
+              "b": 340.2014844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              426
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2417",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 220,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 334.9203,
+              "r": 444.7079999999999,
+              "b": 220.20148448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              558
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2418",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 220,
+            "bbox": {
+              "l": 54.0,
+              "t": 214.9203,
+              "r": 446.31600000000003,
+              "b": 145.20148448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              311
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How Do You Optimize a Complex Environment?"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

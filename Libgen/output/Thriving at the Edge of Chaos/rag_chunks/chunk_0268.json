@@ -1,0 +1,203 @@
+{
+  "chunk_id": 268,
+  "text": "Organizations waste time trying to come up with plans that predict perfectly how much work a resource will expend on each task and then balancing the workload plans across projects. This does not work and will never work, since projects do not execute as planned. 2  It is futile to attempt to balance the workload for all project resources because tasks rarely land on someone's desk on a plan start date that was determined weeks or months in advance.\nMany managers think that 100 percent utilization of people is a desirable state. But 100 percent utilization will kill your organization. Resource utilization on its own does nothing to increase project performance. Just because resources are busy is not necessarily a good thing.\nIf an organization activates projects just to keep the nonconstrained team members busy, critically constrained resources quickly become over-  allocated. In some project-  based companies, high resource utilization is a key measurement, and the goal is to keep everybody, all the time. Projects are started just to make sure that there are enough active projects to book time against.\nStaggering projects based on the constraint resource automatically staggers projects for other resources, even overloaded ones.\n- ◾ By identifying the constraint, you've identified your true project capacity, making it easier to determine which and how many projects you can take on and the best sequencing of your projects.\n- ◾ Once the constrained resources are properly identified and managed, the scheduling of the projects typically allows the remaining resources to be scheduled as is convenient. When one looks at the new schedule of projects it becomes obvious that there is excess capacity in the non-  constrained resources. This is not only OK; it is a necessary condition for success.\n- ◾ If one were to attempt to 'balance' the organization by removing all the excess capacities, the entire set of resources will become constraints, and work will virtually come to a stop.",
+  "enriched_text": "The Problem\nOrganizations waste time trying to come up with plans that predict perfectly how much work a resource will expend on each task and then balancing the workload plans across projects. This does not work and will never work, since projects do not execute as planned. 2  It is futile to attempt to balance the workload for all project resources because tasks rarely land on someone's desk on a plan start date that was determined weeks or months in advance.\nMany managers think that 100 percent utilization of people is a desirable state. But 100 percent utilization will kill your organization. Resource utilization on its own does nothing to increase project performance. Just because resources are busy is not necessarily a good thing.\nIf an organization activates projects just to keep the nonconstrained team members busy, critically constrained resources quickly become over-  allocated. In some project-  based companies, high resource utilization is a key measurement, and the goal is to keep everybody, all the time. Projects are started just to make sure that there are enough active projects to book time against.\nStaggering projects based on the constraint resource automatically staggers projects for other resources, even overloaded ones.\n- ◾ By identifying the constraint, you've identified your true project capacity, making it easier to determine which and how many projects you can take on and the best sequencing of your projects.\n- ◾ Once the constrained resources are properly identified and managed, the scheduling of the projects typically allows the remaining resources to be scheduled as is convenient. When one looks at the new schedule of projects it becomes obvious that there is excess capacity in the non-  constrained resources. This is not only OK; it is a necessary condition for success.\n- ◾ If one were to attempt to 'balance' the organization by removing all the excess capacities, the entire set of resources will become constraints, and work will virtually come to a stop.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2005",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 183,
+            "bbox": {
+              "l": 53.997299999999996,
+              "t": 611.1506999999999,
+              "r": 451.59599999999995,
+              "b": 511.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              453
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2006",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 183,
+            "bbox": {
+              "l": 53.997299999999996,
+              "t": 506.1507,
+              "r": 448.1613000000001,
+              "b": 451.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              280
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2007",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 183,
+            "bbox": {
+              "l": 53.985299999999995,
+              "t": 446.1507,
+              "r": 443.9853,
+              "b": 361.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              385
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2009",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 184,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 411.768,
+              "b": 616.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              127
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2010",
+        "parent": {
+          "cref": "#/groups/88"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 184,
+            "bbox": {
+              "l": 54.0,
+              "t": 597.0601,
+              "r": 453.85200000000015,
+              "b": 556.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              194
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2011",
+        "parent": {
+          "cref": "#/groups/88"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 184,
+            "bbox": {
+              "l": 54.0,
+              "t": 552.0601,
+              "r": 420.24000000000024,
+              "b": 466.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              369
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2012",
+        "parent": {
+          "cref": "#/groups/88"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 184,
+            "bbox": {
+              "l": 54.0,
+              "t": 462.06010000000003,
+              "r": 421.4400000000001,
+              "b": 421.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              186
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Problem"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

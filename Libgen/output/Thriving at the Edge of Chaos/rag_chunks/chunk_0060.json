@@ -1,0 +1,125 @@
+{
+  "chunk_id": 60,
+  "text": "A paradigm is a way of making sense of the world.\nIf you are going to manage anything, you have to have to have some representation or model of how it works. A paradigm is the fundamental conceptual framework or model we use for interpreting events and a way of understanding the way the world works. Paradigms are the single most determining factor for any and every outcome.\nBy definition, we believe the existing paradigm to be the right one and therefore cannot imagine anything other than that at that point of time. If you think that something functions like a machine, your solutions will be based on fixing the machine. We just operate under that paradigm and try to optimize it. We try to do the best we can to keep the mindset, thoughts, and skills in place. At some point, however, we cannot get better within the paradigm anymore. That's why all the project management systems out there look the same.\nThis is when we are given a choice: we can either accept that we have reached the end of the line and stay within that paradigm. Or we can shift the paradigm.",
+  "enriched_text": "What is a Paradigm?\nA paradigm is a way of making sense of the world.\nIf you are going to manage anything, you have to have to have some representation or model of how it works. A paradigm is the fundamental conceptual framework or model we use for interpreting events and a way of understanding the way the world works. Paradigms are the single most determining factor for any and every outcome.\nBy definition, we believe the existing paradigm to be the right one and therefore cannot imagine anything other than that at that point of time. If you think that something functions like a machine, your solutions will be based on fixing the machine. We just operate under that paradigm and try to optimize it. We try to do the best we can to keep the mindset, thoughts, and skills in place. At some point, however, we cannot get better within the paradigm anymore. That's why all the project management systems out there look the same.\nThis is when we are given a choice: we can either accept that we have reached the end of the line and stay within that paradigm. Or we can shift the paradigm.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/403",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 40,
+            "bbox": {
+              "l": 54.0,
+              "t": 266.9203,
+              "r": 317.47200000000004,
+              "b": 257.2014844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              49
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/404",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 40,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 251.9203,
+              "r": 437.1239999999999,
+              "b": 182.20148448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              326
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/405",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 40,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 176.9203,
+              "r": 453.036,
+              "b": 62.20148448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              536
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/408",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 41,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 441.82800000000003,
+              "b": 601.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              158
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "What is a Paradigm?"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

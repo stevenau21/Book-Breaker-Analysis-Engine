@@ -1,0 +1,151 @@
+{
+  "chunk_id": 44,
+  "text": "It is not necessary to change. Survival is not mandatory.\nW. Edwards Deming\nNeedless to say, these responses are not helpful in resolving the underlying causes of project management dysfunction.\nThe world is becoming more and more complex, interconnected, and more difficult for even excellent people to mitigate against. The only real choice you have is to evolve your methodologies and systems to better cope with this complexity.\nWithout questioning the underlying assumptions upon which today's project management is based, the improvements that can be made are limited at best. As we will see, questioning these assumptions and replacing them with a more realistic understanding of how things really work will allow us to take a quantum leap forward in how we manage our projects.",
+  "enriched_text": "The Need for a New Response\nIt is not necessary to change. Survival is not mandatory.\nW. Edwards Deming\nNeedless to say, these responses are not helpful in resolving the underlying causes of project management dysfunction.\nThe world is becoming more and more complex, interconnected, and more difficult for even excellent people to mitigate against. The only real choice you have is to evolve your methodologies and systems to better cope with this complexity.\nWithout questioning the underlying assumptions upon which today's project management is based, the improvements that can be made are limited at best. As we will see, questioning these assumptions and replacing them with a more realistic understanding of how things really work will allow us to take a quantum leap forward in how we manage our projects.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/355",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 35,
+            "bbox": {
+              "l": 78.0,
+              "t": 373.0761,
+              "r": 367.6800000000001,
+              "b": 363.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              57
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/356",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 35,
+            "bbox": {
+              "l": 320.04,
+              "t": 358.0761,
+              "r": 425.99999999999994,
+              "b": 348.377836903376,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              17
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/357",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 35,
+            "bbox": {
+              "l": 54.0,
+              "t": 326.0721,
+              "r": 444.78000000000014,
+              "b": 301.35328448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              118
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/358",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 35,
+            "bbox": {
+              "l": 54.0,
+              "t": 296.07210000000003,
+              "r": 450.13200000000006,
+              "b": 241.35328448883672,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              237
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/359",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 35,
+            "bbox": {
+              "l": 54.0,
+              "t": 236.07209999999998,
+              "r": 452.59200000000027,
+              "b": 151.3532844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              352
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Need for a New Response"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "chunk_id": 218,
+  "text": "Feeder buffers are particularly important when there are multiple paths that all converge at the same point in the critical path and any later steps can only start when all the preceding converging activities are complete.\nComplex projects often fail because of a missed convergence due to unforeseen variation in the delivery of the preceding activities that are required.\nTo help ensure that all the paths to the convergence point arrive at the same time, it makes sense to create a milestone at the convergence point. The milestone provides a common point by which all the paths need to complete.",
+  "enriched_text": "Convergence Buffers\nFeeder buffers are particularly important when there are multiple paths that all converge at the same point in the critical path and any later steps can only start when all the preceding converging activities are complete.\nComplex projects often fail because of a missed convergence due to unforeseen variation in the delivery of the preceding activities that are required.\nTo help ensure that all the paths to the convergence point arrive at the same time, it makes sense to create a milestone at the convergence point. The milestone provides a common point by which all the paths need to complete.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1635",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 143,
+            "bbox": {
+              "l": 54.0,
+              "t": 614.6672000000001,
+              "r": 446.46,
+              "b": 573.7723844888368,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              222
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1636",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 143,
+            "bbox": {
+              "l": 54.0,
+              "t": 567.9032,
+              "r": 423.01199999999994,
+              "b": 527.0083844888368,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              150
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1637",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 143,
+            "bbox": {
+              "l": 54.0,
+              "t": 521.1392000000001,
+              "r": 436.416,
+              "b": 464.65638448883664,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              225
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Convergence Buffers"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "chunk_id": 322,
+  "text": "Five focusing steps are at the heart of TOC and the various applications are derived from them.\nStep 1: Identify the Constraint\nFinding the constraint is covered in Chapter 9 on execution.",
+  "enriched_text": "Focusing Steps\nFive focusing steps are at the heart of TOC and the various applications are derived from them.\nStep 1: Identify the Constraint\nFinding the constraint is covered in Chapter 9 on execution.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2429",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 222,
+            "bbox": {
+              "l": 54.0,
+              "t": 86.6762,
+              "r": 445.23599999999993,
+              "b": 61.957384488836624,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              95
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2431",
+        "parent": {
+          "cref": "#/pictures/109"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "caption",
+        "prov": [
+          {
+            "page_no": 223,
+            "bbox": {
+              "l": 54.0,
+              "t": 262.0592,
+              "r": 231.28100000000006,
+              "b": 250.6762801317234,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              31
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2432",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 223,
+            "bbox": {
+              "l": 54.0,
+              "t": 236.78319999999997,
+              "r": 362.1120000000001,
+              "b": 227.06438448883665,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              60
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Focusing Steps"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,1173 @@
+, the execution of a process or series of processes is often complex. How the processes are strung together at run time may be different depending on different sometimes unforeseen circumstances. Therefore, the design phase of project management must account not
+
+only for the complicated sequences of tasks, it must also account for the sequence in which the processes are executed, which may be different every time.
+
+For example, if you offered 100 different services, and each service was mapped out carefully in how to deliver that service, the client may choose a combination of services unique to their needs. In this case, the project plan may be dynamically constructed, based on decisions made during execution and dependencies among the processes behind the services.
+
+It is therefore critical to account for the complex nature of execution in the design process.
+
+(Note : Modularization is the opposite of reductionism. With reductionism you start with the whole, and then break down the whole into its constituent parts. With modularization you start with the parts, and the whole emerges and can only be seen in retrospect.)
+
+## Modularity
+
+The only way to make a complex system that works is to begin with a simple system that works. Complexity is created by assembling it incrementally from simple modules that can operate independently.
+
+Kevin Kelly, Out of Control, the Rise of Neo-  biological Civilization
+
+## Complex systems emerge out of simple systems that work well.
+
+Modularity is ubiquitous in Complex Adaptive Systems. The CAS concept of 'chunking' simply means that a good approach to building complex systems is to start small. Experiment to get pieces that work, and then link the pieces together. Complex systems emerge out of the links among simple systems that work well and are capable of operating independently, but interact with their environment as a single unit. They provide the most widespread means of complexity, in both natural and artificial systems.
+
+Modules are small, simple, stand-  alone processes designed to do one thing well. A module is a self-  contained collection of functionality that delivers a predetermined result, like 'Customer credit history verification', or 'Contract approval'. It is typically made up of multiple tasks performed by multiple people, usually in a predefined sequence, and can include any number of other modules. In work management, a module is a process.
+
+Dynamic reorganization is greatly facilitated by modularity. This means small units that can combine and recombine, or even split off and reform with ease. Not so small that there is no coherence, but small enough for recombination. Processes are componentized as reusable services. So any
+
+<!-- image -->
+
+process can be a parent, child, or linked process. This allows the system to dynamically organize and reorganize processes on the fly, like Lego blocks. And once combined, it is easy to replace some of the modules without breaking the whole end-  to-end process.
+
+Modularity provides a sense of security instead of having a blueprint , even though it's easier to spend time refining a blueprint than it is to accept that there is much uncertainty about what action is required and what outcomes will be achieved.
+
+Therefore, modularizing your capabilities is critical. Take your offering - whether a physical good, intangible service, or memorable experience - and break it apart into modular elements like Lego building bricks. With Lego you can build anything you want, thanks to the large number of modules (with different sizes, different shapes, different colors) and the simple and elegant linkage system for snapping them together. And once combined into a system, it is easy to replace some of the modules without breaking the whole system.
+
+In CAS terms , a module provides a containing boundary which defines the 'self  ' that develops during the self-  organizing process. The containing boundary has the role to direct self-  organization to value creation.
+
+## An Enabling Framework
+
+Providing a set of services that can be mixed, matched, and synchronized as needed within the context of an easily understood framework is a critical prerequisite for individuals and organizations quickly respond to changing circumstances.
+
+Modules are embedded in an environment that makes it very easy for each such process to pass its output on to another process for further processing. The framework will permit them to integrate rapidly in the best combination or sequence required to tailor products or services. It also requires an engine capable of sequencing and organizing sub-  processes optimally to meet production and performance goals for all constellations of custom work-  in-progress. The coordination of the overall dynamic network is typically centralized, while each module retains operational authority for its particular functionality.
+
+## Benefits of Modularization
+
+- ◾ Encourages team ownership. The people assigned to tasks in a module are collectively responsible as a team for the successful completion of the module. Modules facilitate team ownership of team commitments instead of individual ownership of individual commitments. In a modular system, the burden of creativity and intelligence is on the people in the module. In a module, your focus is on solving problems and delivering value rather than executing previously defined steps. The module provides the 'self  ' in self-  organization.
+- ◾ Facilitates experimentation. One of the key approaches to mastering complexity is experimentation. When modules are autonomous, they can try new things without worrying about a 'ripple effect' that will disrupt the activities of other units. They can adopt new tools and practices quickly without having to ask permission. 2  They can be flexible in the ways that they choose to respond to customer requests. This means that each module can be free to innovate, try new things, adjust its work process, and so on. The flexibility this provides gives participants the ability to apply their knowledge and not simply follow rules.
+- ◾ Establishes a standard approach. The ability to create a library of process fragments or sub-  processes that can be linked together as required helps avoid inconsistencies, errors, and ambiguities, thus ensuring that the project plan follows process standards.
+- ◾ Facilitates versioning. The ability to maintain multiple versions of a process. This provides enormous flexibility in maintaining processes and eliminating the need for duplication and manual changes to a project plan if modules change while in progress.
+- ◾ Distributes control. Control is distributed so that decisions can be made as quickly and as closely to customers as possible.
+- ◾ Enables faster decision making. One of the key goals of modular design is to reduce interdependency by enabling autonomous modules to focus on clear outcomes that deliver value to the project. This way, decisions can be made as quickly and as close to customers as possible. There is no way for people to respond and adapt quickly if they have to get permission before they can do anything.
+
+- ◾ Keeps options open. With sufficient modularization, it is not necessary to specify in detail what needs to be done until the last responsible moment. This keeps your options open. Flexibility comes from delaying design decisions and the start of major activities for key project drivers (information flows, technical decisions, and business decisions) until the last responsible moment; that is, the latest moment possible without compromising cost or schedule. This 'keep your options open' approach allows for maximum flexibility.
+- ◾ Provides auditability. What were previously ad hoc tasks done outside the defined process become part of the process, providing visibility and auditability. There is no need for participants to step outside the system into the black hole of email and spreadsheets.
+- ◾ Providing a competitive edge. Being able to make changes on the fly provides a competitive edge - you are taking the knowledge that is in workers' heads and applying it directly in business operations.
+- ◾ Facilitating innovation. Processes become adaptable to changes in the environment in the normal course of business. The flexibility this provides gives participants the ability to apply their knowledge and not simply follow rules.
+- ◾ Eliminates the need for defining details of end-  to-end processes. There is no need to define, and get agreement on a complete end-  to-end process, something that can take a significant amount of time and becomes difficult to modify if everyone involved has to reach agreement when changes are required.
+
+## Summary
+
+The best way to build a complex system is to modularize it.
+
+Complex systems emerge out of the links among simple systems that work well and can operate independently but interact with their environment as a single unit. This is facilitated by modularity, where small units can be combined and recombined, or split off and reformed.
+
+Work management solutions can be designed by creating a flow of modules that can be followed during execution, or they can be created on the fly through a series of decisions that are made at the time of execution.
+
+## Sidebar: The Theory of Constraints and CCPM
+
+The following chapters cover the complex domain of project management.
+
+The complex aspects of project management came into focus with the management philosophy of Dr. Eli Goldratt, the business guru behind the Theory of Constraints and Critical Chain Project Management (CCPM).
+
+As we will see, many of the solutions offered in the following chapters are based on the ideas proposed by Goldratt.
+
+Goldratt recognized the futility of trying to control everything in situations that were complex (i.e. that were inherently uncontrollable). His ideas therefore share a lot of similarities with CAS, including selforganization, simple rules, constraints, non-  linearity, and sub-  optimality.
+
+For example, the crucial insight of TOC is that only a few elements (constraints) in a system control the results of the entire system. TOC tools identify these constraints, and focus the entire organization on simple, effective solutions to problems that seemed insurmountably complex and unsolvable. A very important corollary to this is that spending time optimizing non-  constraints will not provide significant benefits; only improvements to the constraint will further the goal.
+
+And yet, Critical Chain Project Management (CCPM) as a method of planning and managing projects has been extremely limited. So the obvious question to ask is: CCPM has been around for 30 years - why is it not more popular?
+
+The reasons are many, starting with the unfortunate, uninspiring description of CCPM typified by Wikipedia:
+
+Critical chain project management (CCPM) is a method of planning and managing projects that emphasizes the resources (people, equipment, physical space) required to execute project tasks. It was developed by Eliyahu M. Goldratt. It differs from more traditional methods that derive from critical path and PERT algorithms, which emphasize task order and rigid scheduling. A critical chain project network strives to keep resources levelled, and requires that they be flexible in start times.
+
+There is nothing in this definition that would remotely excite anyone, which is a good reason why CCPM is so misunderstood and rarely used. It also emphasizes resource leveling, which is the one thing we don't want from CCPM.
+
+There are other reasons for the low impact of CCPM in the general project management world.
+
+## CCPM Literature is Not Easily Accessible to Typical Project Managers
+
+There are some great bools out there on CCPM, but the simple message of CCPM is often drowned out by hundreds of pages of detailed analysis. These are not the kinds of books that the average project manager is going to wade through. Sometimes taking an idea at face value is all that is needed for it to be useful.
+
+## CCPM has Manufacturing Roots
+
+A lot of the material on CCPM applies to manufacturing environments, since it is based on the Theory of Constraints (TOC), which was developed for manufacturing. It is likely to be off-  putting for project managers in nonmanufacturing environments.
+
+## CCPM Induces Discomfort
+
+People grow comfortable with the old ways of doing things. They have been doing it this way for years. They are very good at doing it this way. Now you want them to change to do it a different way. Even if it's better, it takes them out of their comfort zone and all they see is more work.
+
+## CCPM Threatens Traditional Project Management
+
+There are many project management consultants, and others who makes a living in project management education, who are invested in the perpetuation of traditional project management, and therefore have no interest in change.
+
+## CCPM is Counter-  intuitive
+
+CCPM cuts across decades of past experience and training, formal processes, customer demands, and performance.
+
+Take these basic tenets, for example:
+
+1. Allow  team  members to  focus  on  their  tasks  sequentially  rather  than multi-  tasking.
+2. Reduce the amount of work in process.
+
+3. Start tasks as late as possible.
+4. It's okay for resources to be idle sometimes.
+5. Remove all padding from individual tasks for the greater good.
+6. Allow individual tasks to be late.
+7. Not everything that is optimized has a positive effect on the organization.
+
+## CCPM is Not Needed Because 'We Already Know How to Run Projects'
+
+Project managers who have excellent track records based on hitting milestones don't think they need to change. However, simply hitting deadlines hardly tells the full story. Like cruise control, the project will speed up if it is running late (by team members working hard to get it back on track, sometimes working weekends and evenings to make it happen), or slow down if the project is early (people relax, maybe shuffling resources to something more urgent).
+
+What had to take place to get there is hidden from view, and there is no impetus to finishing projects faster.
+
+## CCPM Applications are Too Complex
+
+The existing crop of project management systems based on CCPM principles have been around for a long time. They are not for the faint of heart. They are also primarily aimed at humungous projects like building a Boeing 737. There is a lot of overkill for the kinds of projects we are talking about in this book.
+
+## Other Reasons
+
+Other reasons include the following:
+
+- ◾ Lack  of  awareness. You  cannot  choose  what  you  are  unaware  of. Remarkably few project managers have ever heard of CCPM.
+- ◾ Improving throughput is not important. Improving project throughput may not be highly valuable in all project environments. Cost management, for example, may be the factor which organizations are focusing on rather than project throughput.
+
+- ◾ It's 'too hard'. Project managers have looked at CCPM and decided it would be too hard to implement in their environment.
+- ◾ Don't see the value. Project managers don't believe CCPM has anything new or better to offer.
+- ◾ No constrained resources. The organization has unlimited resources.
+- ◾ Resources not shared across projects. Each project has its own set of resources.
+- ◾ Maybe it's too simple! CCPM concepts are basic common sense. Sometimes it takes a beginner's mind to see the value. As Groucho Marx once said: 'A child of five would understand this. Send someone to fetch a child of five.'
+
+## A More Useful Definition of CCPM
+
+A much more accurate definition of CCPM would be something along the lines of the following:
+
+Critical chain project management (CCPM) is a method of planning and managing projects that significantly increases the speed at which projects can be completed, by reducing the impact of negative behaviors, uncertainty, and limited resource availability.
+
+## Conclusion
+
+As we will see in the next few chapters, the ideas behind CCPM, when applied properly, can be an incredibly powerful way to significantly improve project production, ease the lives of project managers, improve visibility over project status, and provide an early warning.
+
+## Notes
+
+1.    The Future is Podular - The Connected Company - Medium. https:// medium.com/the-  connected-company/the-  future-is-  podular-c71d090abf80.
+2.    The Future is Podular - The Connected Company - Medium. https:// medium.com/the-  connected-company/the-  future-is-  podular-c71d090abf80.
+
+## Chapter 7
+
+## Estimates
+
+## How Do You Accommodate Unpredictability, Variability, and Uncertainty in Task Estimates?
+
+Every experienced manager knows that there is a high degree of variability in task durations. What many experienced project managers do not know is how this variability impacts overall project performance, and how the conventional approach of coping with variability unwittingly and unknowingly magnifies the damage.
+
+At the root of this is the mistaken belief that variation averages out in projects. Yes, if all projects were linear, and resources were always available to work immediately when required, gains and delays would no doubt average out.
+
+Unfortunately, most projects are not linear and resources are sometimes not available when needed. This gives rise to the Cascade Effect - every task that is late makes all the downstream tasks late.
+
+## Common Practice
+
+<!-- image -->
+
+An estimate is not a prediction. We don't know how long anything will take. It is impossible to accurately estimate how long a step in a process or a task in a project takes, because there are so many variables. For example:
+
+<!-- image -->
+
+◾
+
+Given this uncertainty, if we want an accountable, committed date early on (something with 100 percent confidence that one can commit to), then the best anyone can do is to provide an estimate and then add some serious padding to the task in order to contend with the uncertainty and unknowns.
+
+<!-- image -->
+
+## Common practice believes:
+
+1. The best way to ensure that a project will finish on time is to make every task finish on time.
+2. The best way to ensure that every task finishes on time is to add enough safety to task estimates to cover potential problems. For example:
+
+You can't afford to miss your flight. How much time do you give yourself to make sure you get from your house to the airport on time?
+
+1. The shortest time, with no traffic, is 20 minutes.
+2. But on average, it takes 30 minutes.
+3. However, if there is any kind of problem (construction, accident, weather, traffic), it could take as long as 60 minutes.
+
+<!-- image -->
+
+Which time do you choose?
+
+Obviously, if you absolutely want to make sure you make your flight, you give yourself 60 minutes. Even then, you may not make it given extraordinary circumstances, but there is nothing you can do about that. But at 60 minutes, you have a 95 percent chance of being on time.
+
+So you get lucky and arrive in 20 minutes. What happens to that extra 40 minutes you just wasted? Nothing. You get to hang out at the airport. There is no reward for being early, and you cannot change the departure time of your flight.
+
+This is exactly what happens with task-  level contingencies. The estimate you make needs to be in the 90 percent confidence range so that you can be sure you will complete the task 'on time'. There are consequences for being late. But if you finish early, are you rewarded? Probably not. Maybe you get to spend some time hanging out in the cafeteria. But the project cannot take advantage of the time you just saved.
+
+So when a task owner is asked for an 'estimate' (i.e. a commitment), they typically arrive at their number based on the following type of probability.
+
+<!-- image -->
+
+## The Problem
+
+## The Size of Padding is Underestimated
+
+When a 'small' safety is added to estimates they are not considered unreasonable, because mentally we add safety assuming a normal distribution of time.
+
+In a normal distribution, 50 percent of the time is to one side of the average and 50 percent of the time is to the other side of the average. Therefore, moving from a 50 peercent accuracy to 80 percent does not appear to be significant.
+
+However, task times are not 'normal'. In fact, there is no such thing as 'normal'.
+
+## Task Times Do Not Follow a Normal Curve
+
+Instead they start somewhere beyond zero (every task must take some amount of time) and then the probability of completing as promised ramps up quickly, only to drop off with a very long tail.
+
+Figure 7.1 The higher the uncertainty the bigger the tail!
+
+<!-- image -->
+
+◾
+
+When you compare the two graphs you will see that the 'small' safety time embedded is in reality quite large. The higher the uncertainty of the task the longer the tail grows.
+
+Absolutely no one, of course, will admit that they do this. They'll say that they add, at most, 5 or 10 percent to their estimates, 'just in case'.
+
+The incentives for this behavior are so deeply ingrained in the structure of the workplace that we don't even see them - there is constant pressure to add padding to estimates (to make sure we hit them), and no counterpressure that would reward faster execution. Estimates in this environment become a self-  fulfilling prophecy, always growing and never shrinking, discouraging anyone from taking advantage of opportunities for acceleration, even when they appear.
+
+## Task Estimates Become Commitments
+
+The question ' How long will it take to get this task done ?' really means ' What commitment will you make to getting this task done ?'
+
+Estimates become commitments and the people giving them are automatically held accountable for meeting these estimates.
+
+But an estimate is not a commitment. It is a range of possibilities. There is no such thing as an accurate estimate! (If there was, it wouldn't be an estimate.)
+
+## Task Padding Leads to Student Syndrome
+
+The knowledge that there is so much safety time built into tasks results in various time-  wasting practices (e.g., waiting until the last moment to complete a task). As a result, all the safety time can be wasted at the start of the task so that, if problems are encountered, the task overruns.
+
+<!-- image -->
+
+Of course, this reflects the time wasted in the student world. In the business world there may be legitimate reasons why people will delay the start of a task because of other higher priority tasks. Nevertheless, the impact is the same.
+
+## The Impact of Task Padding is Much Worse than You Think
+
+Even very high degrees of certainty about individual elements mean very little in terms of overall certainty. If we apply the rule of compound probability to the rest of the entire project, the answer gets much worse.
+
+Just because each task has enough safety to ensure that there is a 95 percent chance of being on time, the probability of the project being late is not 95 percent.
+
+For example:
+
+1. If we set our estimates so that we are 90 percent sure that any one task will be completed on time;
+2. If we have 20 tasks in our project;
+3. The probability that all the tasks will be on time is: 0.920 = 12%;
+4. For 50 tasks, the probability of all tasks on time is: 0.950 = 1%.
+5. So, for 50 tasks, there is a 99 percent probability of being late because at least one task will be late. Of course, it's feasible that the time will be made up by later tasks, but given Student Syndrome and Parkinson's Law, this is unlikely.
+
+<!-- image -->
+
+## Task Padding doesn't Accomplish what it's Supposed to do
+
+Unfortunately, task padding gives a false sense of security, so the task is put off until the last moment.
+
+<!-- image -->
+
+## Task Padding Becomes Institutionalized
+
+Late completion is penalized, causing a vicious circle. There is a tendency in organizations to 'whack' people when they do not comply with their task estimates. If they finish early they are always expected to finish early, and if they finish late they are bad guys. This leads people to not deliver tasks early and to pad their task estimates to protect themselves from being penalized for being late.
+
+LA FORGE: Yeah, well, I told the Captain I'd have this analysis done in an hour.
+
+SCOTTY:
+
+How long will it really take?
+
+LA FORGE:
+
+An hour!
+
+SCOTTY:
+
+Oh, you didn't tell him how long it would really take, did ya?
+
+LA FORGE: Well, of course I did.
+
+SCOTTY: Oh, laddie. You've got a lot to learn if you want people to think of you as a miracle worker.
+
+Star Trek: The Next Generation: Relics (1992)
+
+<!-- image -->
+
+## The Solution
+
+## The Aggregation Principle
+
+The primary reason for task padding is to deal with uncertainty. In other words, we are looking for insurance against things going wrong. The solution to this problem is well known - aggregation of risk. This is the basis for all insurance plans.
+
+Insurance is designed to work by spreading costs across a large number of people. Premiums are based on the average costs for the people in the insured group. This risk-  spreading function helps make insurance reasonably affordable for most people.
+
+<!-- image -->
+
+In terms of projects, we need to abandon the practice of trying to protect each task and instead work to protect the overall project from the effects of variability.
+
+◾
+
+## Buffers
+
+Applying the idea of aggregation, the padding associated with each task is removed and put into a pool, called a buffer. Creating the pool of time at the end of the project doesn't extend the length of the project, because the pool comes from time removed from the individual tasks.
+
+<!-- image -->
+
+A buffer is analogous to a shock absorber in a car. Without suspension, the ride would be jarring and could result in damage to the car and its passengers. The amount of buffer required is a function of:
+
+- ◾ The desired ride.
+- ◾ The condition of the road.
+
+So, if you want to make sure you get a smooth ride (projects are always completed on time), you need to make sure that the size of your buffer is capable of dealing with the condition of the road (the amount of uncertainty in the estimate).
+
+In fact, when safety time is aggregated it can be significantly reduced and still provide a greater amount of protection. When risk is pooled, less total coverage is needed than if the risk is spread because not all takes are going to be late. Pooling project contingency typically requires about one-  third less
+
+◾
+
+time contingency in order to stabilize a project timeline against uncertainty than when risk coverage is spread.
+
+The project due date is protected as long as the accumulated lateness along any one critical path is less than the completion buffer.
+
+## How it Works
+
+1. Estimates are done as usual.
+2. The critical path is calculated (the longest series of tasks required to complete the project).
+3. Each task estimate on the critical path is cut by 50 percent. This is 'good enough' in most cases, but it can vary, however, based on the variability of the task. This becomes the 'challenge time'.
+4. The other 50 percent is placed in the project buffer.
+
+Once project managers set these buffers, they can monitor project health and timeliness by watching the buffer consumption rate rather than individual task completion to keep everything moving forward on schedule. This keeps a project manager from unnecessarily riding herd on feeding tasks that are running late, but that will not significantly impact the critical path.
+
+## Example
+
+<!-- image -->
+
+◾
+
+<!-- image -->
+
+Project managers use the overall project buffer at the end of the project between the final task and the completion date to monitor project timeliness. Ideally, delays on the longest chain of dependent tasks will eat away at the buffer but leave the completion date unchanged. Unlike a traditionally managed project that has time buffers built into each task, the total project buffer allocated in a critical path will be smaller than the sum of all individual task buffer times of that traditionally managed project.
+
+## Milestone Buffers
+
+If your organization uses milestones to judge project progress you can use a milestone buffer, which works in the same way as a project buffer.
+
+## Feeder Buffers
+
+A potential delay in the critical path can be caused by late running 'feeder' paths. Feeder paths are those tasks that are not on the critical path. A feeder buffer decouples a non-  critical path from the critical path in order to prevent delays or late starts on the critical path due to late deliveries for non-  critical tasks.
+
+To protect progress, you can insert a feeder buffer between the last task on a feeder path and the critical path. The feeder buffer is created in exactly the same way as the project buffer.
+
+If the feeder buffer looks late, you can reprioritize tasks on the feeder path so as not to delay the critical path.
+
+<!-- image -->
+
+## Convergence Buffers
+
+Feeder buffers are particularly important when there are multiple paths that all converge at the same point in the critical path and any later steps can only start when all the preceding converging activities are complete.
+
+Complex projects often fail because of a missed convergence due to unforeseen variation in the delivery of the preceding activities that are required.
+
+To help ensure that all the paths to the convergence point arrive at the same time, it makes sense to create a milestone at the convergence point. The milestone provides a common point by which all the paths need to complete.
+
+## Benefits
+
+Buffers can be used to manage a project through simple numerical measurements, which can be compared across projects. Analysis of buffer consumption allows project managers to focus their energies on the highest leverage tasks. This allows critical management time to be used more efficiently and helps avoid demoralizing micro-  management. Management is encouraged not to micro-  manage by the 'green' buffer management area and to manage only high leverage tasks.
+
+Buffers provide a simple means for communication both within and between projects. This can provide a global metric and help managers apply their limited resources on the tasks that will have the greatest impact on the money-  making ability of the company.
+
+Aggregated buffers encourage teamwork, which can lead to early task finishes. When the team shares an aggregated buffer and is primarily judged on overall project success, it promotes offloading nonessential tasks from the constrained resources. It also encourages early finishes so that the team can increase the project buffer. In addition, this change promotes constructive peer pressure. When a team shares an aggregated buffer, they are much more dependent on each other for success and will 'push back' against teammates who unnecessarily waste the buffer. When resources have their own safety times, they feel that it is theirs to use, even if not needed. When the safety time is community property, the dynamic is completely different.
+
+◾
+
+The focus on the small stuff is eliminated. We expect things to go wrong - if they never went wrong, we wouldn't need insurance (or a buffer). But because we have the project buffer we can stop worrying about every task, and just focus on how fast you are using up the buffer.
+
+Less overall protection is needed. Not every task will be late. Individual tasks can be late without impacting the project completion date. With task buffers, if any task is later than its contingency allows, we have a problem. With a project buffer, we only have a problem if the total lateness exceeds the total contingency.
+
+Projects can take advantage of tasks that come in ahead of time. They will replenish the buffer that was consumed by those that took longer than expected.
+
+Student Syndrome is eliminated . There is no extra time available, so tasks must start immediately.
+
+Parkinson's Law is eliminated. Work cannot expand to fit the time available, because there is no extra time to waste.
+
+The three-  minute egg syndrome is eliminated . No one will question early finishes. In fact, they will be rewarded.
+
+The project buffer is visible, and therefore manageable. It provides the project manager with a clear indication of the health of the project at any point in time. The tracking of the consumption of these buffers provides warnings and indications of potential problems well before the project promise is in real trouble, allowing for the development of recovery plans in an atmosphere other than one of crisis.
+
+There is a highly visible early warning of slippage. Using these buffers as protective 'shock absorbers' safeguards the project from statistical fluctuation and resource contention. The project manager can use these newly developed measurements for early intervention, which will correctly focus management attention on tasks that keep the project on time and within budget. 1
+
+Figure 7.2 Not enough buffer.
+
+<!-- image -->
+
+## Summary
+
+Because traditional project management requires timely task completion to drive timely project completion, task estimates must be achievable regardless of variability. Therefore, the estimate must include a substantial amount of buffer/padding to accommodate this inevitable variability.
+
+But not every task will require the task buffer allocated. As a result, much of this buffer is wasted. In addition, because people know there is a buffer built into their task, they may delay the start of the task (Student Syndrome), or delay reporting that it has been completed (Parkinson's Law).
+
+Therefore, a better approach is to remove the buffers from individual tasks and aggregate them into a project buffer. This buffer pool can then be used by any task that needs it. In addition to reducing wasted buffers, the now aggressive amount of time allocated to tasks eliminates Student Syndrome and Parkinson's Law, among other benefits.
+
+## Note
+
+1.    Critical Chain | Method, Scheduling, Management. www.exepron.com/ critical-  chain.
+
+## Chapter 8
+
+## Scheduling
+
+## How Do You Eliminate the Need for Constant Scheduling and Rescheduling of Tasks when Task Dates are Meaningless?
+
+Task deadline scheduling is a classic example of a complicated solution being applied to a complex problem.
+
+Dates and deadlines are the bedrock for all project and process monitoring. In theory, this makes perfect sense. Because certain tasks throughout your life have built-  in deadlines it's tempting to think that everything needs one. In a way, deadlines are comforting, because they give you a concrete goal. You know what you need to do, and when you need to have it done by.
+
+In theory.
+
+But the reality is that when you assign deadlines to everything you do, a lot of them are arbitrary. A certain task doesn't need to be completed by a certain time - you just tell yourself that it does as a way of holding yourself accountable. Which might not be a problem, except for the fact that not all deadlines are arbitrary - and fake ones can get in the way of real ones. Separating the things that need to be done on deadline from the things that don't gets confusing, and that's where the problems really start. 1
+
+## Deadlines get moved around so much because only a few of them actually matter.
+
+This means that you're constantly moving things around on your calendar, trying to find the perfect way to squeeze everything into place in a way that makes sense, when most of those things don't actually need to be squeezed in at all.
+
+<!-- image -->
+
+When you only set deadlines for things that actually need them, you're free to prioritize the rest of your projects as needed - and it's a lot easier to keep them organized than you may think. It's a lot easier to solve a jigsaw puzzle with 100 pieces than one with 10,000 pieces. 2
+
+## Common Practice
+
+The way to ensure that the project will finish on time is to make sure every task finishes on time. The underlying theory is that if all the tasks completed on time, the project will be completed on time.
+
+So projects are managed by carefully watching the calendar, comparing where we are today against some baseline schedule. That schedule typically consists of a series of start and due dates for consecutive tasks, with due dates of predecessors matching start dates of successors. Like a train schedule, if a task arrives at its completion on or before its due date, that portion of the project is considered to be 'on track'.
+
+<!-- image -->
+
+## The Problem
+
+Task deadlines cause a significant number of problems, many of which are underestimated in their impact.
+
+- ◾ Due dates add another thing to manage, add rigidity, and take constant energy to hold.
+- ◾ Due dates are an added stress - the weight of a looming deadline
+- ◾ Due dates allow us to pretend that reality is more predictable and controllable than it actually is.
+- ◾ Due dates cause people to relax in a sense of certainty.
+
+Since task scheduling is a fundamental component of traditional project management, it is worth delving into the problems it causes.
+
+Task deadlines change. Right from the start, in attempting to impose a rigid construct on a variable situation, we have in effect planned to fail. Why? Because actual dates will always change. Task deadlines are based on estimates and are therefore impossible to predict with accuracy. They are also dependent on factors like resource availability and predecessors not completing on time. Therefore, attempting to run a project by task scheduling is not possible and doing so by trying to keep task deadlines constantly updated is an exercise in futility. Not only is the amount of time dedicated by project managers to this activity excessive, it also distracts them from focusing on far more important things in managing the project.
+
+Time spent on deadline scheduling has rapidly diminishing returns. It's tempting to believe the mantra 'plan, plan, plan'. Since it's
+
+<!-- image -->
+
+◾
+
+◾
+
+impossible to account for every possible contingency for every single task at a certain point, it becomes counter-  productive to keep planning.
+
+Giving task deadlines that cannot be met wastes project managers' time and encourages wrong behavior. Due dates introduce the risk that I will end up working on something so as to meet a commitment - often an artificial commitment - regardless of whether it is the most important thing I should be working on, given the project's broader purpose.
+
+Due dates lead to unconsciously chasing deadline commitments instead of consciously selecting and working on the most important action in every moment. Giving someone a due date does not make that action the most important thing to do.
+
+There is no potential for early delivery. While it is important for trains to arrive at and depart from their stations (their milestones) at appointed times, the value of a project is more often tied to the absolute speed from beginning to end. The sooner the entire project is completed, the sooner project benefits can be accrued.
+
+Deadline conformance is not a good measurement of people. If the dates are arbitrary, or negotiated, or conceal a lot of variability, it's far better to measure people based on how they really do (e.g. quality and speed of work, attitude) rather than their ability to hit dates.
+
+Task deadlines become self-  fulfilling prophecies, at least in terms of expectations of speed. They may still (and often do) take longer due to being derailed by Murphy's Law because they have wasted what might have been early finishes which are now not available to offset tasks that take longer than anticipated.
+
+Deadline scheduling causes late starts by workers. Even if workers are given a start date for a task, they typically only focus on the end date. The problem occurs when the scheduled start time arrives. It often happens
+
+<!-- image -->
+
+◾
+
+that there is other 'urgent stuff  ' on one's desk when the task shows up in the in-  box. And in any event, we have until the promised date to finish the work, which at this point looks like a long way off due to the safety time included in the estimate. We are comfortable putting off or 'pacing' the work in favor of other stuff because the due date is out there.
+
+The 'urgent stuff  ' takes precedence until we see the due date sneaking up on us, or, as the following graphic shows, the due date is within even the aggressive expected duration of the work itself. Sometimes it sneaks up quietly enough (drowned out by the louder squeaking wheels) so that when we look, we realize that it has now become urgent and gets our attention.
+
+The safety time we included was not only for the non-  project distractions but also for the unknowns (the 'Murphy') associated with the task itself. We cannot know what problems will crop up until we start the work. And we've started the work later than planned, after eating up most, if not all, of our safety time attending to other important work. There isn't time left to recover from the problems in time to meet the due date, at least not without heroics, burnout, or loss of quality. 3
+
+Deadline scheduling encourages project managers to get tasks started before they are ready to be started. Just as adding more workload will not lead to more accomplishment, rushing task initiation will not automatically lead to faster completion. Under pressure to show progress against deadlines, managers will often start tasks before they and their
+
+<!-- image -->
+
+teams have all the necessary information, and tools they need to complete the work. These false starts are more than nuisances - they are obstructions with significant consequences:
+
+- ◾ Deceleration  -  As  partially  finished  work  clogs  the  work  flow,  every project takes longer and longer to fulfill.
+- ◾ False assumptions - When project members don't have all the information they need, they make project decisions based on available data, resulting in poor outcomes.
+- ◾ Rework - If the previous assumptions were indeed incorrect, partially completed work will need to be redone, creating additional costs and delays.
+
+Deadline scheduling leads to cascading delays. Early finishes are not propagated through the project at all, but delays are always propagated! If just one of the tasks on the critical path is late, the whole schedule gets pushed out.
+
+<!-- image -->
+
+Since early task finishes don't materialize, any task that is late has no offset, thereby making project end-  date slip almost inevitable. The cumulative effect of taking away the possibility of finishing tasks early is devastating to the chances of completing a project on time.
+
+Cascading delays are inevitable. In the absence of perfect clarity,and 100 percent predictability, disturbances at one task in a project will ripple into other tasks.
+
+Early finishes are rarely reported. Most seasoned project managers know that tasks either finish on time or late, but almost never finish early. A key contributing factor: the system of rewards and punishments and how they are applied. When a worker finishes a task early, what happens? There is no reward for finishing early. When the tasks are ahead of schedule, no one pays attention, so there is no incentive to complete the task early.
+
+<!-- image -->
+
+There are many other reasons that early finishes are not reported:
+
+- ◾ Eroded  negotiating  position. You  don't  want  the  early  finish  to become the new expectation.
+- ◾ Resentment. Other workers may resent a team member finishing early because it makes their time estimates for similar tasks look bad. The early finisher in effect is taking away others' safety by showing management that the task can be done faster than consensus shows it can be done.
+
+- ◾ Three-  minute egg rule. It's not quality if it's finished before the time is up. As a result, deadline scheduling does not take advantage of early finishes.
+- ◾ Eroded credibility. You don't want your credibility questioned. As a result, deadline scheduling does not take advantage of early finishes.
+
+Deadline scheduling defuses focus. Tracking individual task deadlines results in an ever-  increasing fog of information as the project progresses. What makes this problem worse is the constant need to shuffle the schedule owing to date changes, as well as the lack of distinction between critical and non-  critical tasks. With so much detail to track, project managers struggle to analyze data and transform it into useful information that can drive focused decision making.
+
+Deadline scheduling guarantees frequent schedule changes. Since the plan is based on tasks following each other, the first task that is late makes all the ones that follow late. With no buffer, later tasks are forced to make up any slide. So, the project becomes a moving target, and the schedule requires constant updating.
+
+Deadline scheduling encourages premature hand-  offs. Under pressure to meet a due date, there is a temptation to declare the task 'done' when in fact it is not 100 percent complete. It pushes problems downstream, where the person doing the next task risks being late because they don't have what they need to get their task done on time.
+
+<!-- image -->
+
+◾
+
+Deadline scheduling hides the level of lateness. The level of lateness is sometimes hard to identify clearly, because when it is obvious that dates will be missed they often change. The date is no longer considered late if the date is moved out.
+
+Deadline scheduling makes conditional path scheduling difficult. If you have conditional paths in your project plan, task deadlines make no sense, because you don't know which path will be taken, and therefore which tasks will be executed by what date.
+
+Deadline scheduling fosters 'schedule chicken'. People are reluctant to report that they are going to miss their deadline. But they will not have to do so if someone else reports a delay first and thereby takes the blame for the project being late. This may result in serious problems until it's too late to recover from them.
+
+<!-- image -->
+
+Deadline scheduling leads to multi-  tasking. Starting work as early as possible, even when not scheduled, is a response to worst-  case estimates. When workers give worst-  case estimates, they don't expect to stay busy with just one task - so they multi-  task, working on several tasks at once by
+
+<!-- image -->
+
+switching between them. The result is that everything takes a long time to complete and very little completes early. 4
+
+Deadline scheduling is self-  perpetuating.
+
+## The Solution
+
+The solution is not about removing due dates - it's about improving the way work gets done such that due dates for tasks become irrelevant.
+
+## A Relay Race Ethos
+
+The solution is to run your project like a relay race rather than a train track. In a relay race, resources are encouraged to pick up the input hand-  off as soon as it is available, 'run with it' in a full, focused, sustainable level of effort, and hand off the output as soon as it is complete. Team members are asked to dedicate themselves to a project task, to complete it as quickly as possible, and to periodically report how many days are remaining.
+
+The baton is passed along the chain of tasks and their participants. What is far more important than the date of the handover is the will of everyone to complete the overall race in the shortest reasonable and possible time.
+
+<!-- image -->
+
+But it's okay if you slow down due to unforeseen circumstances, like a bumpy track or bad weather
+
+The focus is on throughput - getting the project completed as fast as possible. It encourages a relay race mindset among project team members rather than utilizing rigid task scheduling and task deadlines.
+
+## How it Works
+
+1. The relay race is defined by the critical path. This is the longest chain of tasks through the project at any given point in time. The critical path makes clear which tasks need to be focused on to complete a project in time. Any day of slippage on a critical path task will cause slippage on the overall project. The critical path may change frequently when the project is emergent - when tasks are decided only during the course of the project. This is okay, since the system will automatically recalculate the critical path so that it's always clear which tasks are critical and need to be completed as quickly as possible. The critical path becomes the guide for allocation of resources and prioritization. Tasks on the critical path obviously get a higher priority than tasks not on the critical path.
+2. Task due dates are neither given nor monitored. The completion of each task determines the start of the next step instead of using dates to determine when tasks start. This is what you do anyway when you keep on changing the dates to match reality. So why not let the system do it for you?
+3. The system provides a heads-  up notification to the person responsible for the following step by constantly monitoring step completions. The output of a step needs to be handed over to the next person assigned to the follow-  up task. This is 'running the relay race'.
+
+## Management by Priority
+
+Since individual task dates don't matter, dates don't drive the priority.
+
+<!-- image -->
+
+◾
+
+Task dates are therefore eliminated and replaced by management by priorities, rather than management by date.
+
+Instead of task schedules planned up front, you need a simple task prioritization process that can be applied in real time.
+
+Clear, stable priorities help people focus attention where it's needed and reduce multi-  tasking.
+
+There are many factors that can be considered in prioritizing tasks, including how the tasks impact project endpoints, the relative priority of the tasks' projects, and the current status of those projects. But these are more relevant than arbitrary dates that keep on changing.
+
+## A Global Focus
+
+The only solution to conflicting priorities is to set up a single, global priority system, not arbitrarily chosen by individual resources or imposed by competing managers but determined by the overall project goals and deadline.
+
+Resource managers assign and execute tasks according to the global priority:
+
+1. Tasks on the critical path are always done before non-  critical path tasks.
+2. Tasks for projects falling behind are given priority if there is an overlap.
+3. A new task is assigned to the first available resource (after finishing the previous task).
+
+For multiple projects, the most important task is likely to be the one that must be executed for the project under the greatest threat. The threatened
+
+project is not necessarily the one with the most remaining tasks before completion but the project most at risk of falling behind.
+
+## Implications
+
+Individual task dates become much less important. Removing task contingencies and providing project contingency reduces the amount of time taken to plan and maintain detailed task dates. The focus shifts from task estimates to assuring the only date that matters - the final promised due date of a project.
+
+Users don't clock themselves against a scheduled finish date they just finish as fast as possible , focusing on appropriate quality and without fear of calling out issues that need to be addressed.
+
+Resource performance is based on the efficiency and effectiveness of getting the task completed. They are given an aggressive task duration based on how long it would take for a dedicated resource to complete the task as a goal, but it is understood by the resource and management that there are things beyond their control that may impact the speed at which they can get things done. They will thus be highly motivated not to multitask nor to delay getting started, nor wait to report things getting done.
+
+## Benefits
+
+Finish projects faster. The problem with this common practice is that while it is important for trains to arrive at and depart from their stations at appointed times, project value is more often tied to the absolute speed from beginning to end. The sooner the entire project is completed, the sooner project benefits can be accrued.
+
+Take advantage of early finishes. If resources run their leg of the relay race in an effective and efficient manner, some tasks will take longer than anticipated in the schedule and some will take less time. The project is in a position to take full advantage of early finishes. In this way, the cumulative risk associated with due-  date behaviors is replaced by the consumption and replenishment of buffers. 5
+
+Individual tasks can be late. Individual tasks can now be late without affecting the completion date of the project. The project date is protected as long as the accumulated lateness along any one critical path is less than the
+
+<!-- image -->
+
+completion buffer. Over the course of the project we expect our buffers to be used up, in proportion to progress made.
+
+Schedule stability. Using a project buffer significantly reduces the need to change the schedule. As long as there is a buffer available, there is no need to change milestone or project end dates.
+
+Reduced multi-  tasking. Participants assigned tasks on the critical path have a single priority - the current task to which they are assigned. Without
+
+<!-- image -->
+
+◾
+
+the distraction of pressures to multi-  task or to meet false priorities of task due dates, they can concentrate on the task and 'just do it', do just it, and do it justice to assure a quality hand-  off, successful projects, and maximum throughput for the organization.
+
+Put the focus on work, not on dates. Buffers are used to absorb that variation without distraction to the resource performing the task at hand, while at the same time protecting the truly critical promises of the project. The result is the elimination of meaningless intermediate task due dates and the detrimental pressures, behaviors, and practices associated with them. Using the relay race ethos, you are spared the burden of keeping your eye on the calendar - you simply get the task done as quickly as possible. 6
+
+It solves the conditional path problem. By using the relay race approach the individual task dates don't matter, so it doesn't matter which path the process goes down.
+
+## Summary
+
+When task buffers are eliminated, task deadlines become irrelevant. Only the project deadline matters.
+
+The project completion date is determined by how quickly work on the critical path can be completed. To do this, projects are run like a relay race along the critical path rather than like stops in a train schedule. As soon as a person starts a critical task (a task on the critical path), they try to get it completed as quickly as possible rather than focusing on some arbitrary deadline. Once completed, the next task in the critical path sequence is automatically started, regardless of dates. In this way, the critical path is traversed as quickly as possible, instead of being constrained by task deadlines.
+
+Priorities set by the project manager determine the sequence in which a person works on their tasks if they have been allocated more than one task at a time. In this way, there is no need to attempt to schedule task start and completion dates on the critical path.
+
+## Notes
+
+1.    Why We Stopped Assigning Deadlines - And What Happened. https:// meetedgar.com/blog/why-  we-stopped-  assigning-deadlines-  andstarted-  getting-more-  done-because-  of-it/.
+2.    Why We Stopped Assigning Deadlines - And What Happened. https:// meetedgar.com/blog/why-  we-stopped-  assigning-deadlines-  and-startedgetting-more-  done-because-  of-it/.
+3.    In Most Projects Estimates are Turned into a Project. www.coursehero.com/ file/p3hgp5/In-  most-projects-  estimates-are-  turned-into-  a-project-  schedulealist-  of/.
+4.    Critical Chain Project Management - NPD Solutions. www.npd-  solutions. com/critical.html.
+5.    CiteSeerX - CriticalChain and RiskManv/DvD. http://citeseerx.ist.psu.edu/ viewdoc/summary?doi=10.1.1.5.8093.
+6.    Program Management - TOC Multi-  project Management. www. projectsmart.co.uk/white-  papers/turning-  many-projects-  into-few-  projectpriorities-  with-toc.pdf.
+
+## Chapter 9
+
+## Execution
+
+## How Can You Ensure that Projects are Completed as Quickly as Possible in a Complex Multiproject Environment with Shared Resources?
+
+The critical need to streamline work-  in-progress is to maximize the flow of projects through the delivery pipeline. Local measures, such as how quickly a project gets started or how fully utilized resources are, are not valuable to the goals of the organization. 1
+
+Rather, the throughput of the entire organization, global optimization, should be the focus.
+
+## A Holistic Perspective
+
+The core problem of project portfolio management isn't planning (or budgeting); it's directing shared resources to the right projects at the right time in a constantly changing environment.
+
+Most project environments do not have the luxury of being able to focus on only one effort - they are usually multi-  project environments, where key resources are shared across projects and have to compete for their attention.
+
+As a result, while a particular single project may be carefully planned, with effective risk management applied within its borders, it may still be subject to programmatic risk, particularly related to availability of resources that are involved in other, equally important projects.
+
+So even with safeguards at the individual project and task level, the pressures to jump from a task on one project to another - to multi-  task
+
+across projects - can still be overwhelming and distracting if resources are faced with an overflowing in-  box of tasks clamoring for their attention. 2
+
+It is therefore necessary to look beyond the individual projects, or even pairs of them, to the larger system encompassed by the organization responsible for accomplishing many projects.
+
+## Common Practice
+
+In multi-  project organizations, projects are often launched without sufficient regard for the capacity of the organization.
+
+## The Sooner We Get Started, The Sooner We'll Finish!
+
+It seemingly makes sense: starting projects as soon as possible will get them completed as fast as possible.
+
+## We Need to Take Advantages of New Opportunities!
+
+In an effort to take advantage of valuable new opportunities, more often than not, multi-  project organizations tend to launch projects as soon as they are understood, concurrently with other projects, simultaneously with other new efforts.
+
+## We Need to Keep Our Resources Busy!
+
+Work gets pushed into and through the system by the desire for high utilization of workers. The underlying assumption is that anything less than high utilization of every worker represents a lost opportunity for production.
+
+## The Problem
+
+When the number of resources remains static, increasing volume of work in process merely increases confusion, increases conflict and decreases real productivity.
+
+◾
+
+Production throughput is a function of system capacity. If a system has more work to do than it is capable of handling, it quickly grinds to a halt. This is like what happens when your computer hits 100 percent capacity.
+
+## Work-  in-progress (in the form of started but unfinished projects) quickly clogs up the system.
+
+This happens when projects are pushed into the organization without regard for the system's capacity and capability.
+
+<!-- image -->
+
+The obvious problem with too much WIP is that it slows down throughput:
+
+- ◾ The build-  up of work-  in-process creates queues of work that dilute and diffuse the time and attention of resources and management alike.
+- ◾ Having too much to deal with at any one time makes it harder to see problems hidden beneath the surface. It also impacts the ability to respond to change.
+
+This is when individuals start to work independently on what they presume are their priorities when uncertainties unfold and individuals can no longer follow the original schedules. By definition, such independently set priorities are unsynchronized, causing a project to be mostly waiting for something or other. For example:
+
+- ◾ Waiting for resources because they have been assigned to other tasks;
+- ◾ Waiting for specifications, approvals, materials, etc. because the supporting resources that were supposed to supply or obtain these things were busy elsewhere;
+
+- ◾ Waiting for issues to get resolved because experts are righting other issues;
+- ◾ Waiting for decisions because managers have too much on their plates;
+- ◾ Waiting for all feeding legs of the project to come together at integration points.
+
+<!-- image -->
+
+## Too Much WIP Causes Multi-  tasking on the Critical Path
+
+Since true progress in a project happens only at the hand-  offs between resources (i.e. when the work completed by one resource allows another resource to start its work), multi-  tasking results in delays and unpredictable completion times (it is impossible to know how long one task takes when it is competing for a worker's time and attention with many other tasks).
+
+Figure 9.1 To the extent that one project's tasks are interrupted by work being performed on other projects' tasks, the first project is delayed.
+
+<!-- image -->
+
+If a resource divides its attention between different tasks before handing off task deliverables, all the projects involved will take longer than necessary because all of that resource's successors on each project will have to wait longer than necessary due to time spent on other projects' work. The projects will also be impacted by the variability of not only their own tasks but also of those associated with the other projects that are interleaved within them.
+
+The pressures of these competing priorities result in the splitting of attention and energy, loss of focus, and inability to complete tasks and projects in a timely manner, or even within the time in which they were planned - at least without heroic efforts. This is not a desirable outcome for projects that want to keep their promises, or for organizations that need to reliably deliver projects in shorter and shorter intervals. 3
+
+## Support Resources Become Overloaded
+
+You don't find these resources in the project plan - they are dealing with all the situations that cannot be planned for. They manage and support project work as needed. Therefore, their workload is a function of the number of projects that are active. The greater the WIP, the higher the workload! The best way to exploit the capacity of experts and support resources is to keep the number of active projects low so that these resources can make the rest of the organization productive.
+
+## Decreased Productivity
+
+<!-- image -->
+
+When the number of resources remains static, increasing the volume of work-  in-progress merely increases confusion, increases conflict - and decreases real productivity.
+
+While everyone looks busy, the true picture often remains obscure until deadlines approach, when the failure to complete projects becomes all too visible.
+
+## The Solution
+
+One of the ways to reduce complexity is to reduce the number of variables, interrelationships, etc. that have to be dealt with at any one time.
+
+So when an organization activates too much project work, the ultimate negative effect is that project execution is delayed, resulting in the project benefits being significantly delayed, reduced, or eliminated.
+
+The problem is that there is no mechanism in place to prevent this from happening.
+
+## The Need for Flow
+
+Non-  renewable resources are stock limited. The entire stock is available at once, extracted at any rate, limited mainly by extraction. But since the stock is not renewed, the faster the extraction rate, the shorter the lifetime of the resource.
+
+Renewable resources are flow limited. They can support extraction or harvest indefinitely but only at a finite flow rate equal to their regeneration rate. If they are extracted faster than they regenerate they will eventually be driven below a critical threshold and become, for all practical purposes, non-  renewable. 4
+
+The sharing of resources links all the projects together and they cannot be managed as independent activities. Projects interact directly with each other through the shared resources.
+
+## The Concept of Flow
+
+<!-- image -->
+
+If a paper shredder has been designed to handle 5 pages at a time and you have 100 pages to shred, attempting to feed all 100 pages at once is impossible. Feeding anything more than 5 pages at a time will just jam the machine and increase the time each page takes to be shredded, as well as the total time it would take to shred all 100 pages. The fastest way to shred all 100 pages is to control the number of pages you feed into the machine. 5
+
+No system (organization, machine, person) has infinite capacity. There is always a constraint; otherwise your production would be limitless. While a shredder will come with instructions that tell you what the shredder constraint is, it's usually not that simple.
+
+If we think of the organization's total set of project portfolio resources as a busy stretch of highway, and we think of projects as flowing through the organization like cars traveling on that highway, then maximizing portfolio throughput would be equivalent to maximizing how many cars can travel that stretch of highway over a given period of time.
+
+The question is: 'What is the optimal number of cars to allow onto the freeway to achieve peak traffic flow?'
+
+◾
+
+<!-- image -->
+
+<!-- image -->
+
+The answer is obvious when seen from above like this:
+
+<!-- image -->
+
+## Limiting WIP
+
+So, while speed is important, and adding capacity may well be in order, the first thing that needs to be done is to get traffic to flow.
+
+Just fixing this one problem can produce significant improvements in production.
+
+In the same way, the solution is to find a way to pipeline projects into the system so that it is not overloaded. This is how traffic flow is controlled:
+
+◾
+
+a meter limits the on-  ramp traffic in a way that keeps the highway traffic flowing.
+
+I
+
+<!-- image -->
+
+In the project management world, this is called project staggering or pipelining. Effective multi-  project management requires the staggering of projects in a way that does not put strain on the resources available to the organization yet maximizes organizational throughput.
+
+This is a factor that is rarely considered, yet it often has the most impact on how quickly projects can get done.
+
+<!-- image -->
+
+The question is: How do you find the constraint limiting production? What is the system capacity?
+
+## The Theory of Constraints (TOC)
+
+TOC is a thinking process that enables people to invent simple solutions to complex problems.
+
+Eliyahu Goldratt, creator of the Theory of Constraints
+
+Theory of Constraints (TOC) is a holistic or systems-  oriented approach to process improvement. It identifies the few things (constraints) that make a difference in a system.
+
+TOC is based on the CAS understanding that complex systems exhibit inherent simplicity: that in any complex system at any point in time there is only one, or, at most, very few aspects of the system keeping that system from achieving more of its goal. So, even a very complex system made up of thousands of people and pieces of equipment can have at any given time only a very small number of variables that actually limits the ability to generate more of the systems goal.
+
+These constraints, if properly identified and broken, provide the fastest route to significant improvement of the system and can provide the basis for long-  term, strategic improvement.
+
+The corollary to this is that conventional wisdom which calls for lots of process improvements in areas that cannot optimize the enterprise are a waste of time. Indeed, conventional wisdom does not even acknowledge the system constraint, let alone target it for improvement.
+
+<!-- image -->
+
+◾
+
+<!-- image -->
+
+In a manufacturing environment, the constraint may be the number of robots on the assembly line, or of a specific type of robot on the assembly line. In services, the constraint is the number and kinds of resources available at any specific time.
+
+What is the constraint in your organization that governs system capacity?
+
+## The Critically Constrained Resource (CCR)
+
+It's much easier to manage a portfolio of projects when you only need to pay close attention to those few things.
+
+Decisions become easier because the health of the constraint indicates how well the portfolio is doing. If the constraint is limping, the portfolio is limping. If it's well, all is well. The focus is on the resources that drive sharing across the projects. In a medical setting, the constrained resource may be something like the surgeon resource pool.
+
+Every situation will be different, but there are a few criteria to consider when looking for the critically constrained resources; for example:
+
+## ◾
+
+- Define the boundaries of the system
+
+Obviously, if you have a project with many phases running over multiple years, it doesn't make sense to look for a CCR across the entire project.
+
+## ◾ Limit the timeframe
+
+Typically, you won't want to look more than six months out, and you  should  limit  the  boundaries  to  where  there  is  an  identifiable CCR. When we say 'portfolio throughput', we are specifically
+
+referring  to  how  many  project  completions  an  organization  can achieve over a given period of time.
+
+In line with CAS principles, getting the CCR wrong initially is not the end of the world - at least you will have some way to pipeline projects, and it will soon become apparent that there is another, more viable CCR.
+
+When you are far from certainty and agreement, rather than meeting endlessly over it trying to pick the right approach, experiment with several approaches. See what happens, see what seems to work and in what context. Over time, you will find a right way for you, or you may find several right ways.
+
+Brenda Zimmerman, Curt Lindberg, and Paul Plsek, Edgeware: Lessons from Complexity Science for Health Care Leaders (2001, Plexus Institute)
+
+For projects, the critical path (the series of steps that determine the minimum time needed for the project) is the primary constraint. No matter how quickly the other tasks get completed, the project cannot be finished any sooner unless the tasks on the critical path can be done sooner. This is obviously not a constraint that can leveraged.
+
+The constraint for projects that can be leveraged is the availability of the right types of resources being available at the right time to those tasks on the critical path. Of these resources, typically only one type of those resources will be the most constrained resource. This is called the Critically Constrained Resource (CCR).
+
+Instead of starting projects as soon as possible, independent of all other projects in the pipeline, the staggering of projects through the resource constraint helps make the interdependency visible for all projects in the pipeline.
+
+The next question that we need to answer now is: 'How do we operate the system to achieve maximum throughput?'
+
+## Finding the Constraint
+
+The first step is to identify the resource that is commonly used across projects and relatively heavily used compared to other resources. Critically constrained resources are those who typically have the highest workload and the fewest resource numbers.
+
+◾
+
+In some organizations the constraint is obvious. For example, in a medical setting, the constrained resource may be something like the surgeon resource pool:
+
+<!-- image -->
+
+The constraint could be a specific resource, resource pool, group, etc., the capacity of which cannot be easily increased (e.g. it may be expensive, difficult to get, or cannot be easily outsourced); a recurrently overloaded resource or resource pool producing peaks and troughs within the project flow destroying the working pace; or a visible waiting queue or bottleneck in the project flow. The root cause will be the constraint.
+
+There are a number of ways to identify the constraint (other than by manager intuition):
+
+- ◾ Where is there a work backlog?
+- ◾ Where do most problems occur?
+- ◾ Which resources or tasks require the most management attention?
+- ◾ Which resources are heavily utilized?
+- ◾ Which resource is strategic and whose capacity cannot easily be augmented, is expensive, difficult to get, or cannot be easily outsourced?
+- ◾ Which resources are used by the majority of the projects? Choose a resource that should be an internal constraint at peak time.
+
+<!-- image -->
+
+While there will always be constrained resources, it is possible that there is no clear limiting resource. There are other possibilities that can be considered. For example, the constraint could be a policy such as limiting the number of projects in execution at one time and not starting a new one until another is complete.
+
+The question becomes: 'How many projects can our organization handle effectively and efficiently at the integration point?'
+
+The key is that you have to find a way to stagger (pipeline) the introduction of new projects into the system so you don't have too much WIP and overload your resources.
+
+## Pipeline Projects
+
+The intention of pipelining projects is not about starting projects as soon as possible, it is about getting more projects completed.
+
+## Minimizing Risk of Cross-  project Impacts
+
+In a multi-  project environment with shared resources, the effectiveness of individual projects can be threatened if the organization tries to push more projects through its pipeline than it is capable of. Scheduling - the actual promising of individual project completions - must take into account any constraining aspects of that pipeline.
+
+Concentrating resources on fewer projects at one time allows teams to focus and reduces multi-  tasking. This not only allows projects to be executed faster but creates capacity to undertake more initiatives.
+
+Organizations that can successfully focus everyone's attention on the few, critically important goals rather than getting pulled into the tyranny of the urgent can create a significant strategic advantage over their competitors. Organizations that are successful with this strategy can be a highly productive, harmonious, collaborative, and innovative entity that operates within a sustainable, high-  trust environment.
+
+## The Role of the Synchronizer
+
+1. Once you have identified the most constrained resource, you stagger the introduction of projects based on the availability of that resource.
+2. By identifying the constraint you've identified your true project capacity, making it easier to determine which and how many projects you can take on and the best sequencing of your projects.
+3. The critically constrained resources become the 'synchronizer' the factor or resource used to determine when a new project can be scheduled. The role of the synchronizer is to set the pace at which projects are launched into the system. The synchronizer is sometimes referred to as the 'drum' - it acts as the drumbeat of the organization.
+4. Once the pacing resource has been identified, projects are released into the pipeline according to the capacity of the CCR and the prioritization of the project portfolio.
+5. They provide a stagger that is intended to allow overlap of project schedules, yet minimize peak loading on all resources and the pressure to multi-  task that is the usual result of these peak loads.
+
+Effective multi-  project management requires the stagger of projects in a way that does not put strain on the resources available to the organization yet maximizes organizational throughput.
+
+<!-- image -->
+
+By having fewer active projects at any point in time, resources can address their focus to what is important to meet commitment in an effective manner. Fewer active projects result in a faster and more reliable stream of completed
+
+<!-- image -->
+
+◾
+
+projects in this way. A faster stream of projects results in more projects completed in a given timeframe. So fewer projects result in more projects for the organization - more throughput - more profits, and at the same time provide more satisfaction and quality of work life for its employees.
+
+The backlog of projects would look something like this:
+
+Just as traffic engineers are focused on the flow of traffic by controlling the WIP, so should project-  based organization focus on the flow of projects by controlling the WIP, and most certainty not on maximizing resource utilization.
+
+<!-- image -->
+
+1. Release new projects at a pace that maintains the reduced load.
+2. Do not release new projects too early; it will flood the system with work.
+3. Do not release new projects too late; it will lead to starvation of work and unnecessarily extend projects' lead times.
+
+## Benefits
+
+## Pipelining projects reduces WIP:
+
+- ◾ This provides the potential for tremendous increases in productivity with minimal changes to operations.
+
+- ◾ It's the most powerful and cost-  effective tool for increasing production capacity.
+- ◾ It's very simple to communicate and apply.
+- ◾ It's great for fostering teamwork, as different areas become aware of the constraint and the need to work to assist the constraint.
+- ◾ It provides immediate and very tangible benefits.
+- ◾ It allows the growth of productivity without the need for additional staff.
+
+<!-- image -->
+
+Other benefits include the following:
+
+Reduced resource contention. Pipeline sequencing of project starts eliminates much of the serious resource contention for the project team. Once the pacing resource (the drum) has been identified (or selected), resources are released into the pipeline
+
+Reduced time waiting for decisions. With an increase in WIP, the number of decisions that need to be made by managers typically increases proportionately while a project is running. At a certain point, the wait time rises exponentially, as it does in any type of queue.
+
+Modulating WIP ensures that decision time remains at an acceptable level, and does not impact the throughput of projects.
+
+Increased throughput. By having fewer active projects at any point in time, resources can address their focus to what is important to meet commitment in an effective manner.
+
+◾
+
+Fewer active projects result in a faster and more reliable stream of completed projects in this way. A faster stream of projects results in more projects completed in a given timeframe. So fewer projects result in more projects for the organization - more throughput - more profits, and at the same time provide more satisfaction and quality of work life for its employees.
+
+Reduced multi-  tasking. When you consider the duration-  multiplying effect of multi-  tasking, it should be clear that multi-  project risks of crossproject interference could dwarf risks associated with individual projects. If project value is time sensitive, the delays suffered by projects due to resource time slicing across projects can be very expensive indeed. 6
+
+Reduced risk. The replacement of systemic pressure to multi-  task with synchronization, combined with the management of resources for 'relay race' behaviors, will go a long way to reduce risk and to speed project completions across the portfolio. In addition, the required careful consideration of the make-  up of the pipeline and the active management of the critical resources identified and used as the synchronization mechanism will aid in understanding potential weak links for future improvement. 7
+
+Increase predictability. Senior management dislikes unpredictability. It makes everything more difficult, from planning cash flow to scheduling resources effectively.
+
+There are many things that can be done to reduce unpredictability:
+
+- ◾ Reduce multi-  tasking
+- ◾ Reduce WIP to increase flow
+- ◾ Underutilize non-  constrained resources
+- ◾ Use early warning systems.
+
+Simplifies task management. Improving your organization's flow is critical to creating an organization that can adapt to today's fast-  paced world. Understanding what is limiting your ability to complete projects more quickly will allow you to provide clients and stakeholders with more accurate deadlines.
+
+Better prioritization. Spending time optimizing non-  constraints will not provide significant benefits; only improvements to the constraint will further the goal.
+
+## Summary
+
+One of the key determinants of system throughput is the amount of workin-progress (WIP). Too much WIP has a significant negative impact on throughput.
+
+Starting a new project introduces more variables and therefore more complexity. If the system is unable to absorb this complexity, it will negatively impact the projects already in progress. Therefore, it's critical to determine what the system capacity is, and to ensure that the system is not over- (or under-) loaded.
+
+This requires a way to stagger the introduction of new projects into the system instead of simply starting them as soon as possible. This is done by determining the critical constraint that limits the system's throughput. In projects, the main constraint is likely to be a specific resource pool (e.g. engineers, surgeons, etc.) that is shared among projects - the critically constrained resource (CCR). The capacity of the CCR determines when new projects can be started in order to maintain the flow of the system and not overload it.
+
+## Notes
+
+1.    Improving Focus, Predictability, and Team Morale on Projects. www. slideshare.net/JosephCooperPMP/pmi-  congress-ccpm-  final.
+2.    Program Management - TOC Multi-  project Management. www. projectsmart.co.uk/white-  papers/turning-  many-projects-  into-few-  projectpriorities-  with-toc.pdf.
+3.    Program Management - TOC Multi-  project Management. www. projectsmart.co.uk/white-  papers/turning-  many-projects-  into-few-  projectpriorities-  with-toc.pdf.
+4.    Thinking in Systems Flashcards | Quizlet. https://quizlet.com/50194660/ thinking-  in-systems-  flash-cards/.
+5.    If You Are not Managing Your WIP, You Are not Managing. www.linkedin. com/pulse/you-  managing-your-  wip-company-  jaco-laubscher.
+6.    About Contention for Other Resources Will Be with the Ability of Buffer. www.coursehero.com/file/p33rld4r/ about-  contention-for-  other-resources-  will-be-  with-the-  ability-of-  buffer/.
+7.    About Contention for Other Resources Will Be with the Ability of Buffer. www.coursehero.com/file/p33rld4r/about-  contention-for-  other-resourceswill-be-  with-the-  ability-of-  buffer/.
+
+## Chapter 10
+
+## Resources
+
+How Do You Schedule Resources in a Complex Environment that is Constantly Changing, and where Resource Requirements are Impossible to Effectively Determine Ahead of Time?
+
+Ask yourself this question: Where do you get better service? At the store where all the assistants are busy, or the store where they are available to help you? At the restaurant where the wait staff have too many tables to serve, or where they have less tables to serve? At the call-  center with the elevator music, or the call center with an open line? Which highway flows the best? The one where all the lanes are occupied or the one where there is excess capacity?
+
+Obviously, the answer to all of these questions is the same: idle resources/protective capacity is required to provide good service. It's a nobrainer, yet for some reason project-  based companies are still trying to keep everybody busy, all the time. Why? 1
+
+So why treat project resources differently? What makes you believe that pushing resource utilization to the maximum would yield larger profits for the company?
+
+## Common Practice
+
+A goal of 100 percent utilization for all resources is an effective way to ensure the fastest project throughput.
+
+## The Problem
+
+Organizations waste time trying to come up with plans that predict perfectly how much work a resource will expend on each task and then balancing the workload plans across projects. This does not work and will never work, since projects do not execute as planned. 2  It is futile to attempt to balance the workload for all project resources because tasks rarely land on someone's desk on a plan start date that was determined weeks or months in advance.
+
+Many managers think that 100 percent utilization of people is a desirable state. But 100 percent utilization will kill your organization. Resource utilization on its own does nothing to increase project performance. Just because resources are busy is not necessarily a good thing.
+
+If an organization activates projects just to keep the nonconstrained team members busy, critically constrained resources quickly become over-  allocated. In some project-  based companies, high resource utilization is a key measurement, and the goal is to keep everybody, all the time. Projects are started just to make sure that there are enough active projects to book time against.
+
+<!-- image -->
+
+Staggering projects based on the constraint resource automatically staggers projects for other resources, even overloaded ones.
+
+- ◾ By identifying the constraint, you've identified your true project capacity, making it easier to determine which and how many projects you can take on and the best sequencing of your projects.
+- ◾ Once the constrained resources are properly identified and managed, the scheduling of the projects typically allows the remaining resources to be scheduled as is convenient. When one looks at the new schedule of projects it becomes obvious that there is excess capacity in the non-  constrained resources. This is not only OK; it is a necessary condition for success.
+- ◾ If one were to attempt to 'balance' the organization by removing all the excess capacities, the entire set of resources will become constraints, and work will virtually come to a stop.
+
+## The Solution
+
+To support the scheduling and monitoring of projects, however, the required process is far simpler than that usual approach: focus on maximizing flow through the system rather than trying to balance resource capacity.
+
+Pipelining projects using the CCR maximizes throughput and greatly simplifies resource management.
+
+Just as the critical path provides the focus for management regarding the most critical tasks, the CCR provides the management focus for resource scheduling and utilization.
+
+## Maximize the Constrained Resource
+
+You don't want your constrained resource multi-  tasking under any circumstances; instead, you make sure that projects organize their time around the availability of these resources.
+
+When constrained resources are shared among projects, you can focus leveling on the constrained resource(s) and ignore the others. The resources that share their time between projects become the driving force for scheduling, budgeting, and creation of value. Others revolve around them.
+
+Figure 10.1 There may be many weak links but only one weakest link.
+
+<!-- image -->
+
+Ensuring that the CCR is fully utilized becomes a key management objective. It doesn't matter how effective your other resources are - the system will not increase production beyond what the CCR allows.
+
+As posited by the Theory of Constraints:
+
+So, when it comes to scheduling, effectively prioritizing tasks for the CCR is the primary goal of resource management.
+
+## Underutilize Non-  constrained Resources
+
+As WIP drops, the least constrained resources will start to run out of things to do. This is a pivotal moment - you have to avoid the temptation to either 'load up' these resources with new tasks, or fire them as 'excess capacity.'
+
+As unconstrained resources hold off on starting new projects, they will start sending less work to the constraint, causing throughput to go up. This is the lightbulb moment - when nearly everyone works less, and the company as a result produces more. It is not difficult at this point to convince everyone that their job is to do whatever it takes to maximize the constraint's productivity, instead of working as many hours as possible.
+
+Tiago Forte, Praxis
+
+By definition, any resource that is not critically constrained has additional capacity. This is necessary because you don't want the CCR to be delayed due to non-  constrained resources not being available. By accepting that nonconstrained resources will be underutilized, scheduling resources becomes much easier. Any temporary delay in the availability of non-  constrained resources will be absorbed by the project buffer.
+
+The scheduling of non-  constrained resources therefore becomes less important because they are underutilized and therefore easier to make available as needed. This is a good example of sub-  optimality in a CAS.
+
+In fact, in order to maximize the CCR, it is required that other resources have sufficient protective capacity to protect throughput. If you were to attempt to 'balance' the organization by removing all of the excess capacities, the entire set of resources will become constraints, and work will virtually come to a stop. Therefore the traditional goal of 100 percent utilization for all resources guarantees that all projects will be late.
+
+<!-- image -->
+
+If one were to attempt to 'balance' the organization by removing all the excess capacities, the entire set of resources will become constraints, and work will virtually come to a stop.
+
+Therefore, it doesn't make sense to try to resolve each resource contention (bearing in mind that the actual time the work is performed is likely to be shifted due to the high variability) but rather for good enough smoothing of the load on each non-  constrained resource pool. The temporary peak loads that remain in the plan are absorbed by the buffers. The level of 'noise' of inherent variability in the projects would make such an exercise futile when it comes to project execution.
+
+Once the constrained resources are properly identified and managed, the scheduling of the projects typically allows the remaining resources to be scheduled as is convenient. When one looks at the new schedule of projects it becomes obvious that there is excess capacity in the non-  constrained resources. This is not only okay; it is a necessary condition for success.
+
+Of course, if the critically constrained resources are optimally loaded, the non-  constrained resources will be less than optimally loaded; even idle!
+
+But as queueing theory shows, this is critical for faster throughput, because once you go above 80 percent utilization, queues grow exponentially.
+
+Queuing theory requires that in order to achieve a systems maximum throughput, many parts of the system be idle at times.
+
+<!-- image -->
+
+Removing 'excess' capacity does two things:
+
+- ◾ it tells the employees that they must never be idle (and consequentially slow down the project stream);
+- ◾ it makes every resource a constraint.
+
+The little savings realized by reducing excess capacities will inevitably be rewarded with a major reduction in the enterprise's overall capacity.
+
+<!-- image -->
+
+This may feel inefficient to managers schooled in local optimization, but without subordinating the protective capacity, the smallest hiccup can cause them to become temporary roadblocks affecting the constraint and seizing up projects.
+
+<!-- image -->
+
+◾
+
+## Focus on System Capacity
+
+Taking a higher level view of system capacity rather than resource capacity leads to the conclusion that it is enough to keep as little as one resource effectively utilized to manage and maximize the throughput of the system. Indeed, in order to do so, it is required that other resources have sufficient protective capacity to protect that throughput.
+
+Therefore, determining a starting point for synchronizing the flow of work through the system can simply involve identifying an aspect of the multi-  project system that can approximate its throughput potential.
+
+Bear in mind that:
+
+- ◾ Loss of output on the CCR has a permanent, pervasive effect.
+- ◾ Loss of output on the other resources has a temporary, local effect.
+- ◾ We need to protect the CCR.
+
+Attempting to schedule all resources across all projects is a losing proposition. It has never proven possible to get enough current information together and processed quick enough to exceed the ongoing variations in all activities. Forecasting resource allocation beyond critically
+
+| Traditional Operating Assumption  (The  issue is not enough resources)  Correct Operating Assumption  (Reducing  the cycle time of projects will increase  overall throughput)  Set aggressive resource utilization  targets for the resource or skill even if  cycle times increase.  Keep work-in-progress levels high  enough to ensure that resources do not  run out of work.  Subordinate all actions and decisions to  keeping the resources busy.  Focus improvement efforts on reducing  the work content of each task.  Set aggressive cycle time reduction  targets to ensure that there is no room  for Parkinson's Law in the project.  Keep work-in-progress levels low to  ensure that the issues are resolved  swiftly and that the support work is  performed in a timely manner.  Subordinate all work to keep the critical  chain flowing (follow  buffer-based-priorities).  Focus on reducing interruptions,  streamlining issue-resolution and  support functions, and better managing  Parkinson's Law.   |
+|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+◾
+
+constrained resources is impossible to predict because task deadlines are impossible to predict. There is also the variability of resource availability outside the control of the project manager, especially in multi-  project environments with shared resources.
+
+Focusing on reducing the cycle time of projects instead of increasing resource utilization is a major switch. Typically, organizations operate under the assumption that they are resource constrained. The table above contrasts the differences implied by focusing on cycle-  time, not resources.
+
+## Is the Goal of the Organization Faster Throughput or Better Resource Utilization?
+
+If your goal is to maximize the flow of work, you need idle resources ready and waiting. Maximizing flow and 100 percent resource utilization are in direct conflict.
+
+- ◾ You can have a highway where the traffic flows, or you can have a highway where all the lanes are full of vehicles, but you cannot have both at the same time.
+- ◾ You can have a restaurant with fast service, or you can have a restaurant where all the waitpersons are always busy, but you cannot have both at the same time.
+- ◾ You can have busy people, or you can deliver projects quickly, but you cannot have both at the same time.
+
+The little savings realized by reducing excess capacities will inevitably be rewarded with a major reduction in the enterprise's overall capacity.
+
+## Example
+
+If electrical engineers were in very short supply and thus demanding a premium, a design organization might want to staff itself such that electrical engineers are its constraint. All other resources would have, on average, more design capacity so that the electrical engineers were always the bottleneck. Thus, management could plan the design workload such that electrical engineers were always at full capacity. As the electrical engineers completed tasks, they would 'pull' more design work into the company.
+
+<!-- image -->
+
+Pulling more design work into the company than the electrical engineers could handle would only serve to increase work-  in-progress (WIP). This would slow down the organization and do nothing to increase its throughput. Electrical engineers would act as the 'drumbeat' for the design organization much as a manufacturing bottleneck acts as the 'drumbeat' for a plant.
+
+The more work everyone sends to Engineering (which is the bottleneck in this system), the less time the engineers have to actually get things done. The less they produce, the newer projects everyone else starts 'in the meantime', thus sending even more work to the bottleneck in a vicious cycle. 3
+
+## Implement a Resource Wake-  up Call System
+
+Resource availability is monitored in anticipation of a new planned task. When a task on the critical path is about to be completed, the project manager (or the task manager) is prompted to check the current status of the resource needed for the next task and its level of readiness. The same applies to tasks on feeders. The objective is to ensure that the resource for the next task is aware of the updated situation with the current task and the anticipated time of starting the next task.
+
+This procedure may be called 'Resource wake-  up call':
+
+- ◾ The system signals to the project leader/task manager, or to the project control room, that a resource will soon be needed for the next task.
+
+- ◾ If necessary, actions have to be taken to guarantee their availability, especially for the tasks on the critical path.
+- ◾ The wake-  up call alerts the next resource on the critical path of the imminent date for the passing on of the task.
+- ◾ The estimated completion date is updated every day based on the estimated completion date. The system calculates the time for the wake-  up call by subtracting 'the wake-  up time' from the estimated completion date.
+
+## Summary
+
+1. The focus is on the optimal utilization of scarcest resources. Critically constrained resources (CCR) typically represent less than 5 percent of the total number of resources - focus your attention here. They have that combination of skills and knowledge not found anywhere else.
+2. Don't level all tasks for all resources. The level of 'noise' or inherent variability makes trying to level all resources an exercise in futility when it comes to project execution.
+3. Therefore, resource level the work of CCRs and let all the other resources around them be scheduled however they are by the team leaders.
+4. ◾ All project managers use a single effective resource model to plan and execute their projects.
+5. ◾ Resourcing, resource estimates, and resource utilization is consistent across all projects and used to allocate resources across all projects.
+4. Don't assign a percentage of a resource. It makes resource management much more complex and encourages multi-  tasking.
+5. Assign and execute tasks according to the global priority.
+6. Tasks on the critical chain are always done before non-  critical chain tasks.
+7. Within each group, tasks are executed by color (red/yellow/ green).
+8. A new task is assigned to the first available resource (after finishing the previous task).
+
+◾
+
+Since the CCR determines system throughput, the project/resource manager needs to focus on ensuring that the CCR is allocated to tasks as efficiently as possible. This is a lot easier than trying to schedule every resource involved in projects.
+
+## Notes
+
+1.    Still Pushing Resource Utilization? Don't You Know It. www.linkedin.com/ pulse/seriously-  you-still-  pushing-resource-  utilisation-dont-  jaco-laubscher?art icleId=6270905925389942784.
+2.    Chapter 9. Enterprise Resource Planning - Advanced Multi-  project Management. www.oreilly.com/library/view/advanced-  multi-projectmanagement/9781604277340/9781604270808\_ch\_09.xhtml.
+3.    Theory of Constraints 104: Balance Flow, Not Capacity | Praxis. https:// praxis.fortelabs.co/theory-  of-constraints-  1

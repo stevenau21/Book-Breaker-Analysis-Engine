@@ -1,0 +1,281 @@
+{
+  "chunk_id": 246,
+  "text": "This happens when projects are pushed into the organization without regard for the system's capacity and capability.\nThe obvious problem with too much WIP is that it slows down throughput:\n- ◾ The build-  up of work-  in-process creates queues of work that dilute and diffuse the time and attention of resources and management alike.\n- ◾ Having too much to deal with at any one time makes it harder to see problems hidden beneath the surface. It also impacts the ability to respond to change.\nThis is when individuals start to work independently on what they presume are their priorities when uncertainties unfold and individuals can no longer follow the original schedules. By definition, such independently set priorities are unsynchronized, causing a project to be mostly waiting for something or other. For example:\n- ◾ Waiting for resources because they have been assigned to other tasks;\n- ◾ Waiting for specifications, approvals, materials, etc. because the supporting resources that were supposed to supply or obtain these things were busy elsewhere;\n- ◾ Waiting for issues to get resolved because experts are righting other issues;\n- ◾ Waiting for decisions because managers have too much on their plates;\n- ◾ Waiting for all feeding legs of the project to come together at integration points.",
+  "enriched_text": "Work-  in-progress (in the form of started but unfinished projects) quickly clogs up the system.\nThis happens when projects are pushed into the organization without regard for the system's capacity and capability.\nThe obvious problem with too much WIP is that it slows down throughput:\n- ◾ The build-  up of work-  in-process creates queues of work that dilute and diffuse the time and attention of resources and management alike.\n- ◾ Having too much to deal with at any one time makes it harder to see problems hidden beneath the surface. It also impacts the ability to respond to change.\nThis is when individuals start to work independently on what they presume are their priorities when uncertainties unfold and individuals can no longer follow the original schedules. By definition, such independently set priorities are unsynchronized, causing a project to be mostly waiting for something or other. For example:\n- ◾ Waiting for resources because they have been assigned to other tasks;\n- ◾ Waiting for specifications, approvals, materials, etc. because the supporting resources that were supposed to supply or obtain these things were busy elsewhere;\n- ◾ Waiting for issues to get resolved because experts are righting other issues;\n- ◾ Waiting for decisions because managers have too much on their plates;\n- ◾ Waiting for all feeding legs of the project to come together at integration points.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1825",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 164,
+            "bbox": {
+              "l": 54.0,
+              "t": 566.0761,
+              "r": 431.44800000000026,
+              "b": 541.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              116
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1826",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 164,
+            "bbox": {
+              "l": 54.0,
+              "t": 338.6762,
+              "r": 397.2720000000001,
+              "b": 313.9573844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              71
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1827",
+        "parent": {
+          "cref": "#/groups/77"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 164,
+            "bbox": {
+              "l": 54.0,
+              "t": 294.6602,
+              "r": 453.84000000000026,
+              "b": 268.9573844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              142
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1828",
+        "parent": {
+          "cref": "#/groups/77"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 164,
+            "bbox": {
+              "l": 54.0,
+              "t": 264.6602,
+              "r": 411.35999999999996,
+              "b": 223.95738448883662,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              156
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1829",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 164,
+            "bbox": {
+              "l": 54.0,
+              "t": 206.6762,
+              "r": 451.89600000000013,
+              "b": 136.95738448883662,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              326
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1830",
+        "parent": {
+          "cref": "#/groups/78"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 164,
+            "bbox": {
+              "l": 54.0,
+              "t": 117.66020000000003,
+              "r": 441.84000000000026,
+              "b": 106.63986492146591,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              71
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1831",
+        "parent": {
+          "cref": "#/groups/78"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 164,
+            "bbox": {
+              "l": 54.0,
+              "t": 102.66020000000003,
+              "r": 429.8400000000002,
+              "b": 61.957384488836624,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              162
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1833",
+        "parent": {
+          "cref": "#/groups/79"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 165,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.4121,
+              "r": 403.92000000000013,
+              "b": 615.7092844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              79
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1834",
+        "parent": {
+          "cref": "#/groups/79"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 165,
+            "bbox": {
+              "l": 54.0,
+              "t": 611.4121,
+              "r": 415.2000000000001,
+              "b": 585.7092844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              71
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1835",
+        "parent": {
+          "cref": "#/groups/79"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 165,
+            "bbox": {
+              "l": 54.0,
+              "t": 581.4121,
+              "r": 399.84000000000003,
+              "b": 555.7092844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              85
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Work-  in-progress (in the form of started but unfinished projects) quickly clogs up the system."
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

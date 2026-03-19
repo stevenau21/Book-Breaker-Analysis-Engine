@@ -1,0 +1,151 @@
+{
+  "chunk_id": 80,
+  "text": "The alternative is to stop seeing an organization as a machine, and to begin viewing it as a kind of living organism. This requires a holistic approach that reflects chaos theory's focus on the overall behavior of a system. Living systems have integrity. Their character depends on the whole. The same is true for organizations; to understand the most challenging managerial issues requires seeing the whole system that generates the issues.\nPeter Senge, The Fifth Discipline\nIf you want to get a quantum leap increase in project production you have to think differently, kill a lot of sacred cows, and implement different tooling.\nA dramatic improvement in project production is not going to happen without a significant paradigm shift.\nShifting a paradigm means leaving behind everything your past worldview was based on. This means changing at a core level and accepting that what you believed to be true might not apply anymore in this new paradigm.",
+  "enriched_text": "The Paradigm Shifts\nThe alternative is to stop seeing an organization as a machine, and to begin viewing it as a kind of living organism. This requires a holistic approach that reflects chaos theory's focus on the overall behavior of a system. Living systems have integrity. Their character depends on the whole. The same is true for organizations; to understand the most challenging managerial issues requires seeing the whole system that generates the issues.\nPeter Senge, The Fifth Discipline\nIf you want to get a quantum leap increase in project production you have to think differently, kill a lot of sacred cows, and implement different tooling.\nA dramatic improvement in project production is not going to happen without a significant paradigm shift.\nShifting a paradigm means leaving behind everything your past worldview was based on. This means changing at a core level and accepting that what you believed to be true might not apply anymore in this new paradigm.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/514",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 52,
+            "bbox": {
+              "l": 78.0,
+              "t": 443.9203,
+              "r": 429.36,
+              "b": 344.2014844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              441
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/515",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 52,
+            "bbox": {
+              "l": 261.552,
+              "t": 338.9203,
+              "r": 426.00000000000006,
+              "b": 329.222036903376,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              33
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/516",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 52,
+            "bbox": {
+              "l": 54.00000000000003,
+              "t": 306.9163,
+              "r": 446.79599999999965,
+              "b": 282.19748448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              155
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/517",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 52,
+            "bbox": {
+              "l": 54.0,
+              "t": 276.91630000000004,
+              "r": 432.0000000000001,
+              "b": 252.19748448883672,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              105
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/518",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 52,
+            "bbox": {
+              "l": 54.0,
+              "t": 246.91629999999998,
+              "r": 451.71599999999984,
+              "b": 192.1974844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              215
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Paradigm Shifts"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

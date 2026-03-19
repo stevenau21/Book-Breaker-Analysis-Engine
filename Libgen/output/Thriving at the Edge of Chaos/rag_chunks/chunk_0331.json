@@ -1,0 +1,177 @@
+{
+  "chunk_id": 331,
+  "text": "Simply making a list of the steps involved in a certain task does not an effective checklist make. Here are some tips from The Checklist Manifesto to help you create a truly useful checklist:\n- ◾ Investigate your failures and look for 'killer items'.\n- ◾ Examine why you aren't getting the results you want.\n- ◾ Look for failure or friction points in the tasks you do routinely. These failure or friction points will serve as the basis for your checklist.\n- ◾ You don't need a checklist that lists every single step on how to complete a task. That renders a checklist useless. Instead, just focus on putting down the 'stupid' but essential stuff that you frequently miss.\n- ◾ Decide if you need a 'communication' checklist. Most checklists are likely procedural (they lay out things you need to do), but some tasks or projects are so complex that communicating with others becomes vital to managing all the moving pieces. In such a case, create a dedicated communication checklist and make sure it includes who needs to talk to whom, by when, and about what.",
+  "enriched_text": "How to Make an Effective Checklist 7\nSimply making a list of the steps involved in a certain task does not an effective checklist make. Here are some tips from The Checklist Manifesto to help you create a truly useful checklist:\n- ◾ Investigate your failures and look for 'killer items'.\n- ◾ Examine why you aren't getting the results you want.\n- ◾ Look for failure or friction points in the tasks you do routinely. These failure or friction points will serve as the basis for your checklist.\n- ◾ You don't need a checklist that lists every single step on how to complete a task. That renders a checklist useless. Instead, just focus on putting down the 'stupid' but essential stuff that you frequently miss.\n- ◾ Decide if you need a 'communication' checklist. Most checklists are likely procedural (they lay out things you need to do), but some tasks or projects are so complex that communicating with others becomes vital to managing all the moving pieces. In such a case, create a dedicated communication checklist and make sure it includes who needs to talk to whom, by when, and about what.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2502",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 227,
+            "bbox": {
+              "l": 54.0,
+              "t": 101.88570000000004,
+              "r": 447.40799999999996,
+              "b": 61.30288448883664,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              191
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2504",
+        "parent": {
+          "cref": "#/groups/130"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 228,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.4121,
+              "r": 342.72,
+              "b": 630.391764921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              56
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2505",
+        "parent": {
+          "cref": "#/groups/130"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 228,
+            "bbox": {
+              "l": 54.0,
+              "t": 626.4121,
+              "r": 354.9600000000002,
+              "b": 615.391764921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              54
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2506",
+        "parent": {
+          "cref": "#/groups/130"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 228,
+            "bbox": {
+              "l": 54.0,
+              "t": 611.4121,
+              "r": 408.2400000000003,
+              "b": 570.7092844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              145
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2507",
+        "parent": {
+          "cref": "#/groups/130"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 228,
+            "bbox": {
+              "l": 54.0,
+              "t": 566.4121,
+              "r": 415.20000000000016,
+              "b": 510.7092844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              213
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2508",
+        "parent": {
+          "cref": "#/groups/130"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 228,
+            "bbox": {
+              "l": 54.0,
+              "t": 506.4121,
+              "r": 427.68000000000006,
+              "b": 420.70928448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              384
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How to Make an Effective Checklist 7"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

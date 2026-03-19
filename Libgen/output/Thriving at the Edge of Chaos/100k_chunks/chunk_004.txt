@@ -1,0 +1,933 @@
+04-balance-  flow-not-  capacity60baa74ce9f4/.
+
+## Chapter 11
+
+## Monitoring
+
+## How Do You Determine the Status of a Project when Task Dates are no Longer Important?
+
+You cannot understand a CAS by studying the individual parts. In Complex Adaptive Systems there is no simple method for understanding the whole by studying the parts, so searching for simple agent-  level causes of system-  level effects is useless.
+
+If you run your project like a train schedule, a delay in a single segment on the journey is going to make the entire journey late. It therefore makes sense to focus on the individual segments and make sure they complete their part on time. It you remove a cog from a machine, the watch stops working.
+
+But if a project is seen as a CAS, individual components of the system do not necessarily impact the overall system. If a duck falls out of a flock of ducks, the flock doesn't stop flying - the pattern changes but the flock continues on.
+
+Therefore, monitoring a CAS requires a holistic view of the system. The focus is on the systems pattern of behavior rather than on the behavior of a single component.
+
+For projects, the key is to focus on the project goal rather than on the individual tasks. Individual tasks can be late without having any impact on the project being completed on time.
+
+## Common Practice
+
+The typical way to measure progress and provide current status goes something like this:
+
+1. Measuring project progress against task deadlines gives a true picture of project status.
+2. Identifying risks is a subjective exercise.
+3. Setting task priorities is driven by task deadlines.
+4. Measuring task progress by percent complete provides an accurate forecast of task completion.
+5. Evaluating team members by their ability to hit deadlines ensures faster project completion.
+
+<!-- image -->
+
+## The Problem
+
+1. If project progress is measured against task deadlines, you have no protection against problems that will occur later in the project. In any event, given a relay race ethos implementation, task deadlines on the critical path are not tracked, and therefore cannot be used to monitor project progress.
+2. There is no objective measure of risk , and therefore it is difficult to know when it is necessary to take management action and when it is not. In addition, there is no way to track the causes of risk, making ongoing improvement difficult to direct effectively.
+3. Task priorities are driven by task deadlines without regard for the potential impact on the overall success of the project.
+4. Percent complete is a poor measure of task progress - it tells you nothing about the future. It often paints an unrealistic or inaccurate
+
+◾
+
+- picture which can lead to a false sense of security. This false sense of security then leads to late-  emerging issues which can cause rescheduling of fundamental deadlines. Most importantly, it doesn't answer the main question: Are we on target?
+5. Measuring resource effectiveness by the ability to meet deadlines is an easily gamed metric and encourages bad behavior, as described in Chapters 7 and 8 on estimates and scheduling. The solution to this problem is to use measurements that are tied to overall contribution to the success of a process or project.
+
+<!-- image -->
+
+## The Solution
+
+Monitoring and responding to the condition of the buffers is the key to project success.
+
+## Project Progress
+
+In a complex world, conflicts are inevitable, making the ability to absorb shocks increasingly important. In engineering terms this is called resilience or the capacity to absorb energy elastically. The resilient model accepts that unpredicted threats will occur. Rather than establishing robust specialized defenses, a system that can encounter unforeseen events and can put the components back together and use the shocks to its benefit is required.
+
+In project management, resilience is all about buffer management.
+
+Monitoring and responding to the condition of the buffer is the key to project success. Buffer management for managing the project in execution provides a mechanism for measuring the acceptable consumption of the buffer and monitoring the potential impact it will have on meeting the required due date to the customer.
+
+The project buffer is a safety instrument that is constantly monitored. It protects the project from disruptions that might happen when the activities on the critical path are performed. It protects the due date, is used to coordinate resources on the critical path (and have them ready when needed), and to prioritize work. Any task consuming the buffer is given the highest priority. Rather than responding to individual tasks, the project team responds to the condition of the buffers. 1
+
+## The Buffer Burn Ratio
+
+The buffer burn ratio (BBR) provides a running, leading status indicator. This indicator does not report the amount of work done. This is very different from most other project management methods, which tend to report project status in terms of work done ('We are 90 percent done!'). 2
+
+The BBR is based on the ratio between the longest path through the project and the project buffer.
+
+It represents work done in relation to how much time has been set aside (the buffer) to absorb unforeseen problems. It is a clear and unambiguous measure of project schedule status.
+
+The extent to which this margin is consumed is an indication of the project's health or illness.
+
+The BBR is like a feedback mechanism for a surfer, keeping them going while making adjustments as needed. It provides continuous process control and visibility even when the unexpected occurs, and facilitates rapid execution even if you have to take a detour.
+
+- ◾ The BBR tells us the status of the project at any point in time - not only at a missed or hit milestone of due date.
+- ◾ The BBR tells us when a project is in danger of not being completed on time.
+- ◾ The BBR is a quick and effective measure for identifying work priorities, and can be used by management and staff at all levels without requiring sophisticated statistical analysis. By identifying which tasks are creating the highest buffer burn ratio, the project manager knows which tasks to focus on right now.
+- ◾ Project execution decisions are based on buffer management. If a task takes longer than its aggressive planned duration, the buffer will shrink. If a task completes in less time than planned, the buffer will expand.
+
+<!-- image -->
+
+<!-- image -->
+
+## Project Status
+
+The fever chart gives a visual signal without being concerned about the actual numeric value of the BBR.
+
+The fever chart has a different purpose than the BBR: the borders between the red/amber/green (RAG) areas are inclined at different angles. The reason for this is that a fever chart typically has a different signaling logic.
+
+The intent of a fever chart is to capture the 'velocity' of buffer consumption (the BBR), and react early, as soon as it becomes unfavorable.
+
+<!-- image -->
+
+The fever chart makes it very easy to see the status of a project at a glance.
+
+## The Buffer Fever Chart in Action
+
+The fever chart provides a significant amount of information in a single chart.
+
+<!-- image -->
+
+## Include Feeder Paths on the Fever Chart
+
+It is possible to show the buffer status of paths that are not on the critical path but merge with the critical path at some point. This is important because any delay in the feeder path would cause a delay in the critical path.
+
+<!-- image -->
+
+## Show Multiple Project Statuses on a Single Fever Chart
+
+Managing a portfolio of projects is not simply a question of managing the projects individually. They need to be managed so that each of them maximizes their contribution to the overall success of the company. Note that it is not about maximizing the result of every single project in isolation; it is about maximizing the result of the set of project outcomes as a whole for the company.
+
+Therefore, it becomes very important to know how they are doing with respect to one another. It is beneficial to know what the buffer status is and how it is trending for all projects at the same time. How can this be achieved without information overload? It can be achieved very simply with a variation of the buffer fever chart. 3
+
+◾
+
+<!-- image -->
+
+## Early Warning
+
+In this case, the fever chart gives earlier leading signals than the other buffer penetration diagrams, because it is based on buffer burn rate, not on buffer consumption. This way the fever chart will give you a very early leading signal. In practice, you should look for a 'heads-  up' on the fever chart
+
+<!-- image -->
+
+◾
+
+(buffer burn rate), and then for the confirmation on the other charts (buffer consumption). An integrated view shows the buffer consumption drawn as a thermometer on the Y axis of the fever chart: this gives you both signals in the same diagram. 4
+
+This is extremely powerful, especially because management can set the size of each zone based on past performance, inherent variability of the project, etc. Setting the size of each zone will in some regards define the degree of management involvement in the project.
+
+Management should vary the percentages of buffer which fall into each segment using prior data from similar projects. If the project has a lot of uncertainty and as a result is deemed to be at a high risk of missing the schedule, management should drive the actions of the team by increasing the percentage of buffer which falls into the act or watch and plan segments. Defining the red, yellow, and green zones of projects' buffers is one of the high leverage controls which buffer management gives to project managers and senior management because the zones of the buffers can motivate the team's actions.
+
+- ◾ The more time you have to respond to a delay, a problem, a change, a mistake, whatever, the more options you have, the more resources you can bring to bear on it, etc.
+- ◾ When we have early warning about these things the chances of finding a solution or work-  around are far greater. No one would dream of building a military base without a radar system to provide advance warning of a threat. It would be too vulnerable and it's unlikely it would survive. Running our mission critical projects without early-  warning radar is just as dangerous. By the time we can see it, it's probably too late to do much about it. 5
+- ◾ It is not responding after the problem has done damage; it is to find the area of risk and respond before the damage occurs.
+
+## Risk Management
+
+So what happens when trends penetrate through the various zones of the buffer?
+
+Think of the fever chart as keeping the project within established control limits. This reduces the needless intervention changing of priorities and resource multi-  tasking to a minimum.
+
+During project execution, whenever an unacceptable buffer burn rate trend develops, the task or tasks causing the disturbance are quickly identified. Focusing the team on devising and implementing a specific recovery plan will keep the system in control.
+
+This will transform project managers from being de facto task managers to try to truly manage the project. Obviously managing the performance of tasks is important. However, far more important is understanding which tasks are jeopardizing the delivery date while there is still enough time remaining for corrective action.
+
+So, rather than responding to individual tasks, the project team responds to the condition of the buffer.
+
+But it's important to recognize when to react to the buffer status.
+
+## What Happens when Trends Penetrate Through the Various Zones of the Buffer?
+
+- ◾ Whenever buffer penetration or trending thresholds are encountered, then is the time to act, before problems become critical. This is possibly due to the leading nature of these signals. These signals indicate that a risk is about to materialize; or, at least, the materialization's effects are about to impact the overall project schedule negatively. 6
+
+## Common Cause and Special Cause
+
+Buffer management clearly distinguishes between them and provides leading indicators that enable fast risk detection, categorization, and mitigation: the yellow zone is there to absorb common cause variation, while the red zone is there to absorb special cause variation.
+
+It is critical to distinguish between two types of variance reasons:
+
+- ◾ A one-  time occurrence of buffer penetration that is likely due to a special cause, i.e. a one-  time exceptional circumstance;
+- ◾ A recurring reason that indicates a systematic problem due to a common cause . Common cause variation is inherent in the process itself, and provides the opportunity to initiate process improvement.
+
+◾
+
+## One of the most devastating errors in risk management is to confuse the two kinds of risks.
+
+<!-- image -->
+
+## Trigger Conditions and Reason Codes
+
+By deliberately finding a reason, you are actually identifying a risk that is about to become a problem. Any time you discover a new reason, you have uncovered a new unmanaged risk. Whenever you decide to take action, annotate the corresponding reason code, document the trigger condition, and the action taken (preventive, mitigation, avoidance, etc.). This provides a systematic way to identify where we can improve the process in a more focused way than typical 'process improvement' initiatives, like CMMI and similar ones, where all and everything is 'improved' all the time. 7
+
+◾
+
+Not everything is worth improving; only the most common or expensive problems. Focus efforts where they can have the most effect.
+
+This is an instance where you can see the Theory of Constraints in action, giving you focus and leveraging power. 8
+
+## Task Priorities
+
+A fever chart can also help set priorities. Project priority is determined by the status of the project buffer - the less buffer remaining, the higher the priority.
+
+<!-- image -->
+
+Of course, this requires management judgment: just because Project A is in the red zone, and Project C is in the green zone doesn't necessarily make Project A more important.
+
+The key question is:
+
+## Project C is late?
+
+The trend chart helps managers understand the likelihood of different projects being late.
+
+By making the actual priorities of all tasks transparent to everyone in the organization, buffer management ensures that task owners know what to work on, and that managers know which tasks to focus on or shift resources to help.
+
+What are the implications if Project A or
+
+## Appropriate Priority Setting
+
+Instead of tasks being prioritized using arbitrary means - like whichever manager cries the loudest for their task to get done - is one. Or it might be as simple as which task a person prefers to work on, or which task arrived to me first, etc. By making the actual priorities of all tasks transparent to everyone in the organization, you ensure that task owners know what to work on, and that managers know which tasks to focus on or shift resources to help. So it's not magic when critical path reports that more projects get done on time. 9
+
+This makes priorities transparent so that we can always focus on the right things.
+
+## Task Progress
+
+## The Problem with Percent Complete
+
+Percent complete is a poor measure of progress Percent complete:
+
+- ◾ cannot be challenged - only the task owner knows;
+- ◾ is often simply aligned with time used;
+- ◾ doesn't tell when a task will be completed;
+- ◾ leads to persisting '90 percent complete';
+- ◾ is not an objective metric, so can cause major/incorrect re-  scheduling.
+
+When looking at the percent complete of multiple tasks, percentage complete for each task in terms of the project status becomes meaningless.
+
+<!-- image -->
+
+◾
+
+## Percent complete has no relevance to the future
+
+Asking a task owner about percent complete simply focuses their mind on the past and it is impossible to change what has already happened.
+
+<!-- image -->
+
+## Progress measurement by deadlines obscures the relative priority of work
+
+Just because a deadline for a task is looming doesn't automatically make it the highest priority. Using deadlines to determine priority often results in time and attention being spent on non-  essential, non-  value-added activities.
+
+Everything is equal, including critical tasks and non-  critical tasks, so focus is diffused and obscured.
+
+## Resource utilization doesn't measure throughput
+
+In an effort to control costs, many managers apply metrics to resource utilization - a measure of raw output per resource. But the real value is not in individual 'output' per se but in the resource's contribution to the overarching objective - completing projects that produce revenues and profits. By applying the cost metric of utilization rather than a value metric that assesses outcomes, managers may be creating rather than solving problems. Instead of encouraging work that contributes to the business, they are rewarding busy work. 10
+
+## Extrinsic rewards destroy intrinsic motivation
+
+Setting explicit outcome-  based targets with associated incentives destroys intrinsic motivation (i.e. people start chasing the target without considering potential consequences). Another way to put it:
+
+## Other Problems with Measurement and Metrics
+
+Progress measurement by deadline encourages the wrong behavior.
+
+People are accountable for meeting their individual deadlines instead of being accountable for their overall contribution to the success of the project. It makes people defensive, forcing them to defend their original delivery promises, and giving 'reasons' for why things haven't quite worked out.
+
+To be effective, measurements should:
+
+- ◾ induce the parts to do what is good for the whole;
+- ◾ direct managers to those parts that need their attention.
+
+What We Really Need to Know?
+
+<!-- image -->
+
+Instead of asking for the percent complete for a task, the question to ask is:
+
+## When Will This Task be Completed?
+
+This will provide the remaining duration for the task. This is the only data element you need to collect.
+
+Asking for remaining duration is a much harder question to answer than percent complete. It requires consideration of all sorts of issues. Managed properly, the estimate to complete (remaining duration) becomes a fresh
+
+◾
+
+commitment from the task owner to the project as a whole to achieve a specific, short-  term, and measurable result. It prompts asking: What can we do to help?
+
+## Status Reporting on the Critical Path
+
+Users have their own visualization of how much buffer their task is consuming:
+
+<!-- image -->
+
+If users are given a visualization of the status of their tasks on an ongoing basis, they will be more inclined to try to stay within the challenge time, and, if that's not possible, to ask for the necessary help.
+
+The key to effective buffer management is frequent status collection. The remaining duration may be a different number every day. The task being worked on depends on the difficulties and successes that have been achieved that day as well as the best estimate of how many days remain from right now. The remaining duration may therefore be a different number every day.
+
+Since this approach is so simple, it can be updated daily without wasting anyone's time. The quicker managers are aware of potential problems, the faster they can shift priorities to accommodate and get the schedule back on track.
+
+This is an example of a high leverage point in the information structure of the system. It's not a parameter adjustment, nor a strengthening or weakening of an existing feedback loop. It's a new loop, delivering feedback to a place where it wasn't going before. This simple difference resulted in significant benefit - a perfect example of CAS non-  linearity.
+
+Status reporting is integral to the final project deadline: expected start and end dates are automatically recalculated by the system based on estimated completion date. The calculation would take into account any kind of relative scheduling (e.g. Task B must start before Task F can begin).
+
+◾
+
+<!-- image -->
+
+## Management Early Warning
+
+The buffer chart is updated automatically as the status is reported, and the manager is alerted automatically if there is a boundary cross-  over in the fever chart. This provides an early warning if there is going to be a potential consumption of buffer.
+
+<!-- image -->
+
+In this example, the estimated completion based on four days more to complete the task will take the project into the red buffer area, so you can begin implementing recovery plans before this happens.
+
+'Remaining Duration' reporting:
+
+- ◾ Provides a more accurate/realistic picture.
+- ◾ Focuses the task worker by requiring evaluation of time remaining.
+- ◾ Provides real status - the safety contingency is visible.
+
+There are two follow-  up questions that should be asked:
+
+1. What is holding you up?
+2. What help would be useful?
+
+The project buffer, together with the status of current tasks being based on remaining duration, gives us two key measurements:
+
+- ◾ How much contingency is left? (What is my current project status?)
+- ◾ How far are we in the project? (Is overall progress on the project satisfactory?)
+
+The key is to track the only most meaningful measure of project status: When will the project actually be complete? Managed properly, the estimate to complete (remaining duration) becomes a fresh commitment from the task owner to the project as a whole to achieve a specific, short-  term, and measurable result. It prompts asking: What can we do to help?
+
+## Reporting Frequency
+
+- ◾ How often status is communicated is a critical prerequisite for effective buffer management. A key to effective buffer management is frequent status collection. Since this approach is so simple, it can be updated daily without wasting anyone's time.
+- ◾ Instead of reporting task status in terms of work done on a weekly basis, status is reported as work remaining on a much more frequent basis.
+- ◾ Daily status helps keep people's attention on one task. Asking the person for remaining duration has them thinking about what they still have to do. It also becomes a subtle commitment for them.
+
+◾
+
+- ◾ If you get a frequent status update from everyone working on tasks, you have a much better chance of catching problems early, especially if you use buffer penetration as your metric.
+- ◾ This also gives the next person a more accurate heads-  up when things will be coming.
+- ◾ As tasks are completed, we know how much they have eaten into or replenished the buffers. Because we are now getting updated estimates of time-  to-completion from currently active tasks, we can stay on top of how much of the buffers are consumed in an ongoing fashion. As long as there is some predetermined proportion of the buffer remaining, all is well. 11
+- ◾ If task variation consumes a buffer by a certain amount, we raise a flag to determine what we might need to do to if the situation continues to deteriorate. If it deteriorates past another point in the buffer, we put those plans into effect.
+- ◾ This process allows us to stay out of the way of the project resources if things are on track, build a contingency plan in something other than a crisis atmosphere, and implement that plan (disrupting everyone's life) only if necessary.
+
+## Example
+
+1. Resource A needs Resource B to do something to help them complete their critical task.
+2. Resource B cannot start the task for another four days.
+3. If the four additional days are still within challenge time for the task, nothing needs to be done.
+4. If not, by reporting that the task will be completed four days later than the expected time (i.e. it needs to consume some project buffer), the appropriate managers are alerted and they can try to negotiate more time.
+
+## Step Consumption Dashboard
+
+The step consumption dashboard provides a view of how much buffer steps in a process are consuming project buffer. If a step contains sub-  processes, the step will show the highest consumption rate in the hierarchy, and the user can drill down to see the steps on each level.
+
+1. What tasks are on the critical path.
+2. Project status (percent critical path outstanding).
+3. Project buffer status (red, amber, green) (action required?).
+4. Feeding buffers status (red, amber, green) (action required?).
+5. Tasks in progress (to ensure earliest completion in full).
+6. Tasks not started. to ensure earliest start where appropriate).
+7. ◾ Effective due-  date protection and extra effective capacity
+8. ◾ More reliable on time in full to budget delivery performance.
+7. Identification of critical path and feeding chains focus.
+8. Buffer flexibility and a stable plan.
+
+## Measuring People Performance
+
+One of the key changes is how people are measured and managed.
+
+- ◾ Individuals  are  not  penalized  or  in  any  way  measured  by  task deadlines. Dates can be set as a guideline, but that's all it is. It is not a commitment, and therefore does not have consequences.
+- ◾ Since uncertainty in projects exists, and fluctuations during task execution depend on the severity of obstacles encountered, among other things.
+- ◾ So, there is no direct way of measuring if a person is underperforming or is faced with uncertainties. Also, through imposing aggressive task duration times, it is expected that not all tasks are performed within the planned estimates of the durations that were made.
+- ◾ Therefore, resources are not asked to report their work progress in percent of completion, since this assumes fixed task durations and focuses on the amount of work done. In the monitoring and
+
+<!-- image -->
+
+- control process, the constant question is the amount of work that is left to do for each task.
+- ◾ Since task deadlines are not a true measure of performance, it cannot be used for reporting status. Individual task completion dates and milestones are de-  emphasized to avoid suboptimization. Rather, the team is evaluated as a unit on overall project completion.
+- ◾ Measure based on work packets (typically processes) - reward the team based on their success in meeting the target without going over the buffer. Everyone in the work packet is focused on the buffer consumption. All team members involved in that work packet are notified when a buffer boundary has been crossed.
+- ◾ At any given moment, everyone can see the task causing penetration of the critical path and thus know the effect that early or late delivery is having on the project. Crucially, because the information is logically derived from objective data, everyone knows it is valid, and can thus trust the need to subordinate their own actions to what is best for the whole. Everyone knows where to pay attention - and you can take timely, unified, coursecorrecting action.
+
+## Benefits
+
+## Status Reporting is Simplified
+
+The system prompts the participants for the number of days remaining on their current task(s) on a daily basis. They can ignore this prompt if the number of days remaining hasn't changed. The system automatically updates the buffers and schedule with any changes, and warns the manager if a boundary has been crossed in the fever chart.
+
+This:
+
+- ◾ Eliminates the need for participants to remember to report status.
+- ◾ Keeps status up to date on a daily basis.
+- ◾ Eliminates the need for project managers to ask for status or have status meetings.
+- ◾ Eliminates the need for managers to get involved unless tasks start consuming significant buffer.
+
+With this kind of visual reporting, status meetings, review meetings, etc. can be focused on the troubled spots. The approach will also give ideas about where help can come from and prevents team territoriality from developing. The common agreement is about everybody collaborating and collectively taking the best actions that benefit the organization as a whole, rather than just a single team or project. 12
+
+## Buffer Management Provides Early Warning
+
+Too often project management artifacts are backward-  looking and record historic or past effort. They do not provide the visibility to effectively manage current and remaining task durations or resource contention. This results in switching task priorities, instability, and ever-  increasing chaos.
+
+When we have early warning about these things the chances of finding a solution or work-  around are far greater. No one would dream of building a military base without a radar system to provide advance warning of a threat. It would be too vulnerable and it's unlikely it would survive. Running our mission-  critical projects without early-  warning radar is just as dangerous. By the time we can see it, it's probably too late to do much about it. 13
+
+It is not responding after the problem has done damage; it is to find the area of risk and respond before the damage occurs.
+
+Buffer management provides the necessary forward-  looking information to overcome emerging sources of delays with greater flexibility, resulting in keeping projects on schedule, within budget, and delivered on time. Just as importantly, buffer management alerts you to when no additional extraordinary actions are required if the project is within the previously established control limits.
+
+## Project Buffers Encourage Teamwork
+
+- ◾ When the team shares an aggregated buffer and is primarily judged on overall project success, it promotes offloading nonessential tasks from constrained resources.
+- ◾ A shared buffer encourages team members to pass on early finishes so that the team can increase project buffer.
+- ◾ Shared buffers promote constructive peer pressure. When a team shares an aggregated buffer, they are much more dependent on
+
+each other for success and will 'push back' against teammates who unnecessarily waste the buffer. When resources have their own safety time, they feel that it is theirs to use, even if it is not needed. When the safety time is community property, the dynamic is completely different.
+
+## Buffer Management Facilitates Optimization
+
+Tracking reasons for substantial buffer consumption facilitates ongoing improvement by eliminating the causes of delay.
+
+## Buffer Management Measures are Fact-  based and Objective
+
+- ◾ Remaining duration, rather than typical status monitoring which provides a rear-  view look into the project rather than a forwardlooking one, gives a more realistic picture of a project's progress, and focuses the task worker by requiring evaluation of time remaining.
+- ◾ Buffers can be used to manage a project through simple numerical measurements, which can be compared across projects. Buffers also provide a simple means for communication both within and between projects. This can provide a global metric and help managers to apply their limited resources to the tasks that will have the greatest impact on the money-  making ability of the company.
+- ◾ It takes very little energy to understand what's relevant because BBR boils down the current status of a project to a highly visual one page of information. Time doesn't need to be spent bringing people up to speed, or gathering status updates.
+- ◾ This allows meetings to be not only shorter, but to more effectively engage the team in an analysis and communication of the job flow status and diagnosis of issues, such as bottlenecks, unresolved problems, etc.
+- ◾ The team then collaborates on the actions needed to take corrective action, such as resource assignments during the day, issue follow-  up, etc.
+- ◾ Analysis of buffer consumption allows project managers to focus their energies on the highest leverage tasks. This allows critical management time to be used more efficiently and helps avoid
+
+demoralizing micro-  management. Management is encouraged not to micro-  manage by the 'green' buffer management area and to manage only high leverage tasks.
+
+## Buffer Management Enables the Project Manager
+
+Buffer management frees up management time to manage only the few important things that are momentarily causing significant buffer impact, rather than the much larger quantity of items for which no management involvement is required. It also provides focus for schedule management, avoids unnecessary distraction, and allows recovery planning to take place when needed, but well before the project is in trouble. Armed with advanced knowledge of schedule risk, managers can proactively adjust priorities and resource assignments to ensure timely project delivery.
+
+Buffers provide a project manager with the following:
+
+- ◾ A  simple,  objective  measure  of  project  progress  relative  to  the committed project date - at any time.
+- ◾ A simple, objective measure of project health.
+- ◾ A simple rule for triggering - and not triggering - corrective action.
+- ◾ The ability to prioritize tasks objectively - both within and across projects.
+- ◾ Automated status collection.
+
+Always visible safety contingency:
+
+- ◾ Elimination of persisting ''90 percent complete' syndrome.
+- ◾ Less likelihood of late-  emerging issues.
+- ◾ Provides a combined view of progress and contingency.
+- ◾ Trends provide early warning.
+
+<!-- image -->
+
+## Summary
+
+Looking at individual elements of a CAS tells you nothing about the state of the whole. Neither does the focus on a particular point in time because the environment is constantly changing. You need a holistic metric that is able to discern patterns over time and provide an early warning that things may be headed in the wrong direction.
+
+Because buffers have been aggregated, it is assumed that the percentage of buffer consumed at any point in time should be less than or equal to the percentage of the critical path being completed. If the buffer is being consumed faster than the project is progressing, it is possible that the project may not complete in time.
+
+By focusing on buffer consumption, you get a holistic, objective measure of how well the project is doing, allowing you to act before it becomes too late. This is much more effective than the typical use of 'task percent complete' as a measure of project status.
+
+## Notes
+
+1.    Buffer Management and Risk Management in the Theory of. … https://chronologist.com/blog/2012-10-04/buffer-  management-andrisk-management-  in-TOC/ .
+2.    Buffer Management and Risk Management in the Theory of. … https://chronologist.com/blog/2012-10-04/buffer-  management-andrisk-management-  in-TOC/ .
+3.    Visual Portfolio Management - The TameFlow Chronologist. https:// chronologist.com/blog/2014-11-25/visual-  portfolio-management/ .
+4.    How to Draw Buffer Fever Charts - The TameFlow Chronologist. https://chronologist.com/blog/2017-03-30/how-  to-draw-  bufferfever-  charts/ .
+5.    Why Critical Chain 'Works' - Viable Vision. www.myviablevision. com/critical-  chain-works/ .
+6.    Buffer Management and Risk Management in the Theory of. … https://chronologist.com/blog/2012-10-04/buffer-  managementand-  risk-management-  in-TOC/ .
+7.    Buffer Management and Risk Management in the Theory of. … https://chronologist.com/blog/2012-10-04/buffer-  managementand-  risk-management-  in-TOC/ .
+
+◾
+
+8.    Buffer Management and Risk Management in the Theory of. … https://chronologist.com/blog/2012-10-04/buffer-  management-andrisk-management-  in-TOC/ .
+9.    Why Critical Chain 'Works' - Viable Vision. www.myviablevision. com/critical-  chain-works/ .
+10.    Blindsided! - pinnacle-  strategies.com. http://pinnacle-  strategies.com/ wp-  content/uploads/2018/11/blindsided-  five-invisible-  project-threats\_ v09.pdf.
+11.    Because We Are Now Getting Updated Estimates of Time to Completion From. www.coursehero.com/file/p6flv0q5/Because-  weare-  now-getting-  updated-estimates-  of-time-  to-completion-  from/ .
+12.    Visual Portfolio Management - The TameFlow Chronologist. https:// chronologist.com/blog/2014-11-25/visual-  portfolio-management/ .
+13.    Why Critical Chain 'Works' - Viable Vision. www.myviablevision. com/critical-  chain-works/ .
+
+## Chapter 12
+
+## Optimization
+
+## How Do You Optimize a Complex Environment?
+
+Because a CAS is non-  linear, optimizing a CAS means finding leverage points within the CAS that can provide non-  linear returns (i.e. where small changes can provide significant results). The obvious focus should be on leveraging the current system constraint. Leveraging the constraint means doing everything possible to ensure that the constraint is as efficient as possible. Then look for the next constraint and repeat.
+
+A second way to optimize is to take advantage of the lowly checklist as a simple way to implement attractors and boundaries. Checklists can act as soft boundaries and attractors to help ensure that agents in the system (project participants) are always aware of the guidelines they need to apply in any situation so as not to exacerbate the complexity of the environment. Checklists are an excellent way to eliminate easily avoidable errors and omissions, and to 'nudge' people in the direction you want them to go without having to create and enforce rules.
+
+Lastly, we see multi-  tasking as a way to get multiple things done faster. This is of course a myth, and has the impact of creating more complexity through uncertainty and unpredictability. Reducing multi-  tasking where it counts is another simple way to decrease the amount of complexity in your environment.
+
+## Leverage Constraints
+
+TOC seeks to provide a precise and sustained focus on improving the current constraint until it no longer limits throughput, at which point the focus moves to the next constraint. The underlying power of TOC flows from its ability to generate a tremendously strong focus toward a single goal and to removing the principal impediment (the constraint) to achieving more of that goal. 1
+
+By doing so, you are releasing management from the natural tendency to try to address everything (in effect, focus on nothing), resulting in a failure to improve. Managing a complex system can be made simpler and more effective by providing managers with a few specific focus areas on which to focus - maximizing performance in the areas of key constraints. 2
+
+A constraint is a positive, not a negative. It is an opportunity for management to focus on what matters, instead of wasting their time focusing on everything.
+
+<!-- image -->
+
+## A Process of Ongoing Improvement
+
+<!-- image -->
+
+TOC is based on the idea that in any complex system at any point in time there is only one, or at most very few, aspects of the system keeping that system from achieving more of its goal (and what are problems but impediments blocking you from reaching a goal?). These constraints, if properly identified and broken, provide the fastest route to significant improvement for the system and can provide the basis for long-  term, strategic improvement.
+
+## Focusing Steps
+
+Five focusing steps are at the heart of TOC and the various applications are derived from them.
+
+Step 1: Identify the Constraint
+
+<!-- image -->
+
+Finding the constraint is covered in Chapter 9 on execution.
+
+## Step 2: Maximize the Constraint
+
+How should we manage the constraints, the things that we do not have enough of? At least, let's not waste them. Let's squeeze the maximum out of them. For example, if the constraint is a specific internal resource, it means ensuring that it is productive all of the time.
+
+To maximize the constraint, make certain:
+
+- ◾ it is doing what it should be doing; it stops doing what it should not be doing;
+
+- ◾ it is not being wasted by, for example, doing things that can be done by someone else, or doing more than is needed;
+- ◾ it has the right amount of work to be effective;
+- ◾ it has what is needed to do the job (may include skills/ information/data/knowledge, or reliability of partners/vendors);
+- ◾ it is protected from delays in other parts of the system (remove limitations that constrain the flow, and reduce non-  productive time, so that the constraint is used in the most effective way possible);
+- ◾ there aren't rules or business practices that inhibit the maximization of the constraint;
+- ◾ non-  constraints are not in the way of the constraint.
+
+## Step 3: Subordinate Everything Else (to Maximizing the Constraint)
+
+## What is subordination?
+
+Subordination means, for example: making sure that the constraint is not waiting for work; helping the constraint to work faster by offloading unnecessary work; and linking the output of other operations to suit the constraint;
+
+## How easy is it to subordinate?
+
+This is the most important and the most difficult of the five focusing steps to accomplish. Why is it so difficult? Because:
+
+1. It requires everyone and every part of the system not directly involved with the constraint to subordinate, or 'put in second place', their own cherished success measures, efficiencies, and egos.
+2. It requires everyone, starting from top management going down to all levels, to accept the idea that excess capacity in the system at most locations is not just acceptable - it's actually a good and necessary thing! 3
+3. Subordination formally relegates all parts of the system that are not constraints to the role of supporters of the constraint. This can create behavioral problems at almost all levels of the company.
+4. It is very difficult for most people to accept that they and their part of the organization aren't just as critical to the success of the system as any other. Consequently, most people at non-  constraints
+
+◾
+
+will resist doing the things necessary to subordinate the rest of the system to the constraint.
+
+## What does subordination practically mean?
+
+- ◾ Subordination simply means that every decision made and every action taken by the entire organization must be done based on its impact on the constraining resource.
+- ◾ Units of work should be pre-  prepared and pre-  packaged to make sure that the constraint never has to wait around for additional data, content, information, or decisions.
+- ◾ There should be a buffer of work ahead of the constraint so that the constraint never runs out of work and goes idle. This means that the person or team before the constraint must have excess capacity, to be able to build up a buffer (or queue) of work-  in-progress. It also makes sense for the upstream resources to spend time carefully packaging this work for easy 'consumption' by the constraint. 4
+
+## Step 4: Elevate the Constraint
+
+When the second and third steps are complete and we still have a constraint, then is the time to move to the fourth step.
+
+The next step is intuitively obvious. If we do not have enough, it does not mean that we cannot add to it. For instance, when the constraint has been a machine in the plant, this is the step in which you will add physical capacity.
+
+(Note: This is the fourth step, not the second step.)
+
+Elevate means to 'Increase Capacity', 'Lift Restrictions'. If the constraint is an internal resource, this means obtaining more time for that resource to do productive work.
+
+Some typical alternatives for doing this might be to acquire more machines or people, or to add overtime or shifts until all 24 hours of the day are used.
+
+If the constraint is market demand (i.e. lack of sales), elevation might mean investing in advertising or new product introduction to boost sales.
+
+Increase the capacity of the constraint by:
+
+- ◾ Overtime or hiring more staff.
+- ◾ Reducing setup time for the constraint (full kitting).
+- ◾ Investing in process improvements for the constraint.
+
+- ◾ Buying more capacity.
+- ◾ Moving work away from the constraint (work done by others, subordination, outsource).
+- ◾ Re-  sequencing for improved processing.
+- ◾ Checking quality before the constraint (prerequisites).
+- ◾ Improving quality after the constraint (post-  requisites).
+- ◾ Any other action that removes the constraint.
+
+## Step 5: Go back to Step 1 (Do Not Let Inertia Set In)
+
+By the fourth step, we have helped the company move forward. Can we stop here or must we add a fifth step?
+
+The answer is once again intuitively obvious. If we elevate the constraint, if we add more and more to the things that we didn't have enough of, there must come a time when we do have enough.
+
+The constraint is broken. The performance of the company will rise, but will it jump to infinity? Obviously not. The performance of the entire company will be restricted by something else. The constraint has moved.
+
+So, if, in the previous step, a constraint has been broken, go back to step 1. Do not let inertia to set in!
+
+## Integrate Checklists
+
+Checklists are typically given little respect in most organizations. Yet checklists are a powerful way of providing attractors and boundaries in a CAS like project management.
+
+In a CAS, there are many ways to get things done, and the way you choose should depend on the current context. Checklists provide a balance between the imperative to do something in a particular way with the freedom to make adjustments to meet the needs of the circumstances at hand.
+
+When checklists become part of a unit of work:
+
+- ◾ The  checklist  is  immediately  made  available  to  the  user  when  they are notified to start a step. There is no need to have to look for it or remember to use it.
+- ◾ Checklists can automatically lock that step so that the process cannot continue until the checklist has been completed.
+
+- ◾ This provides an audit trail which ensures that users have completed what they are supposed to do.
+- ◾ Checklists help shorten work transitions by assuring the next person in the process that the previous step has been fully completed and does not require any follow-  up to make sure things have been done.
+- ◾ Checklists can spawn additional tasks to do the work required by the checklists item, thereby keeping everything in context.
+- ◾ Checklists can be updated on the fly, so the checklists are always up to date.
+
+## Types of Checklists
+
+Routine checklist. With a routine checklist, you write down all the steps/ tasks needed to complete a certain project or process. The list of tasks never changes. You use the same checklist over and over again every time you do that particular process/project. 5
+
+Success checklist. This type of checklist describes the normal successful actions.
+
+Failure checklist. This type of checklist illuminates the negative scenarios we can anticipate.
+
+Learning checklist. When an incident or problem or change review captures that an error was made, we fix the checklist. And when a situation was created that we had never foreseen, we create a checklist for how to deal with it next time.
+
+Awareness checklist. This type of checklist is designed to make the person more aware of the current situation and act accordingly. For example, 'Please note the weather conditions. Based on these conditions, should the anti-  ice be on or off?' or 'How is the patient's skin color different from yesterday?' If you ask questions that encourage mindfulness, you bring people into the present and you're more likely to avoid bad results. 6
+
+## How to Make an Effective Checklist 7
+
+Simply making a list of the steps involved in a certain task does not an effective checklist make. Here are some tips from The Checklist Manifesto to help you create a truly useful checklist:
+
+- ◾ Investigate your failures and look for 'killer items'.
+- ◾ Examine why you aren't getting the results you want.
+- ◾ Look for failure or friction points in the tasks you do routinely. These failure or friction points will serve as the basis for your checklist.
+- ◾ You don't need a checklist that lists every single step on how to complete a task. That renders a checklist useless. Instead, just focus on putting down the 'stupid' but essential stuff that you frequently miss.
+- ◾ Decide if you need a 'communication' checklist. Most checklists are likely procedural (they lay out things you need to do), but some tasks or projects are so complex that communicating with others becomes vital to managing all the moving pieces. In such a case, create a dedicated communication checklist and make sure it includes who needs to talk to whom, by when, and about what.
+
+## The Benefits of Checklists 8
+
+A checklist might be the best way to model complex, unstructured, ad hoc processes. When a process is not predictable, putting a lot of work into an elaborate diagram is not worthwhile.
+
+Users can create dynamic checklists based on what has occurred previously. Issues that have come up repeatedly with a step can be noted, along with a sub-  checklist of what the user must do if such an issue arises.
+
+Checklists verify that the necessary minimum gets done. With increasing complexity comes the temptation to skip over the stupid simple stuff and instead focus on the 'sexy' parts of one's work. Because the stupid simple stuff is so stupid and simple, we often fool ourselves that it's not important in the grand scheme of things. But it's often our most basic tasks that can spell the difference between success and disaster. Checklists remind us to make sure that the stupid, simple, but absolutely necessary stuff gets done.
+
+Checklists free up think time. Offloading the need to remember basic tasks frees up the brain to concentrate on the important stuff. For surgeons, this means that they're left with more time to focus on handling unforeseen problems that often come up when you're slicing someone open.
+
+Checklists instill discipline. Because checklists provide a binary yes/no answer, they instill discipline in the person who uses it. Research
+
+shows that giving someone a checklist for a task increases their chances of completing it. There's something about having a checklist that spurs people to get stuff done. Perhaps it's the dopamine rush that comes with checking something off, or the concreteness which checklists provide, or a combination of the two.
+
+Checklists save time. A common complaint about checklists is that they take too much time to go through. But running through a checklist need not take very long, and research shows that doing so will actually save you time in the long run. Because checklists can prevent errors caused by skipping basic steps, you spend less time fixing mistakes and more time doing constructive work.
+
+Checklists provide an audit trail. By forcing the person responsible for completing a task to actively check off the items in the checklist, they are in effect confirming that they have indeed completed these steps. If a problem occurs later that is a result of missing one of the checklist items, management can go back to the person responsible to find out if they really did complete the checklist item. If they did not, they should not have checked off the item as complete.
+
+Checklists allow you to you push the power of decision making out to the periphery and away from the center. You give people the room to adapt, based on their experience and expertise, constrained by checklist items that must always be done regardless of the decisions made.
+
+## Eliminate Bad Multi-  tasking
+
+Obviously, the more things you have going on at any one time increases the uncertainty and unpredictability of your environment (and therefore the complexity) and quite likely the environment of others who depend on the output of your work.
+
+## Good Multi-  tasking vs. Bad Multi-  tasking
+
+Bad multi-  tasking is when someone is waiting for the output of your task before they can do their work. So not all multi-  tasking is bad. When nobody is waiting for your output there is nothing wrong with switching between various tasks. It may not be efficient, but it may not matter.
+
+This section is focused on reducing the impact of bad multi-  tasking.
+
+◾
+
+<!-- image -->
+
+Allowing team members to focus on their tasks sequentially rather than multi-  tasking is, counter-  intuitively, a very effective solution to most organizations' need to do more with less. 9
+
+As is illustrated below, significant improvements can be made by allowing team members to focus on their tasks until completed. When organizations begin to realize the significant productivity improvements that can be gained by simply reducing multi-  tasking, a new level of organizational performance can be achieved, creating a decisive competitive edge over the competition.
+
+## The Problem
+
+When someone stops doing a task on the critical path and starts doing something else, they are delaying the entire project.
+
+The reason for this should be quite intuitive. If you interrupt work on one project prior to handing it off to work on another project, one project sits idle while work is performed on the other. This results in longer lead times for all the individual projects involved.
+
+Whenever I put down one task and pick up another, I lose productive time:
+
+<!-- image -->
+
+<!-- image -->
+
+If a resource divides its attention between different tasks before handing off task deliverables, all the projects involved will take longer than necessary because all of that resource's successors on each project will have to wait longer than necessary due to time spent on other projects' work.
+
+And if many resources in the organization become accustomed to working in this manner, then most projects will take significantly longer than necessary in both their promise and their execution.
+
+The projects will also be impacted by the variability of not only their own tasks but also of those associated with the other projects that are interleaved within them.
+
+One of the key challenges of multi-  project or program management therefore revolves around the avoidance of pressures on resources to multi-  task and the ability to assess and direct the most beneficial use of resources when there is apparent contention for their attention. To the extent that these can be addressed, a multi-  project program will minimize the pain encountered in the interaction of projects fighting for shared resources.
+
+## Multi-  tasking:
+
+- ◾ Slows everything down;
+- ◾ Complicates scheduling and control;
+- ◾ Reduces quality;
+- ◾ Removes planning predictability;
+- ◾ Wastes time and costs more;
+- ◾ Causes delivery delays;
+- ◾ Is bad for morale.
+
+## The Solution
+
+Eliminating (or at least reducing) multi-  tasking results in a significant improvement in the ability to predict the duration of a specific task. There are many ways in which multi-  tasking can be reduced, including adopting a relay race ethos, and most importantly by reducing WIP.
+
+People can easily be involved with more than one project without multi-  tasking as long as they complete the individual tasks they are involved in before moving to the other project's task. If, however, they bounce back and forth, both projects suffer due to the time spent on the other one.
+
+- ◾ When someone starts a task, they stick to it until it's completed.
+- ◾ Each task starts only when the right resource is available and the prerequisite tasks are complete.
+- ◾ Each task is completed as quickly as possible.
+
+<!-- image -->
+
+## Benefits
+
+Allowing team members to focus on their tasks sequentially rather than multi-  tasking is, counter-  intuitively, a very effective solution to most organizations' need to do more with less. When organizations begin to realize the significant productivity improvements that can be gained by simply reducing multi-  tasking, a new level of organizational performance can be achieved. 10
+
+Single-  tasking:
+
+- ◾ Improves quality;
+- ◾ Enables planning predictability;
+- ◾ Reduces time and money spent;
+- ◾ Is good for morale;
+- ◾ Simplifies scheduling and control;
+- ◾ Speeds everything up.
+
+In addition, cash flow improves when you don't multi-  task:
+
+<!-- image -->
+
+## Notes
+
+1.    Focus Improvement on the Manufacturing Constraint | Lean Production. www.leanproduction.com/theory-  of-constraints.html.
+2.    Ray Ison, Systems Practice: How to Act in Situations of Uncertainty and Complexity in a Climate-  change World.
+3.    Constraint Management - SlideShare. www.slideshare.net/utkanuluay/ constraint-  management-40285197.
+
+◾
+
+4.    Theory of Constraints 108: Optimizing the Constraint. https://medium. com/praxis-  blog/theory-  of-constraints-  108-optimizing-  the-constraint512162cd6548.
+5.    How and Why to Use Checklists | The Art of Manliness. www. artofmanliness.com/articles/the-  power-of-  checklists/ .
+6.    Mindfulness in the Age of Complexity - hbr.org. https://hbr. org/2014/03/mindfulness-  in-the-  age-of-  complexity.
+7.    How and Why to Use Checklists | The Art of Manliness. www. artofmanliness.com/articles/the-  power-of-  checklists/ .
+8.    How and Why to Use Checklists | The Art of Manliness. www. artofmanliness.com/articles/the-  power-of-  checklists/ .
+9.    Improving Focus, Predictability, and Team Morale on Projects. www. slideshare.net/JosephCooperPMP/pmi-  congress-ccpm-  final.
+10.    Improving Focus, Predictability, and Team Morale on Projects. www. slideshare.net/JosephCooperPMP/pmi-  congress-ccpm-  final.
+
+<!-- image -->
+
+## Chapter 13
+
+## Implementation
+
+People don't resist change. They resist being changed.
+
+Peter Senge, The Fifth Discipline
+
+Many of the ideas presented in this book would seem to require changes in human behavior - things like procrastination, multi-  tasking, unnecessary polishing of already finished work, etc.
+
+But the behaviors that support conventional project management are deeply embedded as a result of decades of past experience and training, formal processes, and performance measures. To make a quantum leap difference to the success rate of your projects, these behaviors need to change.
+
+But trying to change behavior directly usually meets with strong resistance, and changing behaviors in a large organization can take forever. Yes, you might get some initial successes by focusing on behaviors, but they won't last.
+
+Complexity Science suggests that we can create small, non-  threatening changes that attract people, instead of implementing large-  scale change that excites resistance.
+
+So, the answer is to 'nudge' employees to adopt new behavior by implementing new policies, systems, and measurements in ways that don't change them.
+
+## Nudging
+
+We empower everyone to nudge their systems in a direction appropriate to their context … start doing small things in the present, rather than promising massive things in the future, because that just leaves perpetual disappointment.
+
+Dave Snowden
+
+Nudge is a concept in behavioral science, political theory, and economics which proposes positive reinforcement and indirect suggestions to try to achieve non-  forced compliance to influence the motives, incentives, and decision making of groups and individuals. 1
+
+Nudges are small changes in the environment that are easy and inexpensive to implement.
+
+With a nudge, we could get people to do whatever is best for them without prohibiting anything or imposing fines, or restricting their behaviors in any other hard way.
+
+A nudge makes it more likely that an individual will make a particular choice, or behave in a particular way, by altering the environment so that automatic cognitive processes are triggered to favor the desired outcome. However, this can have the opposite outcome, so care must be taken as to what behaviors are being rewarded in effect rather than in theory. For example, imagine measuring a doctor's performance based on how many people they treat. It incentivizes the doctor to 'treat' and count the numbers treated rather than maintain good health and well-  being in the community (which of course reduces the number of people being treated).
+
+## Examples of Positive Nudging in a Project Management Environment
+
+Some of the most helpful 'nudges' to be found in a project management environment include the following:
+
+- ◾ Instead of insisting that individual tasks finish on time, use measures that drive low work-  in-progress. You'll reduce multi-  tasking and increase ontime delivery.
+- ◾ Create enough buffer (typically 50 percent of total task time) to ensure that work flows without interruption. Placing buffer time
+
+◾
+
+- where paths intersect keeps people from waiting for hand-  offs, and allows work to progress unimpeded.
+- ◾ Whereas individual tasks may be late, make the project due date sacrosanct. Analyzing the reasons behind buffer consumption will help managers respond to the root causes of delays and keep the overall project on schedule.
+
+## Others include:
+
+<!-- image -->
+
+<!-- image -->
+
+◾
+
+<!-- image -->
+
+## A CAS-  aware Project Management System
+
+If you want to teach people a way of thinking, don't bother trying to teach them. Instead, give them a tool, the use of which will lead to new ways of thinking.
+
+Richard Buckminster Fuller
+
+Another type of nudging is implementing a project management system that users adopt.
+
+By applying the lessons of CAS, we can build tools that are more robust, more innovative, self-  organizing, and that can quickly adapt to changes in the environment.
+
+This is by far the simplest and fastest way to implement the ideas in this book.
+
+## Summary
+
+A CAS cannot be driven by command and control. Instead, a CAS must be influenced by nudging it in the right direction. This includes creating attractors and establishing boundaries, and establishing a common vision that allows self-  organization to flourish.
+
+## Note
+
+1.  Nudge Theory | Psynso. https://psynso.com/nudge-  theory/.
+
+## Chapter 14
+
+## Benefits
+
+## Shifting Paradigms
+
+The difference is subtle, but it completely changes how you manage your projects.
+
+| Old Paradigm  New Paradigm  Tasks must be padded to handle  uncertainty.  Remove padding from tasks. Create a  project-level buffer to handle uncertainty.  If task deadlines are met, the project will  come in on time.  Don't use task deadline dates. Only the  project date counts.  Using the critical path is the way to  determine the project timeline.  Don't use the critical path alone.  Constrained resource management is as  equally important as the critical path.  Multi-tasking allows resources to get  many tasks done faster.  Eliminate multi-tasking on critical tasks.  Single tasking allows users to get tasks  done faster.  Overlapping project starts gets more  projects completed faster.  Delay project starts until the system can  absorb them.  Staggered project starts get more  projects completed faster.  Task percent complete and task  deadline tracking is the best way to  measure project status and  performance.  Stop using percent complete to  determine task status. Use buffer  management to measure project status  and performance.   |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+continued
+
+## Continued
+
+| Old Paradigm  New Paradigm  Keep everyone busy - assign as many  tasks to each resource as needed to  keep them 100 percent busy.  Don't worry about keeping everyone  busy.   |
+|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+## Benefits Overview
+
+<!-- image -->
+
+## Project Team Member Benefits
+
+| Simplified Project Management  Simplified Project Measurement  ◾  Clearer priorities  ◾  Resources get to work as soon as  possible and work as quickly as  possible  ◾  No need to multitask - expected to  deliver one thing at a time  ◾  No reason to make the work fill a  specified amount of time  ◾  Go as quickly as possible on each leg  they own  ◾  Pass it to another team member as  quickly as possible  ◾  Less stress  ◾  Reduced fear of failure - no due dates  ◾  Much simpler progress reporting  - dedicated to a single task and  periodically report how many days  are remaining  ◾  No multi-tasking and fewer  interruptions  ◾  More motivation  ◾  The Relay Runner Work Ethic  motivates effective performance to  get the project done on time   |
+|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+## Project Manager Benefits
+
+| Simplified Project Management  Simplified Project Measurement  ◾  Clear focus for project manager  (critical chain, reduced early start)  ◾  Simplified project status reporting  ◾  Significantly reduced need for  schedule changes and priorities  ◾  Whether to plan or act decided by  measurement  ◾  Resource priorities decided by  measurement  ◾  Focusing on buffers eliminates  unnecessary distractions  ◾  Buffers provide early warnings,  facilitates recovery planning when  needed, but well before the project is  in trouble  ◾  Less, and more focused, status  meetings with the shift of focus away  from 'what we've done' via reporting  percent of work complete to focusing  on what counts to assess and address  project status - how much time is left  to accomplish unfinished tasks  ◾  Quick and easy plan status  ◾  Real-time project status - no need to  wait for reports  ◾  Immediate focus by buffer, chain,  and task provided by status  ◾  Decisions defined by buffer report  ◾  Focus of buffer reporting on  management priority decisions  (reflected in the buffers by  staggering project start)  ◾  Unambiguous, objective progress  measurement leaves no room for  interpretation  ◾  Persisting 90 percent complete  syndrome is eliminated by focusing  on expected completion date  ◾  Simpler ongoing improvement,  determining areas that need  improvement through the analysis of  buffer/contingency consumption  rates and tasks with excessive  variability   |
+|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+## Organizational Benefits
+
+| Less  More  ◾  Stress for employees, managers, and  leadership overtime  ◾  Demand on management attention  ◾  Incentive to hide problems and look  for scapegoats, since 50 percent of  tasks are expected to be late  ◾  Waste when multi-tasking  ◾  Need to hide actual completion time  ◾  Need to constantly change the  schedule through the elimination of  task deadline scheduling  ◾  Room for interpretation, blaming,  and complaining by providing  unambiguous, objective progress  measurement  ◾  Rear-view mirror watching by  focusing on buffer penetration, not  on past performance  ◾  Job satisfaction, motivation, and  morale  ◾  Types of behaviors needed for  effective teams  ◾  Forward-looking perspective through  predictive/preventative/leading  reporting  ◾  Encouragement and promotion of  teamwork  ◾  Ability to resolve project issues  before they impact due date  ◾  Holistic/goal-oriented perspective  ◾  Neutral, normalized performance  measuring metrics  ◾  Clear communications between team  members, project managers, with  each other, and project managers  with management  ◾  Sense of urgency by removing task  padding and using a relay race  approach  ◾  Empowerment to help team  members finish work as early as  possible  ◾  Clear accountability   |
+|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+## Traditional vs. CAS-  aware Project Management Methods 1
+
+| Traditional Project  Management  CAS-aware Project  Management  Expected Benefits  Schedule is based on  worst-case task  durations (90 percent  chance of success).  Schedule is based on  average task  durations (50 percent  chance of success).  ◾  Padding is removed from  individual tasks - now everyone  shares the risks equally among  all tasks and resources.  ◾  Safety time is conserved and  used most wisely over the entire  project. Focus is placed on what  is most important to the  customer: speedy deliverables.  Emphasizes task  progress.  Emphasizes project  progress.  ◾  Everybody sees the 'Big  Picture'.  ◾  Micro-management is avoided.  ◾  Project managers have a  consistent outlook throughout  the entire project.  ◾  Events that slow the project are  constantly in the schedule  spotlight.  ◾  People stay focused on the  problems.  ◾  Problems get identified more  quickly, and  ◾  get solved sooner.  Starts tasks that are  not on the critical  chain ASAP.  Starts tasks that are  not on the critical  chain only when they  need to be started  (so they don't impact  the critical chain).  ◾  Constrained resources are  impacted by non-critical tasks  which block and slow critical  tasks. This is similar to fire lanes  and sirens on emergency  vehicles.  ◾  Non-critical traffc stays off the  roads until the emergency  vehicles have passed.  ◾  Use of bottleneck resources is  based on priority, not 'first  come, first served'. Projects get  completed faster.   |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+## Continued
+
+| Traditional Project  Management  CAS-aware Project  Management  Expected Benefits  Starts and finishes all  tasks at scheduled  start and finish times.  Starts critical chain  tasks as soon as  predecessors are  done, finishes tasks  as quickly as  possible.  ◾  The project is managed and  implemented like a relay race.  The baton always goes around  the track at maximum speed.  Runners pace themselves for  hand-offs so that the baton  never stops or slows down. If  you are carrying the baton, just  finished carrying, or getting  ready to carry it next, your  activities are tightly monitored,  controlled, and managed; all  others are of lesser priority  and have freedom to  self-manage.  ◾  People focus better, and  projects get done faster and  more cheaply.  Makes resource  contention a 'fact of  life'.  Resolves resource  contentions  explicitly.  ◾  Constrained resources are  identified by the schedule. All  users of the critical resource  are identified up front and  conflicts resolved.  ◾  Project managers watch only  the critical resource; constantly  focusing on what's important  and preventing problems from  occurring.  ◾  Constraints are managed.  Makes multi-tasking  a 'fact of life'.  Minimizes multi-  tasking by setting  priorities.  ◾  The cost of multi-tasking is  exposed.  ◾  People hunt down and eliminate  their own multi-tasking, multi-  tasking forced on them by  others, and multi-tasking done  by others.   |
+|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+## Continued
+
+| Traditional Project  Management  CAS-aware Project  Management  Expected Benefits  Reacts to uncertainty  by changing  priorities, expediting,  and creating a new  schedule.  Manages uncertainty  by monitoring  impact of events on  buffer consumption.  ◾  The impact of one project on all  other projects is minimized.  ◾  Entire organization stabilizes  into busy and productive status  quo activities, rather than chaos.  ◾  People are more productive,  less frustrated, involved. Their  contributions and efforts matter.  Morale climbs.  Makes task linkages  and constraints  reflect ad hoc or  habitual scheduling  decisions.  Makes task linkages  and constraints  reflect only physical  scheduling  requirements.  'Sacred cows' like 'we've always  done it that way' get challenged.   |
+|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+## Note
+
+1.    Adapted from Differences between Critical Chain (CCPM) and Traditional. http://pqa.net/ProdServices/ccpm/W05002003.html.
+
+<!-- image -->
+
+## Conclusion
+
+Managers, I think, should now get ready to face the full complexity of their organizations and economic environments and, if not control them, learn how to intervene with deliberate, positive effect. Embracing complexity will not make their jobs easier, but it is a recognition of reality, and an idea whose time has come.
+
+Richard Straub, Managing Uncertainty, Harvard Business Review
+
+Despite the potential for significantly better outcomes, CAS approaches to project management can be visibly uncomfortable for managers who need to feel in control of a documented project plan, and to organizations that look to traditional practices and certified practitioners to feel more confident in their investments.
+
+Unfortunately, complexity isn't a convenient reality given managers' desire for control. The promise of applying Complexity Science to business has undoubtedly been held up by managers' reluctance to see the world as it is. Where complexity exists, managers have always created models and mechanisms that wish it away. It is much easier to make decisions with fewer variables and a straightforward understanding of cause and effect. 1
+
+In project management, it's much easier to spend time creating and maintaining a detailed schedule than it is to spend time helping make sure that things are done as quickly as possible. We know task deadlines are always going to change - and yet we persist in creating artificial deadlines.
+
+With the right attitude and the right software, implementing this new approach is relatively painless when compared to the enormous benefits that can be expected. The key is accepting complexity and the impact of complexity in managing projects.
+
+It's an opportunity to gain a competitive advantage with very little investment. Why not give it a try?
+
+## Note
+
+1.    Why Managers Haven't Embraced Complexity - hbr.org. https://hbr. org/2013/05/why-  managers-havent-  embraced-c.
+
+## Bibliography
+
+- Advanced Multi-  project Management - Achieving Outstanding Speed and Results with Predictability , Gerald Kendall and Kathleen Austin, November 1, 2012, J. Ross Publishing.
+- A Leader's Framework for Decision Making , Dave Snowden and Mary Boone, November 2007, Harvard Business Review .
+- Be Fast Or Be Gone , Racing the Clock with Critical Chain Project Management , Andreas Scherer, March 18, 2011, ProChain Press.
+- Complexity - A Guided Tour , Melanie Mitchell, April 1, 2009, Oxford University Press.
+- Critical Chain Project Management , Third Edition, Lawrence P. Leach, July 11, 2014, Artech House.
+- Critical Chain , Eliyahu M. Goldratt, April 1, 1997.
+- Embracing Complexity: Strategic Perspectives for an Age of Turbulence , Jean G. Boulton, Peter M. Allen, and Cliff Bowman, July 30, 2015, Oxford University Press.
+- Lean Project Leadership , Lawrence P. Leach and Shane P Leach, January 4, 2010, BookSurge Publishing.
+- Project Management in the Fast Lane - Applying the Theory of Constraints , Robert C. Newbold, March 25, 1998, CRC Press.
+- Projects and Complexity , Francesco Varanini and Walter Ginevri, May 9, 2012, Auerbach Publications.
+- Projects in Less Time - A Synopsis of Critical Chain , Mark J. Woeppel, December 1, 2005, Pinnacle Strategies.
+- Reaching the Goal - How Managers Improve a Services Business Using Goldratt's Theory of Constraints , John Arthur Ricketts, October 23, 2007, IBM Press.
+- Smart Process Apps - The Next Breakout Business Advantage , Jonathan Sapir and Peter Fingar, November 20, 2013, Meghan-  Kiffer Press.
+
+- Systems Thinking Made Simple - New Hope for Solving Wicked Problems , Second Edition, Derek Cabrera and Laura Cabrera, August 6, 2018, Plectica LLC.
+- Systems Thinking - Managing Chaos and Complexity - A Platform for Designing Business Architecture , Third Edition, Jamshid Gharajedaghi, August 9, 2011, Morgan Kaufmann.
+- The Billion Dollar Solution - Secrets of Prochain Project Management , Robert C Newbold, November 27, 2011, ProChain Solutions, Inc.
+- The Goal - A Process of Ongoing Improvement , Eliyahu M. Goldratt, July 1, 2014, North River Press.
+- The Critical Chain Implementation Handbook - Flow Is The Number One Consideration , David Updegrove, June 5, 2014.
+- The CIO's Guide to Breakthrough Project Portfolio Performance Applying the Best of Critical Chain, Agile, and Lean , Michael Hannan, Wolfram Muller, and Hilbert Robinson, August 7, 2014, Fortezza Consulting, LLC.
+- Theory of Constraints , Eliyahu M. Goldratt, January 1, 1990, North River Press.
+- Theory of Constraints Handbook , James F. Cox III and John G. Schleier, Jr., May 6, 2010, McGraw-  Hill Education.
+- Thinking in Systems - A Primer , Donella H. Meadows, February 5, 2009, Chelsea Green Publishing.
+- Visual Project Management: Simplifying Project Execution to Deliver on Time and on Budget , Mark J. Woeppel, December 1, 2005, Pinnacle Strategies.
+
+## Index
+
+## A
+
+```
+accidents 35, 71, 107 active projects 141, 152, 154-5, 158 agents 53, 59-60, 70-1, 195 independent 58 individual 51, 58, 60, 64 semi-autonomous 51 synchronizing 53 aggregated buffers 118, 190 AirBnB 16, 29 Al Qaeda in Iraq 43 AQI see Al Qaeda in Iraq artificial intelligence systems 50 165 basic 28 false 126 managerial 63 of project management 2 traditional 21 underlying 8, 10, 28, 138 attractors 36, 54-5, 68, 71, 77 , 195, 214 and boundaries 54, 77, 195 managers use of 46 negative 54 provision of 201 attributes 41, 52, 58, 76-7 availability 161, 167 of experts in particular areas 76 of non-constrained resources 161 of projects 148, 159 of resource management 159
+```
+
+## awareness checklist 202
+
+```
+assumptions 2, 7, 10, 16, 18, 28, 30, 36-7 , 126, of resources 148, 151, 159 boundaries 46, 54-5, 65, 77, 98, 147 , 185, 189, buffer consumption 115, 118, 173, 176-7, 189,
+```
+
+```
+B BBR see buffer burn ratio behaviors 8, 21, 27 , 29, 32, 35-7 , 49, 53-4, 57-8, 64, 71, 110, 169, 211-12, 218 bad 3, 171 changing 211 complex 50 human 23, 211 negative 104 random 35 system's 35 blueprints 41, 44, 53, 76, 98 bottleneck resources 219 195, 201 and attractors 54, 77 , 195 of discrete packages of work 66, 83 establishing 214 soft 195 buffer burn ratio 172-3 191, 193, 213, 221 buffer flexibility 188 buffer management 171-2, 177-8, 180, 190-2 alerts 190 areas 118, 192 effective 184, 186 fact-based and objective 191 freeing up management time 192 buffer penetration 178, 218
+```
+
+| buffers 114-15, 117-20, 128, 133-5, 171-2,  175, 177-8, 180, 184-5, 187 , 189,  191-3, 200, 212, 217  aggregated 118, 190  feeder 117-18  milestone 117  project 117 , 188, 190, 215  shared 190  task 119-20, 135  business 2, 41, 45, 62, 91, 100, 182, 223  analysis 85  analysts 85  decisions 100  environment 7, 11, 95  models 29  practices 199  process analysts 85  project-based 1  business rules 82  ## C  cars 59, 68, 71, 143  CAS see complex adaptive systems  case management 89  cause and effect 36-7, 44, 50-2, 55-6, 76-7 ,  223  diffusion of 21  role of 79  CCPM see critical chain project management  CCR see critically constrained resource  chaos 35, 46, 52, 61-2, 69, 221  chaos theory 34-5  charts 4-5, 28, 30, 177  gaining a momentum of their own 4  Gantt 4-7, 28, 30, 89-90  organization 18  task-focused 6  checklists 76, 195, 201-4  awareness 202  dynamic 203  effective 202  items 204  routine 202  children 41, 55, 98, 104  clockwork systems 18, 21, 50  closed systems 23, 60  collective behavior 50  common practice 106-7, 122, 133, 138, 157 , 170  communication 21, 118, 191  buffers 191  projects 191  tasks 191  teams 191  companies 1-2, 19, 70, 86, 95, 118, 157 , 161, 165-6, 175, 191, 199, 201  and complex problems 29, 39, 42, 44, 53,  64, 68-9, 75, 83, 121, 146  facing challenges 95  mastering complexity 38  merging 40  project-based 157-8  completion buffer 115, 134  completion dates 6, 117, 133, 135, 167 , 184  expected 217  and milestones 189  complex adaptive systems 11, 29, 44, 49-51, 53, 55, 57 , 59, 61, 63, 65, 67 , 69, 71-2, 96  complex systems 1, 22, 33, 35, 37-8, 40, 44, 50, 53-5, 63-4, 96, 100, 146, 196-7  complexity 10-12, 15, 17, 34, 38-9, 41-5, 51-3, 62-4, 66-7 , 83-5, 87 , 96, 156, 195, 223  embracing 44-5, 61, 223  managing 42, 99  mindsets 62, 69  reducing 24, 65  understanding 11  complexity science 11, 36, 49, 211  applying to business 45, 223  helping rethink the traditional ways in which we manage work 11  working with the evolutionary potential of the present 36  complexity theory 36, 45, 51, 66  complicated solutions 42, 44, 53, 64, 67 , 69, 83, 121  complicated systems 36-7, 40, 50, 57-8, 61  components 16-17, 31, 37, 40, 57 , 171  core 24   |
+|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+| ``` fundamental 123 independent 32 individual 169 single 169 conceptual frameworks 15, 49, 54 conditions 7, 30, 56, 63, 67 , 82-3, 114, 171-2, 178-9, 202 initial 34, 42, 52, 56 necessary 32, 159, 162 starting 56 working 19 constrained resources 104, 118, 147-51, 156, 158-60, 162, 165, 190, 219-20 constraints 4, 55, 66, 78, 85, 101, 143, 146-7, 150-1, 154-5, 161-3, 165, 195, 197-201, 220-1 critical 156 current 196 internal 149 primary 148 resource 148, 159 control 3, 5, 16-17 , 22-3, 35, 39-40, 42, 44-5, 52-3, 57-62, 64, 99, 101, 207-8, 223 centralized 58 complete 20, 42, 52, 64 continuous process of 172, 189 distributed 58, 83-4 of outcomes 16 system 101 critical chain 164, 217 , 219 critical chain project management 101-4 critical path 115, 117-18, 126, 131-5, 140, 148, 159, 166-7, 170, 172, 175, 184, 188-9, 193, 215 identification of 188 sequence 135 tasks 101, 131 critical tasks 66, 135, 159, 182, 187 , 215 critically constrained resource 147-8, 151, 156, 159-61, 164 customers 2, 29, 57 , 59, 66, 69-70, 99, 171, 219 Cynefin framework (Welsh word for habitat) 75, 80 ```  ## D  damage (minimizing) 10, 105, 114, 177, 190  ``` dates 6-9, 43, 56, 83, 90, 115, 121-5, 128-35, 167, 171-2, 184, 188-9, 202, 217-18 arbitrary 132 for completion 6, 117, 133, 135, 167 , 184 deadline 9, 215 for tasks 3, 6, 121, 131-3, 135, 169 deadline scheduling 121, 123-6, 128-30, 218 deadlines 8-9, 83, 90, 129, 132, 155, 170-1, 182-3 delays 7, 105, 111, 117 , 120, 126, 129, 133, 140, 155, 169, 175, 177 , 190-1, 199 delivery 69-70, 118 delays 105, 111, 117 , 120, 126, 129, 133, 140, 169, 175, 177 , 190-1, 199, 207 , 213 late project 7 on-time 69-70, 212 dependencies 6-7, 96 design 11, 19, 42, 52, 54, 82, 95, 97 , 99, 101, 103 capacity 165 modular 99 organizations 165-6 phase 95 process 65, 96 and project management 88 solutions 76 work 165-6 DNA of projects 87-91 domain 75-80, 82, 85 chaotic 77, 85 complex 77, 79, 83, 101 complicated 76, 78-9, 82, 95 disorder 78 drivers 59, 68-71 directing into intersections 72 and head-on collisions 72 key project 100 synchronizing routes 68 dynamic reorganization 67, 95, 97 ```  ## E  'early finishes' 118-19, 124, 126-8, 133, 190 'early warnings' 7, 12, 104, 176-7 , 185, 190, 192-3, 217 ecosystems 50-1, 59-60, 64 electrical engineers 165-6   |
+|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+| ``` employees 59, 63, 153, 155, 163, 211, 218 end-to-end processes 98, 100 environment 51, 57, 59-61, 63-4, 67, 69, 77 , 95-6, 98, 100, 193, 195, 204, 212, 214 changes 60, 64-5, 137 competitive 38 complex 23, 42, 59, 157 , 195 control of the 20 dynamic 50 economic 45, 223 manufacturing 102, 147 market 61, 63 multi-project 137, 151, 165 project management 212 stable 79, 82 see also business environment estimates 9, 12, 36, 105-11, 113-15, 117 , 119-20, 123, 125, 171, 183, 186 best 184 inflated 3 planned 188 updated 187 worst-case 129 excess capacities 157 , 159-63, 165, 199-200 execution 4, 7 , 82, 84, 95-6, 100, 137 , 139, 141, 143, 145, 147 , 149-51, 153, 155 effective 29, 53 faster 110, 172 manual 90 project 84, 142, 150, 162, 171-2, 178 expertise 40-1, 204 F feedback 59, 68, 184 feeder buffers 117-18 feeder paths 117, 175 fever chart 173-7, 180, 185, 189 flexibility 42, 57 , 60, 63, 77 , 99-100, 190 flows 33, 87 , 90, 142-4, 155-6, 199 information 100 TOC 196 traffic 71, 143-4, 153, 165 focus 9, 66-7 , 83-5, 99, 101-2, 118-19, 137 , 151-2, 169, 180-2, 191-3, 196, 203, 205, 217 on critical tasks 66 ```  ``` global 132 management 159 project-based organization 153 shifts 133 sustained 196 on system capacity 164 Ford, Henry 20, 57 frameworks 49, 68, 79, 98 conceptual 15, 49, 54 enabling 98 for project management 75 G Gantt charts 4-7, 28, 30, 89-90 global focus 132 goals 17, 32, 51, 54, 70, 101, 133, 137 , 146, 155, 157-8, 165, 196-7 appropriate 4 important 151 primary 160 single 196 traditional 161 ultimate 11 see also performance goals; project goals Goldratt, Eli 101 H health 119, 147 care 60 good 212 project's 172 heuristics 77 highway flows 157 highway traffic 145 holism, radical 36 holistic approach 27, 34, 36, 146, 169, 193, 218 I ideas 3, 12, 17 , 19-20, 101, 104, 190, 211, 214 of Frederick Winslow Taylor 19 holistic 34 new 21 illness 35, 172 ```   |
+|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+```
+improvements 4, 10, 27, 30, 101, 144, 146, 155, 170, 191, 197 , 205, 207 , 217 incentives 38, 67-8, 71, 110, 127 , 183, 212, 218 information 56, 70, 126, 128, 174, 189, 191, 200 complete 52 current 164 flows 100 local-level 22 necessary 8, 126, 190 new 65 overload 175 structure 184 innovation 22, 39, 45, 62, 100 disruptive 61, 63 managing 59 instability 64, 190 insurance 113, 119 integrate checklists 201 integration points 6, 150 intelligence 30, 50, 59, 65, 99 interactions 36, 38, 50-1, 53, 55, 58-9, 65 between projects fighting for shared resources 206 local 63 regular iterative 34 and self-organization 66 within a CAS 83 interrelationships 34, 51, 58, 64, 84, 142 interventions 33, 45, 119, 177 K key measurements 158, 186 knowledge 50, 80, 99-100, 110 advanced 192 of CAS 49 demanding unrealistic levels in leaders' 43 in leaders' 43 and skills 9 workers 15, 65 L lateness (levels of)  8, 115, 119, 129, 133 living systems 27, 29-30, 50, 67 M machines 15-17, 28, 30, 36, 38-9, 50, 52, 143, 169, 200 and outcomes 24 and paradigm shifts 27 and project management 46 and projects 46 robustness and endurance of the 24 management 2-3, 16, 18-19, 39-40, 42-3, 64-6, 84, 87 , 127 , 131-3, 139, 172, 177 , 192, 196 attention 6, 12, 149, 218 involvement 177, 192 multi-project 145, 152 priority decisions 217 and scheduling by task date 6 techniques 41 theory of 76 managers 4, 8, 16, 19, 42, 44-5, 154, 158, 163, 180-2, 185, 189, 192, 218, 223 awareness of potential problems 184 desire for control 44-5, 223 directing to those parts needing their attention 183 providing with specific areas on which to focus 196 using attractors and defining boundaries 46 using 'command and-control' 46 worrying about keeping individuals 'busy' in their project planning 4 managing projects 1, 30, 61, 101, 104, 223 McChrystal, Gen. Stanley 42-3 measurements 119, 158, 183, 186, 211, 217 objective progress 217-18 simple numerical 118, 191 milestones 6, 117-18, 124, 172, 189 buffers 117 and completion dates 189 hitting 103 mindset 15, 28, 41, 60, 62, 67 complexity of 

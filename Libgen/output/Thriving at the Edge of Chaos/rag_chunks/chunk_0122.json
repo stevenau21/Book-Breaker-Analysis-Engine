@@ -1,0 +1,151 @@
+{
+  "chunk_id": 122,
+  "text": "If you are building a bicycle and you leave one component out - like the chain - the bicycle ceases to operate. Therefore, it is critical in a complicated system to get everything just right, or else it won't work.\nBut a Complex Adaptive System does not have to be perfect in order for it to thrive within its environment. A solution doesn't have to be right, it just has to work. When it stops working, agents tinker their way into another solution.\nOnce it has reached the state of being good enough, a Complex Adaptive System will trade off increased efficiency every time in favor of greater effectiveness. Any energy used on being better than that is wasted energy. Yet we spend an inordinate amount of time trying to get the details right when it is unlikely to matter very much.\nA flock of geese is a good example of sub-  optimality. A V-  shape is the most optimum way for the geese to fly, but spending the effort on making it less ragged isn't worth it.\nUnlike a complicated system, if one part of the component stops working, the system can still function. If one duck drops out, the flock can continue on. Elements of the system are not equally important.",
+  "enriched_text": "Sub-  optimality\nIf you are building a bicycle and you leave one component out - like the chain - the bicycle ceases to operate. Therefore, it is critical in a complicated system to get everything just right, or else it won't work.\nBut a Complex Adaptive System does not have to be perfect in order for it to thrive within its environment. A solution doesn't have to be right, it just has to work. When it stops working, agents tinker their way into another solution.\nOnce it has reached the state of being good enough, a Complex Adaptive System will trade off increased efficiency every time in favor of greater effectiveness. Any energy used on being better than that is wasted energy. Yet we spend an inordinate amount of time trying to get the details right when it is unlikely to matter very much.\nA flock of geese is a good example of sub-  optimality. A V-  shape is the most optimum way for the geese to fly, but spending the effort on making it less ragged isn't worth it.\nUnlike a complicated system, if one part of the component stops working, the system can still function. If one duck drops out, the flock can continue on. Elements of the system are not equally important.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1013",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 82,
+            "bbox": {
+              "l": 54.0,
+              "t": 176.0761,
+              "r": 453.1199999999999,
+              "b": 136.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              214
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1014",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 82,
+            "bbox": {
+              "l": 54.0,
+              "t": 131.0761,
+              "r": 448.6560000000002,
+              "b": 76.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              235
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1016",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 83,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 451.356,
+              "b": 571.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              334
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1017",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 83,
+            "bbox": {
+              "l": 54.0,
+              "t": 566.0761,
+              "r": 450.0600000000002,
+              "b": 526.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              178
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1018",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 83,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 521.0761,
+              "r": 443.37600000000015,
+              "b": 481.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              203
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Sub-  optimality"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

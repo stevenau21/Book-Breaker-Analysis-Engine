@@ -1,0 +1,47 @@
+{
+  "chunk_id": 259,
+  "text": "The intention of pipelining projects is not about starting projects as soon as possible, it is about getting more projects completed.",
+  "enriched_text": "Pipeline Projects\nThe intention of pipelining projects is not about starting projects as soon as possible, it is about getting more projects completed.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1929",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 175,
+            "bbox": {
+              "l": 54.0,
+              "t": 116.0761,
+              "r": 450.0839999999997,
+              "b": 91.43000909090904,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              133
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Pipeline Projects"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

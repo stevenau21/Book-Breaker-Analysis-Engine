@@ -1,0 +1,203 @@
+{
+  "chunk_id": 176,
+  "text": "A unit of work can be a stand-  alone task, a step in a process, an activity in a case, or a task in a project.\n- ◾\n- The  name  is  expressed  as  a  verb  and  the  name  reflects  its  result  or output (e.g. Create a Report , Send an invoice ).\n- ◾ It delivers a result that is unique and unambiguous.\n- ◾ A single person is responsible for getting the work completed.\n- ◾ It includes an estimated duration.\n- ◾ It may include any number of other properties, including the following.",
+  "enriched_text": "A Unit of Work\nA unit of work can be a stand-  alone task, a step in a process, an activity in a case, or a task in a project.\n- ◾\n- The  name  is  expressed  as  a  verb  and  the  name  reflects  its  result  or output (e.g. Create a Report , Send an invoice ).\n- ◾ It delivers a result that is unique and unambiguous.\n- ◾ A single person is responsible for getting the work completed.\n- ◾ It includes an estimated duration.\n- ◾ It may include any number of other properties, including the following.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1376",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 114,
+            "bbox": {
+              "l": 54.0,
+              "t": 359.0761,
+              "r": 453.5519999999998,
+              "b": 334.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              111
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1377",
+        "parent": {
+          "cref": "#/groups/51"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 114,
+            "bbox": {
+              "l": 54.0,
+              "t": 315.0601,
+              "r": 69.996,
+              "b": 304.039764921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1378",
+        "parent": {
+          "cref": "#/groups/51"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 114,
+            "bbox": {
+              "l": 69.996,
+              "t": 314.0761,
+              "r": 453.82800000000015,
+              "b": 274.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              130
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1379",
+        "parent": {
+          "cref": "#/groups/51"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 114,
+            "bbox": {
+              "l": 54.0,
+              "t": 270.0601,
+              "r": 175.68,
+              "b": 229.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              54
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1380",
+        "parent": {
+          "cref": "#/groups/51"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 114,
+            "bbox": {
+              "l": 54.0,
+              "t": 225.06010000000003,
+              "r": 198.00000000000006,
+              "b": 184.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              64
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1381",
+        "parent": {
+          "cref": "#/groups/51"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 114,
+            "bbox": {
+              "l": 54.0,
+              "t": 180.06010000000003,
+              "r": 204.72000000000006,
+              "b": 154.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              36
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1382",
+        "parent": {
+          "cref": "#/groups/51"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 114,
+            "bbox": {
+              "l": 54.0,
+              "t": 150.06010000000003,
+              "r": 208.80000000000004,
+              "b": 94.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              73
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "A Unit of Work"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

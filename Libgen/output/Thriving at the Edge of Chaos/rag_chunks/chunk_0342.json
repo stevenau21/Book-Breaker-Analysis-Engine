@@ -1,0 +1,177 @@
+{
+  "chunk_id": 342,
+  "text": "We empower everyone to nudge their systems in a direction appropriate to their context … start doing small things in the present, rather than promising massive things in the future, because that just leaves perpetual disappointment.\nDave Snowden\nNudge is a concept in behavioral science, political theory, and economics which proposes positive reinforcement and indirect suggestions to try to achieve non-  forced compliance to influence the motives, incentives, and decision making of groups and individuals. 1\nNudges are small changes in the environment that are easy and inexpensive to implement.\nWith a nudge, we could get people to do whatever is best for them without prohibiting anything or imposing fines, or restricting their behaviors in any other hard way.\nA nudge makes it more likely that an individual will make a particular choice, or behave in a particular way, by altering the environment so that automatic cognitive processes are triggered to favor the desired outcome. However, this can have the opposite outcome, so care must be taken as to what behaviors are being rewarded in effect rather than in theory. For example, imagine measuring a doctor's performance based on how many people they treat. It incentivizes the doctor to 'treat' and count the numbers treated rather than maintain good health and well-  being in the community (which of course reduces the number of people being treated).",
+  "enriched_text": "Nudging\nWe empower everyone to nudge their systems in a direction appropriate to their context … start doing small things in the present, rather than promising massive things in the future, because that just leaves perpetual disappointment.\nDave Snowden\nNudge is a concept in behavioral science, political theory, and economics which proposes positive reinforcement and indirect suggestions to try to achieve non-  forced compliance to influence the motives, incentives, and decision making of groups and individuals. 1\nNudges are small changes in the environment that are easy and inexpensive to implement.\nWith a nudge, we could get people to do whatever is best for them without prohibiting anything or imposing fines, or restricting their behaviors in any other hard way.\nA nudge makes it more likely that an individual will make a particular choice, or behave in a particular way, by altering the environment so that automatic cognitive processes are triggered to favor the desired outcome. However, this can have the opposite outcome, so care must be taken as to what behaviors are being rewarded in effect rather than in theory. For example, imagine measuring a doctor's performance based on how many people they treat. It incentivizes the doctor to 'treat' and count the numbers treated rather than maintain good health and well-  being in the community (which of course reduces the number of people being treated).",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2591",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 237,
+            "bbox": {
+              "l": 78.0,
+              "t": 610.7714000000001,
+              "r": 397.68000000000023,
+              "b": 554.9005844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              232
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2592",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 237,
+            "bbox": {
+              "l": 349.368,
+              "t": 549.2354,
+              "r": 425.99999999999983,
+              "b": 539.537136903376,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2593",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 237,
+            "bbox": {
+              "l": 53.999999999999986,
+              "t": 516.8594,
+              "r": 434.01599999999996,
+              "b": 460.9885844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              265
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2594",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 237,
+            "bbox": {
+              "l": 54.0,
+              "t": 455.3574,
+              "r": 399.73199999999997,
+              "b": 430.25458448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              87
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2595",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 237,
+            "bbox": {
+              "l": 54.0,
+              "t": 424.5894,
+              "r": 449.5200000000001,
+              "b": 384.10258448883667,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              167
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2596",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 237,
+            "bbox": {
+              "l": 54.0,
+              "t": 378.4374,
+              "r": 450.5400000000001,
+              "b": 245.64658448883665,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              647
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Nudging"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

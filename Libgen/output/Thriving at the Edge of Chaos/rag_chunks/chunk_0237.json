@@ -1,0 +1,99 @@
+{
+  "chunk_id": 237,
+  "text": "When task buffers are eliminated, task deadlines become irrelevant. Only the project deadline matters.\nThe project completion date is determined by how quickly work on the critical path can be completed. To do this, projects are run like a relay race along the critical path rather than like stops in a train schedule. As soon as a person starts a critical task (a task on the critical path), they try to get it completed as quickly as possible rather than focusing on some arbitrary deadline. Once completed, the next task in the critical path sequence is automatically started, regardless of dates. In this way, the critical path is traversed as quickly as possible, instead of being constrained by task deadlines.\nPriorities set by the project manager determine the sequence in which a person works on their tasks if they have been allocated more than one task at a time. In this way, there is no need to attempt to schedule task start and completion dates on the critical path.",
+  "enriched_text": "Summary\nWhen task buffers are eliminated, task deadlines become irrelevant. Only the project deadline matters.\nThe project completion date is determined by how quickly work on the critical path can be completed. To do this, projects are run like a relay race along the critical path rather than like stops in a train schedule. As soon as a person starts a critical task (a task on the critical path), they try to get it completed as quickly as possible rather than focusing on some arbitrary deadline. Once completed, the next task in the critical path sequence is automatically started, regardless of dates. In this way, the critical path is traversed as quickly as possible, instead of being constrained by task deadlines.\nPriorities set by the project manager determine the sequence in which a person works on their tasks if they have been allocated more than one task at a time. In this way, there is no need to attempt to schedule task start and completion dates on the critical path.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1785",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 160,
+            "bbox": {
+              "l": 54.0,
+              "t": 371.0761,
+              "r": 435.34800000000007,
+              "b": 346.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              102
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1786",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 160,
+            "bbox": {
+              "l": 54.0,
+              "t": 341.0761,
+              "r": 444.4799999999998,
+              "b": 211.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              613
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1787",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 160,
+            "bbox": {
+              "l": 54.0,
+              "t": 206.0761,
+              "r": 447.252,
+              "b": 151.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              264
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Summary"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

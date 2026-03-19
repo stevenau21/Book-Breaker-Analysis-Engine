@@ -1,0 +1,73 @@
+{
+  "chunk_id": 196,
+  "text": "Project managers who have excellent track records based on hitting milestones don't think they need to change. However, simply hitting deadlines hardly tells the full story. Like cruise control, the project will speed up if it is running late (by team members working hard to get it back on track, sometimes working weekends and evenings to make it happen), or slow down if the project is early (people relax, maybe shuffling resources to something more urgent).\nWhat had to take place to get there is hidden from view, and there is no impetus to finishing projects faster.",
+  "enriched_text": "CCPM is Not Needed Because 'We Already Know How to Run Projects'\nProject managers who have excellent track records based on hitting milestones don't think they need to change. However, simply hitting deadlines hardly tells the full story. Like cruise control, the project will speed up if it is running late (by team members working hard to get it back on track, sometimes working weekends and evenings to make it happen), or slow down if the project is early (people relax, maybe shuffling resources to something more urgent).\nWhat had to take place to get there is hidden from view, and there is no impetus to finishing projects faster.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1498",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 128,
+            "bbox": {
+              "l": 54.0,
+              "t": 490.0761,
+              "r": 451.63199999999983,
+              "b": 390.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              462
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1499",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 128,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 385.0761,
+              "r": 444.9600000000001,
+              "b": 360.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              110
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "CCPM is Not Needed Because 'We Already Know How to Run Projects'"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

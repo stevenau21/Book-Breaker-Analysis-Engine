@@ -1,0 +1,99 @@
+{
+  "chunk_id": 161,
+  "text": "The Role of Constraints for Each Domain\n- ◾ The complicated domain requires governing constraints - a set of rules ensures that things are always done in exactly the same way every time. Rules set limits to action; they contain all possible instances of action.\n- ◾ The complex domain requires enabling constraints - you have the latitude to do whatever you think makes sense at the time provided a specified set of rules aren't broken. They provide measurable guidance which can adapt to the unknowable unknowns.",
+  "enriched_text": "Domain Properties\nThe Role of Constraints for Each Domain\n- ◾ The complicated domain requires governing constraints - a set of rules ensures that things are always done in exactly the same way every time. Rules set limits to action; they contain all possible instances of action.\n- ◾ The complex domain requires enabling constraints - you have the latitude to do whatever you think makes sense at the time provided a specified set of rules aren't broken. They provide measurable guidance which can adapt to the unknowable unknowns.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1263",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 103,
+            "bbox": {
+              "l": 54.0,
+              "t": 482.2592,
+              "r": 294.47400000000005,
+              "b": 470.8762801317234,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              39
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1264",
+        "parent": {
+          "cref": "#/groups/43"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 103,
+            "bbox": {
+              "l": 54.0,
+              "t": 117.69600000000003,
+              "r": 426.48000000000025,
+              "b": 61.99318448883662,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              219
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1267",
+        "parent": {
+          "cref": "#/groups/44"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 104,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.4121,
+              "r": 416.19600000000014,
+              "b": 570.7092844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              249
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Domain Properties"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

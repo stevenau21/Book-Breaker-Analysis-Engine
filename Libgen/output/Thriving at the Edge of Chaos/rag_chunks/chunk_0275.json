@@ -1,0 +1,99 @@
+{
+  "chunk_id": 275,
+  "text": "If electrical engineers were in very short supply and thus demanding a premium, a design organization might want to staff itself such that electrical engineers are its constraint. All other resources would have, on average, more design capacity so that the electrical engineers were always the bottleneck. Thus, management could plan the design workload such that electrical engineers were always at full capacity. As the electrical engineers completed tasks, they would 'pull' more design work into the company.\nPulling more design work into the company than the electrical engineers could handle would only serve to increase work-  in-progress (WIP). This would slow down the organization and do nothing to increase its throughput. Electrical engineers would act as the 'drumbeat' for the design organization much as a manufacturing bottleneck acts as the 'drumbeat' for a plant.\nThe more work everyone sends to Engineering (which is the bottleneck in this system), the less time the engineers have to actually get things done. The less they produce, the newer projects everyone else starts 'in the meantime', thus sending even more work to the bottleneck in a vicious cycle. 3",
+  "enriched_text": "Example\nIf electrical engineers were in very short supply and thus demanding a premium, a design organization might want to staff itself such that electrical engineers are its constraint. All other resources would have, on average, more design capacity so that the electrical engineers were always the bottleneck. Thus, management could plan the design workload such that electrical engineers were always at full capacity. As the electrical engineers completed tasks, they would 'pull' more design work into the company.\nPulling more design work into the company than the electrical engineers could handle would only serve to increase work-  in-progress (WIP). This would slow down the organization and do nothing to increase its throughput. Electrical engineers would act as the 'drumbeat' for the design organization much as a manufacturing bottleneck acts as the 'drumbeat' for a plant.\nThe more work everyone sends to Engineering (which is the bottleneck in this system), the less time the engineers have to actually get things done. The less they produce, the newer projects everyone else starts 'in the meantime', thus sending even more work to the bottleneck in a vicious cycle. 3",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2100",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 190,
+            "bbox": {
+              "l": 54.0,
+              "t": 164.0761,
+              "r": 447.8520000000001,
+              "b": 64.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              512
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2102",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 191,
+            "bbox": {
+              "l": 54.0,
+              "t": 431.0761,
+              "r": 449.73600000000005,
+              "b": 346.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              368
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2103",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 191,
+            "bbox": {
+              "l": 54.0,
+              "t": 341.0761,
+              "r": 444.9360000000001,
+              "b": 271.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              297
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Example"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

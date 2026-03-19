@@ -1,0 +1,281 @@
+{
+  "chunk_id": 151,
+  "text": "1.    Agile Project Management - CC Pace. www.ccpace.com/asset_files/ AgileProjectManagement.pdf.\n2.    A Complexity Science Primer: What is Complexity Science. https:// perfectcustompapers.com/a-  complexity-science-  primer-what-  is-complexityscience-and-  why-should-  i-learn-  about-it-  adapted-from-  edgeware-lessonsfrom-complexity-  science-for-  health-care-  leaders-by-  brenda-zimmerman-  curtlind/ .\n3.    Complexity Theory Basic Concepts - SlideShare. www.slideshare.net/ johncleveland/complexity-  theory-basic-  concepts.\n4.    Peter Fryer, A Brief Description of Complex Adaptive. https://integraloptions.blogspot.com/2013/03/peter-  fryer-brief-  description-of.html.\n5.    Rod Collins, The Management Wisdom of Complex Adaptive Systems. https://optimityadvisors.com/insights/blog/ management-  wisdom-complex-  adaptive-systems.\n6.    Complex Adaptive Systems | Beyond Intractability. www. beyondintractability.org/essay/complex_adaptive_systems.\n7. Complex Systems and the Darnall-  Preston Complexity Index. https:// saylordotorg.github.io/text_project-  management-from-  simple-tocomplex-v1.1/s04-03-complex-  systems-and-  the-darnal.html.\n8.    Edge.org. www.edge.org/response-  detail/27150.\n9.    Edge.org. www.edge.org/response-  detail/27150.\n10.    A Complexity Science Primer: What is Complexity Science. https:// perfectcustompapers.com/a-  complexity-science-  primer-what-  is-complexityscience-and-  why-should-  i-learn-  about-it-  adapted-from-  edgeware-lessonsfrom-complexity-  science-for-  health-care-  leaders-by-  brenda-zimmerman-  curtlind/ .",
+  "enriched_text": "Notes\n1.    Agile Project Management - CC Pace. www.ccpace.com/asset_files/ AgileProjectManagement.pdf.\n2.    A Complexity Science Primer: What is Complexity Science. https:// perfectcustompapers.com/a-  complexity-science-  primer-what-  is-complexityscience-and-  why-should-  i-learn-  about-it-  adapted-from-  edgeware-lessonsfrom-complexity-  science-for-  health-care-  leaders-by-  brenda-zimmerman-  curtlind/ .\n3.    Complexity Theory Basic Concepts - SlideShare. www.slideshare.net/ johncleveland/complexity-  theory-basic-  concepts.\n4.    Peter Fryer, A Brief Description of Complex Adaptive. https://integraloptions.blogspot.com/2013/03/peter-  fryer-brief-  description-of.html.\n5.    Rod Collins, The Management Wisdom of Complex Adaptive Systems. https://optimityadvisors.com/insights/blog/ management-  wisdom-complex-  adaptive-systems.\n6.    Complex Adaptive Systems | Beyond Intractability. www. beyondintractability.org/essay/complex_adaptive_systems.\n7. Complex Systems and the Darnall-  Preston Complexity Index. https:// saylordotorg.github.io/text_project-  management-from-  simple-tocomplex-v1.1/s04-03-complex-  systems-and-  the-darnal.html.\n8.    Edge.org. www.edge.org/response-  detail/27150.\n9.    Edge.org. www.edge.org/response-  detail/27150.\n10.    A Complexity Science Primer: What is Complexity Science. https:// perfectcustompapers.com/a-  complexity-science-  primer-what-  is-complexityscience-and-  why-should-  i-learn-  about-it-  adapted-from-  edgeware-lessonsfrom-complexity-  science-for-  health-care-  leaders-by-  brenda-zimmerman-  curtlind/ .",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1192",
+        "parent": {
+          "cref": "#/groups/37"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 97,
+            "bbox": {
+              "l": 69.004,
+              "t": 505.8021,
+              "r": 409.0799999999997,
+              "b": 482.8901857814336,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              97
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1193",
+        "parent": {
+          "cref": "#/groups/37"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 97,
+            "bbox": {
+              "l": 69.004,
+              "t": 477.7961,
+              "r": 449.69199999999995,
+              "b": 412.87518578143363,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              316
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1194",
+        "parent": {
+          "cref": "#/groups/37"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 97,
+            "bbox": {
+              "l": 68.993,
+              "t": 407.7811,
+              "r": 419.288,
+              "b": 384.8691857814336,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              124
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1195",
+        "parent": {
+          "cref": "#/groups/37"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 97,
+            "bbox": {
+              "l": 69.004,
+              "t": 379.7751,
+              "r": 421.664,
+              "b": 356.8631857814336,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              147
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1196",
+        "parent": {
+          "cref": "#/groups/37"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 97,
+            "bbox": {
+              "l": 69.004,
+              "t": 351.7691,
+              "r": 381.20600000000013,
+              "b": 314.8541857814336,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              161
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1197",
+        "parent": {
+          "cref": "#/groups/37"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 97,
+            "bbox": {
+              "l": 69.015,
+              "t": 309.7601,
+              "r": 363.0009999999998,
+              "b": 286.84818578143364,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              117
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1198",
+        "parent": {
+          "cref": "#/groups/37"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 97,
+            "bbox": {
+              "l": 69.015,
+              "t": 281.75410000000005,
+              "r": 415.33900000000006,
+              "b": 244.83918578143357,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              197
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1199",
+        "parent": {
+          "cref": "#/groups/37"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 97,
+            "bbox": {
+              "l": 69.026,
+              "t": 239.74509999999998,
+              "r": 315.39300000000014,
+              "b": 230.83618578143353,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              53
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1200",
+        "parent": {
+          "cref": "#/groups/37"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 97,
+            "bbox": {
+              "l": 69.026,
+              "t": 225.74209999999994,
+              "r": 315.4040000000001,
+              "b": 216.8331857814336,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              53
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1201",
+        "parent": {
+          "cref": "#/groups/37"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 97,
+            "bbox": {
+              "l": 69.037,
+              "t": 211.7391,
+              "r": 449.72499999999997,
+              "b": 146.8181857814336,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              317
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Notes"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

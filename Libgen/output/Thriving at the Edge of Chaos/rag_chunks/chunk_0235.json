@@ -1,0 +1,99 @@
+{
+  "chunk_id": 235,
+  "text": "Individual task dates become much less important. Removing task contingencies and providing project contingency reduces the amount of time taken to plan and maintain detailed task dates. The focus shifts from task estimates to assuring the only date that matters - the final promised due date of a project.\nUsers don't clock themselves against a scheduled finish date they just finish as fast as possible , focusing on appropriate quality and without fear of calling out issues that need to be addressed.\nResource performance is based on the efficiency and effectiveness of getting the task completed. They are given an aggressive task duration based on how long it would take for a dedicated resource to complete the task as a goal, but it is understood by the resource and management that there are things beyond their control that may impact the speed at which they can get things done. They will thus be highly motivated not to multitask nor to delay getting started, nor wait to report things getting done.",
+  "enriched_text": "Implications\nIndividual task dates become much less important. Removing task contingencies and providing project contingency reduces the amount of time taken to plan and maintain detailed task dates. The focus shifts from task estimates to assuring the only date that matters - the final promised due date of a project.\nUsers don't clock themselves against a scheduled finish date they just finish as fast as possible , focusing on appropriate quality and without fear of calling out issues that need to be addressed.\nResource performance is based on the efficiency and effectiveness of getting the task completed. They are given an aggressive task duration based on how long it would take for a dedicated resource to complete the task as a goal, but it is understood by the resource and management that there are things beyond their control that may impact the speed at which they can get things done. They will thus be highly motivated not to multitask nor to delay getting started, nor wait to report things getting done.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1767",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 158,
+            "bbox": {
+              "l": 54.0,
+              "t": 551.0761,
+              "r": 452.112,
+              "b": 481.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              306
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1768",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 158,
+            "bbox": {
+              "l": 54.0,
+              "t": 476.07610000000005,
+              "r": 442.104,
+              "b": 436.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              197
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1769",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 158,
+            "bbox": {
+              "l": 54.0,
+              "t": 431.07610000000005,
+              "r": 453.84,
+              "b": 331.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              506
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Implications"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

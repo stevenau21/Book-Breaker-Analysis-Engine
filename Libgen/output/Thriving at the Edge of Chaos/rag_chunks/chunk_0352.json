@@ -1,0 +1,359 @@
+{
+  "chunk_id": 352,
+  "text": "- Advanced Multi-  project Management - Achieving Outstanding Speed and Results with Predictability , Gerald Kendall and Kathleen Austin, November 1, 2012, J. Ross Publishing.\n- A Leader's Framework for Decision Making , Dave Snowden and Mary Boone, November 2007, Harvard Business Review .\n- Be Fast Or Be Gone , Racing the Clock with Critical Chain Project Management , Andreas Scherer, March 18, 2011, ProChain Press.\n- Complexity - A Guided Tour , Melanie Mitchell, April 1, 2009, Oxford University Press.\n- Critical Chain Project Management , Third Edition, Lawrence P. Leach, July 11, 2014, Artech House.\n- Critical Chain , Eliyahu M. Goldratt, April 1, 1997.\n- Embracing Complexity: Strategic Perspectives for an Age of Turbulence , Jean G. Boulton, Peter M. Allen, and Cliff Bowman, July 30, 2015, Oxford University Press.\n- Lean Project Leadership , Lawrence P. Leach and Shane P Leach, January 4, 2010, BookSurge Publishing.\n- Project Management in the Fast Lane - Applying the Theory of Constraints , Robert C. Newbold, March 25, 1998, CRC Press.\n- Projects and Complexity , Francesco Varanini and Walter Ginevri, May 9, 2012, Auerbach Publications.\n- Projects in Less Time - A Synopsis of Critical Chain , Mark J. Woeppel, December 1, 2005, Pinnacle Strategies.\n- Reaching the Goal - How Managers Improve a Services Business Using Goldratt's Theory of Constraints , John Arthur Ricketts, October 23, 2007, IBM Press.\n- Smart Process Apps - The Next Breakout Business Advantage , Jonathan Sapir and Peter Fingar, November 20, 2013, Meghan-  Kiffer Press.",
+  "enriched_text": "Bibliography\n- Advanced Multi-  project Management - Achieving Outstanding Speed and Results with Predictability , Gerald Kendall and Kathleen Austin, November 1, 2012, J. Ross Publishing.\n- A Leader's Framework for Decision Making , Dave Snowden and Mary Boone, November 2007, Harvard Business Review .\n- Be Fast Or Be Gone , Racing the Clock with Critical Chain Project Management , Andreas Scherer, March 18, 2011, ProChain Press.\n- Complexity - A Guided Tour , Melanie Mitchell, April 1, 2009, Oxford University Press.\n- Critical Chain Project Management , Third Edition, Lawrence P. Leach, July 11, 2014, Artech House.\n- Critical Chain , Eliyahu M. Goldratt, April 1, 1997.\n- Embracing Complexity: Strategic Perspectives for an Age of Turbulence , Jean G. Boulton, Peter M. Allen, and Cliff Bowman, July 30, 2015, Oxford University Press.\n- Lean Project Leadership , Lawrence P. Leach and Shane P Leach, January 4, 2010, BookSurge Publishing.\n- Project Management in the Fast Lane - Applying the Theory of Constraints , Robert C. Newbold, March 25, 1998, CRC Press.\n- Projects and Complexity , Francesco Varanini and Walter Ginevri, May 9, 2012, Auerbach Publications.\n- Projects in Less Time - A Synopsis of Critical Chain , Mark J. Woeppel, December 1, 2005, Pinnacle Strategies.\n- Reaching the Goal - How Managers Improve a Services Business Using Goldratt's Theory of Constraints , John Arthur Ricketts, October 23, 2007, IBM Press.\n- Smart Process Apps - The Next Breakout Business Advantage , Jonathan Sapir and Peter Fingar, November 20, 2013, Meghan-  Kiffer Press.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/3042",
+        "parent": {
+          "cref": "#/groups/149"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 250,
+            "bbox": {
+              "l": 54.0,
+              "t": 489.512,
+              "r": 451.5239999999999,
+              "b": 449.7931844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              173
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3043",
+        "parent": {
+          "cref": "#/groups/149"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 250,
+            "bbox": {
+              "l": 53.99999999999994,
+              "t": 444.512,
+              "r": 446.124,
+              "b": 419.7931844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              112
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3044",
+        "parent": {
+          "cref": "#/groups/149"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 250,
+            "bbox": {
+              "l": 53.99999999999994,
+              "t": 414.512,
+              "r": 421.464,
+              "b": 389.7931844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              127
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3045",
+        "parent": {
+          "cref": "#/groups/149"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 250,
+            "bbox": {
+              "l": 53.99999999999994,
+              "t": 384.512,
+              "r": 429.864,
+              "b": 359.7931844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              86
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3046",
+        "parent": {
+          "cref": "#/groups/149"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 250,
+            "bbox": {
+              "l": 53.99999999999994,
+              "t": 354.512,
+              "r": 438.6600000000001,
+              "b": 329.7931844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              98
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3047",
+        "parent": {
+          "cref": "#/groups/149"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 250,
+            "bbox": {
+              "l": 53.99999999999994,
+              "t": 324.512,
+              "r": 315.64799999999997,
+              "b": 314.7931844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              52
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3048",
+        "parent": {
+          "cref": "#/groups/149"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 250,
+            "bbox": {
+              "l": 53.99999999999994,
+              "t": 309.512,
+              "r": 432.5760000000001,
+              "b": 269.7931844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              162
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3049",
+        "parent": {
+          "cref": "#/groups/149"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 250,
+            "bbox": {
+              "l": 53.99999999999994,
+              "t": 264.512,
+              "r": 447.27599999999995,
+              "b": 239.7931844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              101
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3050",
+        "parent": {
+          "cref": "#/groups/149"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 250,
+            "bbox": {
+              "l": 53.99999999999994,
+              "t": 234.512,
+              "r": 418.7039999999999,
+              "b": 209.7931844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              120
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3051",
+        "parent": {
+          "cref": "#/groups/149"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 250,
+            "bbox": {
+              "l": 53.99999999999994,
+              "t": 204.51199999999994,
+              "r": 446.172,
+              "b": 179.7931844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              100
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3052",
+        "parent": {
+          "cref": "#/groups/149"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 250,
+            "bbox": {
+              "l": 53.99999999999994,
+              "t": 174.51199999999994,
+              "r": 451.6679999999997,
+              "b": 149.7931844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              110
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3053",
+        "parent": {
+          "cref": "#/groups/149"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 250,
+            "bbox": {
+              "l": 53.99999999999994,
+              "t": 144.51199999999994,
+              "r": 430.46399999999994,
+              "b": 104.79318448883669,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              152
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3054",
+        "parent": {
+          "cref": "#/groups/149"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 250,
+            "bbox": {
+              "l": 53.99999999999994,
+              "t": 99.51199999999994,
+              "r": 445.68,
+              "b": 59.79318448883669,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              134
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Bibliography"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

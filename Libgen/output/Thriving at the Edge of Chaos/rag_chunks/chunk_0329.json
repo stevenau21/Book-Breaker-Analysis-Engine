@@ -1,0 +1,255 @@
+{
+  "chunk_id": 329,
+  "text": "Checklists are typically given little respect in most organizations. Yet checklists are a powerful way of providing attractors and boundaries in a CAS like project management.\nIn a CAS, there are many ways to get things done, and the way you choose should depend on the current context. Checklists provide a balance between the imperative to do something in a particular way with the freedom to make adjustments to meet the needs of the circumstances at hand.\nWhen checklists become part of a unit of work:\n- ◾ The  checklist  is  immediately  made  available  to  the  user  when  they are notified to start a step. There is no need to have to look for it or remember to use it.\n- ◾ Checklists can automatically lock that step so that the process cannot continue until the checklist has been completed.\n- ◾ This provides an audit trail which ensures that users have completed what they are supposed to do.\n- ◾ Checklists help shorten work transitions by assuring the next person in the process that the previous step has been fully completed and does not require any follow-  up to make sure things have been done.\n- ◾ Checklists can spawn additional tasks to do the work required by the checklists item, thereby keeping everything in context.\n- ◾ Checklists can be updated on the fly, so the checklists are always up to date.",
+  "enriched_text": "Integrate Checklists\nChecklists are typically given little respect in most organizations. Yet checklists are a powerful way of providing attractors and boundaries in a CAS like project management.\nIn a CAS, there are many ways to get things done, and the way you choose should depend on the current context. Checklists provide a balance between the imperative to do something in a particular way with the freedom to make adjustments to meet the needs of the circumstances at hand.\nWhen checklists become part of a unit of work:\n- ◾ The  checklist  is  immediately  made  available  to  the  user  when  they are notified to start a step. There is no need to have to look for it or remember to use it.\n- ◾ Checklists can automatically lock that step so that the process cannot continue until the checklist has been completed.\n- ◾ This provides an audit trail which ensures that users have completed what they are supposed to do.\n- ◾ Checklists help shorten work transitions by assuring the next person in the process that the previous step has been fully completed and does not require any follow-  up to make sure things have been done.\n- ◾ Checklists can spawn additional tasks to do the work required by the checklists item, thereby keeping everything in context.\n- ◾ Checklists can be updated on the fly, so the checklists are always up to date.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2485",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 226,
+            "bbox": {
+              "l": 54.0,
+              "t": 280.4281,
+              "r": 434.88000000000005,
+              "b": 240.7092844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              175
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2486",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 226,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 235.42809999999997,
+              "r": 445.77600000000007,
+              "b": 165.7092844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              283
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2487",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 226,
+            "bbox": {
+              "l": 69.0,
+              "t": 160.42809999999997,
+              "r": 314.9040000000001,
+              "b": 150.7092844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              46
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2488",
+        "parent": {
+          "cref": "#/groups/128"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 226,
+            "bbox": {
+              "l": 54.0,
+              "t": 131.4121,
+              "r": 453.8880000000001,
+              "b": 90.7092844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              170
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2489",
+        "parent": {
+          "cref": "#/groups/128"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 226,
+            "bbox": {
+              "l": 54.0,
+              "t": 86.41210000000001,
+              "r": 401.76000000000005,
+              "b": 60.709284488836715,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              121
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2491",
+        "parent": {
+          "cref": "#/groups/129"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 227,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.4121,
+              "r": 380.6400000000001,
+              "b": 615.2772844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              100
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2492",
+        "parent": {
+          "cref": "#/groups/129"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 227,
+            "bbox": {
+              "l": 54.0,
+              "t": 610.5481,
+              "r": 397.68000000000023,
+              "b": 553.5492844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              206
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2493",
+        "parent": {
+          "cref": "#/groups/129"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 227,
+            "bbox": {
+              "l": 54.0,
+              "t": 548.8201,
+              "r": 421.9200000000002,
+              "b": 522.6852844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              126
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2494",
+        "parent": {
+          "cref": "#/groups/129"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 227,
+            "bbox": {
+              "l": 54.0,
+              "t": 517.9561,
+              "r": 421.44000000000005,
+              "b": 491.8212844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              80
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Integrate Checklists"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

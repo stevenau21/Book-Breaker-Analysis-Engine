@@ -1,0 +1,125 @@
+{
+  "chunk_id": 247,
+  "text": "Since true progress in a project happens only at the hand-  offs between resources (i.e. when the work completed by one resource allows another resource to start its work), multi-  tasking results in delays and unpredictable completion times (it is impossible to know how long one task takes when it is competing for a worker's time and attention with many other tasks).\nFigure 9.1 To the extent that one project's tasks are interrupted by work being performed on other projects' tasks, the first project is delayed.\nIf a resource divides its attention between different tasks before handing off task deliverables, all the projects involved will take longer than necessary because all of that resource's successors on each project will have to wait longer than necessary due to time spent on other projects' work. The projects will also be impacted by the variability of not only their own tasks but also of those associated with the other projects that are interleaved within them.\nThe pressures of these competing priorities result in the splitting of attention and energy, loss of focus, and inability to complete tasks and projects in a timely manner, or even within the time in which they were planned - at least without heroic efforts. This is not a desirable outcome for projects that want to keep their promises, or for organizations that need to reliably deliver projects in shorter and shorter intervals. 3",
+  "enriched_text": "Too Much WIP Causes Multi-  tasking on the Critical Path\nSince true progress in a project happens only at the hand-  offs between resources (i.e. when the work completed by one resource allows another resource to start its work), multi-  tasking results in delays and unpredictable completion times (it is impossible to know how long one task takes when it is competing for a worker's time and attention with many other tasks).\nFigure 9.1 To the extent that one project's tasks are interrupted by work being performed on other projects' tasks, the first project is delayed.\nIf a resource divides its attention between different tasks before handing off task deliverables, all the projects involved will take longer than necessary because all of that resource's successors on each project will have to wait longer than necessary due to time spent on other projects' work. The projects will also be impacted by the variability of not only their own tasks but also of those associated with the other projects that are interleaved within them.\nThe pressures of these competing priorities result in the splitting of attention and energy, loss of focus, and inability to complete tasks and projects in a timely manner, or even within the time in which they were planned - at least without heroic efforts. This is not a desirable outcome for projects that want to keep their promises, or for organizations that need to reliably deliver projects in shorter and shorter intervals. 3",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1837",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 165,
+            "bbox": {
+              "l": 53.988,
+              "t": 360.6502,
+              "r": 447.3240000000002,
+              "b": 290.93138448883667,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              370
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1838",
+        "parent": {
+          "cref": "#/pictures/65"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "caption",
+        "prov": [
+          {
+            "page_no": 165,
+            "bbox": {
+              "l": 54.0,
+              "t": 83.40160000000003,
+              "r": 423.369,
+              "b": 61.72004625407169,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              145
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1840",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 166,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 450.3239999999999,
+              "b": 556.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              465
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1841",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 166,
+            "bbox": {
+              "l": 54.0,
+              "t": 551.0761,
+              "r": 447.552,
+              "b": 466.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              433
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Too Much WIP Causes Multi-  tasking on the Critical Path"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

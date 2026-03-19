@@ -1,0 +1,295 @@
+{
+  "chunk_id": 66,
+  "text": "Perhaps the most prominent single element in modern scientific management is the task idea. … The work of every workman is fully planned out by the management at least one day in advance, and each man receives in most cases complete written instructions, describing in detail the task which he is to accomplish, as well as the means to be used in doing the work.\nFrederick Winslow Taylor, The Principles of Scientific Management, 1911\nThe first attempt at management 'science' was based on reductionism. In 1911, Frederick Winslow Taylor published his magnum opus , The Principles of Scientific Management , which laid out his ground rules for efficient industrial organization. Taylor's book is now a classic of managerial literature. His ideas have shaped companies across the industrial spectrum and defined the task of management for generations of managers.\nIn it, Taylor maintained that it is only through enforced standardization of methods, enforced adoption of the best implements and working conditions, and enforced cooperation that this faster work can be assured. And the duty of enforcing the adoption of standards and enforcing this cooperation rests with the management alone.\nTaylor's principles inaugurated a revolution in management and in the organization of work. In the decades following his book's publication, Taylor's ideas contributed to massive increases in productivity and the standard of living.\nTaylor believed that you design what is to be produced and then look at each step of production, and break those steps into sub-  steps. He watched workers carefully, and recorded exactly how much time and how much motion was necessary. Reduce the amount of motion and the work gets\neasier. Reduce the time and you can be more productive. It is an idea that fits perfectly with industrial age mechanization.\nWhen Henry Ford designed his factory he took all these ideas into account, and the result was the first production automobile that could be mass produced at a price that a large part of the population could afford. What we need to remember is that Ford was in complete control of the factory line. Every aspect of building a car within that environment could be carefully controlled, and outside influences during production could be eliminated. In such a controlled environment, reductionism works fairly well.\nBut it fails to work in situations where organizations must respond to external pressures.\nIn fast-  changing markets, the fragmentation of work, the separation of planning from execution, and the isolation of workers from each other create rigid organizations that cannot adapt quickly to change.",
+  "enriched_text": "Scientific Management\nPerhaps the most prominent single element in modern scientific management is the task idea. … The work of every workman is fully planned out by the management at least one day in advance, and each man receives in most cases complete written instructions, describing in detail the task which he is to accomplish, as well as the means to be used in doing the work.\nFrederick Winslow Taylor, The Principles of Scientific Management, 1911\nThe first attempt at management 'science' was based on reductionism. In 1911, Frederick Winslow Taylor published his magnum opus , The Principles of Scientific Management , which laid out his ground rules for efficient industrial organization. Taylor's book is now a classic of managerial literature. His ideas have shaped companies across the industrial spectrum and defined the task of management for generations of managers.\nIn it, Taylor maintained that it is only through enforced standardization of methods, enforced adoption of the best implements and working conditions, and enforced cooperation that this faster work can be assured. And the duty of enforcing the adoption of standards and enforcing this cooperation rests with the management alone.\nTaylor's principles inaugurated a revolution in management and in the organization of work. In the decades following his book's publication, Taylor's ideas contributed to massive increases in productivity and the standard of living.\nTaylor believed that you design what is to be produced and then look at each step of production, and break those steps into sub-  steps. He watched workers carefully, and recorded exactly how much time and how much motion was necessary. Reduce the amount of motion and the work gets\neasier. Reduce the time and you can be more productive. It is an idea that fits perfectly with industrial age mechanization.\nWhen Henry Ford designed his factory he took all these ideas into account, and the result was the first production automobile that could be mass produced at a price that a large part of the population could afford. What we need to remember is that Ford was in complete control of the factory line. Every aspect of building a car within that environment could be carefully controlled, and outside influences during production could be eliminated. In such a controlled environment, reductionism works fairly well.\nBut it fails to work in situations where organizations must respond to external pressures.\nIn fast-  changing markets, the fragmentation of work, the separation of planning from execution, and the isolation of workers from each other create rigid organizations that cannot adapt quickly to change.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/446",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 44,
+            "bbox": {
+              "l": 78.0,
+              "t": 504.8503,
+              "r": 429.80400000000014,
+              "b": 420.1314844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              362
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/447",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 44,
+            "bbox": {
+              "l": 153.072,
+              "t": 414.8503,
+              "r": 429.2880000000001,
+              "b": 390.15203690337603,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              71
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/448",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 44,
+            "bbox": {
+              "l": 54.0,
+              "t": 367.8463,
+              "r": 448.99199999999996,
+              "b": 283.12748448883667,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              427
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/449",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 44,
+            "bbox": {
+              "l": 69.0,
+              "t": 277.8463,
+              "r": 215.42400000000004,
+              "b": 268.12748448883667,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              29
+            ]
+          },
+          {
+            "page_no": 44,
+            "bbox": {
+              "l": 78.0,
+              "t": 247.84629999999999,
+              "r": 422.2920000000002,
+              "b": 178.12748448883667,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              30,
+              329
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/450",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 44,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 160.84630000000004,
+              "r": 449.8319999999997,
+              "b": 121.12748448883667,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              232
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/451",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 44,
+            "bbox": {
+              "l": 54.0,
+              "t": 115.84630000000004,
+              "r": 444.66,
+              "b": 61.12748448883667,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              282
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/453",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 45,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 438.45599999999985,
+              "b": 616.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              124
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/454",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 45,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 611.0761,
+              "r": 449.80800000000005,
+              "b": 511.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              511
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/455",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 45,
+            "bbox": {
+              "l": 54.0,
+              "t": 506.07610000000005,
+              "r": 428.0880000000001,
+              "b": 481.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              90
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/456",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 45,
+            "bbox": {
+              "l": 54.0,
+              "t": 476.07610000000005,
+              "r": 432.74400000000014,
+              "b": 436.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              206
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Scientific Management"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

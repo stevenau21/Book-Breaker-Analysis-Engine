@@ -1,0 +1,437 @@
+{
+  "chunk_id": 327,
+  "text": "When the second and third steps are complete and we still have a constraint, then is the time to move to the fourth step.\nThe next step is intuitively obvious. If we do not have enough, it does not mean that we cannot add to it. For instance, when the constraint has been a machine in the plant, this is the step in which you will add physical capacity.\n(Note: This is the fourth step, not the second step.)\nElevate means to 'Increase Capacity', 'Lift Restrictions'. If the constraint is an internal resource, this means obtaining more time for that resource to do productive work.\nSome typical alternatives for doing this might be to acquire more machines or people, or to add overtime or shifts until all 24 hours of the day are used.\nIf the constraint is market demand (i.e. lack of sales), elevation might mean investing in advertising or new product introduction to boost sales.\nIncrease the capacity of the constraint by:\n- ◾ Overtime or hiring more staff.\n- ◾ Reducing setup time for the constraint (full kitting).\n- ◾ Investing in process improvements for the constraint.\n- ◾ Buying more capacity.\n- ◾ Moving work away from the constraint (work done by others, subordination, outsource).\n- ◾ Re-  sequencing for improved processing.\n- ◾ Checking quality before the constraint (prerequisites).\n- ◾ Improving quality after the constraint (post-  requisites).\n- ◾ Any other action that removes the constraint.",
+  "enriched_text": "Step 4: Elevate the Constraint\nWhen the second and third steps are complete and we still have a constraint, then is the time to move to the fourth step.\nThe next step is intuitively obvious. If we do not have enough, it does not mean that we cannot add to it. For instance, when the constraint has been a machine in the plant, this is the step in which you will add physical capacity.\n(Note: This is the fourth step, not the second step.)\nElevate means to 'Increase Capacity', 'Lift Restrictions'. If the constraint is an internal resource, this means obtaining more time for that resource to do productive work.\nSome typical alternatives for doing this might be to acquire more machines or people, or to add overtime or shifts until all 24 hours of the day are used.\nIf the constraint is market demand (i.e. lack of sales), elevation might mean investing in advertising or new product introduction to boost sales.\nIncrease the capacity of the constraint by:\n- ◾ Overtime or hiring more staff.\n- ◾ Reducing setup time for the constraint (full kitting).\n- ◾ Investing in process improvements for the constraint.\n- ◾ Buying more capacity.\n- ◾ Moving work away from the constraint (work done by others, subordination, outsource).\n- ◾ Re-  sequencing for improved processing.\n- ◾ Checking quality before the constraint (prerequisites).\n- ◾ Improving quality after the constraint (post-  requisites).\n- ◾ Any other action that removes the constraint.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2462",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 225,
+            "bbox": {
+              "l": 54.0,
+              "t": 356.0761,
+              "r": 398.2439999999999,
+              "b": 331.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              121
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2463",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 225,
+            "bbox": {
+              "l": 54.0,
+              "t": 326.0761,
+              "r": 446.3040000000001,
+              "b": 271.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              231
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2464",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 225,
+            "bbox": {
+              "l": 69.0,
+              "t": 266.0761,
+              "r": 330.2760000000001,
+              "b": 256.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              53
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2465",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 225,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 251.0761,
+              "r": 453.7560000000001,
+              "b": 211.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              173
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2466",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 225,
+            "bbox": {
+              "l": 54.0,
+              "t": 206.0761,
+              "r": 431.8920000000001,
+              "b": 166.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              154
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2467",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 225,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 161.0761,
+              "r": 430.3440000000003,
+              "b": 136.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              146
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2468",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 225,
+            "bbox": {
+              "l": 69.0,
+              "t": 131.0761,
+              "r": 283.0920000000001,
+              "b": 121.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              43
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2469",
+        "parent": {
+          "cref": "#/groups/126"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 225,
+            "bbox": {
+              "l": 54.0,
+              "t": 102.06010000000003,
+              "r": 232.80000000000007,
+              "b": 91.03976492146592,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              32
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2470",
+        "parent": {
+          "cref": "#/groups/126"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 225,
+            "bbox": {
+              "l": 54.0,
+              "t": 87.06010000000003,
+              "r": 344.4000000000002,
+              "b": 76.03976492146592,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              56
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2471",
+        "parent": {
+          "cref": "#/groups/126"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 225,
+            "bbox": {
+              "l": 54.0,
+              "t": 72.06010000000003,
+              "r": 353.76000000000016,
+              "b": 61.03976492146592,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              55
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2473",
+        "parent": {
+          "cref": "#/groups/127"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 226,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.4121,
+              "r": 193.92000000000004,
+              "b": 630.391764921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              23
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2474",
+        "parent": {
+          "cref": "#/groups/127"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 226,
+            "bbox": {
+              "l": 54.0,
+              "t": 626.4121,
+              "r": 403.4400000000001,
+              "b": 600.7092844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              87
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2475",
+        "parent": {
+          "cref": "#/groups/127"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 226,
+            "bbox": {
+              "l": 54.0,
+              "t": 596.4121,
+              "r": 286.8000000000002,
+              "b": 585.391764921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              42
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2476",
+        "parent": {
+          "cref": "#/groups/127"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 226,
+            "bbox": {
+              "l": 54.0,
+              "t": 581.4121,
+              "r": 355.14000000000016,
+              "b": 570.391764921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              57
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2477",
+        "parent": {
+          "cref": "#/groups/127"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 226,
+            "bbox": {
+              "l": 54.0,
+              "t": 566.4121,
+              "r": 360.7200000000001,
+              "b": 555.391764921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              61
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2478",
+        "parent": {
+          "cref": "#/groups/127"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 226,
+            "bbox": {
+              "l": 54.0,
+              "t": 551.4121,
+              "r": 311.52000000000015,
+              "b": 540.391764921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              47
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Step 4: Elevate the Constraint"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

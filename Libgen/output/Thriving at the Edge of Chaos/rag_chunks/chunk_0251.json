@@ -1,0 +1,99 @@
+{
+  "chunk_id": 251,
+  "text": "Non-  renewable resources are stock limited. The entire stock is available at once, extracted at any rate, limited mainly by extraction. But since the stock is not renewed, the faster the extraction rate, the shorter the lifetime of the resource.\nRenewable resources are flow limited. They can support extraction or harvest indefinitely but only at a finite flow rate equal to their regeneration rate. If they are extracted faster than they regenerate they will eventually be driven below a critical threshold and become, for all practical purposes, non-  renewable. 4\nThe sharing of resources links all the projects together and they cannot be managed as independent activities. Projects interact directly with each other through the shared resources.",
+  "enriched_text": "The Need for Flow\nNon-  renewable resources are stock limited. The entire stock is available at once, extracted at any rate, limited mainly by extraction. But since the stock is not renewed, the faster the extraction rate, the shorter the lifetime of the resource.\nRenewable resources are flow limited. They can support extraction or harvest indefinitely but only at a finite flow rate equal to their regeneration rate. If they are extracted faster than they regenerate they will eventually be driven below a critical threshold and become, for all practical purposes, non-  renewable. 4\nThe sharing of resources links all the projects together and they cannot be managed as independent activities. Projects interact directly with each other through the shared resources.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1853",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 167,
+            "bbox": {
+              "l": 54.0,
+              "t": 341.0761,
+              "r": 448.77600000000007,
+              "b": 286.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              246
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1854",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 167,
+            "bbox": {
+              "l": 54.0,
+              "t": 281.0761,
+              "r": 443.5439999999998,
+              "b": 211.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              321
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1855",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 167,
+            "bbox": {
+              "l": 54.0,
+              "t": 206.0761,
+              "r": 445.23599999999993,
+              "b": 166.43000909090915,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              183
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Need for Flow"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

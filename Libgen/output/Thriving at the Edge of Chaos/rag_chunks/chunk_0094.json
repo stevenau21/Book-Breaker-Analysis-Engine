@@ -1,0 +1,47 @@
+{
+  "chunk_id": 94,
+  "text": "In addition, the way scientists identify the predictable patterns in a system has been turned on its head. Instead of trying to break down a system into its component parts and analyze the behaviors of those parts independently - the reductionist tradition that so influenced Taylor - many scientists have had to learn a more holistic approach. They focus increasingly on the dynamics of the overall system. Rather than attempting to explain how order is designed into the parts of a system, they now emphasize how order emerges from the interaction of those parts as a whole.",
+  "enriched_text": "The cause-  and-effect precision of traditional physics has been replaced by the statistical estimate of probabilities.\nIn addition, the way scientists identify the predictable patterns in a system has been turned on its head. Instead of trying to break down a system into its component parts and analyze the behaviors of those parts independently - the reductionist tradition that so influenced Taylor - many scientists have had to learn a more holistic approach. They focus increasingly on the dynamics of the overall system. Rather than attempting to explain how order is designed into the parts of a system, they now emphasize how order emerges from the interaction of those parts as a whole.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/621",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 61,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 476.07610000000005,
+              "r": 453.756,
+              "b": 361.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              576
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The cause-  and-effect precision of traditional physics has been replaced by the statistical estimate of probabilities."
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

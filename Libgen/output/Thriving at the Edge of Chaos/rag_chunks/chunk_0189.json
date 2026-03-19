@@ -1,0 +1,99 @@
+{
+  "chunk_id": 189,
+  "text": "The best way to build a complex system is to modularize it.\nComplex systems emerge out of the links among simple systems that work well and can operate independently but interact with their environment as a single unit. This is facilitated by modularity, where small units can be combined and recombined, or split off and reformed.\nWork management solutions can be designed by creating a flow of modules that can be followed during execution, or they can be created on the fly through a series of decisions that are made at the time of execution.",
+  "enriched_text": "Summary\nThe best way to build a complex system is to modularize it.\nComplex systems emerge out of the links among simple systems that work well and can operate independently but interact with their environment as a single unit. This is facilitated by modularity, where small units can be combined and recombined, or split off and reformed.\nWork management solutions can be designed by creating a flow of modules that can be followed during execution, or they can be created on the fly through a series of decisions that are made at the time of execution.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1462",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 125,
+            "bbox": {
+              "l": 54.0,
+              "t": 190.42809999999997,
+              "r": 361.308,
+              "b": 180.7092844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              59
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1463",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 125,
+            "bbox": {
+              "l": 54.0,
+              "t": 175.42809999999997,
+              "r": 440.088,
+              "b": 120.7092844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              271
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1464",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 125,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 115.42809999999997,
+              "r": 440.82,
+              "b": 75.7092844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              214
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Summary"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

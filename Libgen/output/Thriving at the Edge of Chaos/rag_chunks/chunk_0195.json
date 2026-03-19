@@ -1,0 +1,255 @@
+{
+  "chunk_id": 195,
+  "text": "CCPM cuts across decades of past experience and training, formal processes, customer demands, and performance.\nTake these basic tenets, for example:\n1. Allow  team  members to  focus  on  their  tasks  sequentially  rather  than multi-  tasking.\n2. Reduce the amount of work in process.\n3. Start tasks as late as possible.\n4. It's okay for resources to be idle sometimes.\n5. Remove all padding from individual tasks for the greater good.\n6. Allow individual tasks to be late.\n7. Not everything that is optimized has a positive effect on the organization.",
+  "enriched_text": "CCPM is Counter-  intuitive\nCCPM cuts across decades of past experience and training, formal processes, customer demands, and performance.\nTake these basic tenets, for example:\n1. Allow  team  members to  focus  on  their  tasks  sequentially  rather  than multi-  tasking.\n2. Reduce the amount of work in process.\n3. Start tasks as late as possible.\n4. It's okay for resources to be idle sometimes.\n5. Remove all padding from individual tasks for the greater good.\n6. Allow individual tasks to be late.\n7. Not everything that is optimized has a positive effect on the organization.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1487",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 54.0,
+              "t": 161.59019999999998,
+              "r": 452.448,
+              "b": 136.75138448883672,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              110
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1488",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 69.0,
+              "t": 131.35019999999997,
+              "r": 257.04,
+              "b": 121.6313844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              37
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1489",
+        "parent": {
+          "cref": "#/groups/58"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 63.996,
+              "t": 101.23019999999997,
+              "r": 453.8400000000003,
+              "b": 76.3913844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              96
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1490",
+        "parent": {
+          "cref": "#/groups/58"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 63.996,
+              "t": 70.99019999999996,
+              "r": 282.9600000000001,
+              "b": 61.2713844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              40
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1492",
+        "parent": {
+          "cref": "#/groups/59"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 128,
+            "bbox": {
+              "l": 63.996,
+              "t": 641.0761,
+              "r": 229.44000000000008,
+              "b": 631.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              35
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1493",
+        "parent": {
+          "cref": "#/groups/59"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 128,
+            "bbox": {
+              "l": 63.996,
+              "t": 626.0761,
+              "r": 306.96000000000015,
+              "b": 616.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              48
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1494",
+        "parent": {
+          "cref": "#/groups/59"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 128,
+            "bbox": {
+              "l": 63.996,
+              "t": 611.0761,
+              "r": 404.40000000000015,
+              "b": 601.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              65
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1495",
+        "parent": {
+          "cref": "#/groups/59"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 128,
+            "bbox": {
+              "l": 63.996,
+              "t": 596.0761,
+              "r": 247.6800000000001,
+              "b": 586.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              37
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1496",
+        "parent": {
+          "cref": "#/groups/59"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 128,
+            "bbox": {
+              "l": 63.996,
+              "t": 581.0761,
+              "r": 392.16000000000014,
+              "b": 556.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              78
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "CCPM is Counter-  intuitive"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

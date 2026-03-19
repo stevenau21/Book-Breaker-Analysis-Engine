@@ -1,0 +1,229 @@
+{
+  "chunk_id": 271,
+  "text": "As WIP drops, the least constrained resources will start to run out of things to do. This is a pivotal moment - you have to avoid the temptation to either 'load up' these resources with new tasks, or fire them as 'excess capacity.'\nAs unconstrained resources hold off on starting new projects, they will start sending less work to the constraint, causing throughput to go up. This is the lightbulb moment - when nearly everyone works less, and the company as a result produces more. It is not difficult at this point to convince everyone that their job is to do whatever it takes to maximize the constraint's productivity, instead of working as many hours as possible.\nTiago Forte, Praxis\nBy definition, any resource that is not critically constrained has additional capacity. This is necessary because you don't want the CCR to be delayed due to non-  constrained resources not being available. By accepting that nonconstrained resources will be underutilized, scheduling resources becomes much easier. Any temporary delay in the availability of non-  constrained resources will be absorbed by the project buffer.\nThe scheduling of non-  constrained resources therefore becomes less important because they are underutilized and therefore easier to make available as needed. This is a good example of sub-  optimality in a CAS.\nIn fact, in order to maximize the CCR, it is required that other resources have sufficient protective capacity to protect throughput. If you were to attempt to 'balance' the organization by removing all of the excess capacities, the entire set of resources will become constraints, and work will virtually come to a stop. Therefore the traditional goal of 100 percent utilization for all resources guarantees that all projects will be late.\nIf one were to attempt to 'balance' the organization by removing all the excess capacities, the entire set of resources will become constraints, and work will virtually come to a stop.\nTherefore, it doesn't make sense to try to resolve each resource contention (bearing in mind that the actual time the work is performed is likely to be shifted due to the high variability) but rather for good enough smoothing of the load on each non-  constrained resource pool. The temporary peak loads that remain in the plan are absorbed by the buffers. The level of 'noise' of inherent variability in the projects would make such an exercise futile when it comes to project execution.",
+  "enriched_text": "Underutilize Non-  constrained Resources\nAs WIP drops, the least constrained resources will start to run out of things to do. This is a pivotal moment - you have to avoid the temptation to either 'load up' these resources with new tasks, or fire them as 'excess capacity.'\nAs unconstrained resources hold off on starting new projects, they will start sending less work to the constraint, causing throughput to go up. This is the lightbulb moment - when nearly everyone works less, and the company as a result produces more. It is not difficult at this point to convince everyone that their job is to do whatever it takes to maximize the constraint's productivity, instead of working as many hours as possible.\nTiago Forte, Praxis\nBy definition, any resource that is not critically constrained has additional capacity. This is necessary because you don't want the CCR to be delayed due to non-  constrained resources not being available. By accepting that nonconstrained resources will be underutilized, scheduling resources becomes much easier. Any temporary delay in the availability of non-  constrained resources will be absorbed by the project buffer.\nThe scheduling of non-  constrained resources therefore becomes less important because they are underutilized and therefore easier to make available as needed. This is a good example of sub-  optimality in a CAS.\nIn fact, in order to maximize the CCR, it is required that other resources have sufficient protective capacity to protect throughput. If you were to attempt to 'balance' the organization by removing all of the excess capacities, the entire set of resources will become constraints, and work will virtually come to a stop. Therefore the traditional goal of 100 percent utilization for all resources guarantees that all projects will be late.\nIf one were to attempt to 'balance' the organization by removing all the excess capacities, the entire set of resources will become constraints, and work will virtually come to a stop.\nTherefore, it doesn't make sense to try to resolve each resource contention (bearing in mind that the actual time the work is performed is likely to be shifted due to the high variability) but rather for good enough smoothing of the load on each non-  constrained resource pool. The temporary peak loads that remain in the plan are absorbed by the buffers. The level of 'noise' of inherent variability in the projects would make such an exercise futile when it comes to project execution.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2026",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 185,
+            "bbox": {
+              "l": 78.0,
+              "t": 116.0761,
+              "r": 424.5600000000002,
+              "b": 61.357284488836626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              231
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2028",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 186,
+            "bbox": {
+              "l": 78.0,
+              "t": 641.0761,
+              "r": 426.9600000000002,
+              "b": 541.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              436
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2029",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 186,
+            "bbox": {
+              "l": 329.136,
+              "t": 536.0761,
+              "r": 426.00000000000006,
+              "b": 526.3778369033761,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              19
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2030",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 186,
+            "bbox": {
+              "l": 54.0,
+              "t": 504.07210000000003,
+              "r": 452.976,
+              "b": 419.3532844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              425
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2031",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 186,
+            "bbox": {
+              "l": 54.0,
+              "t": 414.07210000000003,
+              "r": 424.76399999999995,
+              "b": 374.3532844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              212
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2032",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 186,
+            "bbox": {
+              "l": 53.99999999999994,
+              "t": 369.07210000000003,
+              "r": 450.60000000000025,
+              "b": 269.3532844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              440
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2034",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 187,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 444.612,
+              "b": 601.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              184
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2035",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 187,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 596.0761,
+              "r": 445.54800000000006,
+              "b": 496.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              488
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Underutilize Non-  constrained Resources"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

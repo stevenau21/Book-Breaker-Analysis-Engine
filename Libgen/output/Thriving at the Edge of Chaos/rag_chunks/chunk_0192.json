@@ -1,0 +1,47 @@
+{
+  "chunk_id": 192,
+  "text": "A lot of the material on CCPM applies to manufacturing environments, since it is based on the Theory of Constraints (TOC), which was developed for manufacturing. It is likely to be off-  putting for project managers in nonmanufacturing environments.",
+  "enriched_text": "CCPM has Manufacturing Roots\nA lot of the material on CCPM applies to manufacturing environments, since it is based on the Theory of Constraints (TOC), which was developed for manufacturing. It is likely to be off-  putting for project managers in nonmanufacturing environments.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1481",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 54.0,
+              "t": 478.325,
+              "r": 449.2320000000001,
+              "b": 423.24618448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              249
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "CCPM has Manufacturing Roots"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

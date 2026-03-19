@@ -1,0 +1,99 @@
+{
+  "chunk_id": 264,
+  "text": "One of the key determinants of system throughput is the amount of workin-progress (WIP). Too much WIP has a significant negative impact on throughput.\nStarting a new project introduces more variables and therefore more complexity. If the system is unable to absorb this complexity, it will negatively impact the projects already in progress. Therefore, it's critical to determine what the system capacity is, and to ensure that the system is not over- (or under-) loaded.\nThis requires a way to stagger the introduction of new projects into the system instead of simply starting them as soon as possible. This is done by determining the critical constraint that limits the system's throughput. In projects, the main constraint is likely to be a specific resource pool (e.g. engineers, surgeons, etc.) that is shared among projects - the critically constrained resource (CCR). The capacity of the CCR determines when new projects can be started in order to maintain the flow of the system and not overload it.",
+  "enriched_text": "Summary\nOne of the key determinants of system throughput is the amount of workin-progress (WIP). Too much WIP has a significant negative impact on throughput.\nStarting a new project introduces more variables and therefore more complexity. If the system is unable to absorb this complexity, it will negatively impact the projects already in progress. Therefore, it's critical to determine what the system capacity is, and to ensure that the system is not over- (or under-) loaded.\nThis requires a way to stagger the introduction of new projects into the system instead of simply starting them as soon as possible. This is done by determining the critical constraint that limits the system's throughput. In projects, the main constraint is likely to be a specific resource pool (e.g. engineers, surgeons, etc.) that is shared among projects - the critically constrained resource (CCR). The capacity of the CCR determines when new projects can be started in order to maintain the flow of the system and not overload it.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1983",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 181,
+            "bbox": {
+              "l": 54.0,
+              "t": 611.1506999999999,
+              "r": 439.8732,
+              "b": 571.4318844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              150
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1984",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 181,
+            "bbox": {
+              "l": 54.0,
+              "t": 566.1506999999999,
+              "r": 444.3360000000001,
+              "b": 496.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              320
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1985",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 181,
+            "bbox": {
+              "l": 54.0,
+              "t": 491.1507,
+              "r": 446.19599999999997,
+              "b": 376.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              536
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Summary"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

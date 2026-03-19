@@ -1,0 +1,385 @@
+{
+  "chunk_id": 261,
+  "text": "1. Once you have identified the most constrained resource, you stagger the introduction of projects based on the availability of that resource.\n2. By identifying the constraint you've identified your true project capacity, making it easier to determine which and how many projects you can take on and the best sequencing of your projects.\n3. The critically constrained resources become the 'synchronizer' the factor or resource used to determine when a new project can be scheduled. The role of the synchronizer is to set the pace at which projects are launched into the system. The synchronizer is sometimes referred to as the 'drum' - it acts as the drumbeat of the organization.\n4. Once the pacing resource has been identified, projects are released into the pipeline according to the capacity of the CCR and the prioritization of the project portfolio.\n5. They provide a stagger that is intended to allow overlap of project schedules, yet minimize peak loading on all resources and the pressure to multi-  task that is the usual result of these peak loads.\nEffective multi-  project management requires the stagger of projects in a way that does not put strain on the resources available to the organization yet maximizes organizational throughput.\nBy having fewer active projects at any point in time, resources can address their focus to what is important to meet commitment in an effective manner. Fewer active projects result in a faster and more reliable stream of completed\n◾\nprojects in this way. A faster stream of projects results in more projects completed in a given timeframe. So fewer projects result in more projects for the organization - more throughput - more profits, and at the same time provide more satisfaction and quality of work life for its employees.\nThe backlog of projects would look something like this:\nJust as traffic engineers are focused on the flow of traffic by controlling the WIP, so should project-  based organization focus on the flow of projects by controlling the WIP, and most certainty not on maximizing resource utilization.\n1. Release new projects at a pace that maintains the reduced load.\n2. Do not release new projects too early; it will flood the system with work.\n3. Do not release new projects too late; it will lead to starvation of work and unnecessarily extend projects' lead times.",
+  "enriched_text": "The Role of the Synchronizer\n1. Once you have identified the most constrained resource, you stagger the introduction of projects based on the availability of that resource.\n2. By identifying the constraint you've identified your true project capacity, making it easier to determine which and how many projects you can take on and the best sequencing of your projects.\n3. The critically constrained resources become the 'synchronizer' the factor or resource used to determine when a new project can be scheduled. The role of the synchronizer is to set the pace at which projects are launched into the system. The synchronizer is sometimes referred to as the 'drum' - it acts as the drumbeat of the organization.\n4. Once the pacing resource has been identified, projects are released into the pipeline according to the capacity of the CCR and the prioritization of the project portfolio.\n5. They provide a stagger that is intended to allow overlap of project schedules, yet minimize peak loading on all resources and the pressure to multi-  task that is the usual result of these peak loads.\nEffective multi-  project management requires the stagger of projects in a way that does not put strain on the resources available to the organization yet maximizes organizational throughput.\nBy having fewer active projects at any point in time, resources can address their focus to what is important to meet commitment in an effective manner. Fewer active projects result in a faster and more reliable stream of completed\n◾\nprojects in this way. A faster stream of projects results in more projects completed in a given timeframe. So fewer projects result in more projects for the organization - more throughput - more profits, and at the same time provide more satisfaction and quality of work life for its employees.\nThe backlog of projects would look something like this:\nJust as traffic engineers are focused on the flow of traffic by controlling the WIP, so should project-  based organization focus on the flow of projects by controlling the WIP, and most certainty not on maximizing resource utilization.\n1. Release new projects at a pace that maintains the reduced load.\n2. Do not release new projects too early; it will flood the system with work.\n3. Do not release new projects too late; it will lead to starvation of work and unnecessarily extend projects' lead times.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1936",
+        "parent": {
+          "cref": "#/groups/82"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 176,
+            "bbox": {
+              "l": 63.996,
+              "t": 360.9832,
+              "r": 407.0400000000002,
+              "b": 321.2643844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              143
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1937",
+        "parent": {
+          "cref": "#/groups/82"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 176,
+            "bbox": {
+              "l": 63.996,
+              "t": 315.9832,
+              "r": 424.5600000000001,
+              "b": 276.2643844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              194
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1938",
+        "parent": {
+          "cref": "#/groups/82"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 176,
+            "bbox": {
+              "l": 63.996,
+              "t": 270.9832,
+              "r": 420.0,
+              "b": 186.26438448883664,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              342
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1939",
+        "parent": {
+          "cref": "#/groups/82"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 176,
+            "bbox": {
+              "l": 63.996,
+              "t": 180.9832,
+              "r": 407.52000000000004,
+              "b": 141.26438448883664,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              174
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1940",
+        "parent": {
+          "cref": "#/groups/82"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 176,
+            "bbox": {
+              "l": 63.996,
+              "t": 135.9832,
+              "r": 426.4800000000001,
+              "b": 96.26438448883664,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              203
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1942",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 177,
+            "bbox": {
+              "l": 54.0,
+              "t": 640.8054999999999,
+              "r": 446.85599999999994,
+              "b": 601.1594090909091,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              191
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1943",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 177,
+            "bbox": {
+              "l": 54.0,
+              "t": 339.8761,
+              "r": 447.99599999999964,
+              "b": 300.1572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              230
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1946",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 178,
+            "bbox": {
+              "l": 418.7363,
+              "t": 678.5101000000001,
+              "r": 424.29630000000003,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1947",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 178,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 440.99999999999955,
+              "b": 586.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              294
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1948",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 178,
+            "bbox": {
+              "l": 69.0,
+              "t": 581.0761,
+              "r": 356.2680000000001,
+              "b": 571.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              55
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1949",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 178,
+            "bbox": {
+              "l": 54.0,
+              "t": 566.0761,
+              "r": 443.3399999999997,
+              "b": 526.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              236
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1950",
+        "parent": {
+          "cref": "#/groups/83"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 178,
+            "bbox": {
+              "l": 63.996,
+              "t": 251.27610000000004,
+              "r": 408.00000000000017,
+              "b": 241.55728448883667,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              66
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1951",
+        "parent": {
+          "cref": "#/groups/83"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 178,
+            "bbox": {
+              "l": 63.996,
+              "t": 236.27610000000004,
+              "r": 402.2400000000001,
+              "b": 211.55728448883667,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              77
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1952",
+        "parent": {
+          "cref": "#/groups/83"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 178,
+            "bbox": {
+              "l": 63.996,
+              "t": 206.27610000000004,
+              "r": 413.28000000000014,
+              "b": 181.55728448883667,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              122
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Role of the Synchronizer"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

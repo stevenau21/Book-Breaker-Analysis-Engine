@@ -1,0 +1,73 @@
+{
+  "chunk_id": 29,
+  "text": "The core of every project management system is a Gantt chart. Gantt charts are used for managing all aspects of project management: planning, scheduling, execution, and monitoring.\nUnfortunately, Gantt charts are littered with minefields, many of which most project managers are barely aware of:",
+  "enriched_text": "Gantt charts are the best way to plan and manage a project.\nThe core of every project management system is a Gantt chart. Gantt charts are used for managing all aspects of project management: planning, scheduling, execution, and monitoring.\nUnfortunately, Gantt charts are littered with minefields, many of which most project managers are barely aware of:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/281",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 29,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 252.06010000000003,
+              "r": 441.64799999999997,
+              "b": 212.34128448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              180
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/282",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 29,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 207.06010000000015,
+              "r": 436.3920000000001,
+              "b": 182.34128448883678,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              114
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Gantt charts are the best way to plan and manage a project."
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

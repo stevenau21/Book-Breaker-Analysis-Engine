@@ -1,0 +1,47 @@
+{
+  "chunk_id": 47,
+  "text": "Part 2 applies the lessons of Complexity Science to the key areas of project management.",
+  "enriched_text": "Part II Project Management as a Complex Adaptive System\nPart 2 applies the lessons of Complexity Science to the key areas of project management.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/370",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 36,
+            "bbox": {
+              "l": 54.0,
+              "t": 213.15070000000003,
+              "r": 443.45999999999987,
+              "b": 188.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              88
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Part II Project Management as a Complex Adaptive System"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,307 @@
+{
+  "chunk_id": 174,
+  "text": "If in fact projects beyond the most simple include work that falls into Snowden's four categories, it becomes obvious that the tendency to split the management of work up into different applications makes no sense. Since project work can fit into any of the categories, we need a unified, comprehensive system in which they can be managed.\nThis is a problem, because if you were to go to an imaginary software application supermarket there is an aisle for project management software, and an aisle for process management software. There is no aisle for process/ project management software.\nA single, comprehensive, unified platform for defining, visualizing, and driving the flow of project work through the organization has a number of benefits:\n- ◾ One tool implementation and support for both processes and projects.\n- ◾ The same interface for users involved in processes and projects.\n- ◾ An added dimension of time for processes.\n- ◾ An added dimension of process management for projects.\n- ◾ Responsibilities for process design and project management can be assumed by resources with the appropriate skill set.\n- ◾ No importing and exporting between multiple tools, or duplication of data. No duplication of effort designing in one tool and managing in another.\n- ◾ A singe repository for all the organization's processes and projects.\nA tool that is capable of providing both project and process management will yield enormous dividends.",
+  "enriched_text": "A Single Work Management Platform\nIf in fact projects beyond the most simple include work that falls into Snowden's four categories, it becomes obvious that the tendency to split the management of work up into different applications makes no sense. Since project work can fit into any of the categories, we need a unified, comprehensive system in which they can be managed.\nThis is a problem, because if you were to go to an imaginary software application supermarket there is an aisle for project management software, and an aisle for process management software. There is no aisle for process/ project management software.\nA single, comprehensive, unified platform for defining, visualizing, and driving the flow of project work through the organization has a number of benefits:\n- ◾ One tool implementation and support for both processes and projects.\n- ◾ The same interface for users involved in processes and projects.\n- ◾ An added dimension of time for processes.\n- ◾ An added dimension of process management for projects.\n- ◾ Responsibilities for process design and project management can be assumed by resources with the appropriate skill set.\n- ◾ No importing and exporting between multiple tools, or duplication of data. No duplication of effort designing in one tool and managing in another.\n- ◾ A singe repository for all the organization's processes and projects.\nA tool that is capable of providing both project and process management will yield enormous dividends.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1341",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 112,
+            "bbox": {
+              "l": 54.0,
+              "t": 278.9203,
+              "r": 427.24800000000016,
+              "b": 209.20148448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              339
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1342",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 112,
+            "bbox": {
+              "l": 54.0,
+              "t": 203.9203,
+              "r": 448.2,
+              "b": 149.20148448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              250
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1343",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 112,
+            "bbox": {
+              "l": 54.012,
+              "t": 143.9203,
+              "r": 441.6480000000001,
+              "b": 104.20148448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              156
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1344",
+        "parent": {
+          "cref": "#/groups/47"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 112,
+            "bbox": {
+              "l": 54.0,
+              "t": 84.90430000000003,
+              "r": 444.0000000000001,
+              "b": 73.88396492146592,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              70
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1345",
+        "parent": {
+          "cref": "#/groups/47"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 112,
+            "bbox": {
+              "l": 54.0,
+              "t": 69.90430000000003,
+              "r": 409.9200000000001,
+              "b": 58.88396492146592,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              66
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1348",
+        "parent": {
+          "cref": "#/groups/48"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 113,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.4121,
+              "r": 300.96000000000015,
+              "b": 630.391764921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              43
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1349",
+        "parent": {
+          "cref": "#/groups/48"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 113,
+            "bbox": {
+              "l": 54.0,
+              "t": 626.4121,
+              "r": 378.0000000000001,
+              "b": 615.391764921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              56
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1350",
+        "parent": {
+          "cref": "#/groups/48"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 113,
+            "bbox": {
+              "l": 54.0,
+              "t": 611.4121,
+              "r": 413.76000000000005,
+              "b": 585.7092844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              120
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1351",
+        "parent": {
+          "cref": "#/groups/48"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 113,
+            "bbox": {
+              "l": 54.0,
+              "t": 581.4121,
+              "r": 429.3600000000002,
+              "b": 540.7092844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              148
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1352",
+        "parent": {
+          "cref": "#/groups/48"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 113,
+            "bbox": {
+              "l": 54.0,
+              "t": 536.4121,
+              "r": 424.8000000000001,
+              "b": 525.391764921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              71
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1353",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 113,
+            "bbox": {
+              "l": 54.0,
+              "t": 508.42810000000003,
+              "r": 433.2239999999998,
+              "b": 483.7092844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              102
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "A Single Work Management Platform"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

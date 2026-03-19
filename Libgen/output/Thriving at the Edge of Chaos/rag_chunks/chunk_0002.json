@@ -1,0 +1,99 @@
+{
+  "chunk_id": 2,
+  "text": "forprofit organization that provides licenses and registration for a variety of users. For organizations that have been granted a photocopy license by the CCC, a separate system of payment has been arranged. Trademark Notice : Product or corporate names may be trademarks or registered trademarks, and are used only for identification and explanation without intent to infringe. Library of Congress Cataloging-in-Publication Data Names: Sapir, Jonathan, author. Title: Thriving at the edge of chaos : managing projects as complex adaptive systems / Jonathan Sapir. Description: Boca Raton : Taylor & Francis, 2020. | Includes bibliographical references and index. Identifiers: LCCN 2019036884 (print) | LCCN 2019036885 (ebook) | ISBN 9780367404642 (paperback) | ISBN 9780367405403 (hardback) | ISBN 9780429356582 (ebook) Subjects: LCSH: Organizational change. | Project management. | Success in business. Classification: LCC HD58.8 .S267 2020 (print) | LCC HD58.8 (ebook) | DDC 658.4/04-dc23 LC record available at https://lccn.loc.gov/2019036884 LC ebook record available at https://lccn.loc.gov/2019036885\n```\nVisit the Taylor & Francis Web site at www.taylorandfrancis.com",
+  "enriched_text": "Jonathan Sapir\nforprofit organization that provides licenses and registration for a variety of users. For organizations that have been granted a photocopy license by the CCC, a separate system of payment has been arranged. Trademark Notice : Product or corporate names may be trademarks or registered trademarks, and are used only for identification and explanation without intent to infringe. Library of Congress Cataloging-in-Publication Data Names: Sapir, Jonathan, author. Title: Thriving at the edge of chaos : managing projects as complex adaptive systems / Jonathan Sapir. Description: Boca Raton : Taylor & Francis, 2020. | Includes bibliographical references and index. Identifiers: LCCN 2019036884 (print) | LCCN 2019036885 (ebook) | ISBN 9780367404642 (paperback) | ISBN 9780367405403 (hardback) | ISBN 9780429356582 (ebook) Subjects: LCSH: Organizational change. | Project management. | Success in business. Classification: LCC HD58.8 .S267 2020 (print) | LCC HD58.8 (ebook) | DDC 658.4/04-dc23 LC record available at https://lccn.loc.gov/2019036884 LC ebook record available at https://lccn.loc.gov/2019036885\n```\nVisit the Taylor & Francis Web site at www.taylorandfrancis.com",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/22",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "code",
+        "prov": [
+          {
+            "page_no": 7,
+            "bbox": {
+              "l": 53.999999999999986,
+              "t": 641.3841,
+              "r": 367.95999999999987,
+              "b": 175.94488965922437,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              2917
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/22",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "code",
+        "prov": [
+          {
+            "page_no": 7,
+            "bbox": {
+              "l": 53.999999999999986,
+              "t": 641.3841,
+              "r": 367.95999999999987,
+              "b": 175.94488965922437,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              2917
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/23",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 7,
+            "bbox": {
+              "l": 54.0,
+              "t": 164.42409999999995,
+              "r": 306.104,
+              "b": 157.99337272727269,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              63
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Jonathan Sapir"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

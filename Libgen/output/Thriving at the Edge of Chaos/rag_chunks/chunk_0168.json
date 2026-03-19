@@ -1,0 +1,203 @@
+{
+  "chunk_id": 168,
+  "text": "There are complex relationships at play between the stakeholders people as well as sub-  systems that make up the project. Not just that; inside each sub-  system that has a stake there are interrelationships that affect how that sub-  system reacts and responds to certain situations and players. The system behavior is governed by all of these interrelationships and is clearly distributed control. No one player truly calls the shots.\nFocus and finish. Focusing on finishing instead of multi-  tasking reduces complexity in scheduling, reduces multi-  tasking, reduces wait times, etc. Concentrating resources on fewer projects at a time not only allows them to be executed faster, but it also reveals the overall capacity to undertake more projects.\nReduce complexity. There are ways to reduce the number of variables that have to be dealt with:\n- ◾ Reduce the amount of work-  in-progress (WIP). Limit the number of projects in execution, even if it means keeping some resources idle. This obviously reduces the amount of management that needs to take place at one time.\n- ◾ Focus on leverage points. If you can, find a leverage point where you can make a small change and have a big impact. Find the\n◾\nconstraints in the organization and focus on them. Just a few resources are critical in a project - typically less than 5 percent. Worry about their schedule - the others are likely to have enough capacity, since they are not constrained. The project manager's job is not to keep everyone busy.",
+  "enriched_text": "The Complex Domain\nThere are complex relationships at play between the stakeholders people as well as sub-  systems that make up the project. Not just that; inside each sub-  system that has a stake there are interrelationships that affect how that sub-  system reacts and responds to certain situations and players. The system behavior is governed by all of these interrelationships and is clearly distributed control. No one player truly calls the shots.\nFocus and finish. Focusing on finishing instead of multi-  tasking reduces complexity in scheduling, reduces multi-  tasking, reduces wait times, etc. Concentrating resources on fewer projects at a time not only allows them to be executed faster, but it also reveals the overall capacity to undertake more projects.\nReduce complexity. There are ways to reduce the number of variables that have to be dealt with:\n- ◾ Reduce the amount of work-  in-progress (WIP). Limit the number of projects in execution, even if it means keeping some resources idle. This obviously reduces the amount of management that needs to take place at one time.\n- ◾ Focus on leverage points. If you can, find a leverage point where you can make a small change and have a big impact. Find the\n◾\nconstraints in the organization and focus on them. Just a few resources are critical in a project - typically less than 5 percent. Worry about their schedule - the others are likely to have enough capacity, since they are not constrained. The project manager's job is not to keep everyone busy.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1306",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 109,
+            "bbox": {
+              "l": 54.0,
+              "t": 348.59,
+              "r": 448.58399999999995,
+              "b": 261.65118448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              437
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1307",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 109,
+            "bbox": {
+              "l": 54.0,
+              "t": 255.926,
+              "r": 452.25600000000003,
+              "b": 184.4311844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              315
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1308",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 109,
+            "bbox": {
+              "l": 54.0,
+              "t": 178.70600000000002,
+              "r": 443.73599999999993,
+              "b": 153.5431844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              95
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1309",
+        "parent": {
+          "cref": "#/groups/45"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 109,
+            "bbox": {
+              "l": 54.0,
+              "t": 133.80200000000002,
+              "r": 453.8759999999997,
+              "b": 92.21118448883658,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              223
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1310",
+        "parent": {
+          "cref": "#/groups/45"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 109,
+            "bbox": {
+              "l": 54.0,
+              "t": 87.47000000000003,
+              "r": 421.68000000000006,
+              "b": 61.32318448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              127
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1313",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 110,
+            "bbox": {
+              "l": 423.3659,
+              "t": 678.5101000000001,
+              "r": 428.9259,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1314",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 110,
+            "bbox": {
+              "l": 78.0,
+              "t": 641.0761,
+              "r": 427.9200000000001,
+              "b": 571.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              294
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Complex Domain"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

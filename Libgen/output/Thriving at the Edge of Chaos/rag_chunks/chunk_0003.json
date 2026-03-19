@@ -1,0 +1,99 @@
+{
+  "chunk_id": 3,
+  "text": "The term itself suggests something has gone wrong, but operating at the edge of chaos is actually healthy; scientists have shown that all large and complex systems tend to adapt this way. Whether in nature, society, economics, - or project management - systems must find the right balance between order and flexibility. This is because their survival and success depend on being able to constantly sense and adapt to changes in the environment they operate within.\nIn a business context, operating at the edge of chaos opens up avenues for disruptive innovation, cultural overhaul, and process evolution, all of which help organizations adapt to changing market environments.\nBBVA, Order from Chaos: How to Apply Complexity Theory at Work",
+  "enriched_text": "The Edge of Chaos\nThe term itself suggests something has gone wrong, but operating at the edge of chaos is actually healthy; scientists have shown that all large and complex systems tend to adapt this way. Whether in nature, society, economics, - or project management - systems must find the right balance between order and flexibility. This is because their survival and success depend on being able to constantly sense and adapt to changes in the environment they operate within.\nIn a business context, operating at the edge of chaos opens up avenues for disruptive innovation, cultural overhaul, and process evolution, all of which help organizations adapt to changing market environments.\nBBVA, Order from Chaos: How to Apply Complexity Theory at Work",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/25",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 8,
+            "bbox": {
+              "l": 54.0,
+              "t": 479.512,
+              "r": 442.50000000000006,
+              "b": 379.7931844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              464
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/26",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 8,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 374.512,
+              "r": 441.14400000000006,
+              "b": 334.7931844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              210
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/27",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 8,
+            "bbox": {
+              "l": 106.84800000000001,
+              "t": 329.512,
+              "r": 449.9880000000001,
+              "b": 319.813736903376,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              62
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Edge of Chaos"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

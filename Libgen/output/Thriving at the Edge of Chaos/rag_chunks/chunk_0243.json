@@ -1,0 +1,47 @@
+{
+  "chunk_id": 243,
+  "text": "In an effort to take advantage of valuable new opportunities, more often than not, multi-  project organizations tend to launch projects as soon as they are understood, concurrently with other projects, simultaneously with other new efforts.",
+  "enriched_text": "We Need to Take Advantages of New Opportunities!\nIn an effort to take advantage of valuable new opportunities, more often than not, multi-  project organizations tend to launch projects as soon as they are understood, concurrently with other projects, simultaneously with other new efforts.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1815",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 163,
+            "bbox": {
+              "l": 54.0,
+              "t": 341.0761,
+              "r": 448.30800000000005,
+              "b": 286.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              241
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "We Need to Take Advantages of New Opportunities!"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

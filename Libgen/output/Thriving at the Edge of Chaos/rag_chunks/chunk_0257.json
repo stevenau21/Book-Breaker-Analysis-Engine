@@ -1,0 +1,255 @@
+{
+  "chunk_id": 257,
+  "text": "Typically, you won't want to look more than six months out, and you  should  limit  the  boundaries  to  where  there  is  an  identifiable CCR. When we say 'portfolio throughput', we are specifically\nreferring  to  how  many  project  completions  an  organization  can achieve over a given period of time.\nIn line with CAS principles, getting the CCR wrong initially is not the end of the world - at least you will have some way to pipeline projects, and it will soon become apparent that there is another, more viable CCR.\nWhen you are far from certainty and agreement, rather than meeting endlessly over it trying to pick the right approach, experiment with several approaches. See what happens, see what seems to work and in what context. Over time, you will find a right way for you, or you may find several right ways.\nBrenda Zimmerman, Curt Lindberg, and Paul Plsek, Edgeware: Lessons from Complexity Science for Health Care Leaders (2001, Plexus Institute)\nFor projects, the critical path (the series of steps that determine the minimum time needed for the project) is the primary constraint. No matter how quickly the other tasks get completed, the project cannot be finished any sooner unless the tasks on the critical path can be done sooner. This is obviously not a constraint that can leveraged.\nThe constraint for projects that can be leveraged is the availability of the right types of resources being available at the right time to those tasks on the critical path. Of these resources, typically only one type of those resources will be the most constrained resource. This is called the Critically Constrained Resource (CCR).\nInstead of starting projects as soon as possible, independent of all other projects in the pipeline, the staggering of projects through the resource constraint helps make the interdependency visible for all projects in the pipeline.\nThe next question that we need to answer now is: 'How do we operate the system to achieve maximum throughput?'",
+  "enriched_text": "◾ Limit the timeframe\nTypically, you won't want to look more than six months out, and you  should  limit  the  boundaries  to  where  there  is  an  identifiable CCR. When we say 'portfolio throughput', we are specifically\nreferring  to  how  many  project  completions  an  organization  can achieve over a given period of time.\nIn line with CAS principles, getting the CCR wrong initially is not the end of the world - at least you will have some way to pipeline projects, and it will soon become apparent that there is another, more viable CCR.\nWhen you are far from certainty and agreement, rather than meeting endlessly over it trying to pick the right approach, experiment with several approaches. See what happens, see what seems to work and in what context. Over time, you will find a right way for you, or you may find several right ways.\nBrenda Zimmerman, Curt Lindberg, and Paul Plsek, Edgeware: Lessons from Complexity Science for Health Care Leaders (2001, Plexus Institute)\nFor projects, the critical path (the series of steps that determine the minimum time needed for the project) is the primary constraint. No matter how quickly the other tasks get completed, the project cannot be finished any sooner unless the tasks on the critical path can be done sooner. This is obviously not a constraint that can leveraged.\nThe constraint for projects that can be leveraged is the availability of the right types of resources being available at the right time to those tasks on the critical path. Of these resources, typically only one type of those resources will be the most constrained resource. This is called the Critically Constrained Resource (CCR).\nInstead of starting projects as soon as possible, independent of all other projects in the pipeline, the staggering of projects through the resource constraint helps make the interdependency visible for all projects in the pipeline.\nThe next question that we need to answer now is: 'How do we operate the system to achieve maximum throughput?'",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1899",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 172,
+            "bbox": {
+              "l": 93.99599999999998,
+              "t": 101.0761,
+              "r": 441.84000000000026,
+              "b": 61.357284488836626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              200
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1901",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 173,
+            "bbox": {
+              "l": 94.0,
+              "t": 641.0761,
+              "r": 441.8080000000001,
+              "b": 616.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              106
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1902",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 173,
+            "bbox": {
+              "l": 54.004,
+              "t": 599.0761,
+              "r": 450.0640000000002,
+              "b": 559.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              217
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1903",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 173,
+            "bbox": {
+              "l": 78.00399999999999,
+              "t": 539.0761,
+              "r": 419.3679999999999,
+              "b": 469.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              299
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1904",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 173,
+            "bbox": {
+              "l": 97.75599999999999,
+              "t": 464.07610000000005,
+              "r": 429.29199999999986,
+              "b": 424.3778369033761,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              139
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1905",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 173,
+            "bbox": {
+              "l": 54.00399999999996,
+              "t": 402.07210000000003,
+              "r": 446.36800000000005,
+              "b": 332.3532844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              343
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1906",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 173,
+            "bbox": {
+              "l": 54.00400000000002,
+              "t": 327.07210000000003,
+              "r": 445.73199999999997,
+              "b": 257.3532844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              332
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1907",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 173,
+            "bbox": {
+              "l": 54.004,
+              "t": 252.07210000000003,
+              "r": 442.7680000000002,
+              "b": 197.35328448883672,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              232
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1908",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 173,
+            "bbox": {
+              "l": 54.004,
+              "t": 192.0721000000001,
+              "r": 433.3959999999996,
+              "b": 167.42600909090913,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              110
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "◾ Limit the timeframe"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

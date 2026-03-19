@@ -1,0 +1,99 @@
+{
+  "chunk_id": 320,
+  "text": "TOC seeks to provide a precise and sustained focus on improving the current constraint until it no longer limits throughput, at which point the focus moves to the next constraint. The underlying power of TOC flows from its ability to generate a tremendously strong focus toward a single goal and to removing the principal impediment (the constraint) to achieving more of that goal. 1\nBy doing so, you are releasing management from the natural tendency to try to address everything (in effect, focus on nothing), resulting in a failure to improve. Managing a complex system can be made simpler and more effective by providing managers with a few specific focus areas on which to focus - maximizing performance in the areas of key constraints. 2\nA constraint is a positive, not a negative. It is an opportunity for management to focus on what matters, instead of wasting their time focusing on everything.",
+  "enriched_text": "Leverage Constraints\nTOC seeks to provide a precise and sustained focus on improving the current constraint until it no longer limits throughput, at which point the focus moves to the next constraint. The underlying power of TOC flows from its ability to generate a tremendously strong focus toward a single goal and to removing the principal impediment (the constraint) to achieving more of that goal. 1\nBy doing so, you are releasing management from the natural tendency to try to address everything (in effect, focus on nothing), resulting in a failure to improve. Managing a complex system can be made simpler and more effective by providing managers with a few specific focus areas on which to focus - maximizing performance in the areas of key constraints. 2\nA constraint is a positive, not a negative. It is an opportunity for management to focus on what matters, instead of wasting their time focusing on everything.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2422",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 221,
+            "bbox": {
+              "l": 54.0,
+              "t": 611.1506999999999,
+              "r": 452.88000000000005,
+              "b": 526.4318844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              383
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2423",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 221,
+            "bbox": {
+              "l": 54.0,
+              "t": 521.1506999999999,
+              "r": 449.00399999999996,
+              "b": 451.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              359
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2424",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 221,
+            "bbox": {
+              "l": 54.0,
+              "t": 446.1507,
+              "r": 407.9640000000001,
+              "b": 406.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              159
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Leverage Constraints"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

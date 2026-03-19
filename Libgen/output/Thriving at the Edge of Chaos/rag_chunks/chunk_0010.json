@@ -1,0 +1,99 @@
+{
+  "chunk_id": 10,
+  "text": "Every kind of management is based on an accepted worldview, or paradigm. We just operate under that paradigm and try to optimize it by, for example, sending more people to training, or hiring better project managers. These things may give you a small boost in production, but they are not going to be game changers for your organization.\nAt some point, we cannot get better within the paradigm anymore. That's why, for example, all project management systems look so much the same.\nThis is when we are given a choice: we can either accept that we have reached the end of the line and stay within that paradigm. Or we can shift the paradigm.",
+  "enriched_text": "The Impact of Paradigms\nEvery kind of management is based on an accepted worldview, or paradigm. We just operate under that paradigm and try to optimize it by, for example, sending more people to training, or hiring better project managers. These things may give you a small boost in production, but they are not going to be game changers for your organization.\nAt some point, we cannot get better within the paradigm anymore. That's why, for example, all project management systems look so much the same.\nThis is when we are given a choice: we can either accept that we have reached the end of the line and stay within that paradigm. Or we can shift the paradigm.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/211",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 23,
+            "bbox": {
+              "l": 54.0,
+              "t": 611.1506999999999,
+              "r": 452.9639999999998,
+              "b": 541.4318844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              337
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/212",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 23,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 536.1506999999999,
+              "r": 450.792,
+              "b": 511.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              143
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/213",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 23,
+            "bbox": {
+              "l": 54.0,
+              "t": 506.1507,
+              "r": 441.82800000000003,
+              "b": 466.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              158
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Impact of Paradigms"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

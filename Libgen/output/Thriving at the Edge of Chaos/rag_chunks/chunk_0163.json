@@ -1,0 +1,47 @@
+{
+  "chunk_id": 163,
+  "text": "With the increase in knowledge, there is a 'clockwise shift' from chaotic through complex and complicated to simple. Similarly, a build-  up of biases complacency, or lack of maintenance can cause a 'catastrophic failure': a clockwise movement from simple to chaotic. There can be counterclockwise movement as people die and knowledge is forgotten, or as new generations question the rules; and a counter-  clockwise push from chaotic to simple can occur when a lack of order causes rules to be imposed suddenly. 5",
+  "enriched_text": "Domain Shift\nWith the increase in knowledge, there is a 'clockwise shift' from chaotic through complex and complicated to simple. Similarly, a build-  up of biases complacency, or lack of maintenance can cause a 'catastrophic failure': a clockwise movement from simple to chaotic. There can be counterclockwise movement as people die and knowledge is forgotten, or as new generations question the rules; and a counter-  clockwise push from chaotic to simple can occur when a lack of order causes rules to be imposed suddenly. 5",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1275",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 105,
+            "bbox": {
+              "l": 54.0,
+              "t": 296.712,
+              "r": 442.056,
+              "b": 181.99318448883662,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              514
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Domain Shift"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

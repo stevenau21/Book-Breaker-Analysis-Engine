@@ -1,0 +1,333 @@
+{
+  "chunk_id": 315,
+  "text": "Buffer management frees up management time to manage only the few important things that are momentarily causing significant buffer impact, rather than the much larger quantity of items for which no management involvement is required. It also provides focus for schedule management, avoids unnecessary distraction, and allows recovery planning to take place when needed, but well before the project is in trouble. Armed with advanced knowledge of schedule risk, managers can proactively adjust priorities and resource assignments to ensure timely project delivery.\nBuffers provide a project manager with the following:\n- ◾ A  simple,  objective  measure  of  project  progress  relative  to  the committed project date - at any time.\n- ◾ A simple, objective measure of project health.\n- ◾ A simple rule for triggering - and not triggering - corrective action.\n- ◾ The ability to prioritize tasks objectively - both within and across projects.\n- ◾ Automated status collection.\nAlways visible safety contingency:\n- ◾ Elimination of persisting ''90 percent complete' syndrome.\n- ◾ Less likelihood of late-  emerging issues.\n- ◾ Provides a combined view of progress and contingency.\n- ◾ Trends provide early warning.",
+  "enriched_text": "Buffer Management Enables the Project Manager\nBuffer management frees up management time to manage only the few important things that are momentarily causing significant buffer impact, rather than the much larger quantity of items for which no management involvement is required. It also provides focus for schedule management, avoids unnecessary distraction, and allows recovery planning to take place when needed, but well before the project is in trouble. Armed with advanced knowledge of schedule risk, managers can proactively adjust priorities and resource assignments to ensure timely project delivery.\nBuffers provide a project manager with the following:\n- ◾ A  simple,  objective  measure  of  project  progress  relative  to  the committed project date - at any time.\n- ◾ A simple, objective measure of project health.\n- ◾ A simple rule for triggering - and not triggering - corrective action.\n- ◾ The ability to prioritize tasks objectively - both within and across projects.\n- ◾ Automated status collection.\nAlways visible safety contingency:\n- ◾ Elimination of persisting ''90 percent complete' syndrome.\n- ◾ Less likelihood of late-  emerging issues.\n- ◾ Provides a combined view of progress and contingency.\n- ◾ Trends provide early warning.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2379",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 217,
+            "bbox": {
+              "l": 54.0,
+              "t": 551.0761,
+              "r": 434.1599999999999,
+              "b": 436.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              563
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2380",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 217,
+            "bbox": {
+              "l": 69.0,
+              "t": 431.07610000000005,
+              "r": 344.0520000000001,
+              "b": 421.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              53
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2381",
+        "parent": {
+          "cref": "#/groups/118"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 217,
+            "bbox": {
+              "l": 54.0,
+              "t": 402.06010000000003,
+              "r": 429.876,
+              "b": 376.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              112
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2382",
+        "parent": {
+          "cref": "#/groups/118"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 217,
+            "bbox": {
+              "l": 54.0,
+              "t": 372.06010000000003,
+              "r": 315.3600000000001,
+              "b": 361.039764921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              48
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2383",
+        "parent": {
+          "cref": "#/groups/118"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 217,
+            "bbox": {
+              "l": 54.0,
+              "t": 357.06010000000003,
+              "r": 418.91999999999985,
+              "b": 346.039764921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              72
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2384",
+        "parent": {
+          "cref": "#/groups/118"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 217,
+            "bbox": {
+              "l": 54.0,
+              "t": 342.06010000000003,
+              "r": 420.48000000000025,
+              "b": 316.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              80
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2385",
+        "parent": {
+          "cref": "#/groups/118"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 217,
+            "bbox": {
+              "l": 54.0,
+              "t": 312.06010000000003,
+              "r": 223.68000000000012,
+              "b": 301.039764921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              30
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2386",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 217,
+            "bbox": {
+              "l": 54.0,
+              "t": 284.07610000000005,
+              "r": 227.50799999999995,
+              "b": 274.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              34
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2387",
+        "parent": {
+          "cref": "#/groups/119"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 217,
+            "bbox": {
+              "l": 54.0,
+              "t": 255.06010000000003,
+              "r": 382.8000000000002,
+              "b": 244.03976492146597,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              60
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2388",
+        "parent": {
+          "cref": "#/groups/119"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 217,
+            "bbox": {
+              "l": 54.0,
+              "t": 240.06010000000003,
+              "r": 280.5600000000001,
+              "b": 229.03976492146597,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              44
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2389",
+        "parent": {
+          "cref": "#/groups/119"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 217,
+            "bbox": {
+              "l": 54.0,
+              "t": 225.06010000000003,
+              "r": 371.352,
+              "b": 214.03976492146597,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              55
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2390",
+        "parent": {
+          "cref": "#/groups/119"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 217,
+            "bbox": {
+              "l": 54.0,
+              "t": 210.06010000000003,
+              "r": 234.48000000000005,
+              "b": 199.03976492146603,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              31
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Buffer Management Enables the Project Manager"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

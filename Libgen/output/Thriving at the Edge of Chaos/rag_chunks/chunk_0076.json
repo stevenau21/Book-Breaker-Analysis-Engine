@@ -1,0 +1,87 @@
+{
+  "chunk_id": 76,
+  "text": "If you are treated like a cog in a wheel, you feel lost in the organizations of which you are a part.\n'When asked what they do for a living,' Peter Senge writes in The Fifth Dimension , most people describe the tasks they perform every day, not the purpose of the greater enterprise in which they take part. Most see themselves within a 'system' over which they have little or no influence. They 'do their job,' put in their time, and try to cope with the forces outside of their control.",
+  "enriched_text": "The Feeling of Isolation\nIf you are treated like a cog in a wheel, you feel lost in the organizations of which you are a part.\n'When asked what they do for a living,' Peter Senge writes in The Fifth Dimension , most people describe the tasks they perform every day, not the purpose of the greater enterprise in which they take part. Most see themselves within a 'system' over which they have little or no influence. They 'do their job,' put in their time, and try to cope with the forces outside of their control.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/491",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 48,
+            "bbox": {
+              "l": 54.0,
+              "t": 494.3231,
+              "r": 446.8440000000001,
+              "b": 469.4722844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              101
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/492",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 48,
+            "bbox": {
+              "l": 54.0,
+              "t": 464.0591,
+              "r": 437.66400000000016,
+              "b": 439.2082844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              83
+            ]
+          },
+          {
+            "page_no": 48,
+            "bbox": {
+              "l": 78.0,
+              "t": 418.7951,
+              "r": 422.532,
+              "b": 348.54828448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              84,
+              386
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Feeling of Isolation"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

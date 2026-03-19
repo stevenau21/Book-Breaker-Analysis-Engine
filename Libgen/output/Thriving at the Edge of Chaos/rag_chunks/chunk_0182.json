@@ -1,0 +1,47 @@
+{
+  "chunk_id": 182,
+  "text": "1.    Q&A on the Book Enterprise Agility. infoq.com. www.infoq.com/articles/ book-  review-enterprise-  agility.",
+  "enriched_text": "Note\n1.    Q&A on the Book Enterprise Agility. infoq.com. www.infoq.com/articles/ book-  review-enterprise-  agility.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1415",
+        "parent": {
+          "cref": "#/groups/55"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 118,
+            "bbox": {
+              "l": 76.0,
+              "t": 218.88599999999997,
+              "r": 439.14300000000026,
+              "b": 195.9740857814336,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              112
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Note"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "chunk_id": 289,
+  "text": "In this case, the fever chart gives earlier leading signals than the other buffer penetration diagrams, because it is based on buffer burn rate, not on buffer consumption. This way the fever chart will give you a very early leading signal. In practice, you should look for a 'heads-  up' on the fever chart\n◾\n(buffer burn rate), and then for the confirmation on the other charts (buffer consumption). An integrated view shows the buffer consumption drawn as a thermometer on the Y axis of the fever chart: this gives you both signals in the same diagram. 4\nThis is extremely powerful, especially because management can set the size of each zone based on past performance, inherent variability of the project, etc. Setting the size of each zone will in some regards define the degree of management involvement in the project.\nManagement should vary the percentages of buffer which fall into each segment using prior data from similar projects. If the project has a lot of uncertainty and as a result is deemed to be at a high risk of missing the schedule, management should drive the actions of the team by increasing the percentage of buffer which falls into the act or watch and plan segments. Defining the red, yellow, and green zones of projects' buffers is one of the high leverage controls which buffer management gives to project managers and senior management because the zones of the buffers can motivate the team's actions.\n- ◾ The more time you have to respond to a delay, a problem, a change, a mistake, whatever, the more options you have, the more resources you can bring to bear on it, etc.\n- ◾ When we have early warning about these things the chances of finding a solution or work-  around are far greater. No one would dream of building a military base without a radar system to provide advance warning of a threat. It would be too vulnerable and it's unlikely it would survive. Running our mission critical projects without early-  warning radar is just as dangerous. By the time we can see it, it's probably too late to do much about it. 5\n- ◾ It is not responding after the problem has done damage; it is to find the area of risk and respond before the damage occurs.",
+  "enriched_text": "Early Warning\nIn this case, the fever chart gives earlier leading signals than the other buffer penetration diagrams, because it is based on buffer burn rate, not on buffer consumption. This way the fever chart will give you a very early leading signal. In practice, you should look for a 'heads-  up' on the fever chart\n◾\n(buffer burn rate), and then for the confirmation on the other charts (buffer consumption). An integrated view shows the buffer consumption drawn as a thermometer on the Y axis of the fever chart: this gives you both signals in the same diagram. 4\nThis is extremely powerful, especially because management can set the size of each zone based on past performance, inherent variability of the project, etc. Setting the size of each zone will in some regards define the degree of management involvement in the project.\nManagement should vary the percentages of buffer which fall into each segment using prior data from similar projects. If the project has a lot of uncertainty and as a result is deemed to be at a high risk of missing the schedule, management should drive the actions of the team by increasing the percentage of buffer which falls into the act or watch and plan segments. Defining the red, yellow, and green zones of projects' buffers is one of the high leverage controls which buffer management gives to project managers and senior management because the zones of the buffers can motivate the team's actions.\n- ◾ The more time you have to respond to a delay, a problem, a change, a mistake, whatever, the more options you have, the more resources you can bring to bear on it, etc.\n- ◾ When we have early warning about these things the chances of finding a solution or work-  around are far greater. No one would dream of building a military base without a radar system to provide advance warning of a threat. It would be too vulnerable and it's unlikely it would survive. Running our mission critical projects without early-  warning radar is just as dangerous. By the time we can see it, it's probably too late to do much about it. 5\n- ◾ It is not responding after the problem has done damage; it is to find the area of risk and respond before the damage occurs.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2195",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 201,
+            "bbox": {
+              "l": 54.0,
+              "t": 326.0502,
+              "r": 452.1600000000002,
+              "b": 271.3313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              306
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2198",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 202,
+            "bbox": {
+              "l": 418.5133,
+              "t": 678.5101000000001,
+              "r": 424.0733,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2199",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 202,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 451.46400000000006,
+              "b": 586.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              247
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2200",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 202,
+            "bbox": {
+              "l": 54.0,
+              "t": 581.0761,
+              "r": 441.17999999999995,
+              "b": 526.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              267
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2201",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 202,
+            "bbox": {
+              "l": 54.0,
+              "t": 521.0761,
+              "r": 453.65999999999985,
+              "b": 391.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              607
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2202",
+        "parent": {
+          "cref": "#/groups/101"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 202,
+            "bbox": {
+              "l": 54.0,
+              "t": 372.06010000000003,
+              "r": 429.8880000000001,
+              "b": 331.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              169
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2203",
+        "parent": {
+          "cref": "#/groups/101"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 202,
+            "bbox": {
+              "l": 54.0,
+              "t": 327.06010000000003,
+              "r": 416.64000000000055,
+              "b": 211.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              451
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2204",
+        "parent": {
+          "cref": "#/groups/101"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 202,
+            "bbox": {
+              "l": 54.0,
+              "t": 207.06010000000003,
+              "r": 412.524,
+              "b": 181.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              126
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Early Warning"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

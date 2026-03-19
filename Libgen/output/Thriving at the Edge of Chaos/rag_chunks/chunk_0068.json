@@ -1,0 +1,203 @@
+{
+  "chunk_id": 68,
+  "text": "All problems result from the mismatch between how the realworld systems work and how we think they work.\n- Derek Cabrera and Laura Cabrera, Systems Thinking Made Simple\nWithin a decade of the publication of Taylor's book, new developments in physics - Einstein's relativity theory and quantum mechanics - suggested that at the extremes of space and time, from the universe in its entirety\nto subatomic particles, the laws of Newtonian physics broke down. And more recently, scientists have extended that message of uncertainty and unpredictability to the everyday world.\nWhether we are talking about stock markets, computer networks, or biological organisms, individual parts only make sense when we remember that they are part of larger wholes. And perhaps more importantly, those wholes can take on behaviors that are strikingly different from those of their pieces.\nThanks to this revolutionary perspective, we can finally transcend the limits of reductionism and discover crucial new ideas. As Donnella Meadows puts it:\nLet's face it. The universe is messy. It is nonlinear, turbulent, and chaotic. It is dynamic. It spends its time in transient behavior on its way to somewhere else, not in mathematically neat equilibria. It self-  organizes and evolves. It creates diversity, not uniformity. That's what makes the world interesting, that's what makes it beautiful, and that's what makes it work.",
+  "enriched_text": "The Current Paradigm Falls Apart\nAll problems result from the mismatch between how the realworld systems work and how we think they work.\n- Derek Cabrera and Laura Cabrera, Systems Thinking Made Simple\nWithin a decade of the publication of Taylor's book, new developments in physics - Einstein's relativity theory and quantum mechanics - suggested that at the extremes of space and time, from the universe in its entirety\nto subatomic particles, the laws of Newtonian physics broke down. And more recently, scientists have extended that message of uncertainty and unpredictability to the everyday world.\nWhether we are talking about stock markets, computer networks, or biological organisms, individual parts only make sense when we remember that they are part of larger wholes. And perhaps more importantly, those wholes can take on behaviors that are strikingly different from those of their pieces.\nThanks to this revolutionary perspective, we can finally transcend the limits of reductionism and discover crucial new ideas. As Donnella Meadows puts it:\nLet's face it. The universe is messy. It is nonlinear, turbulent, and chaotic. It is dynamic. It spends its time in transient behavior on its way to somewhere else, not in mathematically neat equilibria. It self-  organizes and evolves. It creates diversity, not uniformity. That's what makes the world interesting, that's what makes it beautiful, and that's what makes it work.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/462",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 45,
+            "bbox": {
+              "l": 78.0,
+              "t": 163.0761,
+              "r": 401.76,
+              "b": 138.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              104
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/463",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 45,
+            "bbox": {
+              "l": 73.8,
+              "t": 133.0761,
+              "r": 426.012,
+              "b": 123.37783690337596,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              63
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/464",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 45,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 101.07209999999998,
+              "r": 438.75600000000003,
+              "b": 61.35328448883672,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              219
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/466",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 46,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 427.27200000000016,
+              "b": 601.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              181
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/467",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 46,
+            "bbox": {
+              "l": 54.0,
+              "t": 596.0761,
+              "r": 441.82799999999986,
+              "b": 526.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              297
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/468",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 46,
+            "bbox": {
+              "l": 54.0,
+              "t": 521.0761,
+              "r": 453.20400000000006,
+              "b": 481.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              154
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/469",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 46,
+            "bbox": {
+              "l": 78.0,
+              "t": 461.07610000000005,
+              "r": 429.7080000000001,
+              "b": 376.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              378
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Current Paradigm Falls Apart"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

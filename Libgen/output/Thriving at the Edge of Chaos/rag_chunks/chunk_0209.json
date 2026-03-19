@@ -1,0 +1,229 @@
+{
+  "chunk_id": 209,
+  "text": "Even very high degrees of certainty about individual elements mean very little in terms of overall certainty. If we apply the rule of compound probability to the rest of the entire project, the answer gets much worse.\nJust because each task has enough safety to ensure that there is a 95 percent chance of being on time, the probability of the project being late is not 95 percent.\nFor example:\n1. If we set our estimates so that we are 90 percent sure that any one task will be completed on time;\n2. If we have 20 tasks in our project;\n3. The probability that all the tasks will be on time is: 0.920 = 12%;\n4. For 50 tasks, the probability of all tasks on time is: 0.950 = 1%.\n5. So, for 50 tasks, there is a 99 percent probability of being late because at least one task will be late. Of course, it's feasible that the time will be made up by later tasks, but given Student Syndrome and Parkinson's Law, this is unlikely.",
+  "enriched_text": "The Impact of Task Padding is Much Worse than You Think\nEven very high degrees of certainty about individual elements mean very little in terms of overall certainty. If we apply the rule of compound probability to the rest of the entire project, the answer gets much worse.\nJust because each task has enough safety to ensure that there is a 95 percent chance of being on time, the probability of the project being late is not 95 percent.\nFor example:\n1. If we set our estimates so that we are 90 percent sure that any one task will be completed on time;\n2. If we have 20 tasks in our project;\n3. The probability that all the tasks will be on time is: 0.920 = 12%;\n4. For 50 tasks, the probability of all tasks on time is: 0.950 = 1%.\n5. So, for 50 tasks, there is a 99 percent probability of being late because at least one task will be late. Of course, it's feasible that the time will be made up by later tasks, but given Student Syndrome and Parkinson's Law, this is unlikely.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1571",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 136,
+            "bbox": {
+              "l": 54.0,
+              "t": 536.0761,
+              "r": 432.54,
+              "b": 496.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              217
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1572",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 136,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 491.07610000000005,
+              "r": 445.212,
+              "b": 451.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              163
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1573",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 136,
+            "bbox": {
+              "l": 69.0,
+              "t": 446.07610000000005,
+              "r": 135.43200000000002,
+              "b": 436.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1574",
+        "parent": {
+          "cref": "#/groups/65"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 136,
+            "bbox": {
+              "l": 63.996,
+              "t": 416.0761,
+              "r": 453.9000000000001,
+              "b": 391.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              102
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1575",
+        "parent": {
+          "cref": "#/groups/65"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 136,
+            "bbox": {
+              "l": 63.996,
+              "t": 386.0761,
+              "r": 255.1200000000001,
+              "b": 376.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              38
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1576",
+        "parent": {
+          "cref": "#/groups/65"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 136,
+            "bbox": {
+              "l": 63.996,
+              "t": 371.0761,
+              "r": 412.08000000000004,
+              "b": 361.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              70
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1577",
+        "parent": {
+          "cref": "#/groups/65"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 136,
+            "bbox": {
+              "l": 63.996,
+              "t": 356.0761,
+              "r": 403.44000000000005,
+              "b": 346.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              69
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1578",
+        "parent": {
+          "cref": "#/groups/65"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 136,
+            "bbox": {
+              "l": 63.995999999999995,
+              "t": 341.07610000000005,
+              "r": 415.8119999999998,
+              "b": 286.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              245
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Impact of Task Padding is Much Worse than You Think"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

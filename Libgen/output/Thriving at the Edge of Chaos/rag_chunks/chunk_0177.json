@@ -1,0 +1,281 @@
+{
+  "chunk_id": 177,
+  "text": "Any work that involves more than one person has a flow. This flow of work is organized in a process.\n- ◾ A process is an operationally independent series of steps.\n- ◾ Since they exist independently of each other, processes can be maintained independently.\n- ◾ Processes can be assembled in any combination, like a set of Lego blocks.\n- ◾ Any process can be a parent or child process in a hierarchy of processes.\n- ◾ The process has an estimated duration. This is the sum of the longest series of step durations in the process.\n- ◾ Processes are triggered by an event (e.g. manual execution, the completion of a previous process, a database update, etc.).\n- ◾ Process names reflect the deliverable of the process (e.g. Packaging , Engineering ).\n- ◾ The people assigned to the steps in a process are collectively responsible as a team for the successful completion of the process.\n- ◾ Processes support the full spectrum of structure, from fully structured to ad hoc, as well as providing the ability to mix and match process types as needed.",
+  "enriched_text": "The Flow of Work\nAny work that involves more than one person has a flow. This flow of work is organized in a process.\n- ◾ A process is an operationally independent series of steps.\n- ◾ Since they exist independently of each other, processes can be maintained independently.\n- ◾ Processes can be assembled in any combination, like a set of Lego blocks.\n- ◾ Any process can be a parent or child process in a hierarchy of processes.\n- ◾ The process has an estimated duration. This is the sum of the longest series of step durations in the process.\n- ◾ Processes are triggered by an event (e.g. manual execution, the completion of a previous process, a database update, etc.).\n- ◾ Process names reflect the deliverable of the process (e.g. Packaging , Engineering ).\n- ◾ The people assigned to the steps in a process are collectively responsible as a team for the successful completion of the process.\n- ◾ Processes support the full spectrum of structure, from fully structured to ad hoc, as well as providing the ability to mix and match process types as needed.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1385",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 115,
+            "bbox": {
+              "l": 54.0,
+              "t": 615.2502,
+              "r": 449.2680000000001,
+              "b": 590.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              100
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1386",
+        "parent": {
+          "cref": "#/groups/52"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 115,
+            "bbox": {
+              "l": 54.0,
+              "t": 571.2342,
+              "r": 376.32000000000016,
+              "b": 560.213864921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              60
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1387",
+        "parent": {
+          "cref": "#/groups/52"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 115,
+            "bbox": {
+              "l": 54.0,
+              "t": 556.2342,
+              "r": 408.00000000000006,
+              "b": 530.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              90
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1388",
+        "parent": {
+          "cref": "#/groups/52"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 115,
+            "bbox": {
+              "l": 54.0,
+              "t": 526.2342,
+              "r": 427.44000000000005,
+              "b": 500.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              75
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1389",
+        "parent": {
+          "cref": "#/groups/52"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 115,
+            "bbox": {
+              "l": 54.0,
+              "t": 496.2342,
+              "r": 405.36,
+              "b": 470.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              75
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1390",
+        "parent": {
+          "cref": "#/groups/52"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 115,
+            "bbox": {
+              "l": 54.0,
+              "t": 466.2342,
+              "r": 401.04000000000013,
+              "b": 440.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              112
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1391",
+        "parent": {
+          "cref": "#/groups/52"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 115,
+            "bbox": {
+              "l": 54.0,
+              "t": 436.2342,
+              "r": 411.1200000000001,
+              "b": 410.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              125
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1392",
+        "parent": {
+          "cref": "#/groups/52"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 115,
+            "bbox": {
+              "l": 54.0,
+              "t": 406.2342,
+              "r": 376.80000000000007,
+              "b": 380.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              87
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1393",
+        "parent": {
+          "cref": "#/groups/52"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 115,
+            "bbox": {
+              "l": 54.0,
+              "t": 376.2342,
+              "r": 425.2800000000002,
+              "b": 350.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              132
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1394",
+        "parent": {
+          "cref": "#/groups/52"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 115,
+            "bbox": {
+              "l": 54.0,
+              "t": 346.2342,
+              "r": 412.08000000000015,
+              "b": 305.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              159
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Flow of Work"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

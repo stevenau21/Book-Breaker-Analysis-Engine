@@ -1,0 +1,151 @@
+{
+  "chunk_id": 157,
+  "text": "The complicated ('knowable') domain is characterized by the following attributes:\n- ◾ The links between cause and effect are less apparent and not self-  evident but are able to be uncovered.\n- ◾ Complicated activities are predictable and repeatable. They require blueprints, detailed organizational mechanisms, and checklists.\n- ◾ You determine what possible practices would be appropriate for dealing with the situation and then, having selected one (based, perhaps, on the availability of experts in that particular domain), you then implement and execute this practice. 2\n- ◾ Because ordered systems display predictable outcomes, we can more or less design solutions that have a good chance of working. We just need to understand the system well enough and enlist the right experts if it's unclear what to do. Once we have a solution, it will be transferable from one context to another (e.g. designing and building a car).",
+  "enriched_text": "The Complicated Domain\nThe complicated ('knowable') domain is characterized by the following attributes:\n- ◾ The links between cause and effect are less apparent and not self-  evident but are able to be uncovered.\n- ◾ Complicated activities are predictable and repeatable. They require blueprints, detailed organizational mechanisms, and checklists.\n- ◾ You determine what possible practices would be appropriate for dealing with the situation and then, having selected one (based, perhaps, on the availability of experts in that particular domain), you then implement and execute this practice. 2\n- ◾ Because ordered systems display predictable outcomes, we can more or less design solutions that have a good chance of working. We just need to understand the system well enough and enlist the right experts if it's unclear what to do. Once we have a solution, it will be transferable from one context to another (e.g. designing and building a car).",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1235",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 101,
+            "bbox": {
+              "l": 54.0,
+              "t": 312.0761,
+              "r": 426.792,
+              "b": 287.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              81
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1236",
+        "parent": {
+          "cref": "#/groups/40"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 101,
+            "bbox": {
+              "l": 54.0,
+              "t": 268.0601,
+              "r": 453.84000000000003,
+              "b": 242.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              107
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1237",
+        "parent": {
+          "cref": "#/groups/40"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 101,
+            "bbox": {
+              "l": 54.0,
+              "t": 238.06010000000003,
+              "r": 429.12000000000006,
+              "b": 212.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              133
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1238",
+        "parent": {
+          "cref": "#/groups/40"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 101,
+            "bbox": {
+              "l": 54.0,
+              "t": 208.06010000000003,
+              "r": 417.84000000000003,
+              "b": 152.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              245
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1239",
+        "parent": {
+          "cref": "#/groups/40"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 101,
+            "bbox": {
+              "l": 54.0,
+              "t": 148.06010000000003,
+              "r": 428.1600000000002,
+              "b": 62.357284488836626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              349
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Complicated Domain"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

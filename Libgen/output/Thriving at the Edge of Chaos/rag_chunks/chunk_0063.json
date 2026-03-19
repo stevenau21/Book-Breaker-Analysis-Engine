@@ -1,0 +1,73 @@
+{
+  "chunk_id": 63,
+  "text": "Since the time of the Renaissance, the predominant metaphor of science has been that of the machine. Scientists of the time described the universe as a grand clockwork. The planets spun around the Sun in predictable orbits and physical bodies moved in trajectories that could be described with the precision of mathematics. In this universe, the outcome of an action is predictable and repeatable, and outcomes (outputs) scale in proportion to inputs (i.e. more effort results in a larger or quicker output).\nThe goal of science was to reduce the world to its piece parts, to understand those parts, and then put them back together in new ways to make new things. And if we worked on the parts of these machines and made each part work better, then the whole would work better. This is called reductionism .",
+  "enriched_text": "Newtonianism\nSince the time of the Renaissance, the predominant metaphor of science has been that of the machine. Scientists of the time described the universe as a grand clockwork. The planets spun around the Sun in predictable orbits and physical bodies moved in trajectories that could be described with the precision of mathematics. In this universe, the outcome of an action is predictable and repeatable, and outcomes (outputs) scale in proportion to inputs (i.e. more effort results in a larger or quicker output).\nThe goal of science was to reduce the world to its piece parts, to understand those parts, and then put them back together in new ways to make new things. And if we worked on the parts of these machines and made each part work better, then the whole would work better. This is called reductionism .",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/422",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 42,
+            "bbox": {
+              "l": 54.0,
+              "t": 615.2502,
+              "r": 450.13199999999995,
+              "b": 515.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              508
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/423",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 42,
+            "bbox": {
+              "l": 54.0,
+              "t": 510.2502,
+              "r": 433.41600000000005,
+              "b": 440.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              298
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Newtonianism"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

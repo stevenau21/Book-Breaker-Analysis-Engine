@@ -1,0 +1,229 @@
+{
+  "chunk_id": 317,
+  "text": "1.    Buffer Management and Risk Management in the Theory of. … https://chronologist.com/blog/2012-10-04/buffer-  management-andrisk-management-  in-TOC/ .\n2.    Buffer Management and Risk Management in the Theory of. … https://chronologist.com/blog/2012-10-04/buffer-  management-andrisk-management-  in-TOC/ .\n3.    Visual Portfolio Management - The TameFlow Chronologist. https:// chronologist.com/blog/2014-11-25/visual-  portfolio-management/ .\n4.    How to Draw Buffer Fever Charts - The TameFlow Chronologist. https://chronologist.com/blog/2017-03-30/how-  to-draw-  bufferfever-  charts/ .\n5.    Why Critical Chain 'Works' - Viable Vision. www.myviablevision. com/critical-  chain-works/ .\n6.    Buffer Management and Risk Management in the Theory of. … https://chronologist.com/blog/2012-10-04/buffer-  managementand-  risk-management-  in-TOC/ .\n7.    Buffer Management and Risk Management in the Theory of. … https://chronologist.com/blog/2012-10-04/buffer-  managementand-  risk-management-  in-TOC/ .\n◾",
+  "enriched_text": "Notes\n1.    Buffer Management and Risk Management in the Theory of. … https://chronologist.com/blog/2012-10-04/buffer-  management-andrisk-management-  in-TOC/ .\n2.    Buffer Management and Risk Management in the Theory of. … https://chronologist.com/blog/2012-10-04/buffer-  management-andrisk-management-  in-TOC/ .\n3.    Visual Portfolio Management - The TameFlow Chronologist. https:// chronologist.com/blog/2014-11-25/visual-  portfolio-management/ .\n4.    How to Draw Buffer Fever Charts - The TameFlow Chronologist. https://chronologist.com/blog/2017-03-30/how-  to-draw-  bufferfever-  charts/ .\n5.    Why Critical Chain 'Works' - Viable Vision. www.myviablevision. com/critical-  chain-works/ .\n6.    Buffer Management and Risk Management in the Theory of. … https://chronologist.com/blog/2012-10-04/buffer-  managementand-  risk-management-  in-TOC/ .\n7.    Buffer Management and Risk Management in the Theory of. … https://chronologist.com/blog/2012-10-04/buffer-  managementand-  risk-management-  in-TOC/ .\n◾",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2398",
+        "parent": {
+          "cref": "#/groups/120"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 218,
+            "bbox": {
+              "l": 69.0,
+              "t": 351.1507,
+              "r": 433.704,
+              "b": 311.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              155
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2399",
+        "parent": {
+          "cref": "#/groups/120"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 218,
+            "bbox": {
+              "l": 68.988,
+              "t": 306.1507,
+              "r": 433.69199999999995,
+              "b": 266.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              155
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2400",
+        "parent": {
+          "cref": "#/groups/120"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 218,
+            "bbox": {
+              "l": 68.976,
+              "t": 261.1507,
+              "r": 437.90400000000017,
+              "b": 236.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              137
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2401",
+        "parent": {
+          "cref": "#/groups/120"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 218,
+            "bbox": {
+              "l": 68.976,
+              "t": 231.15069999999997,
+              "r": 431.12399999999997,
+              "b": 191.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              147
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2402",
+        "parent": {
+          "cref": "#/groups/120"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 218,
+            "bbox": {
+              "l": 68.976,
+              "t": 186.15069999999992,
+              "r": 428.23200000000014,
+              "b": 161.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              99
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2403",
+        "parent": {
+          "cref": "#/groups/120"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 218,
+            "bbox": {
+              "l": 68.976,
+              "t": 156.15069999999992,
+              "r": 421.91999999999996,
+              "b": 116.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              157
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2404",
+        "parent": {
+          "cref": "#/groups/120"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 218,
+            "bbox": {
+              "l": 68.964,
+              "t": 111.15069999999992,
+              "r": 421.90799999999996,
+              "b": 71.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              157
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2405",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 218,
+            "bbox": {
+              "l": 418.6003,
+              "t": 678.5101000000001,
+              "r": 424.1603,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Notes"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

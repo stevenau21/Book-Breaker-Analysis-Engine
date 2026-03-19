@@ -1,0 +1,125 @@
+{
+  "chunk_id": 130,
+  "text": "A complexity mindset recognizes that complexity creates both challenges and opportunities. It also creates an avenue for competitive advantage. If for no other reason, this should be more than enough motivation to develop a complexity mindset\nRick Nason, It's not complicated: The Art and Science of Complexity in Business\nIf we identify a problem we are trying to solve as a CAS, we need to accept the properties of a CAS rather than fight them. Applying CAS concepts suggests that a different approach should be taken to managing work, where we give up more control to the edges of the system, facilitate selforganization, accept sub-  optimization, and tolerate a degree of chaos where we let things play out instead of trying to control them.\nIn order to do this, we must adopt a complexity mindset. A complexity mindset is simply a mindset that accepts that complexity exists, accepts that complexity needs to be accounted for, and accepts that there are certain limitations on what can be controlled in complex situations. Furthermore, and perhaps most importantly, a complexity mindset embraces complexity and the challenges and opportunities that come with dealing with it. 14",
+  "enriched_text": "Adopting a Complexity Mindset\nA complexity mindset recognizes that complexity creates both challenges and opportunities. It also creates an avenue for competitive advantage. If for no other reason, this should be more than enough motivation to develop a complexity mindset\nRick Nason, It's not complicated: The Art and Science of Complexity in Business\nIf we identify a problem we are trying to solve as a CAS, we need to accept the properties of a CAS rather than fight them. Applying CAS concepts suggests that a different approach should be taken to managing work, where we give up more control to the edges of the system, facilitate selforganization, accept sub-  optimization, and tolerate a degree of chaos where we let things play out instead of trying to control them.\nIn order to do this, we must adopt a complexity mindset. A complexity mindset is simply a mindset that accepts that complexity exists, accepts that complexity needs to be accounted for, and accepts that there are certain limitations on what can be controlled in complex situations. Furthermore, and perhaps most importantly, a complexity mindset embraces complexity and the challenges and opportunities that come with dealing with it. 14",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1059",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 87,
+            "bbox": {
+              "l": 78.0,
+              "t": 611.1506999999999,
+              "r": 427.2000000000001,
+              "b": 556.4318844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              242
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1060",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 87,
+            "bbox": {
+              "l": 152.1,
+              "t": 551.1506999999999,
+              "r": 432.5759999999999,
+              "b": 526.452436903376,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              79
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1061",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 87,
+            "bbox": {
+              "l": 53.99999999999997,
+              "t": 504.14669999999995,
+              "r": 448.16399999999976,
+              "b": 419.42788448883664,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              423
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1062",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 87,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 414.1467,
+              "r": 447.73199999999997,
+              "b": 329.42788448883664,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              437
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Adopting a Complexity Mindset"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

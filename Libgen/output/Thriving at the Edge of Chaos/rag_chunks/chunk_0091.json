@@ -1,0 +1,47 @@
+{
+  "chunk_id": 91,
+  "text": "Ultimately, approaching things from a systems perspective is about tackling big, messy, real-  world problems rather than isolating cause and effect down to a single point. In the latter case, 'solutions' are often just Band-  Aids (that may cause unintended consequences) as opposed to real and holistic systemic solutions. Looking for the links and relationships within the bigger picture helps identify the systemic causes and lends itself to innovative, more holistic ideas and solutions. 1",
+  "enriched_text": "Conclusion\nUltimately, approaching things from a systems perspective is about tackling big, messy, real-  world problems rather than isolating cause and effect down to a single point. In the latter case, 'solutions' are often just Band-  Aids (that may cause unintended consequences) as opposed to real and holistic systemic solutions. Looking for the links and relationships within the bigger picture helps identify the systemic causes and lends itself to innovative, more holistic ideas and solutions. 1",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/601",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 59,
+            "bbox": {
+              "l": 54.0,
+              "t": 468.2456,
+              "r": 446.84400000000016,
+              "b": 366.65478448883664,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              494
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Conclusion"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

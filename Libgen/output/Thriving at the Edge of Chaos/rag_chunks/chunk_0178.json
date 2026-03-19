@@ -1,0 +1,229 @@
+{
+  "chunk_id": 178,
+  "text": "When the timeline of a process needs to be managed (i.e. there are deadlines that must be met), the process becomes a project.\n- ◾ A project can consist of one or more related processes.\n- ◾ Individual units of work have an expected and an actual duration.\n- ◾ They can be given start and end dates.\n- ◾ The timeline of work is typically shown in a Gantt chart.\n◾\nEverything you need to manage work comes down to these three\nThat's it. elements.",
+  "enriched_text": "The Timeline of Work\nWhen the timeline of a process needs to be managed (i.e. there are deadlines that must be met), the process becomes a project.\n- ◾ A project can consist of one or more related processes.\n- ◾ Individual units of work have an expected and an actual duration.\n- ◾ They can be given start and end dates.\n- ◾ The timeline of work is typically shown in a Gantt chart.\n◾\nEverything you need to manage work comes down to these three\nThat's it. elements.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1396",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 115,
+            "bbox": {
+              "l": 54.0,
+              "t": 255.2502,
+              "r": 404.72399999999993,
+              "b": 230.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              126
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1397",
+        "parent": {
+          "cref": "#/groups/53"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 115,
+            "bbox": {
+              "l": 54.0,
+              "t": 211.2342,
+              "r": 363.6,
+              "b": 200.21386492146598,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              57
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1398",
+        "parent": {
+          "cref": "#/groups/53"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 115,
+            "bbox": {
+              "l": 54.0,
+              "t": 196.2342,
+              "r": 421.92000000000013,
+              "b": 185.21386492146598,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              67
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1399",
+        "parent": {
+          "cref": "#/groups/53"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 115,
+            "bbox": {
+              "l": 54.0,
+              "t": 181.2342,
+              "r": 279.12000000000006,
+              "b": 170.21386492146598,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              40
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1400",
+        "parent": {
+          "cref": "#/groups/53"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 115,
+            "bbox": {
+              "l": 54.0,
+              "t": 166.2342,
+              "r": 371.76000000000016,
+              "b": 155.21386492146598,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              59
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1403",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 116,
+            "bbox": {
+              "l": 423.5664,
+              "t": 678.5101000000001,
+              "r": 429.1264,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1404",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 116,
+            "bbox": {
+              "l": 69.0,
+              "t": 428.7814,
+              "r": 410.916,
+              "b": 419.0625844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              60
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1405",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "caption",
+        "prov": [
+          {
+            "page_no": 116,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 443.7814,
+              "r": 101.96400000000004,
+              "b": 404.0625844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              20
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Timeline of Work"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

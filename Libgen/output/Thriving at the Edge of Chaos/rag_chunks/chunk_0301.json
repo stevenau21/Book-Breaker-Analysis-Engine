@@ -1,0 +1,47 @@
+{
+  "chunk_id": 301,
+  "text": "Setting explicit outcome-  based targets with associated incentives destroys intrinsic motivation (i.e. people start chasing the target without considering potential consequences). Another way to put it:",
+  "enriched_text": "Extrinsic rewards destroy intrinsic motivation\nSetting explicit outcome-  based targets with associated incentives destroys intrinsic motivation (i.e. people start chasing the target without considering potential consequences). Another way to put it:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2265",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 208,
+            "bbox": {
+              "l": 54.0,
+              "t": 621.3496,
+              "r": 442.2120000000002,
+              "b": 581.6307844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              203
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Extrinsic rewards destroy intrinsic motivation"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

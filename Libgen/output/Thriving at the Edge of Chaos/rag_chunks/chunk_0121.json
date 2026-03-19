@@ -1,0 +1,73 @@
+{
+  "chunk_id": 121,
+  "text": "Fragility. In a complicated system, if one piece, no matter how large or how small, breaks down, the entire system will break down. All parts, in this way, are essentially equally important. This means that if one link in the chain breaks the whole structure falls apart, putting the organization in a very precarious position.\nResilience. In a CAS, the failure of an element does not bring the whole system down. A CAS is able to adapt through things like modularity and self-  organization. Resilience is a key factor in healthy, adaptive systems. Resilience is the capacity to absorb large amounts of disruptive change without a significant drop in quality or productivity",
+  "enriched_text": "Resilience\nFragility. In a complicated system, if one piece, no matter how large or how small, breaks down, the entire system will break down. All parts, in this way, are essentially equally important. This means that if one link in the chain breaks the whole structure falls apart, putting the organization in a very precarious position.\nResilience. In a CAS, the failure of an element does not bring the whole system down. A CAS is able to adapt through things like modularity and self-  organization. Resilience is a key factor in healthy, adaptive systems. Resilience is the capacity to absorb large amounts of disruptive change without a significant drop in quality or productivity",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1010",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 82,
+            "bbox": {
+              "l": 54.0,
+              "t": 371.0761,
+              "r": 453.12000000000023,
+              "b": 301.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              327
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1011",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 82,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 296.0761,
+              "r": 449.97600000000006,
+              "b": 226.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              347
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Resilience"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

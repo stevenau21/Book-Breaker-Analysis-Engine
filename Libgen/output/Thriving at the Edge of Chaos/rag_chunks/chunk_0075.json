@@ -1,0 +1,47 @@
+{
+  "chunk_id": 75,
+  "text": "One reason Newtonian models were so successful in predicting was because they only considered systems, such as the planetary system, that are essentially closed. Open systems, on the other hand, depend on a much larger and more complex environment than the system itself, so that its effect can never be truly controlled or predicted.",
+  "enriched_text": "The Limits of Closed Systems\nOne reason Newtonian models were so successful in predicting was because they only considered systems, such as the planetary system, that are essentially closed. Open systems, on the other hand, depend on a much larger and more complex environment than the system itself, so that its effect can never be truly controlled or predicted.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/489",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 48,
+            "bbox": {
+              "l": 54.0,
+              "t": 615.1178,
+              "r": 449.4240000000001,
+              "b": 544.8709844888369,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              334
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Limits of Closed Systems"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

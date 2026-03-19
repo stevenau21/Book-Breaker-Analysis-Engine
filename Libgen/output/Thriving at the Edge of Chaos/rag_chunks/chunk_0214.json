@@ -1,0 +1,151 @@
+{
+  "chunk_id": 214,
+  "text": "1. Estimates are done as usual.\n2. The critical path is calculated (the longest series of tasks required to complete the project).\n3. Each task estimate on the critical path is cut by 50 percent. This is 'good enough' in most cases, but it can vary, however, based on the variability of the task. This becomes the 'challenge time'.\n4. The other 50 percent is placed in the project buffer.\nOnce project managers set these buffers, they can monitor project health and timeliness by watching the buffer consumption rate rather than individual task completion to keep everything moving forward on schedule. This keeps a project manager from unnecessarily riding herd on feeding tasks that are running late, but that will not significantly impact the critical path.",
+  "enriched_text": "How it Works\n1. Estimates are done as usual.\n2. The critical path is calculated (the longest series of tasks required to complete the project).\n3. Each task estimate on the critical path is cut by 50 percent. This is 'good enough' in most cases, but it can vary, however, based on the variability of the task. This becomes the 'challenge time'.\n4. The other 50 percent is placed in the project buffer.\nOnce project managers set these buffers, they can monitor project health and timeliness by watching the buffer consumption rate rather than individual task completion to keep everything moving forward on schedule. This keeps a project manager from unnecessarily riding herd on feeding tasks that are running late, but that will not significantly impact the critical path.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1616",
+        "parent": {
+          "cref": "#/groups/68"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 140,
+            "bbox": {
+              "l": 63.996,
+              "t": 536.0761,
+              "r": 223.92000000000002,
+              "b": 526.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              31
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1617",
+        "parent": {
+          "cref": "#/groups/68"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 140,
+            "bbox": {
+              "l": 63.996,
+              "t": 521.0761,
+              "r": 420.9600000000002,
+              "b": 496.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              98
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1618",
+        "parent": {
+          "cref": "#/groups/68"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 140,
+            "bbox": {
+              "l": 63.996,
+              "t": 491.0761,
+              "r": 424.56000000000006,
+              "b": 451.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              200
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1619",
+        "parent": {
+          "cref": "#/groups/68"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 140,
+            "bbox": {
+              "l": 63.996,
+              "t": 446.0761,
+              "r": 346.8000000000001,
+              "b": 436.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              56
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1620",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 140,
+            "bbox": {
+              "l": 54.0,
+              "t": 419.07610000000005,
+              "r": 440.0279999999999,
+              "b": 334.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              371
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How it Works"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

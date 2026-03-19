@@ -1,0 +1,151 @@
+{
+  "chunk_id": 159,
+  "text": "The chaotic ('unknowable') domain is characterized by the following attributes:\n- ◾ There are no cause-  and-effect relationships.\n- ◾ There is no point looking for the right answers (as no right answer exists).\n- ◾ The first thing that needs to be done is to take some action (which may or may not work) in an attempt to stabilize the environment and reduce the chaotic nature of the project.\n◾",
+  "enriched_text": "The Chaotic Domain\nThe chaotic ('unknowable') domain is characterized by the following attributes:\n- ◾ There are no cause-  and-effect relationships.\n- ◾ There is no point looking for the right answers (as no right answer exists).\n- ◾ The first thing that needs to be done is to take some action (which may or may not work) in an attempt to stabilize the environment and reduce the chaotic nature of the project.\n◾",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1254",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 102,
+            "bbox": {
+              "l": 54.0,
+              "t": 195.38069999999993,
+              "r": 414.76800000000003,
+              "b": 170.03788448883665,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              79
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1255",
+        "parent": {
+          "cref": "#/groups/42"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 102,
+            "bbox": {
+              "l": 54.0,
+              "t": 150.11670000000004,
+              "r": 304.5600000000001,
+              "b": 139.09636492146592,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              48
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1256",
+        "parent": {
+          "cref": "#/groups/42"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 102,
+            "bbox": {
+              "l": 54.0,
+              "t": 134.4927,
+              "r": 429.1200000000001,
+              "b": 108.1658844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              78
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1257",
+        "parent": {
+          "cref": "#/groups/42"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 102,
+            "bbox": {
+              "l": 54.0,
+              "t": 103.24469999999997,
+              "r": 428.8800000000001,
+              "b": 61.293884488836625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              179
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1258",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 102,
+            "bbox": {
+              "l": 423.3719,
+              "t": 678.5101000000001,
+              "r": 428.9319,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Chaotic Domain"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

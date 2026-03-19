@@ -1,0 +1,151 @@
+{
+  "chunk_id": 11,
+  "text": "There's nothing physical or expensive about paradigm change. In a single individual, it can happen in a millisecond. All it takes is a click in the mind, a new way of seeing. Of course, individuals and societies do resist challenges to their paradigm harder than they resist any other kind of change. 1\nBut if you can intervene at the level of paradigm you can totally transform the system. This is basically the story of Uber and AirBnB. The concept of getting a ride in some stranger's car or sleeping at some stranger's apartment seemed ludicrous at first. But once people changed their thinking from 'that seems unsafe' to 'why not?' the paradigm shift was complete.\nUber is a perfect example of a company that understood the impact of shifting paradigms. Uber wasn't interested in a 10 to 15 percent improvement in the functioning of its industry - Uber wanted to disrupt the industry. They weren't going to get this by tinkering with the current paradigm. For example, Uber didn't try to come up with a better algorithm for scheduling taxi drivers. It just eliminated scheduling (and taxi drivers!) altogether. This is the kind of paradigm shift we need if we are to radically increase process and project production.\nNew business models like Uber show us that the most efficient operations behave like Complex Adaptive Systems (CAS) where self-  managing participants, following a set of simple rules, organize themselves to solve incredibly complex problems. Instead of trying to function like a 'well-  oiled machine' where things 'work like clockwork', Uber functions more like\na living organism that is alive and constantly changing. It fully embraces characteristics of a CAS.",
+  "enriched_text": "Shifting the Paradigm\nThere's nothing physical or expensive about paradigm change. In a single individual, it can happen in a millisecond. All it takes is a click in the mind, a new way of seeing. Of course, individuals and societies do resist challenges to their paradigm harder than they resist any other kind of change. 1\nBut if you can intervene at the level of paradigm you can totally transform the system. This is basically the story of Uber and AirBnB. The concept of getting a ride in some stranger's car or sleeping at some stranger's apartment seemed ludicrous at first. But once people changed their thinking from 'that seems unsafe' to 'why not?' the paradigm shift was complete.\nUber is a perfect example of a company that understood the impact of shifting paradigms. Uber wasn't interested in a 10 to 15 percent improvement in the functioning of its industry - Uber wanted to disrupt the industry. They weren't going to get this by tinkering with the current paradigm. For example, Uber didn't try to come up with a better algorithm for scheduling taxi drivers. It just eliminated scheduling (and taxi drivers!) altogether. This is the kind of paradigm shift we need if we are to radically increase process and project production.\nNew business models like Uber show us that the most efficient operations behave like Complex Adaptive Systems (CAS) where self-  managing participants, following a set of simple rules, organize themselves to solve incredibly complex problems. Instead of trying to function like a 'well-  oiled machine' where things 'work like clockwork', Uber functions more like\na living organism that is alive and constantly changing. It fully embraces characteristics of a CAS.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/215",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 23,
+            "bbox": {
+              "l": 54.0,
+              "t": 401.1507,
+              "r": 436.12799999999993,
+              "b": 331.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              302
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/216",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 23,
+            "bbox": {
+              "l": 54.0,
+              "t": 326.1507,
+              "r": 453.69599999999974,
+              "b": 256.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              367
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/217",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 23,
+            "bbox": {
+              "l": 54.0,
+              "t": 251.15070000000003,
+              "r": 453.23999999999984,
+              "b": 136.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              552
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/218",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 23,
+            "bbox": {
+              "l": 54.0,
+              "t": 131.15070000000003,
+              "r": 453.7800000000001,
+              "b": 61.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              363
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/220",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 24,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 429.21599999999995,
+              "b": 616.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              100
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Shifting the Paradigm"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "chunk_id": 255,
+  "text": "It's much easier to manage a portfolio of projects when you only need to pay close attention to those few things.\nDecisions become easier because the health of the constraint indicates how well the portfolio is doing. If the constraint is limping, the portfolio is limping. If it's well, all is well. The focus is on the resources that drive sharing across the projects. In a medical setting, the constrained resource may be something like the surgeon resource pool.\nEvery situation will be different, but there are a few criteria to consider when looking for the critically constrained resources; for example:",
+  "enriched_text": "The Critically Constrained Resource (CCR)\nIt's much easier to manage a portfolio of projects when you only need to pay close attention to those few things.\nDecisions become easier because the health of the constraint indicates how well the portfolio is doing. If the constraint is limping, the portfolio is limping. If it's well, all is well. The focus is on the resources that drive sharing across the projects. In a medical setting, the constrained resource may be something like the surgeon resource pool.\nEvery situation will be different, but there are a few criteria to consider when looking for the critically constrained resources; for example:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1892",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 172,
+            "bbox": {
+              "l": 54.0,
+              "t": 326.0761,
+              "r": 433.3680000000001,
+              "b": 301.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              113
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1893",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 172,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 296.0761,
+              "r": 435.0720000000001,
+              "b": 226.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              352
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1894",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 172,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 221.0761,
+              "r": 437.9039999999999,
+              "b": 196.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              143
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Critically Constrained Resource (CCR)"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

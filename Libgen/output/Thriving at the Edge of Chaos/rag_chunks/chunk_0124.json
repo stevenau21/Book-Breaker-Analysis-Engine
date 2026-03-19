@@ -1,0 +1,203 @@
+{
+  "chunk_id": 124,
+  "text": "Distributed control means that the outcomes of a CAS emerge from a process of self-  organization rather than being designed and controlled externally or by a centralized body. The emergence is a result of the patterns of interrelationships between the agents. Emergence suggests unpredictability an inability to state precisely how a system will evolve.\nIn a CAS, order emerges from the interaction of the independent participants. Order is not preordained before the work begins, but rather emerges through an iterative learning process.\n◾\nWhile it often appears that the agents in a system interact in apparently random ways, patterns emerge. We see this all over nature - for example, a termite hill is a wondrous piece of architecture with a maze of interconnecting passages, large caverns, ventilation tunnels, and much more. Yet there is no grand plan, the hill just emerges as a result of the termites following a few simple local rules. 11\nIn a similar way, as organizations go about their normal functions, patterns will begin to emerge - about customers, suppliers, and employees. Spotting these patterns early provides an advantage in terms of meeting customers' changing needs faster than competitors. Therefore, systems should evolve based on how people use them rather than being imposed from the top down.\nBecause CAS can quickly learn and adapt and are capable of efficiently aggregating the collective intelligence of their many participants, command and control is the wrong organizational structure when the primary business challenge is managing innovation.\nExample: At a traffic intersection where the traffic lights suddenly stop working, patterns emerge from self-  organization based on simple rules with sufficient feedback. Within a very short space of time, order is restored through self-  organization of the drivers based on simple rules and feedback based on the cars moving into the intersection according to the established pattern. There is no command and control involved.",
+  "enriched_text": "Emergence\nDistributed control means that the outcomes of a CAS emerge from a process of self-  organization rather than being designed and controlled externally or by a centralized body. The emergence is a result of the patterns of interrelationships between the agents. Emergence suggests unpredictability an inability to state precisely how a system will evolve.\nIn a CAS, order emerges from the interaction of the independent participants. Order is not preordained before the work begins, but rather emerges through an iterative learning process.\n◾\nWhile it often appears that the agents in a system interact in apparently random ways, patterns emerge. We see this all over nature - for example, a termite hill is a wondrous piece of architecture with a maze of interconnecting passages, large caverns, ventilation tunnels, and much more. Yet there is no grand plan, the hill just emerges as a result of the termites following a few simple local rules. 11\nIn a similar way, as organizations go about their normal functions, patterns will begin to emerge - about customers, suppliers, and employees. Spotting these patterns early provides an advantage in terms of meeting customers' changing needs faster than competitors. Therefore, systems should evolve based on how people use them rather than being imposed from the top down.\nBecause CAS can quickly learn and adapt and are capable of efficiently aggregating the collective intelligence of their many participants, command and control is the wrong organizational structure when the primary business challenge is managing innovation.\nExample: At a traffic intersection where the traffic lights suddenly stop working, patterns emerge from self-  organization based on simple rules with sufficient feedback. Within a very short space of time, order is restored through self-  organization of the drivers based on simple rules and feedback based on the cars moving into the intersection according to the established pattern. There is no command and control involved.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1024",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 83,
+            "bbox": {
+              "l": 54.0,
+              "t": 176.0761,
+              "r": 453.82799999999986,
+              "b": 106.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              354
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1025",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 83,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 101.0761,
+              "r": 431.9280000000001,
+              "b": 61.357284488836626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              184
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1028",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 84,
+            "bbox": {
+              "l": 423.5902,
+              "t": 678.5101000000001,
+              "r": 429.1502,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1029",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 84,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 450.98400000000004,
+              "b": 556.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              406
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1030",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 84,
+            "bbox": {
+              "l": 54.0,
+              "t": 551.0761,
+              "r": 445.7879999999999,
+              "b": 466.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              372
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1031",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 84,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 461.07610000000005,
+              "r": 452.43600000000004,
+              "b": 406.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              256
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1032",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 84,
+            "bbox": {
+              "l": 54.0,
+              "t": 401.07610000000005,
+              "r": 447.6120000000001,
+              "b": 316.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              429
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Emergence"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

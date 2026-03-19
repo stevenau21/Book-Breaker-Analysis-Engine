@@ -1,0 +1,177 @@
+{
+  "chunk_id": 290,
+  "text": "So what happens when trends penetrate through the various zones of the buffer?\nThink of the fever chart as keeping the project within established control limits. This reduces the needless intervention changing of priorities and resource multi-  tasking to a minimum.\nDuring project execution, whenever an unacceptable buffer burn rate trend develops, the task or tasks causing the disturbance are quickly identified. Focusing the team on devising and implementing a specific recovery plan will keep the system in control.\nThis will transform project managers from being de facto task managers to try to truly manage the project. Obviously managing the performance of tasks is important. However, far more important is understanding which tasks are jeopardizing the delivery date while there is still enough time remaining for corrective action.\nSo, rather than responding to individual tasks, the project team responds to the condition of the buffer.\nBut it's important to recognize when to react to the buffer status.",
+  "enriched_text": "Risk Management\nSo what happens when trends penetrate through the various zones of the buffer?\nThink of the fever chart as keeping the project within established control limits. This reduces the needless intervention changing of priorities and resource multi-  tasking to a minimum.\nDuring project execution, whenever an unacceptable buffer burn rate trend develops, the task or tasks causing the disturbance are quickly identified. Focusing the team on devising and implementing a specific recovery plan will keep the system in control.\nThis will transform project managers from being de facto task managers to try to truly manage the project. Obviously managing the performance of tasks is important. However, far more important is understanding which tasks are jeopardizing the delivery date while there is still enough time remaining for corrective action.\nSo, rather than responding to individual tasks, the project team responds to the condition of the buffer.\nBut it's important to recognize when to react to the buffer status.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2206",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 202,
+            "bbox": {
+              "l": 54.0,
+              "t": 131.0761,
+              "r": 436.9320000000002,
+              "b": 106.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              78
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2207",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 202,
+            "bbox": {
+              "l": 54.0,
+              "t": 101.0761,
+              "r": 448.7520000000001,
+              "b": 61.357284488836626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              187
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2209",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 203,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 428.86799999999994,
+              "b": 586.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              254
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2210",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 203,
+            "bbox": {
+              "l": 54.0,
+              "t": 581.0761,
+              "r": 443.28000000000003,
+              "b": 511.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              322
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2211",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 203,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 506.07610000000005,
+              "r": 446.532,
+              "b": 481.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              105
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2212",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 203,
+            "bbox": {
+              "l": 69.0,
+              "t": 476.07610000000005,
+              "r": 401.80800000000016,
+              "b": 466.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              67
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Risk Management"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

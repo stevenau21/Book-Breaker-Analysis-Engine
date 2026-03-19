@@ -1,0 +1,229 @@
+{
+  "chunk_id": 88,
+  "text": "Systems Thinking is a way of seeing the world as a series of interconnected and interdependent systems rather than lots of independent parts. As a thinking tool, it seeks to oppose the reductionist view - the idea that a system can be understood by the sum of its isolated parts - and replace it with expansionism, the view that everything is part of a larger whole and that the connections between all elements are critical.\nSeeing things in this way helps create a more flexible view of the world and the way it works, and it illuminates opportunities for addressing some of its existing and evolving problem arenas.\nSystems Thinking is the process of understanding how things, regarded as systems, influence one another within a whole, and that the only way to fully understand a problem is to understand the parts in relation to the whole.\nTake a bicycle, for example. A bicycle is made up of parts, such as chains, wheels, and so on, and these parts are put together or organized in a specific way so as to make them function as a vehicle of transportation.\nThe human body is highly organized through a complex set of relations between its parts. Out of the arrangement of these parts in a specific way we get the overall functioning of a living organism. Because the parts are so strongly defined by their connections and function within the body as an entirety, to properly describe the parts we need to first understand the functioning of the whole body.\n◾\nLike the story of the blind men and the elephant, the behavior of a system cannot be known just by knowing the elements of which the system is made.\nThis approach to describing things through understanding their place within the function of the whole of which they are a part is called synthesis, and synthesis is the foundations of systems thinking.",
+  "enriched_text": "What is Systems Thinking?\nSystems Thinking is a way of seeing the world as a series of interconnected and interdependent systems rather than lots of independent parts. As a thinking tool, it seeks to oppose the reductionist view - the idea that a system can be understood by the sum of its isolated parts - and replace it with expansionism, the view that everything is part of a larger whole and that the connections between all elements are critical.\nSeeing things in this way helps create a more flexible view of the world and the way it works, and it illuminates opportunities for addressing some of its existing and evolving problem arenas.\nSystems Thinking is the process of understanding how things, regarded as systems, influence one another within a whole, and that the only way to fully understand a problem is to understand the parts in relation to the whole.\nTake a bicycle, for example. A bicycle is made up of parts, such as chains, wheels, and so on, and these parts are put together or organized in a specific way so as to make them function as a vehicle of transportation.\nThe human body is highly organized through a complex set of relations between its parts. Out of the arrangement of these parts in a specific way we get the overall functioning of a living organism. Because the parts are so strongly defined by their connections and function within the body as an entirety, to properly describe the parts we need to first understand the functioning of the whole body.\n◾\nLike the story of the blind men and the elephant, the behavior of a system cannot be known just by knowing the elements of which the system is made.\nThis approach to describing things through understanding their place within the function of the whole of which they are a part is called synthesis, and synthesis is the foundations of systems thinking.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/573",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 56,
+            "bbox": {
+              "l": 54.0,
+              "t": 392.8802,
+              "r": 447.34799999999996,
+              "b": 306.5413844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              425
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/574",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 56,
+            "bbox": {
+              "l": 54.0,
+              "t": 300.9362,
+              "r": 441.74399999999997,
+              "b": 260.56938448883665,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              192
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/575",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 56,
+            "bbox": {
+              "l": 54.0,
+              "t": 254.9642,
+              "r": 440.8200000000002,
+              "b": 199.27338448883665,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              224
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/576",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 56,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 193.66820000000007,
+              "r": 444.744,
+              "b": 153.30138448883667,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              218
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/577",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 56,
+            "bbox": {
+              "l": 54.0,
+              "t": 147.6962000000001,
+              "r": 443.232,
+              "b": 61.357384488836715,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              399
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/580",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 57,
+            "bbox": {
+              "l": 74.88,
+              "t": 678.5101000000001,
+              "r": 80.44,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/581",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 57,
+            "bbox": {
+              "l": 54.0,
+              "t": 296.3225,
+              "r": 449.12399999999997,
+              "b": 256.6036844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              148
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/582",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 57,
+            "bbox": {
+              "l": 54.0,
+              "t": 251.3225,
+              "r": 451.8479999999999,
+              "b": 211.60368448883662,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              201
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "What is Systems Thinking?"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

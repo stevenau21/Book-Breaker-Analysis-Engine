@@ -1,0 +1,73 @@
+{
+  "chunk_id": 239,
+  "text": "The critical need to streamline work-  in-progress is to maximize the flow of projects through the delivery pipeline. Local measures, such as how quickly a project gets started or how fully utilized resources are, are not valuable to the goals of the organization. 1\nRather, the throughput of the entire organization, global optimization, should be the focus.",
+  "enriched_text": "How Can You Ensure that Projects are Completed as Quickly as Possible in a Complex Multiproject Environment with Shared Resources?\nThe critical need to streamline work-  in-progress is to maximize the flow of projects through the delivery pipeline. Local measures, such as how quickly a project gets started or how fully utilized resources are, are not valuable to the goals of the organization. 1\nRather, the throughput of the entire organization, global optimization, should be the focus.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1799",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 162,
+            "bbox": {
+              "l": 54.0,
+              "t": 383.9203,
+              "r": 448.104,
+              "b": 329.2014844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              266
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1800",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 162,
+            "bbox": {
+              "l": 54.0,
+              "t": 323.9203,
+              "r": 431.36400000000015,
+              "b": 299.2014844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              92
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How Can You Ensure that Projects are Completed as Quickly as Possible in a Complex Multiproject Environment with Shared Resources?"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

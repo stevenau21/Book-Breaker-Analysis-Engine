@@ -1,0 +1,125 @@
+{
+  "chunk_id": 129,
+  "text": "Once you recognize the realities of the complex world, there is no going back.\nJean G. Boulton et al., Embracing Complexity: Strategic Perspectives for an Age of Turbulence\nIf we identify a problem we are trying to solve as a CAS, we need to accept the properties of a CAS rather than fight them. Applying CAS concepts suggests that a different approach should be taken to designing processes and managing projects, where we give up more control to the edges of the system, facilitate self-  organization, accept sub-  optimization, and tolerate a degree of chaos where we let things play out instead of trying to control them.\nApplying the lessons of CAS can also help us build tools that are more robust, more innovative, self-  organizing, and that can quickly adapt to changes in the environment.",
+  "enriched_text": "Embracing Complexity\nOnce you recognize the realities of the complex world, there is no going back.\nJean G. Boulton et al., Embracing Complexity: Strategic Perspectives for an Age of Turbulence\nIf we identify a problem we are trying to solve as a CAS, we need to accept the properties of a CAS rather than fight them. Applying CAS concepts suggests that a different approach should be taken to designing processes and managing projects, where we give up more control to the edges of the system, facilitate self-  organization, accept sub-  optimization, and tolerate a degree of chaos where we let things play out instead of trying to control them.\nApplying the lessons of CAS can also help us build tools that are more robust, more innovative, self-  organizing, and that can quickly adapt to changes in the environment.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1053",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 86,
+            "bbox": {
+              "l": 78.0,
+              "t": 261.8922,
+              "r": 427.92000000000013,
+              "b": 237.17338448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              78
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1054",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "caption",
+        "prov": [
+          {
+            "page_no": 86,
+            "bbox": {
+              "l": 141.12,
+              "t": 231.8922,
+              "r": 432.5760000000001,
+              "b": 207.19393690337597,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              93
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1055",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 86,
+            "bbox": {
+              "l": 54.0,
+              "t": 190.88819999999998,
+              "r": 453.4079999999997,
+              "b": 106.16938448883661,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              454
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1056",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 86,
+            "bbox": {
+              "l": 54.0,
+              "t": 100.88819999999998,
+              "r": 435.99600000000004,
+              "b": 61.16938448883673,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              172
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Embracing Complexity"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

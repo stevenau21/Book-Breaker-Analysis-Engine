@@ -1,0 +1,229 @@
+{
+  "chunk_id": 131,
+  "text": "Complexity should not be viewed as a burden to be avoided; we see it as a catalyst and an accelerator to create innovation and new ways of delivering value.\nJuan Ramon Alaix, President, Pfizer\n◾\nComplexity calls for a different set of managerial assumptions and the recognition of how random events interact with ongoing local interactions to generate locally emergent effects and potentially significant systemlevel outcomes (e.g. a complexity perspective toward pm would focus on evaluating and responding to evolving conditions throughout the project rather than focusing on complying with a predetermined schedule).\nIt places much more value on acquiring and using current and particularized information for interim decisions. Consequently, employees must be made capable and competent to assume more responsibility and make appropriate decisions at the local level, rather than relying on a formal chain of command.\nThe edge of chaos is where the system is stable enough to remain viable but flexible enough to react quickly to changes in the environment There is sufficient freedom to keep the system vibrant, but enough stability to prevent a collapse into anarchy.\nSo while the term itself suggests that something has gone wrong, operating at the edge of chaos is actually healthy; scientists have shown that all large and complex systems tend to adapt this way. Whether in nature, society, economics, - or work management - systems must find the right balance between order and flexibility. This is because their survival and success depend on being able to constantly sense and adapt to changes in the environment they operate within. 15\nIn a business context, operating at the edge of chaos opens up avenues for disruptive innovation, cultural overhaul, and process evolution, all of which help organizations adapt to changing market environments.",
+  "enriched_text": "Accept That the Edge of Chaos is the Most Productive State\nComplexity should not be viewed as a burden to be avoided; we see it as a catalyst and an accelerator to create innovation and new ways of delivering value.\nJuan Ramon Alaix, President, Pfizer\n◾\nComplexity calls for a different set of managerial assumptions and the recognition of how random events interact with ongoing local interactions to generate locally emergent effects and potentially significant systemlevel outcomes (e.g. a complexity perspective toward pm would focus on evaluating and responding to evolving conditions throughout the project rather than focusing on complying with a predetermined schedule).\nIt places much more value on acquiring and using current and particularized information for interim decisions. Consequently, employees must be made capable and competent to assume more responsibility and make appropriate decisions at the local level, rather than relying on a formal chain of command.\nThe edge of chaos is where the system is stable enough to remain viable but flexible enough to react quickly to changes in the environment There is sufficient freedom to keep the system vibrant, but enough stability to prevent a collapse into anarchy.\nSo while the term itself suggests that something has gone wrong, operating at the edge of chaos is actually healthy; scientists have shown that all large and complex systems tend to adapt this way. Whether in nature, society, economics, - or work management - systems must find the right balance between order and flexibility. This is because their survival and success depend on being able to constantly sense and adapt to changes in the environment they operate within. 15\nIn a business context, operating at the edge of chaos opens up avenues for disruptive innovation, cultural overhaul, and process evolution, all of which help organizations adapt to changing market environments.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1064",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 87,
+            "bbox": {
+              "l": 78.0,
+              "t": 116.19190000000003,
+              "r": 429.84000000000015,
+              "b": 76.47308448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              156
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1065",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 87,
+            "bbox": {
+              "l": 239.256,
+              "t": 71.19190000000003,
+              "r": 425.9999999999999,
+              "b": 61.493636903376,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              35
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1068",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 88,
+            "bbox": {
+              "l": 423.4473,
+              "t": 678.5101000000001,
+              "r": 429.0073,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1069",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 88,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 438.276,
+              "b": 556.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              424
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1070",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 88,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 551.0761,
+              "r": 450.91199999999986,
+              "b": 481.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              300
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1071",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 88,
+            "bbox": {
+              "l": 54.0,
+              "t": 476.07610000000005,
+              "r": 447.50399999999996,
+              "b": 421.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              251
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1072",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 88,
+            "bbox": {
+              "l": 54.0,
+              "t": 416.07610000000005,
+              "r": 449.9760000000001,
+              "b": 316.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              474
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1073",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 88,
+            "bbox": {
+              "l": 54.0,
+              "t": 311.0761,
+              "r": 441.14400000000006,
+              "b": 271.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              210
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Accept That the Edge of Chaos is the Most Productive State"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

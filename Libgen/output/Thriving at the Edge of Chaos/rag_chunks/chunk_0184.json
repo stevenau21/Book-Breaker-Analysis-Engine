@@ -1,0 +1,73 @@
+{
+  "chunk_id": 184,
+  "text": "The only way to make a complex system that works is to begin with a simple system that works. Complexity is created by assembling it incrementally from simple modules that can operate independently.\nKevin Kelly, Out of Control, the Rise of Neo-  biological Civilization",
+  "enriched_text": "Modularity\nThe only way to make a complex system that works is to begin with a simple system that works. Complexity is created by assembling it incrementally from simple modules that can operate independently.\nKevin Kelly, Out of Control, the Rise of Neo-  biological Civilization",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1432",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 121,
+            "bbox": {
+              "l": 78.0,
+              "t": 374.0761,
+              "r": 423.6000000000001,
+              "b": 319.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              198
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1433",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 121,
+            "bbox": {
+              "l": 89.952,
+              "t": 314.0761,
+              "r": 426.0000000000001,
+              "b": 304.377836903376,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              70
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Modularity"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

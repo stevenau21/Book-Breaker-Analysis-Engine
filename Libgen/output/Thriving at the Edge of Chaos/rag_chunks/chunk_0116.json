@@ -1,0 +1,203 @@
+{
+  "chunk_id": 116,
+  "text": "If your project assignment is to get geese to fly in a 'V' formation, how would you do it? The answer: set up a few rules that make it inherently beneficial for each goose:\n- ◾ don't bump into each other;\n- ◾ match up with the speed of the other geese flying nearby;\n- ◾ replace the lead goose when it gets tired;\n- ◾ always remain with the group.\nA complex and efficient flying pattern emerges from these few simple rules.\nThis is in sharp contrast to how we build systems. Our goal is to impose as many rules as possible - so 'exceptions' are kept to a minimum.",
+  "enriched_text": "Example\nIf your project assignment is to get geese to fly in a 'V' formation, how would you do it? The answer: set up a few rules that make it inherently beneficial for each goose:\n- ◾ don't bump into each other;\n- ◾ match up with the speed of the other geese flying nearby;\n- ◾ replace the lead goose when it gets tired;\n- ◾ always remain with the group.\nA complex and efficient flying pattern emerges from these few simple rules.\nThis is in sharp contrast to how we build systems. Our goal is to impose as many rules as possible - so 'exceptions' are kept to a minimum.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/967",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 79,
+            "bbox": {
+              "l": 54.0,
+              "t": 614.9756,
+              "r": 425.82000000000005,
+              "b": 574.7047844888368,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              172
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/968",
+        "parent": {
+          "cref": "#/groups/26"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 79,
+            "bbox": {
+              "l": 54.0,
+              "t": 555.1316,
+              "r": 223.68000000000006,
+              "b": 544.1112649214659,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              29
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/969",
+        "parent": {
+          "cref": "#/groups/26"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 79,
+            "bbox": {
+              "l": 63.324,
+              "t": 539.8556,
+              "r": 379.92000000000013,
+              "b": 528.835264921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              59
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/970",
+        "parent": {
+          "cref": "#/groups/26"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 79,
+            "bbox": {
+              "l": 63.324,
+              "t": 524.5796,
+              "r": 292.5600000000001,
+              "b": 513.559264921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              44
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/971",
+        "parent": {
+          "cref": "#/groups/26"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 79,
+            "bbox": {
+              "l": 63.324,
+              "t": 509.30359999999996,
+              "r": 236.16000000000008,
+              "b": 498.28326492146596,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              31
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/972",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 79,
+            "bbox": {
+              "l": 54.0,
+              "t": 481.0436,
+              "r": 423.4680000000002,
+              "b": 456.0487844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              75
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/973",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 79,
+            "bbox": {
+              "l": 54.0,
+              "t": 450.4916,
+              "r": 447.33600000000007,
+              "b": 425.4967844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              139
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Example"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

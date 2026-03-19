@@ -1,0 +1,47 @@
+{
+  "chunk_id": 282,
+  "text": "Monitoring and responding to the condition of the buffers is the key to project success.",
+  "enriched_text": "The Solution\nMonitoring and responding to the condition of the buffers is the key to project success.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2159",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 196,
+            "bbox": {
+              "l": 54.0,
+              "t": 312.3507,
+              "r": 422.61600000000016,
+              "b": 287.6318844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              88
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Solution"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

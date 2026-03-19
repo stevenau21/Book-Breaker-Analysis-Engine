@@ -1,0 +1,47 @@
+{
+  "chunk_id": 180,
+  "text": "1.    Edsger W. Dijkstra > Quotes > Quotable Quote - Goodreads. www. goodreads.com/quotes/215637-simplicity-  is-a-  great-virtue-  but-itrequires-hard-  work.",
+  "enriched_text": "Note\n1.    Edsger W. Dijkstra > Quotes > Quotable Quote - Goodreads. www. goodreads.com/quotes/215637-simplicity-  is-a-  great-virtue-  but-itrequires-hard-  work.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1410",
+        "parent": {
+          "cref": "#/groups/54"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 116,
+            "bbox": {
+              "l": 76.0,
+              "t": 159.1554,
+              "r": 413.8430000000001,
+              "b": 122.24048578143356,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              159
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Note"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

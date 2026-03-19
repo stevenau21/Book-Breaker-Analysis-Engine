@@ -1,0 +1,125 @@
+{
+  "chunk_id": 171,
+  "text": "The key is having the wisdom to know which system is appropriate and the courage to apply the proper techniques for that system are the first and perhaps the most effective steps to gaining competitive advantage with complexity.\nRick Nason\nComplex situations do not lend themselves to a solution, and it is folly to spend the time, energy, or effort even to attempt to create solutions. Yet this is exactly how the complicated way of thinking works. It is in evidence when companies try to optimize complex activities like project management.\nTaking the time to make an accurate judgment about the type of management problem at hand helps avoid the arrogance of complicated thinking. Complicated thinking leads managers to think that they are doing something purposeful when in reality they are not, and in fact they are likely doing more harm than good. 6",
+  "enriched_text": "Summary\nThe key is having the wisdom to know which system is appropriate and the courage to apply the proper techniques for that system are the first and perhaps the most effective steps to gaining competitive advantage with complexity.\nRick Nason\nComplex situations do not lend themselves to a solution, and it is folly to spend the time, energy, or effort even to attempt to create solutions. Yet this is exactly how the complicated way of thinking works. It is in evidence when companies try to optimize complex activities like project management.\nTaking the time to make an accurate judgment about the type of management problem at hand helps avoid the arrogance of complicated thinking. Complicated thinking leads managers to think that they are doing something purposeful when in reality they are not, and in fact they are likely doing more harm than good. 6",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1323",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 110,
+            "bbox": {
+              "l": 78.0,
+              "t": 146.0761,
+              "r": 412.32000000000005,
+              "b": 91.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              228
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1324",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 110,
+            "bbox": {
+              "l": 368.376,
+              "t": 86.0761,
+              "r": 425.99999999999994,
+              "b": 76.37783690337596,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1326",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 111,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 448.9799999999999,
+              "b": 586.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              302
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1327",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 111,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 581.0761,
+              "r": 445.99200000000013,
+              "b": 511.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              313
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Summary"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

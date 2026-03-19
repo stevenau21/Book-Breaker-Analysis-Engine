@@ -1,0 +1,151 @@
+{
+  "chunk_id": 188,
+  "text": "- ◾ Keeps options open. With sufficient modularization, it is not necessary to specify in detail what needs to be done until the last responsible moment. This keeps your options open. Flexibility comes from delaying design decisions and the start of major activities for key project drivers (information flows, technical decisions, and business decisions) until the last responsible moment; that is, the latest moment possible without compromising cost or schedule. This 'keep your options open' approach allows for maximum flexibility.\n- ◾ Provides auditability. What were previously ad hoc tasks done outside the defined process become part of the process, providing visibility and auditability. There is no need for participants to step outside the system into the black hole of email and spreadsheets.\n- ◾ Providing a competitive edge. Being able to make changes on the fly provides a competitive edge - you are taking the knowledge that is in workers' heads and applying it directly in business operations.\n- ◾ Facilitating innovation. Processes become adaptable to changes in the environment in the normal course of business. The flexibility this provides gives participants the ability to apply their knowledge and not simply follow rules.\n- ◾ Eliminates the need for defining details of end-  to-end processes. There is no need to define, and get agreement on a complete end-  to-end process, something that can take a significant amount of time and becomes difficult to modify if everyone involved has to reach agreement when changes are required.",
+  "enriched_text": "Benefits of Modularization\n- ◾ Keeps options open. With sufficient modularization, it is not necessary to specify in detail what needs to be done until the last responsible moment. This keeps your options open. Flexibility comes from delaying design decisions and the start of major activities for key project drivers (information flows, technical decisions, and business decisions) until the last responsible moment; that is, the latest moment possible without compromising cost or schedule. This 'keep your options open' approach allows for maximum flexibility.\n- ◾ Provides auditability. What were previously ad hoc tasks done outside the defined process become part of the process, providing visibility and auditability. There is no need for participants to step outside the system into the black hole of email and spreadsheets.\n- ◾ Providing a competitive edge. Being able to make changes on the fly provides a competitive edge - you are taking the knowledge that is in workers' heads and applying it directly in business operations.\n- ◾ Facilitating innovation. Processes become adaptable to changes in the environment in the normal course of business. The flexibility this provides gives participants the ability to apply their knowledge and not simply follow rules.\n- ◾ Eliminates the need for defining details of end-  to-end processes. There is no need to define, and get agreement on a complete end-  to-end process, something that can take a significant amount of time and becomes difficult to modify if everyone involved has to reach agreement when changes are required.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1456",
+        "parent": {
+          "cref": "#/groups/57"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 125,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.4121,
+              "r": 428.6400000000002,
+              "b": 510.7092844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              534
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1457",
+        "parent": {
+          "cref": "#/groups/57"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 125,
+            "bbox": {
+              "l": 54.0,
+              "t": 506.4121,
+              "r": 426.72,
+              "b": 450.7092844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              266
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1458",
+        "parent": {
+          "cref": "#/groups/57"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 125,
+            "bbox": {
+              "l": 54.0,
+              "t": 446.4121,
+              "r": 407.0400000000001,
+              "b": 390.7092844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              203
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1459",
+        "parent": {
+          "cref": "#/groups/57"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 125,
+            "bbox": {
+              "l": 54.0,
+              "t": 386.4121,
+              "r": 426.0000000000001,
+              "b": 330.7092844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              232
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1460",
+        "parent": {
+          "cref": "#/groups/57"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 125,
+            "bbox": {
+              "l": 54.0,
+              "t": 326.4121,
+              "r": 428.88000000000017,
+              "b": 255.7092844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              307
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Benefits of Modularization"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "chunk_id": 266,
+  "text": "How Do You Schedule Resources in a Complex Environment that is Constantly Changing, and where Resource Requirements are Impossible to Effectively Determine Ahead of Time?\nAsk yourself this question: Where do you get better service? At the store where all the assistants are busy, or the store where they are available to help you? At the restaurant where the wait staff have too many tables to serve, or where they have less tables to serve? At the call-  center with the elevator music, or the call center with an open line? Which highway flows the best? The one where all the lanes are occupied or the one where there is excess capacity?\nObviously, the answer to all of these questions is the same: idle resources/protective capacity is required to provide good service. It's a nobrainer, yet for some reason project-  based companies are still trying to keep everybody busy, all the time. Why? 1\nSo why treat project resources differently? What makes you believe that pushing resource utilization to the maximum would yield larger profits for the company?",
+  "enriched_text": "Resources\nHow Do You Schedule Resources in a Complex Environment that is Constantly Changing, and where Resource Requirements are Impossible to Effectively Determine Ahead of Time?\nAsk yourself this question: Where do you get better service? At the store where all the assistants are busy, or the store where they are available to help you? At the restaurant where the wait staff have too many tables to serve, or where they have less tables to serve? At the call-  center with the elevator music, or the call center with an open line? Which highway flows the best? The one where all the lanes are occupied or the one where there is excess capacity?\nObviously, the answer to all of these questions is the same: idle resources/protective capacity is required to provide good service. It's a nobrainer, yet for some reason project-  based companies are still trying to keep everybody busy, all the time. Why? 1\nSo why treat project resources differently? What makes you believe that pushing resource utilization to the maximum would yield larger profits for the company?",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1996",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 182,
+            "bbox": {
+              "l": 54.0,
+              "t": 468.0847,
+              "r": 430.14600000000013,
+              "b": 385.58453025027205,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              170
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1997",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 182,
+            "bbox": {
+              "l": 54.0,
+              "t": 357.4453,
+              "r": 442.19999999999993,
+              "b": 256.28648448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              468
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1998",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 182,
+            "bbox": {
+              "l": 54.0,
+              "t": 250.76530000000002,
+              "r": 449.3639999999999,
+              "b": 195.32648448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              258
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1999",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 182,
+            "bbox": {
+              "l": 54.0,
+              "t": 189.74119999999994,
+              "r": 438.9,
+              "b": 149.54238448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              159
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Resources"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

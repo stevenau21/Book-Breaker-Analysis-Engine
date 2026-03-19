@@ -1,0 +1,125 @@
+{
+  "chunk_id": 231,
+  "text": "The solution is to run your project like a relay race rather than a train track. In a relay race, resources are encouraged to pick up the input hand-  off as soon as it is available, 'run with it' in a full, focused, sustainable level of effort, and hand off the output as soon as it is complete. Team members are asked to dedicate themselves to a project task, to complete it as quickly as possible, and to periodically report how many days are remaining.\nThe baton is passed along the chain of tasks and their participants. What is far more important than the date of the handover is the will of everyone to complete the overall race in the shortest reasonable and possible time.\nBut it's okay if you slow down due to unforeseen circumstances, like a bumpy track or bad weather\nThe focus is on throughput - getting the project completed as fast as possible. It encourages a relay race mindset among project team members rather than utilizing rigid task scheduling and task deadlines.",
+  "enriched_text": "A Relay Race Ethos\nThe solution is to run your project like a relay race rather than a train track. In a relay race, resources are encouraged to pick up the input hand-  off as soon as it is available, 'run with it' in a full, focused, sustainable level of effort, and hand off the output as soon as it is complete. Team members are asked to dedicate themselves to a project task, to complete it as quickly as possible, and to periodically report how many days are remaining.\nThe baton is passed along the chain of tasks and their participants. What is far more important than the date of the handover is the will of everyone to complete the overall race in the shortest reasonable and possible time.\nBut it's okay if you slow down due to unforeseen circumstances, like a bumpy track or bad weather\nThe focus is on throughput - getting the project completed as fast as possible. It encourages a relay race mindset among project team members rather than utilizing rigid task scheduling and task deadlines.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1738",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 155,
+            "bbox": {
+              "l": 54.0,
+              "t": 446.0761,
+              "r": 448.82399999999967,
+              "b": 361.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              456
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1739",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 155,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 356.0761,
+              "r": 444.51599999999985,
+              "b": 301.4300090909091,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              224
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1740",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 155,
+            "bbox": {
+              "l": 54.0,
+              "t": 154.24350000000004,
+              "r": 428.1959999999997,
+              "b": 129.545236903376,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              97
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1741",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 155,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 124.24350000000004,
+              "r": 433.7759999999998,
+              "b": 84.52468448883667,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              205
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "A Relay Race Ethos"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

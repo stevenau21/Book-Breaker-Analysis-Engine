@@ -1,0 +1,307 @@
+{
+  "chunk_id": 85,
+  "text": "Our Newtonian worldview has led us to focus our efforts on how to get the machine called an organization to work efficiently. Machines are exactly the wrong metaphor for what we need, since machines have no intelligence - they simply follow the instructions given to them, and only work in the specific conditions predicted by their engineers. Changes in their environment wreak havoc because they have no capacity to adapt.\nBut if we change our thought paradigm, we will start asking a different set of questions and think of different kinds of solutions. If organizations are living systems, then they have many innate capacities, and we need to learn to harness them.\nA dramatic improvement in project production is not going to happen without a significant paradigm shift.\nShifting a paradigm means leaving behind everything your past worldview was based on. This means changing at a core level and accepting that what you believed to be true might not apply anymore in this new paradigm.\nIn the project management world, for example, this includes questioning the assumptions that:\n- ◾ Gantt charts are an appropriate tool for planning and managing projects;\n- ◾ the best way to ensure that a project will finish on time is to try to make every task finish on time;\n- ◾ the sooner a project is initiated, the sooner it will be completed;\n- ◾ percent complete is the right way to measure progress;\n- ◾ resources should be fully utilized at all times;\n- ◾ if we plan in more detail, we'll get better results (and/or reduce uncertainty).",
+  "enriched_text": "Changing the Paradigm\nOur Newtonian worldview has led us to focus our efforts on how to get the machine called an organization to work efficiently. Machines are exactly the wrong metaphor for what we need, since machines have no intelligence - they simply follow the instructions given to them, and only work in the specific conditions predicted by their engineers. Changes in their environment wreak havoc because they have no capacity to adapt.\nBut if we change our thought paradigm, we will start asking a different set of questions and think of different kinds of solutions. If organizations are living systems, then they have many innate capacities, and we need to learn to harness them.\nA dramatic improvement in project production is not going to happen without a significant paradigm shift.\nShifting a paradigm means leaving behind everything your past worldview was based on. This means changing at a core level and accepting that what you believed to be true might not apply anymore in this new paradigm.\nIn the project management world, for example, this includes questioning the assumptions that:\n- ◾ Gantt charts are an appropriate tool for planning and managing projects;\n- ◾ the best way to ensure that a project will finish on time is to try to make every task finish on time;\n- ◾ the sooner a project is initiated, the sooner it will be completed;\n- ◾ percent complete is the right way to measure progress;\n- ◾ resources should be fully utilized at all times;\n- ◾ if we plan in more detail, we'll get better results (and/or reduce uncertainty).",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/554",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 55,
+            "bbox": {
+              "l": 54.0,
+              "t": 611.0052000000001,
+              "r": 448.152,
+              "b": 525.5663844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              424
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/555",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 55,
+            "bbox": {
+              "l": 54.0,
+              "t": 520.1412,
+              "r": 452.91600000000017,
+              "b": 464.99038448883664,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              245
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/556",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 55,
+            "bbox": {
+              "l": 54.0,
+              "t": 328.3396,
+              "r": 432.0000000000001,
+              "b": 303.4767844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              105
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/557",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 55,
+            "bbox": {
+              "l": 54.0,
+              "t": 298.0516,
+              "r": 451.71599999999984,
+              "b": 242.90078448883662,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              215
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/558",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 55,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 237.4756,
+              "r": 446.1120000000001,
+              "b": 212.61278448883667,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              93
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/559",
+        "parent": {
+          "cref": "#/groups/16"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 55,
+            "bbox": {
+              "l": 54.0,
+              "t": 193.1716,
+              "r": 412.08000000000015,
+              "b": 167.3247844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              74
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/560",
+        "parent": {
+          "cref": "#/groups/16"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 55,
+            "bbox": {
+              "l": 54.0,
+              "t": 162.8836,
+              "r": 426.24000000000007,
+              "b": 137.0367844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              104
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/561",
+        "parent": {
+          "cref": "#/groups/16"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 55,
+            "bbox": {
+              "l": 54.0,
+              "t": 132.5956000000001,
+              "r": 411.1200000000002,
+              "b": 121.57526492146599,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              69
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/562",
+        "parent": {
+          "cref": "#/groups/16"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 55,
+            "bbox": {
+              "l": 54.0,
+              "t": 117.45159999999998,
+              "r": 363.6000000000001,
+              "b": 106.43126492146598,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              56
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/563",
+        "parent": {
+          "cref": "#/groups/16"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 55,
+            "bbox": {
+              "l": 54.0,
+              "t": 102.30759999999998,
+              "r": 312.72,
+              "b": 91.28726492146598,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              50
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/564",
+        "parent": {
+          "cref": "#/groups/16"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 55,
+            "bbox": {
+              "l": 54.0,
+              "t": 87.16359999999997,
+              "r": 412.8000000000001,
+              "b": 61.316784488836674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              82
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Changing the Paradigm"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

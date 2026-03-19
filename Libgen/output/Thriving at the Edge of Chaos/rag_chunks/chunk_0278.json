@@ -1,0 +1,99 @@
+{
+  "chunk_id": 278,
+  "text": "1.    Still Pushing Resource Utilization? Don't You Know It. www.linkedin.com/ pulse/seriously-  you-still-  pushing-resource-  utilisation-dont-  jaco-laubscher?art icleId=6270905925389942784.\n2.    Chapter 9. Enterprise Resource Planning - Advanced Multi-  project Management. www.oreilly.com/library/view/advanced-  multi-projectmanagement/9781604277340/9781604270808_ch_09.xhtml.\n3.    Theory of Constraints 104: Balance Flow, Not Capacity | Praxis. https:// praxis.fortelabs.co/theory-  of-constraints-  104-balance-  flow-not-  capacity60baa74ce9f4/.",
+  "enriched_text": "Notes\n1.    Still Pushing Resource Utilization? Don't You Know It. www.linkedin.com/ pulse/seriously-  you-still-  pushing-resource-  utilisation-dont-  jaco-laubscher?art icleId=6270905925389942784.\n2.    Chapter 9. Enterprise Resource Planning - Advanced Multi-  project Management. www.oreilly.com/library/view/advanced-  multi-projectmanagement/9781604277340/9781604270808_ch_09.xhtml.\n3.    Theory of Constraints 104: Balance Flow, Not Capacity | Praxis. https:// praxis.fortelabs.co/theory-  of-constraints-  104-balance-  flow-not-  capacity60baa74ce9f4/.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2128",
+        "parent": {
+          "cref": "#/groups/96"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 193,
+            "bbox": {
+              "l": 76.0,
+              "t": 521.4501,
+              "r": 448.38300000000004,
+              "b": 484.5351857814337,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              193
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2129",
+        "parent": {
+          "cref": "#/groups/96"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 193,
+            "bbox": {
+              "l": 76.0,
+              "t": 479.4411,
+              "r": 419.34299999999996,
+              "b": 442.5261857814337,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              189
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2130",
+        "parent": {
+          "cref": "#/groups/96"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 193,
+            "bbox": {
+              "l": 76.0,
+              "t": 437.43210000000005,
+              "r": 435.62299999999993,
+              "b": 400.5171857814337,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              172
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Notes"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

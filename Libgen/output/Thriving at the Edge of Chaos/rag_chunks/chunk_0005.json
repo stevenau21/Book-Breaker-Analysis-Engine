@@ -1,0 +1,333 @@
+{
+  "chunk_id": 5,
+  "text": "New business models like Uber show us that the most efficient operations behave like Complex Adaptive Systems (CAS) where self-  managing participants, following a set of simple rules, organize themselves to solve incredibly complex problems. Instead of trying to function like a 'welloiled machine' where things 'work like clockwork', Uber functions more like a living organism, a system constantly changing and adapting. It fully embraces characteristics of a CAS.\nA CAS is a complex system that has the capacity to adapt. It is a collection of individual agents with the freedom to act in ways that are not always totally predictable, and whose actions are interconnected so that one agent's actions change the context of other agents. It is adaptive because its activities adjust or react to the events of the environment in a way that facilitates or allows the system to achieve its purpose.\nComplexity Science proposes new ways to look at age-  old problems with a fresh perspective. It is based on an appreciation of the unpredictable and interconnected relationships that occur within a complex system - like a project management environment. It completely changes the way managers think about the problems they face.\nIn fact, what we usually identify as 'problems' to be controlled and avoided (e.g. uncertainty, variability, conflicts) are just evidence of a complex nature. You cannot predict or absolutely control the future, so pretending that you can may feel more comfortable but is ultimately far more dangerous than accepting a degree of unpredictability and being prepared for the unexpected. 1\nThe question then became: How can CAS thinking be applied to the field of project management?\nThe objective of this book is to explain how adopting a CAS-  based paradigm can lead to innovative work management solutions that are much better suited to the volatile, uncertain, and rapidly changing world in which we operate our organizations. The result is a comprehensive approach that will power the next generation of work management solutions and give companies a competitive edge.\nThe book has two objectives:\n1. Make these ideas accessible to anyone - executives, business managers, project managers, business analysts - without having to read through reams of books and articles.\n2. Spark questions, critiques, and suggestions to help refine this approach to work management.\nI have no doubt that reading this book will radically change how you think about managing projects. I hope you enjoy it and find it illuminating.\nI look forward to hearing from you. Please email me at jon@work-  relay.com. And remember to keep an open mind!\nJonathan Sapir",
+  "enriched_text": "Preface\nNew business models like Uber show us that the most efficient operations behave like Complex Adaptive Systems (CAS) where self-  managing participants, following a set of simple rules, organize themselves to solve incredibly complex problems. Instead of trying to function like a 'welloiled machine' where things 'work like clockwork', Uber functions more like a living organism, a system constantly changing and adapting. It fully embraces characteristics of a CAS.\nA CAS is a complex system that has the capacity to adapt. It is a collection of individual agents with the freedom to act in ways that are not always totally predictable, and whose actions are interconnected so that one agent's actions change the context of other agents. It is adaptive because its activities adjust or react to the events of the environment in a way that facilitates or allows the system to achieve its purpose.\nComplexity Science proposes new ways to look at age-  old problems with a fresh perspective. It is based on an appreciation of the unpredictable and interconnected relationships that occur within a complex system - like a project management environment. It completely changes the way managers think about the problems they face.\nIn fact, what we usually identify as 'problems' to be controlled and avoided (e.g. uncertainty, variability, conflicts) are just evidence of a complex nature. You cannot predict or absolutely control the future, so pretending that you can may feel more comfortable but is ultimately far more dangerous than accepting a degree of unpredictability and being prepared for the unexpected. 1\nThe question then became: How can CAS thinking be applied to the field of project management?\nThe objective of this book is to explain how adopting a CAS-  based paradigm can lead to innovative work management solutions that are much better suited to the volatile, uncertain, and rapidly changing world in which we operate our organizations. The result is a comprehensive approach that will power the next generation of work management solutions and give companies a competitive edge.\nThe book has two objectives:\n1. Make these ideas accessible to anyone - executives, business managers, project managers, business analysts - without having to read through reams of books and articles.\n2. Spark questions, critiques, and suggestions to help refine this approach to work management.\nI have no doubt that reading this book will radically change how you think about managing projects. I hope you enjoy it and find it illuminating.\nI look forward to hearing from you. Please email me at jon@work-  relay.com. And remember to keep an open mind!\nJonathan Sapir",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/175",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 15,
+            "bbox": {
+              "l": 54.0,
+              "t": 431.07610000000005,
+              "r": 453.7800000000001,
+              "b": 331.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              466
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/176",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 15,
+            "bbox": {
+              "l": 54.0,
+              "t": 326.07610000000005,
+              "r": 449.5560000000001,
+              "b": 241.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              429
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/177",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 15,
+            "bbox": {
+              "l": 54.0,
+              "t": 236.07610000000005,
+              "r": 450.0,
+              "b": 166.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              328
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/178",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 15,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 161.0761,
+              "r": 452.736,
+              "b": 76.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              386
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/180",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 16,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 452.0160000000001,
+              "b": 616.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              93
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/181",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 16,
+            "bbox": {
+              "l": 54.0,
+              "t": 611.0761,
+              "r": 446.47200000000004,
+              "b": 526.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              390
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/182",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 16,
+            "bbox": {
+              "l": 69.0,
+              "t": 521.0761,
+              "r": 220.08000000000004,
+              "b": 511.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              28
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/183",
+        "parent": {
+          "cref": "#/groups/6"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 16,
+            "bbox": {
+              "l": 63.996,
+              "t": 491.0761,
+              "r": 453.8640000000002,
+              "b": 451.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              171
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/184",
+        "parent": {
+          "cref": "#/groups/6"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 16,
+            "bbox": {
+              "l": 63.996,
+              "t": 446.0761,
+              "r": 399.36000000000024,
+              "b": 421.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              95
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/185",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 16,
+            "bbox": {
+              "l": 54.0,
+              "t": 401.0761,
+              "r": 453.8160000000003,
+              "b": 376.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              145
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/186",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 16,
+            "bbox": {
+              "l": 54.0,
+              "t": 371.07610000000005,
+              "r": 453.0359999999999,
+              "b": 346.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              111
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/187",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 16,
+            "bbox": {
+              "l": 373.392,
+              "t": 344.07610000000005,
+              "r": 449.98799999999994,
+              "b": 334.3778369033761,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              14
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Preface"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

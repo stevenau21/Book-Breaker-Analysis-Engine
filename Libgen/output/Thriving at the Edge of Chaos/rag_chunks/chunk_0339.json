@@ -1,0 +1,255 @@
+{
+  "chunk_id": 339,
+  "text": "Allowing team members to focus on their tasks sequentially rather than multi-  tasking is, counter-  intuitively, a very effective solution to most organizations' need to do more with less. When organizations begin to realize the significant productivity improvements that can be gained by simply reducing multi-  tasking, a new level of organizational performance can be achieved. 10\nSingle-  tasking:\n- ◾ Improves quality;\n- ◾ Enables planning predictability;\n- ◾ Reduces time and money spent;\n- ◾ Is good for morale;\n- ◾ Simplifies scheduling and control;\n- ◾ Speeds everything up.\nIn addition, cash flow improves when you don't multi-  task:",
+  "enriched_text": "Benefits\nAllowing team members to focus on their tasks sequentially rather than multi-  tasking is, counter-  intuitively, a very effective solution to most organizations' need to do more with less. When organizations begin to realize the significant productivity improvements that can be gained by simply reducing multi-  tasking, a new level of organizational performance can be achieved. 10\nSingle-  tasking:\n- ◾ Improves quality;\n- ◾ Enables planning predictability;\n- ◾ Reduces time and money spent;\n- ◾ Is good for morale;\n- ◾ Simplifies scheduling and control;\n- ◾ Speeds everything up.\nIn addition, cash flow improves when you don't multi-  task:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2556",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 233,
+            "bbox": {
+              "l": 53.98800000000003,
+              "t": 615.2502,
+              "r": 432.88799999999986,
+              "b": 530.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              384
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2557",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 233,
+            "bbox": {
+              "l": 69.0,
+              "t": 525.2502,
+              "r": 142.53600000000003,
+              "b": 515.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              17
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2558",
+        "parent": {
+          "cref": "#/groups/133"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 233,
+            "bbox": {
+              "l": 54.0,
+              "t": 496.2342,
+              "r": 168.0,
+              "b": 485.213864921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              19
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2559",
+        "parent": {
+          "cref": "#/groups/133"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 233,
+            "bbox": {
+              "l": 54.0,
+              "t": 481.2342,
+              "r": 240.9600000000001,
+              "b": 470.213864921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              34
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2560",
+        "parent": {
+          "cref": "#/groups/133"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 233,
+            "bbox": {
+              "l": 54.0,
+              "t": 466.2342,
+              "r": 243.84000000000003,
+              "b": 455.213864921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              31
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2561",
+        "parent": {
+          "cref": "#/groups/133"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 233,
+            "bbox": {
+              "l": 54.0,
+              "t": 451.2342,
+              "r": 177.60000000000002,
+              "b": 440.213864921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              21
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2562",
+        "parent": {
+          "cref": "#/groups/133"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 233,
+            "bbox": {
+              "l": 54.0,
+              "t": 436.2342,
+              "r": 253.20000000000007,
+              "b": 425.213864921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              36
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2563",
+        "parent": {
+          "cref": "#/groups/133"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 233,
+            "bbox": {
+              "l": 54.0,
+              "t": 421.2342,
+              "r": 192.96000000000004,
+              "b": 410.213864921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              23
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2564",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 233,
+            "bbox": {
+              "l": 54.0,
+              "t": 393.2502,
+              "r": 356.568,
+              "b": 383.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              60
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Benefits"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

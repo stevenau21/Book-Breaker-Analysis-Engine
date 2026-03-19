@@ -1,0 +1,99 @@
+{
+  "chunk_id": 164,
+  "text": "Applying Cynefin to project management helps us understand which aspects of project management fall into each domain, so that the appropriate action can be taken that will yield the best results.\nSee the following examples.\n◾",
+  "enriched_text": "Cynefin for Project Management\nApplying Cynefin to project management helps us understand which aspects of project management fall into each domain, so that the appropriate action can be taken that will yield the best results.\nSee the following examples.\n◾",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1277",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 105,
+            "bbox": {
+              "l": 54.0,
+              "t": 116.71199999999999,
+              "r": 451.64400000000006,
+              "b": 76.99318448883662,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              195
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1278",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 105,
+            "bbox": {
+              "l": 69.0,
+              "t": 71.71199999999999,
+              "r": 212.59200000000004,
+              "b": 61.99318448883662,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              27
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1281",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 106,
+            "bbox": {
+              "l": 423.5019,
+              "t": 678.5101000000001,
+              "r": 429.0619,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Cynefin for Project Management"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

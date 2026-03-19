@@ -1,0 +1,47 @@
+{
+  "chunk_id": 43,
+  "text": "The fourth tactic in traditional project management is of course to simply try to minimize the damage. Unexpected events occur, so let's minimize the losses. This usually means negotiating scope, cost, schedule, or quality compromises to the project and trying to find the least damaging trade-  offs.",
+  "enriched_text": "Minimize the Damage and Make the Best Trade-  offs\nThe fourth tactic in traditional project management is of course to simply try to minimize the damage. Unexpected events occur, so let's minimize the losses. This usually means negotiating scope, cost, schedule, or quality compromises to the project and trying to find the least damaging trade-  offs.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/353",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 35,
+            "bbox": {
+              "l": 54.0,
+              "t": 506.0761,
+              "r": 442.34400000000034,
+              "b": 436.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              301
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Minimize the Damage and Make the Best Trade-  offs"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

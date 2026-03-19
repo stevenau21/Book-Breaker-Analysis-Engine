@@ -1,0 +1,47 @@
+{
+  "chunk_id": 52,
+  "text": "How do you ensure that work can navigate through layers of complexity so that it can move smoothly across the organization as quickly as possible?",
+  "enriched_text": "Execute\nHow do you ensure that work can navigate through layers of complexity so that it can move smoothly across the organization as quickly as possible?",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/381",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 37,
+            "bbox": {
+              "l": 54.0,
+              "t": 474.9832,
+              "r": 447.048,
+              "b": 450.2643844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              146
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Execute"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

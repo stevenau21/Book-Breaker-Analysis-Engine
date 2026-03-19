@@ -1,0 +1,177 @@
+{
+  "chunk_id": 206,
+  "text": "Instead they start somewhere beyond zero (every task must take some amount of time) and then the probability of completing as promised ramps up quickly, only to drop off with a very long tail.\nFigure 7.1 The higher the uncertainty the bigger the tail!\n◾\nWhen you compare the two graphs you will see that the 'small' safety time embedded is in reality quite large. The higher the uncertainty of the task the longer the tail grows.\nAbsolutely no one, of course, will admit that they do this. They'll say that they add, at most, 5 or 10 percent to their estimates, 'just in case'.\nThe incentives for this behavior are so deeply ingrained in the structure of the workplace that we don't even see them - there is constant pressure to add padding to estimates (to make sure we hit them), and no counterpressure that would reward faster execution. Estimates in this environment become a self-  fulfilling prophecy, always growing and never shrinking, discouraging anyone from taking advantage of opportunities for acceleration, even when they appear.",
+  "enriched_text": "Task Times Do Not Follow a Normal Curve\nInstead they start somewhere beyond zero (every task must take some amount of time) and then the probability of completing as promised ramps up quickly, only to drop off with a very long tail.\nFigure 7.1 The higher the uncertainty the bigger the tail!\n◾\nWhen you compare the two graphs you will see that the 'small' safety time embedded is in reality quite large. The higher the uncertainty of the task the longer the tail grows.\nAbsolutely no one, of course, will admit that they do this. They'll say that they add, at most, 5 or 10 percent to their estimates, 'just in case'.\nThe incentives for this behavior are so deeply ingrained in the structure of the workplace that we don't even see them - there is constant pressure to add padding to estimates (to make sure we hit them), and no counterpressure that would reward faster execution. Estimates in this environment become a self-  fulfilling prophecy, always growing and never shrinking, discouraging anyone from taking advantage of opportunities for acceleration, even when they appear.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1555",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 134,
+            "bbox": {
+              "l": 54.0,
+              "t": 406.1507,
+              "r": 443.78399999999976,
+              "b": 366.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              192
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1556",
+        "parent": {
+          "cref": "#/pictures/38"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "caption",
+        "prov": [
+          {
+            "page_no": 134,
+            "bbox": {
+              "l": 54.0,
+              "t": 71.40160000000003,
+              "r": 320.08050000000003,
+              "b": 62.215046254071694,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              58
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1557",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 134,
+            "bbox": {
+              "l": 418.1905,
+              "t": 678.5101000000001,
+              "r": 423.7505,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1559",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 135,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 436.10400000000004,
+              "b": 601.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              175
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1560",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 135,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 596.0761,
+              "r": 450.288,
+              "b": 571.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              147
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1561",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 135,
+            "bbox": {
+              "l": 54.0,
+              "t": 566.0761,
+              "r": 453.28799999999995,
+              "b": 466.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              465
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Task Times Do Not Follow a Normal Curve"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

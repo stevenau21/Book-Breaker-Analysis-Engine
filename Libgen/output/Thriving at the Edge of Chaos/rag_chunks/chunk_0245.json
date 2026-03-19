@@ -1,0 +1,99 @@
+{
+  "chunk_id": 245,
+  "text": "When the number of resources remains static, increasing volume of work in process merely increases confusion, increases conflict and decreases real productivity.\n◾\nProduction throughput is a function of system capacity. If a system has more work to do than it is capable of handling, it quickly grinds to a halt. This is like what happens when your computer hits 100 percent capacity.",
+  "enriched_text": "The Problem\nWhen the number of resources remains static, increasing volume of work in process merely increases confusion, increases conflict and decreases real productivity.\n◾\nProduction throughput is a function of system capacity. If a system has more work to do than it is capable of handling, it quickly grinds to a halt. This is like what happens when your computer hits 100 percent capacity.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1819",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 163,
+            "bbox": {
+              "l": 78.0,
+              "t": 116.0761,
+              "r": 428.16000000000025,
+              "b": 76.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              161
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1822",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 164,
+            "bbox": {
+              "l": 418.6283,
+              "t": 678.5101000000001,
+              "r": 424.1883,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1823",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 164,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 451.7039999999998,
+              "b": 601.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              220
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Problem"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

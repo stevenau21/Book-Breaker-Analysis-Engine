@@ -1,0 +1,281 @@
+{
+  "chunk_id": 92,
+  "text": "The real advance against reductionism found mathematical basis with the work of chaos theory, which demonstrated that no breakdown is necessary, but showed how regular iterative interactions can produce both smooth and complex phenomena. This brought about researchers in the field of complexity, to ponder the nature of complexity, and why it is that it does not yield to reduction.\n'Chaos theory' is the general term for this new model of how things work. In the early 1960s, Edward Lorenz developed a computer program that simulated a weather system. By plugging in numbers representing the initial state of winds and temperatures, Lorenz's program churned out the subsequent weather pattern as it evolved over time. Lorenz, like most scientists, assumed that small changes in the initial conditions he fed into the computer would result in correspondingly small changes in the evolution of the entire system. To his surprise, he discovered that even the most minuscule of changes caused drastic alterations in the weather pattern. In effect, a slight breeze in Idaho or a one-  degree drop in temperature\n◾\nin Massachusetts could end up changing balmy weather in Florida into a hurricane a month later.\nThe effect defied both intuition and what meteorologists had previously understood about their science.\nThis basic insight - that minute changes can lead to radical deviations in the behavior of a natural system - has inaugurated an equally radical shift in how scientists see the world. Put simply, the nineteenth-  century emphasis on predictability and control has given way to a late twentiethcentury appreciation for the power of randomness and chance. For all practical purposes, the behavior of even relatively simple physical systems is fundamentally unpredictable.\nThis is summed up succinctly by the character Ian Malcolm, in Michael Crichton's book Jurassic Park:\n[We] have soothed ourselves into imagining sudden change as something that happens outside the normal order of things. An accident, like a car crash. Or beyond our control, like a fatal illness. We do not conceive of sudden, radical, irrational change as built into the very fabric of existence. Yet it is.\nAnd chaos theory teaches us that straight linearity, which we have come to take for granted in everything from physics to fiction, simply does not exist. Linearity is an artificial way of viewing the world.\nReal life isn't a series of interconnected events occurring one after another like beads strung on a necklace. Life is actually a series of encounters in which one event may change those that follow in a wholly unpredictable, even devastating way.",
+  "enriched_text": "Chaos Theory\nThe real advance against reductionism found mathematical basis with the work of chaos theory, which demonstrated that no breakdown is necessary, but showed how regular iterative interactions can produce both smooth and complex phenomena. This brought about researchers in the field of complexity, to ponder the nature of complexity, and why it is that it does not yield to reduction.\n'Chaos theory' is the general term for this new model of how things work. In the early 1960s, Edward Lorenz developed a computer program that simulated a weather system. By plugging in numbers representing the initial state of winds and temperatures, Lorenz's program churned out the subsequent weather pattern as it evolved over time. Lorenz, like most scientists, assumed that small changes in the initial conditions he fed into the computer would result in correspondingly small changes in the evolution of the entire system. To his surprise, he discovered that even the most minuscule of changes caused drastic alterations in the weather pattern. In effect, a slight breeze in Idaho or a one-  degree drop in temperature\n◾\nin Massachusetts could end up changing balmy weather in Florida into a hurricane a month later.\nThe effect defied both intuition and what meteorologists had previously understood about their science.\nThis basic insight - that minute changes can lead to radical deviations in the behavior of a natural system - has inaugurated an equally radical shift in how scientists see the world. Put simply, the nineteenth-  century emphasis on predictability and control has given way to a late twentiethcentury appreciation for the power of randomness and chance. For all practical purposes, the behavior of even relatively simple physical systems is fundamentally unpredictable.\nThis is summed up succinctly by the character Ian Malcolm, in Michael Crichton's book Jurassic Park:\n[We] have soothed ourselves into imagining sudden change as something that happens outside the normal order of things. An accident, like a car crash. Or beyond our control, like a fatal illness. We do not conceive of sudden, radical, irrational change as built into the very fabric of existence. Yet it is.\nAnd chaos theory teaches us that straight linearity, which we have come to take for granted in everything from physics to fiction, simply does not exist. Linearity is an artificial way of viewing the world.\nReal life isn't a series of interconnected events occurring one after another like beads strung on a necklace. Life is actually a series of encounters in which one event may change those that follow in a wholly unpredictable, even devastating way.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/603",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 59,
+            "bbox": {
+              "l": 54.0,
+              "t": 300.7296,
+              "r": 446.6040000000001,
+              "b": 214.45078448883658,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              383
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/604",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 59,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 208.8576,
+              "r": 452.8920000000001,
+              "b": 61.33078448883657,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              724
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/607",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 60,
+            "bbox": {
+              "l": 423.4995,
+              "t": 678.5101000000001,
+              "r": 429.0595,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/608",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 60,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 430.99199999999996,
+              "b": 616.2732844888368,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              95
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/609",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 60,
+            "bbox": {
+              "l": 54.0,
+              "t": 610.9081000000001,
+              "r": 441.312,
+              "b": 586.1052844888368,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              103
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/610",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 60,
+            "bbox": {
+              "l": 54.0,
+              "t": 580.7401,
+              "r": 449.87999999999977,
+              "b": 480.5172844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              469
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/611",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 60,
+            "bbox": {
+              "l": 54.0,
+              "t": 475.1521000000001,
+              "r": 438.6959999999999,
+              "b": 450.34928448883676,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              100
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/612",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 60,
+            "bbox": {
+              "l": 78.0,
+              "t": 429.98410000000007,
+              "r": 429.4680000000001,
+              "b": 359.92928448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              306
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/613",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 60,
+            "bbox": {
+              "l": 78.0,
+              "t": 354.5641,
+              "r": 407.28000000000003,
+              "b": 299.5932844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              206
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/614",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 60,
+            "bbox": {
+              "l": 78.0,
+              "t": 294.2281,
+              "r": 410.1600000000001,
+              "b": 239.2572844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              247
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Chaos Theory"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

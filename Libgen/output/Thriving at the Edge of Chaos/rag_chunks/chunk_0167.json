@@ -1,0 +1,255 @@
+{
+  "chunk_id": 167,
+  "text": "Once we start adding dates to the plan, we move into the realm of complexity. Scheduling, status tracking, and resource management are all complex problems. There is no way to predict with any certainty how things are going to play out. Regardless of that, the tasks that need to be done and their sequence remains relatively intact inside a module (e.g. you always have to ship the equipment before you can install it), while the combination of modules may be different.\nA project plan is constantly in flux not the project design.\nManaging shared resources is an obvious aspect of project management that falls into the complex domain. There is no clearly defined way to do this because there are way too many variables - project dates change, people leave or get sick, different skills are required - the list goes on and on.\nSo instead of trying to create a complicated solution - a resourcing schedule to be adhered to - it is better to specify some key principles and use those principles to guide the way to emergent solutions.\nOther implications of applying CAS to projects are as follows.\nEmergence. Focus on evaluating and responding to the evolving conditions throughout the project rather than focusing on complying with a predetermined schedule.\nSub-  optimality. Grand design should be avoided in favor of the role of facilitation, orchestration, and creating enabling environments. Since dates always change, there is no point in spending time trying to predict dates and then trying to maintain them as the deadlines go whooshing by. In project management, creating a schedule to keep equilibrium will make it fragile and subject to bad consequences\nDistributed control. Control should be dispersed throughout the project. A CAS is inherently self-  organizing. Order, creativity, and progress can emerge naturally from the interactions within a CAS; it does not need to be imposed from outside. Allow teams to self-  organize within the boundaries of discrete packages of work.\nNested systems. In project management, for example, a project is impacted not just by what happens inside the project. The project itself is part of a portfolio of projects, which in turn is part of the organization, and the organization is impacted by its market and relationships. The borders are fuzzy, and each level of the system can impact all others.",
+  "enriched_text": "The Complex Domain\nOnce we start adding dates to the plan, we move into the realm of complexity. Scheduling, status tracking, and resource management are all complex problems. There is no way to predict with any certainty how things are going to play out. Regardless of that, the tasks that need to be done and their sequence remains relatively intact inside a module (e.g. you always have to ship the equipment before you can install it), while the combination of modules may be different.\nA project plan is constantly in flux not the project design.\nManaging shared resources is an obvious aspect of project management that falls into the complex domain. There is no clearly defined way to do this because there are way too many variables - project dates change, people leave or get sick, different skills are required - the list goes on and on.\nSo instead of trying to create a complicated solution - a resourcing schedule to be adhered to - it is better to specify some key principles and use those principles to guide the way to emergent solutions.\nOther implications of applying CAS to projects are as follows.\nEmergence. Focus on evaluating and responding to the evolving conditions throughout the project rather than focusing on complying with a predetermined schedule.\nSub-  optimality. Grand design should be avoided in favor of the role of facilitation, orchestration, and creating enabling environments. Since dates always change, there is no point in spending time trying to predict dates and then trying to maintain them as the deadlines go whooshing by. In project management, creating a schedule to keep equilibrium will make it fragile and subject to bad consequences\nDistributed control. Control should be dispersed throughout the project. A CAS is inherently self-  organizing. Order, creativity, and progress can emerge naturally from the interactions within a CAS; it does not need to be imposed from outside. Allow teams to self-  organize within the boundaries of discrete packages of work.\nNested systems. In project management, for example, a project is impacted not just by what happens inside the project. The project itself is part of a portfolio of projects, which in turn is part of the organization, and the organization is impacted by its market and relationships. The borders are fuzzy, and each level of the system can impact all others.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1296",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 108,
+            "bbox": {
+              "l": 54.0,
+              "t": 615.2502,
+              "r": 452.55600000000015,
+              "b": 515.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              471
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1297",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 108,
+            "bbox": {
+              "l": 69.0,
+              "t": 510.2502,
+              "r": 374.7,
+              "b": 500.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              60
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1298",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 108,
+            "bbox": {
+              "l": 54.0,
+              "t": 495.2502,
+              "r": 442.0799999999999,
+              "b": 425.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              295
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1299",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 108,
+            "bbox": {
+              "l": 54.0,
+              "t": 420.2502,
+              "r": 439.48799999999994,
+              "b": 380.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              205
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1300",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 108,
+            "bbox": {
+              "l": 69.0,
+              "t": 375.2502,
+              "r": 384.57599999999996,
+              "b": 365.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              62
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1301",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 108,
+            "bbox": {
+              "l": 54.000000000000014,
+              "t": 360.2502,
+              "r": 446.1960000000001,
+              "b": 320.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              160
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1302",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 108,
+            "bbox": {
+              "l": 54.0,
+              "t": 315.2502,
+              "r": 444.912,
+              "b": 230.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              406
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1303",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 108,
+            "bbox": {
+              "l": 53.99999999999997,
+              "t": 225.2502,
+              "r": 438.9359999999999,
+              "b": 155.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              328
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1304",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 108,
+            "bbox": {
+              "l": 54.0,
+              "t": 150.25019999999995,
+              "r": 434.53200000000055,
+              "b": 65.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              357
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Complex Domain"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

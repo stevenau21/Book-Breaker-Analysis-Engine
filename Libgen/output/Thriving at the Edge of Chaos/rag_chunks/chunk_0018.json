@@ -1,0 +1,47 @@
+{
+  "chunk_id": 18,
+  "text": "Like any type of management, project management is based on a common set of assumptions.",
+  "enriched_text": "The Assumptions of Traditional Project Management\nLike any type of management, project management is based on a common set of assumptions.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/257",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 27,
+            "bbox": {
+              "l": 54.0,
+              "t": 86.15070000000003,
+              "r": 443.07599999999996,
+              "b": 61.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              88
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Assumptions of Traditional Project Management"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

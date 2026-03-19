@@ -1,0 +1,47 @@
+{
+  "chunk_id": 146,
+  "text": "The intersection includes traffic from a football stadium, it sits right next to a fire station, and combines those facilities with five other major roads.",
+  "enriched_text": "The Problem\nThe intersection includes traffic from a football stadium, it sits right next to a fire station, and combines those facilities with five other major roads.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1163",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 95,
+            "bbox": {
+              "l": 54.0,
+              "t": 204.0761,
+              "r": 451.9920000000001,
+              "b": 179.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              155
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Problem"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

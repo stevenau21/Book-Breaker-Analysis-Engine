@@ -1,0 +1,73 @@
+{
+  "chunk_id": 357,
+  "text": "8, 115, 119, 129, 133 living systems 27, 29-30, 50, 67 M machines 15-17, 28, 30, 36, 38-9, 50, 52, 143, 169, 200 and outcomes 24 and paradigm shifts 27 and project management 46 and projects 46 robustness and endurance of the 24 management 2-3, 16, 18-19, 39-40, 42-3, 64-6, 84, 87 , 127 , 131-3, 139, 172, 177 , 192, 196 attention 6, 12, 149, 218 involvement 177, 192 multi-project 145, 152 priority decisions 217 and scheduling by task date 6 techniques 41 theory of 76 managers 4, 8, 16, 19, 42, 44-5, 154, 158, 163, 180-2, 185, 189, 192, 218, 223 awareness of potential problems 184 desire for control 44-5, 223 directing to those parts needing their attention 183 providing with specific areas on which to focus 196 using attractors and defining boundaries 46 using 'command and-control' 46 worrying about keeping individuals 'busy' in their project planning 4 managing projects 1, 30, 61, 101, 104, 223 McChrystal, Gen. Stanley 42-3 measurements 119, 158, 183, 186, 211, 217 objective progress 217-18 simple numerical 118, 191 milestones 6, 117-18, 124, 172, 189 buffers 117 and completion dates 189 hitting 103 mindset 15, 28, 41, 60, 62, 67 complexity of 62, 69 complicated 42, 64 systems 33 models 15, 40, 43-5, 49, 57 , 59, 75, 203, 223 business 29\n```",
+  "enriched_text": "E\n8, 115, 119, 129, 133 living systems 27, 29-30, 50, 67 M machines 15-17, 28, 30, 36, 38-9, 50, 52, 143, 169, 200 and outcomes 24 and paradigm shifts 27 and project management 46 and projects 46 robustness and endurance of the 24 management 2-3, 16, 18-19, 39-40, 42-3, 64-6, 84, 87 , 127 , 131-3, 139, 172, 177 , 192, 196 attention 6, 12, 149, 218 involvement 177, 192 multi-project 145, 152 priority decisions 217 and scheduling by task date 6 techniques 41 theory of 76 managers 4, 8, 16, 19, 42, 44-5, 154, 158, 163, 180-2, 185, 189, 192, 218, 223 awareness of potential problems 184 desire for control 44-5, 223 directing to those parts needing their attention 183 providing with specific areas on which to focus 196 using attractors and defining boundaries 46 using 'command and-control' 46 worrying about keeping individuals 'busy' in their project planning 4 managing projects 1, 30, 61, 101, 104, 223 McChrystal, Gen. Stanley 42-3 measurements 119, 158, 183, 186, 211, 217 objective progress 217-18 simple numerical 118, 191 milestones 6, 117-18, 124, 172, 189 buffers 117 and completion dates 189 hitting 103 mindset 15, 28, 41, 60, 62, 67 complexity of 62, 69 complicated 42, 64 systems 33 models 15, 40, 43-5, 49, 57 , 59, 75, 203, 223 business 29\n```",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/3168",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "code",
+        "prov": [
+          {
+            "page_no": 256,
+            "bbox": {
+              "l": 54.001300000000015,
+              "t": 641.6301,
+              "r": 450.7213000000001,
+              "b": 58.886680366774385,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              2156
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3168",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "code",
+        "prov": [
+          {
+            "page_no": 256,
+            "bbox": {
+              "l": 54.001300000000015,
+              "t": 641.6301,
+              "r": 450.7213000000001,
+              "b": 58.886680366774385,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              2156
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "E"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "chunk_id": 58,
+  "text": "I\nThe goal is to thrive at the edge of chaos and surf the emerging wave of reality - and doing it without getting swept away in the tide.\nThe surfer is constantly getting feedback by taking in information about their present state and constantly making minor corrections in many dimensions (heading, speed, balance, etc.). The weaving is the result of the surfer maintaining dynamic equilibrium while moving toward their goal. Using feedback to stay within the limits of tolerance of the many aspects of their system.\nInstead of wasting a lot of time and energy predicting the exact 'right' path up front, surfers instead hold their purpose in mind, stay present in the moment, and find the most natural path to their goal as they go.",
+  "enriched_text": "UNDERSTANDING COMPLEXITY\nI\nThe goal is to thrive at the edge of chaos and surf the emerging wave of reality - and doing it without getting swept away in the tide.\nThe surfer is constantly getting feedback by taking in information about their present state and constantly making minor corrections in many dimensions (heading, speed, balance, etc.). The weaving is the result of the surfer maintaining dynamic equilibrium while moving toward their goal. Using feedback to stay within the limits of tolerance of the many aspects of their system.\nInstead of wasting a lot of time and energy predicting the exact 'right' path up front, surfers instead hold their purpose in mind, stay present in the moment, and find the most natural path to their goal as they go.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/394",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 38,
+            "bbox": {
+              "l": 409.0082,
+              "t": 583.9562999999999,
+              "r": 424.99219999999997,
+              "b": 541.960625732899,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/395",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 38,
+            "bbox": {
+              "l": 54.0,
+              "t": 447.512,
+              "r": 431.232,
+              "b": 422.7931844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              135
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/396",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 38,
+            "bbox": {
+              "l": 54.0,
+              "t": 417.512,
+              "r": 446.232,
+              "b": 332.7931844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              379
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/397",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 38,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 327.512,
+              "r": 451.28400000000005,
+              "b": 287.7931844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              216
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "UNDERSTANDING COMPLEXITY"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

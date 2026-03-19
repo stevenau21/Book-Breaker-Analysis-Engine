@@ -1,0 +1,47 @@
+{
+  "chunk_id": 26,
+  "text": "Managers worry about keeping individuals 'busy' in their project planning. Nothing else matters as long as they are optimizing at a functional level. But keeping people busy is not the objective of the project, and trying to achieve 100 percent resource utilization for all resources is worse than a waste of time - it robs managers of precious management and with no buffer, guarantees that 100 percent of your projects will be late.",
+  "enriched_text": "100 percent resource utilization is an appropriate goal for the organization.\nManagers worry about keeping individuals 'busy' in their project planning. Nothing else matters as long as they are optimizing at a functional level. But keeping people busy is not the objective of the project, and trying to achieve 100 percent resource utilization for all resources is worse than a waste of time - it robs managers of precious management and with no buffer, guarantees that 100 percent of your projects will be late.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/275",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 29,
+            "bbox": {
+              "l": 54.00000000000003,
+              "t": 510.07210000000003,
+              "r": 445.596,
+              "b": 425.3532844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              434
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "100 percent resource utilization is an appropriate goal for the organization."
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

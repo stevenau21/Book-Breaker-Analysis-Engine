@@ -1,0 +1,99 @@
+{
+  "chunk_id": 135,
+  "text": "Think broad guidelines instead of specific instructions. Selforganization is a property of CAS, meaning that the system is capable of figuring out on its own how things should be done. In this sense the purpose of process/project design is not to provide specific rules for handling different situations, but to provide boundaries which ensure that the self-  organizing processes (unhindered by unnecessary structure) are aimed in the right direction.\nAllow teams to self-  organize within the boundaries of discrete packages of work. A CAS is inherently self-  organizing. Order, creativity, and progress can emerge naturally from the interactions within a CAS; it does not need to be imposed from outside. Creating the context for selforganization in work management means providing the tools needed to selforganize. The need for self-  organization also makes participants more alert to changes and problems.\nDistribute control so that decisions can be made as quickly and as closely to customers as possible.",
+  "enriched_text": "Facilitate Self-  organization\nThink broad guidelines instead of specific instructions. Selforganization is a property of CAS, meaning that the system is capable of figuring out on its own how things should be done. In this sense the purpose of process/project design is not to provide specific rules for handling different situations, but to provide boundaries which ensure that the self-  organizing processes (unhindered by unnecessary structure) are aimed in the right direction.\nAllow teams to self-  organize within the boundaries of discrete packages of work. A CAS is inherently self-  organizing. Order, creativity, and progress can emerge naturally from the interactions within a CAS; it does not need to be imposed from outside. Creating the context for selforganization in work management means providing the tools needed to selforganize. The need for self-  organization also makes participants more alert to changes and problems.\nDistribute control so that decisions can be made as quickly and as closely to customers as possible.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1093",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 90,
+            "bbox": {
+              "l": 54.0,
+              "t": 161.73849999999993,
+              "r": 437.0880000000002,
+              "b": 61.29968448883665,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              452
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1095",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 91,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 451.464,
+              "b": 541.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              459
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1096",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 91,
+            "bbox": {
+              "l": 54.0,
+              "t": 536.0761,
+              "r": 427.48799999999994,
+              "b": 511.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              100
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Facilitate Self-  organization"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

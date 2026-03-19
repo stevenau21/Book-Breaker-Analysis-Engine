@@ -1,0 +1,255 @@
+{
+  "chunk_id": 253,
+  "text": "So, while speed is important, and adding capacity may well be in order, the first thing that needs to be done is to get traffic to flow.\nJust fixing this one problem can produce significant improvements in production.\nIn the same way, the solution is to find a way to pipeline projects into the system so that it is not overloaded. This is how traffic flow is controlled:\n◾\na meter limits the on-  ramp traffic in a way that keeps the highway traffic flowing.\nI\nIn the project management world, this is called project staggering or pipelining. Effective multi-  project management requires the staggering of projects in a way that does not put strain on the resources available to the organization yet maximizes organizational throughput.\nThis is a factor that is rarely considered, yet it often has the most impact on how quickly projects can get done.\nThe question is: How do you find the constraint limiting production? What is the system capacity?",
+  "enriched_text": "Limiting WIP\nSo, while speed is important, and adding capacity may well be in order, the first thing that needs to be done is to get traffic to flow.\nJust fixing this one problem can produce significant improvements in production.\nIn the same way, the solution is to find a way to pipeline projects into the system so that it is not overloaded. This is how traffic flow is controlled:\n◾\na meter limits the on-  ramp traffic in a way that keeps the highway traffic flowing.\nI\nIn the project management world, this is called project staggering or pipelining. Effective multi-  project management requires the staggering of projects in a way that does not put strain on the resources available to the organization yet maximizes organizational throughput.\nThis is a factor that is rarely considered, yet it often has the most impact on how quickly projects can get done.\nThe question is: How do you find the constraint limiting production? What is the system capacity?",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1867",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 169,
+            "bbox": {
+              "l": 54.0,
+              "t": 146.05020000000002,
+              "r": 448.4039999999998,
+              "b": 121.33138448883665,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              136
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1868",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 169,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 116.05020000000002,
+              "r": 428.568,
+              "b": 91.33138448883665,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              80
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1869",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 169,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 86.05020000000002,
+              "r": 448.5720000000001,
+              "b": 61.33138448883665,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              153
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1872",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 170,
+            "bbox": {
+              "l": 418.6013,
+              "t": 678.5101000000001,
+              "r": 424.1613,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1873",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 170,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 432.096,
+              "b": 616.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              85
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1874",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 170,
+            "bbox": {
+              "l": 54.0,
+              "t": 592.0281000000001,
+              "r": 58.662,
+              "b": 579.8804308270677,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1875",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 170,
+            "bbox": {
+              "l": 54.0,
+              "t": 285.4887,
+              "r": 439.356,
+              "b": 230.76988448883662,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              276
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1876",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 170,
+            "bbox": {
+              "l": 54.0,
+              "t": 225.4887,
+              "r": 444.324,
+              "b": 200.76988448883662,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              114
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1878",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 171,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 426.0360000000001,
+              "b": 616.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              97
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Limiting WIP"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "chunk_id": 186,
+  "text": "Providing a set of services that can be mixed, matched, and synchronized as needed within the context of an easily understood framework is a critical prerequisite for individuals and organizations quickly respond to changing circumstances.\nModules are embedded in an environment that makes it very easy for each such process to pass its output on to another process for further processing. The framework will permit them to integrate rapidly in the best combination or sequence required to tailor products or services. It also requires an engine capable of sequencing and organizing sub-  processes optimally to meet production and performance goals for all constellations of custom work-  in-progress. The coordination of the overall dynamic network is typically centralized, while each module retains operational authority for its particular functionality.",
+  "enriched_text": "An Enabling Framework\nProviding a set of services that can be mixed, matched, and synchronized as needed within the context of an easily understood framework is a critical prerequisite for individuals and organizations quickly respond to changing circumstances.\nModules are embedded in an environment that makes it very easy for each such process to pass its output on to another process for further processing. The framework will permit them to integrate rapidly in the best combination or sequence required to tailor products or services. It also requires an engine capable of sequencing and organizing sub-  processes optimally to meet production and performance goals for all constellations of custom work-  in-progress. The coordination of the overall dynamic network is typically centralized, while each module retains operational authority for its particular functionality.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1445",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 123,
+            "bbox": {
+              "l": 54.0,
+              "t": 296.0761,
+              "r": 449.556,
+              "b": 241.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              239
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1446",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 123,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 236.0761,
+              "r": 449.94000000000005,
+              "b": 106.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              618
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "An Enabling Framework"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

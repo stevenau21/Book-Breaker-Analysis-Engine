@@ -1,0 +1,229 @@
+{
+  "chunk_id": 111,
+  "text": "Systems Theory deals with 'complicated' systems: there are input and output flows and straightforward cause and effect (as in machines) where the pieces can be understood in isolation and the whole can be reassembled from the parts. One problem can bring down the system, since complicated systems cannot adapt.\nComplex Adaptive Systems, on the other hand, are adaptive (as in ecosystems, like the weather). Complex systems adapt to changes in\n◾\ntheir environment. Hence the 'adaptive' in the name 'Complex Adaptive Systems'.\nA Complex Adaptive System (CAS) is a system of semi-  autonomous agents who have the freedom to act according to a set of simple rules in order to maximize a specific goal. A CAS is a highly adaptive, self-  organizing, interrelated, interdependent, interconnected entity that behaves as a unified whole. It learns from experience and adjusts (not just reacts) to changes in the environment.\nThis theory can be demonstrated by what happens when a set of traffic lights at a busy junction cease to function. At first there is a lot of hesitancy, but gradually a pattern emerges which the motorists recognize and they all start to cross a few at a time in each direction; and, very often, what emerges is more effective than the normal pattern. This continues very well until in a complex world a cop arrives and starts to direct the traffic, and of course the queues build up and are worse than usual. The system is clearly quite complex as there are no set rules, but more importantly, it is adaptive in that the pattern changes as the circumstances change - hence a Complex Adaptive System.\nComplex Adaptive Systems are all around us - the weather, the ant colonies, the stock market, our immune systems, the neighborhoods, the governments, the sporting events, and, most importantly, the organizations in which we work. The 'participants' in every system exist and behave in total ignorance of the concept but that does not impede their contribution to the system. And every individual agent of a CA is itself a CAS: a tree, for example, is a CAS within a larger CAS (a forest) which is a CAS in a still larger CAS (an ecosystem).\nThe CAS way of thinking about and analyzing things is by recognizing complexity, patterns, and interrelationships rather than focusing on cause and effect. This allows policy makers, researchers - and project managers to consider deeper underlying causes and interactions than may have been the case with more surface-  level assumptions.",
+  "enriched_text": "Definition\nSystems Theory deals with 'complicated' systems: there are input and output flows and straightforward cause and effect (as in machines) where the pieces can be understood in isolation and the whole can be reassembled from the parts. One problem can bring down the system, since complicated systems cannot adapt.\nComplex Adaptive Systems, on the other hand, are adaptive (as in ecosystems, like the weather). Complex systems adapt to changes in\n◾\ntheir environment. Hence the 'adaptive' in the name 'Complex Adaptive Systems'.\nA Complex Adaptive System (CAS) is a system of semi-  autonomous agents who have the freedom to act according to a set of simple rules in order to maximize a specific goal. A CAS is a highly adaptive, self-  organizing, interrelated, interdependent, interconnected entity that behaves as a unified whole. It learns from experience and adjusts (not just reacts) to changes in the environment.\nThis theory can be demonstrated by what happens when a set of traffic lights at a busy junction cease to function. At first there is a lot of hesitancy, but gradually a pattern emerges which the motorists recognize and they all start to cross a few at a time in each direction; and, very often, what emerges is more effective than the normal pattern. This continues very well until in a complex world a cop arrives and starts to direct the traffic, and of course the queues build up and are worse than usual. The system is clearly quite complex as there are no set rules, but more importantly, it is adaptive in that the pattern changes as the circumstances change - hence a Complex Adaptive System.\nComplex Adaptive Systems are all around us - the weather, the ant colonies, the stock market, our immune systems, the neighborhoods, the governments, the sporting events, and, most importantly, the organizations in which we work. The 'participants' in every system exist and behave in total ignorance of the concept but that does not impede their contribution to the system. And every individual agent of a CA is itself a CAS: a tree, for example, is a CAS within a larger CAS (a forest) which is a CAS in a still larger CAS (an ecosystem).\nThe CAS way of thinking about and analyzing things is by recognizing complexity, patterns, and interrelationships rather than focusing on cause and effect. This allows policy makers, researchers - and project managers to consider deeper underlying causes and interactions than may have been the case with more surface-  level assumptions.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/928",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 75,
+            "bbox": {
+              "l": 54.0,
+              "t": 161.15070000000003,
+              "r": 453.52799999999996,
+              "b": 91.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              311
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/929",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 75,
+            "bbox": {
+              "l": 54.0,
+              "t": 86.15070000000003,
+              "r": 411.40799999999996,
+              "b": 61.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              131
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/932",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 76,
+            "bbox": {
+              "l": 423.6892,
+              "t": 678.5101000000001,
+              "r": 429.24920000000003,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/933",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 76,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 431.3639999999998,
+              "b": 616.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              79
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/934",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 76,
+            "bbox": {
+              "l": 54.0,
+              "t": 611.0761,
+              "r": 453.15600000000006,
+              "b": 526.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              391
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/935",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 76,
+            "bbox": {
+              "l": 54.0,
+              "t": 521.0761,
+              "r": 448.15199999999993,
+              "b": 376.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              699
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/936",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 76,
+            "bbox": {
+              "l": 54.0,
+              "t": 371.07610000000005,
+              "r": 444.6119999999998,
+              "b": 256.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              540
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/937",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 76,
+            "bbox": {
+              "l": 54.0,
+              "t": 251.07610000000005,
+              "r": 446.4479999999998,
+              "b": 181.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              338
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Definition"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

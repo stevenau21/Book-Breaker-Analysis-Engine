@@ -1,0 +1,203 @@
+{
+  "chunk_id": 234,
+  "text": "The only solution to conflicting priorities is to set up a single, global priority system, not arbitrarily chosen by individual resources or imposed by competing managers but determined by the overall project goals and deadline.\nResource managers assign and execute tasks according to the global priority:\n1. Tasks on the critical path are always done before non-  critical path tasks.\n2. Tasks for projects falling behind are given priority if there is an overlap.\n3. A new task is assigned to the first available resource (after finishing the previous task).\nFor multiple projects, the most important task is likely to be the one that must be executed for the project under the greatest threat. The threatened\nproject is not necessarily the one with the most remaining tasks before completion but the project most at risk of falling behind.",
+  "enriched_text": "A Global Focus\nThe only solution to conflicting priorities is to set up a single, global priority system, not arbitrarily chosen by individual resources or imposed by competing managers but determined by the overall project goals and deadline.\nResource managers assign and execute tasks according to the global priority:\n1. Tasks on the critical path are always done before non-  critical path tasks.\n2. Tasks for projects falling behind are given priority if there is an overlap.\n3. A new task is assigned to the first available resource (after finishing the previous task).\nFor multiple projects, the most important task is likely to be the one that must be executed for the project under the greatest threat. The threatened\nproject is not necessarily the one with the most remaining tasks before completion but the project most at risk of falling behind.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1757",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 157,
+            "bbox": {
+              "l": 54.0,
+              "t": 277.3382,
+              "r": 434.29200000000003,
+              "b": 222.61938448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              228
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1758",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 157,
+            "bbox": {
+              "l": 54.0,
+              "t": 217.33820000000003,
+              "r": 422.88,
+              "b": 192.61938448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              76
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1759",
+        "parent": {
+          "cref": "#/groups/75"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 157,
+            "bbox": {
+              "l": 63.996,
+              "t": 172.33820000000003,
+              "r": 450.01199999999994,
+              "b": 162.61938448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              79
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1760",
+        "parent": {
+          "cref": "#/groups/75"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 157,
+            "bbox": {
+              "l": 63.996,
+              "t": 157.33820000000003,
+              "r": 409.68,
+              "b": 132.61938448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              79
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1761",
+        "parent": {
+          "cref": "#/groups/75"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 157,
+            "bbox": {
+              "l": 63.996,
+              "t": 127.33820000000003,
+              "r": 384.00000000000006,
+              "b": 102.61938448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              94
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1762",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 157,
+            "bbox": {
+              "l": 54.0,
+              "t": 85.33820000000003,
+              "r": 438.516,
+              "b": 60.61938448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              150
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1765",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 158,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 422.0520000000001,
+              "b": 616.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              130
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "A Global Focus"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

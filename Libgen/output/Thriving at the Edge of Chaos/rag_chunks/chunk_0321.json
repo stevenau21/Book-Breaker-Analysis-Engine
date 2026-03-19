@@ -1,0 +1,47 @@
+{
+  "chunk_id": 321,
+  "text": "TOC is based on the idea that in any complex system at any point in time there is only one, or at most very few, aspects of the system keeping that system from achieving more of its goal (and what are problems but impediments blocking you from reaching a goal?). These constraints, if properly identified and broken, provide the fastest route to significant improvement for the system and can provide the basis for long-  term, strategic improvement.",
+  "enriched_text": "A Process of Ongoing Improvement\nTOC is based on the idea that in any complex system at any point in time there is only one, or at most very few, aspects of the system keeping that system from achieving more of its goal (and what are problems but impediments blocking you from reaching a goal?). These constraints, if properly identified and broken, provide the fastest route to significant improvement for the system and can provide the basis for long-  term, strategic improvement.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2427",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 222,
+            "bbox": {
+              "l": 54.0,
+              "t": 236.6762,
+              "r": 437.376,
+              "b": 136.95738448883662,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              450
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "A Process of Ongoing Improvement"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

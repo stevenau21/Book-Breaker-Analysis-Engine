@@ -1,0 +1,99 @@
+{
+  "chunk_id": 150,
+  "text": "This is an excellent example of attractors and barriers creating desired behavior with a light hand:\n- ◾ Roundabouts are designed to promote a continuous, circular flow of traffic.  Because  traffic  is  constantly  flowing  through  the  intersection, drivers don't have the incentive to speed up to try and 'beat the light' like they might at a traditional intersection.\n- ◾ Roads entering a roundabout are gently curved to direct drivers into the intersection and help them travel counter-  clockwise around the roundabout. The curved roads and one-  way travel around the roundabout eliminate the possibility for T-  bone and head-  on collisions. 20",
+  "enriched_text": "Conclusion\nThis is an excellent example of attractors and barriers creating desired behavior with a light hand:\n- ◾ Roundabouts are designed to promote a continuous, circular flow of traffic.  Because  traffic  is  constantly  flowing  through  the  intersection, drivers don't have the incentive to speed up to try and 'beat the light' like they might at a traditional intersection.\n- ◾ Roads entering a roundabout are gently curved to direct drivers into the intersection and help them travel counter-  clockwise around the roundabout. The curved roads and one-  way travel around the roundabout eliminate the possibility for T-  bone and head-  on collisions. 20",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1187",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 96,
+            "bbox": {
+              "l": 54.0,
+              "t": 157.24800000000005,
+              "r": 418.356,
+              "b": 132.48118448883667,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              100
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1188",
+        "parent": {
+          "cref": "#/groups/35"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 96,
+            "bbox": {
+              "l": 54.0,
+              "t": 117.13199999999995,
+              "r": 453.88800000000026,
+              "b": 61.28518448883665,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              269
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1190",
+        "parent": {
+          "cref": "#/groups/36"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 97,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.4121,
+              "r": 411.6,
+              "b": 570.7092844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              279
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Conclusion"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

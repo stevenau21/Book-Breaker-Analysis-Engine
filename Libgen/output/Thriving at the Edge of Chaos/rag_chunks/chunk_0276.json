@@ -1,0 +1,177 @@
+{
+  "chunk_id": 276,
+  "text": "Resource availability is monitored in anticipation of a new planned task. When a task on the critical path is about to be completed, the project manager (or the task manager) is prompted to check the current status of the resource needed for the next task and its level of readiness. The same applies to tasks on feeders. The objective is to ensure that the resource for the next task is aware of the updated situation with the current task and the anticipated time of starting the next task.\nThis procedure may be called 'Resource wake-  up call':\n- ◾ The system signals to the project leader/task manager, or to the project control room, that a resource will soon be needed for the next task.\n- ◾ If necessary, actions have to be taken to guarantee their availability, especially for the tasks on the critical path.\n- ◾ The wake-  up call alerts the next resource on the critical path of the imminent date for the passing on of the task.\n- ◾ The estimated completion date is updated every day based on the estimated completion date. The system calculates the time for the wake-  up call by subtracting 'the wake-  up time' from the estimated completion date.",
+  "enriched_text": "Implement a Resource Wake-  up Call System\nResource availability is monitored in anticipation of a new planned task. When a task on the critical path is about to be completed, the project manager (or the task manager) is prompted to check the current status of the resource needed for the next task and its level of readiness. The same applies to tasks on feeders. The objective is to ensure that the resource for the next task is aware of the updated situation with the current task and the anticipated time of starting the next task.\nThis procedure may be called 'Resource wake-  up call':\n- ◾ The system signals to the project leader/task manager, or to the project control room, that a resource will soon be needed for the next task.\n- ◾ If necessary, actions have to be taken to guarantee their availability, especially for the tasks on the critical path.\n- ◾ The wake-  up call alerts the next resource on the critical path of the imminent date for the passing on of the task.\n- ◾ The estimated completion date is updated every day based on the estimated completion date. The system calculates the time for the wake-  up call by subtracting 'the wake-  up time' from the estimated completion date.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2105",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 191,
+            "bbox": {
+              "l": 54.0,
+              "t": 221.0761,
+              "r": 449.48400000000015,
+              "b": 121.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              492
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2106",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 191,
+            "bbox": {
+              "l": 69.0,
+              "t": 116.0761,
+              "r": 352.65599999999995,
+              "b": 106.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              55
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2107",
+        "parent": {
+          "cref": "#/groups/93"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 191,
+            "bbox": {
+              "l": 54.0,
+              "t": 87.06010000000003,
+              "r": 453.8400000000001,
+              "b": 61.357284488836626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              143
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2110",
+        "parent": {
+          "cref": "#/groups/94"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 192,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.4121,
+              "r": 372.2400000000001,
+              "b": 615.7092844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              120
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2111",
+        "parent": {
+          "cref": "#/groups/94"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 192,
+            "bbox": {
+              "l": 54.0,
+              "t": 611.4121,
+              "r": 412.08000000000015,
+              "b": 585.7092844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              119
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2112",
+        "parent": {
+          "cref": "#/groups/94"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 192,
+            "bbox": {
+              "l": 54.0,
+              "t": 581.4121,
+              "r": 429.852,
+              "b": 525.7092844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              218
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Implement a Resource Wake-  up Call System"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

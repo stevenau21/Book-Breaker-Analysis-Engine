@@ -1,0 +1,125 @@
+{
+  "chunk_id": 285,
+  "text": "The fever chart gives a visual signal without being concerned about the actual numeric value of the BBR.\nThe fever chart has a different purpose than the BBR: the borders between the red/amber/green (RAG) areas are inclined at different angles. The reason for this is that a fever chart typically has a different signaling logic.\nThe intent of a fever chart is to capture the 'velocity' of buffer consumption (the BBR), and react early, as soon as it becomes unfavorable.\nThe fever chart makes it very easy to see the status of a project at a glance.",
+  "enriched_text": "Project Status\nThe fever chart gives a visual signal without being concerned about the actual numeric value of the BBR.\nThe fever chart has a different purpose than the BBR: the borders between the red/amber/green (RAG) areas are inclined at different angles. The reason for this is that a fever chart typically has a different signaling logic.\nThe intent of a fever chart is to capture the 'velocity' of buffer consumption (the BBR), and react early, as soon as it becomes unfavorable.\nThe fever chart makes it very easy to see the status of a project at a glance.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2178",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 198,
+            "bbox": {
+              "l": 54.0,
+              "t": 176.05020000000002,
+              "r": 425.4840000000002,
+              "b": 151.33138448883665,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              104
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2179",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 198,
+            "bbox": {
+              "l": 54.0,
+              "t": 146.05020000000002,
+              "r": 438.108,
+              "b": 91.33138448883665,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              224
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2180",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 198,
+            "bbox": {
+              "l": 54.0,
+              "t": 86.05020000000002,
+              "r": 440.15999999999997,
+              "b": 61.33138448883665,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              141
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2182",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 199,
+            "bbox": {
+              "l": 69.0,
+              "t": 443.8776,
+              "r": 447.46799999999956,
+              "b": 434.15878448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              78
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Project Status"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

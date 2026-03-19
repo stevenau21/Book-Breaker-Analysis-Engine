@@ -1,0 +1,125 @@
+{
+  "chunk_id": 46,
+  "text": "How does Complexity Science help us rethink the traditional ways in which we manage work so that we can better respond to the challenges of work management in the twenty-  first century?\nThe first thing is to understand what a paradigm is, why it's important, and why it is the key to radical change. Then we'll take a journey through scientific thinking, from Newton's clockwork universe and Frederick Taylor's Scientific Management to the new world of Systems Thinking, Complexity Science and Complex Adaptive Systems (CAS).\nThe objective is to show how thinking about how the world works has progressed, and to see how project management methodology has been left behind.\nThe ultimate goal is to learn how to apply this new way of thinking to the problems faced in project management, and get to a point where a practical implementation can take place.",
+  "enriched_text": "Part I Understanding Complexity\nHow does Complexity Science help us rethink the traditional ways in which we manage work so that we can better respond to the challenges of work management in the twenty-  first century?\nThe first thing is to understand what a paradigm is, why it's important, and why it is the key to radical change. Then we'll take a journey through scientific thinking, from Newton's clockwork universe and Frederick Taylor's Scientific Management to the new world of Systems Thinking, Complexity Science and Complex Adaptive Systems (CAS).\nThe objective is to show how thinking about how the world works has progressed, and to see how project management methodology has been left behind.\nThe ultimate goal is to learn how to apply this new way of thinking to the problems faced in project management, and get to a point where a practical implementation can take place.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/365",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 36,
+            "bbox": {
+              "l": 54.0,
+              "t": 464.1507,
+              "r": 448.8240000000001,
+              "b": 424.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              186
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/366",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 36,
+            "bbox": {
+              "l": 54.0,
+              "t": 419.1507,
+              "r": 449.9519999999999,
+              "b": 349.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              339
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/367",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 36,
+            "bbox": {
+              "l": 54.0,
+              "t": 344.1507,
+              "r": 449.0040000000001,
+              "b": 304.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              147
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/368",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 36,
+            "bbox": {
+              "l": 54.0,
+              "t": 299.1507,
+              "r": 435.2399999999999,
+              "b": 259.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              180
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Part I Understanding Complexity"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "chunk_id": 138,
+  "text": "And when it comes to solutions, simple is better. Elegant is better still. Elegance is the simplicity found on the far side of complexity.\nMatthew May, The Elegant Solution: Toyota's Formula for\nMastering Innovation\nThe CAS mindset allows us to think more innovatively about solutions in general. Adopting a different frame of reference changes one's perspective so that what was remote and unnatural becomes sensible and natural.\nThe following examples provide a good general understanding of how looking at the world as a CAS can result in enormous benefits, typically with much less effort than a complicated solution would require.",
+  "enriched_text": "CAS in Action\nAnd when it comes to solutions, simple is better. Elegant is better still. Elegance is the simplicity found on the far side of complexity.\nMatthew May, The Elegant Solution: Toyota's Formula for\nMastering Innovation\nThe CAS mindset allows us to think more innovatively about solutions in general. Adopting a different frame of reference changes one's perspective so that what was remote and unnatural becomes sensible and natural.\nThe following examples provide a good general understanding of how looking at the world as a CAS can result in enormous benefits, typically with much less effort than a complicated solution would require.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1111",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 92,
+            "bbox": {
+              "l": 78.0,
+              "t": 291.0761,
+              "r": 424.3200000000002,
+              "b": 266.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              138
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1112",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 92,
+            "bbox": {
+              "l": 131.004,
+              "t": 261.0761,
+              "r": 432.576,
+              "b": 251.37783690337602,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              55
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1113",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 92,
+            "bbox": {
+              "l": 314.724,
+              "t": 246.0761,
+              "r": 426.0,
+              "b": 236.37783690337602,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1114",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 92,
+            "bbox": {
+              "l": 54.0,
+              "t": 217.07209999999998,
+              "r": 439.01999999999987,
+              "b": 177.3532844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              214
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1115",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 92,
+            "bbox": {
+              "l": 54.0,
+              "t": 172.07209999999998,
+              "r": 452.7840000000001,
+              "b": 132.3532844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              204
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "CAS in Action"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "chunk_id": 300,
+  "text": "In an effort to control costs, many managers apply metrics to resource utilization - a measure of raw output per resource. But the real value is not in individual 'output' per se but in the resource's contribution to the overarching objective - completing projects that produce revenues and profits. By applying the cost metric of utilization rather than a value metric that assesses outcomes, managers may be creating rather than solving problems. Instead of encouraging work that contributes to the business, they are rewarding busy work. 10",
+  "enriched_text": "Resource utilization doesn't measure throughput\nIn an effort to control costs, many managers apply metrics to resource utilization - a measure of raw output per resource. But the real value is not in individual 'output' per se but in the resource's contribution to the overarching objective - completing projects that produce revenues and profits. By applying the cost metric of utilization rather than a value metric that assesses outcomes, managers may be creating rather than solving problems. Instead of encouraging work that contributes to the business, they are rewarding busy work. 10",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2261",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 207,
+            "bbox": {
+              "l": 54.0,
+              "t": 176.14969999999994,
+              "r": 450.61200000000036,
+              "b": 61.43088448883668,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              543
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Resource utilization doesn't measure throughput"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

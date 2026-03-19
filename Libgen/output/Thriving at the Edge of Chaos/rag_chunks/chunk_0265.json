@@ -1,0 +1,203 @@
+{
+  "chunk_id": 265,
+  "text": "1.    Improving Focus, Predictability, and Team Morale on Projects. www. slideshare.net/JosephCooperPMP/pmi-  congress-ccpm-  final.\n2.    Program Management - TOC Multi-  project Management. www. projectsmart.co.uk/white-  papers/turning-  many-projects-  into-few-  projectpriorities-  with-toc.pdf.\n3.    Program Management - TOC Multi-  project Management. www. projectsmart.co.uk/white-  papers/turning-  many-projects-  into-few-  projectpriorities-  with-toc.pdf.\n4.    Thinking in Systems Flashcards | Quizlet. https://quizlet.com/50194660/ thinking-  in-systems-  flash-cards/.\n5.    If You Are not Managing Your WIP, You Are not Managing. www.linkedin. com/pulse/you-  managing-your-  wip-company-  jaco-laubscher.\n6.    About Contention for Other Resources Will Be with the Ability of Buffer. www.coursehero.com/file/p33rld4r/ about-  contention-for-  other-resources-  will-be-  with-the-  ability-of-  buffer/.\n7.    About Contention for Other Resources Will Be with the Ability of Buffer. www.coursehero.com/file/p33rld4r/about-  contention-for-  other-resourceswill-be-  with-the-  ability-of-  buffer/.",
+  "enriched_text": "Notes\n1.    Improving Focus, Predictability, and Team Morale on Projects. www. slideshare.net/JosephCooperPMP/pmi-  congress-ccpm-  final.\n2.    Program Management - TOC Multi-  project Management. www. projectsmart.co.uk/white-  papers/turning-  many-projects-  into-few-  projectpriorities-  with-toc.pdf.\n3.    Program Management - TOC Multi-  project Management. www. projectsmart.co.uk/white-  papers/turning-  many-projects-  into-few-  projectpriorities-  with-toc.pdf.\n4.    Thinking in Systems Flashcards | Quizlet. https://quizlet.com/50194660/ thinking-  in-systems-  flash-cards/.\n5.    If You Are not Managing Your WIP, You Are not Managing. www.linkedin. com/pulse/you-  managing-your-  wip-company-  jaco-laubscher.\n6.    About Contention for Other Resources Will Be with the Ability of Buffer. www.coursehero.com/file/p33rld4r/ about-  contention-for-  other-resources-  will-be-  with-the-  ability-of-  buffer/.\n7.    About Contention for Other Resources Will Be with the Ability of Buffer. www.coursehero.com/file/p33rld4r/about-  contention-for-  other-resourceswill-be-  with-the-  ability-of-  buffer/.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1987",
+        "parent": {
+          "cref": "#/groups/87"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 181,
+            "bbox": {
+              "l": 76.0,
+              "t": 311.5247,
+              "r": 418.0230000000001,
+              "b": 288.6127857814336,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              132
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1988",
+        "parent": {
+          "cref": "#/groups/87"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 181,
+            "bbox": {
+              "l": 76.0,
+              "t": 283.5187,
+              "r": 432.763,
+              "b": 246.60378578143354,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              168
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1989",
+        "parent": {
+          "cref": "#/groups/87"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 181,
+            "bbox": {
+              "l": 76.0,
+              "t": 241.5097,
+              "r": 432.763,
+              "b": 204.59478578143353,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              168
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1990",
+        "parent": {
+          "cref": "#/groups/87"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 181,
+            "bbox": {
+              "l": 76.0,
+              "t": 199.50070000000005,
+              "r": 434.08300000000014,
+              "b": 176.58878578143356,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              115
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1991",
+        "parent": {
+          "cref": "#/groups/87"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 181,
+            "bbox": {
+              "l": 76.0,
+              "t": 171.49469999999997,
+              "r": 448.82300000000026,
+              "b": 148.58278578143359,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              137
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1992",
+        "parent": {
+          "cref": "#/groups/87"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 181,
+            "bbox": {
+              "l": 76.0,
+              "t": 143.4887,
+              "r": 442.443,
+              "b": 106.57378578143357,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              198
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1993",
+        "parent": {
+          "cref": "#/groups/87"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 181,
+            "bbox": {
+              "l": 76.0,
+              "t": 101.47969999999998,
+              "r": 442.443,
+              "b": 64.56478578143356,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              194
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Notes"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

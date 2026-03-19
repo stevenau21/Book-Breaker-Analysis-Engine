@@ -1,0 +1,385 @@
+{
+  "chunk_id": 4,
+  "text": "If I had asked people what they wanted, they would have said faster horses.\nHenry Ford\nThis book describes how applying Complexity Science can dramatically help improve the practice of project management.\nThe book originated from an idea based on work which my consulting company, SilverTree Systems, did about six years ago for three companies in very different industries: a global Contract Research Organization (CRO) that runs clinical trials across the world for pharmaceutical companies; a Fortune 100 fast-  food franchise company that installs new equipment periodically across thousands of stores worldwide; and a digital marketing company that runs multi-  media projects for global organizations. All three organizations faced similar problems:\n- ◾ Planning: It was impossible to map out the complexity of the work to be done in a Gantt chart, resulting in missing tasks and dependencies.\n- ◾ Scheduling: Schedules changed continuously, resulting in an enormous waste of project management time.\n- ◾ Execution: There was no way to get an early warning that a project was potentially in trouble so that action could be taken before it became a problem, resulting in late project delivery.\n- ◾ Status: Status reporting by percent complete was essentially meaningless, as '90 percent complete' frequently persisted for extended periods of time.\n- ◾ Resources: Key resources were often unavailable when needed, resulting in continuously changing priorities and fights over resource assignments.\nAlong with the ever-  growing need to complete more projects faster with fewer resources these problems were seriously impacting their businesses. It was clear that simply tweaking the way projects were being managed would never produce the kind of leap in production that they were looking for. It required a completely new way of thinking about the problem.\nSo we set out to build a solution.\nIt was obvious that unless we found a completely new approach we would end up with another me-  too project management system based on the same ideas that haven't advanced significantly in decades and clearly weren't up to the task faced by these companies.\nI started by looking for new ideas in other industries. The obvious examples of radical change were new companies like Uber and AirBnB. What did they do that was so successful in disrupting their industries?\nThis led me to the relatively new world of Complexity Science.",
+  "enriched_text": "Preface\nIf I had asked people what they wanted, they would have said faster horses.\nHenry Ford\nThis book describes how applying Complexity Science can dramatically help improve the practice of project management.\nThe book originated from an idea based on work which my consulting company, SilverTree Systems, did about six years ago for three companies in very different industries: a global Contract Research Organization (CRO) that runs clinical trials across the world for pharmaceutical companies; a Fortune 100 fast-  food franchise company that installs new equipment periodically across thousands of stores worldwide; and a digital marketing company that runs multi-  media projects for global organizations. All three organizations faced similar problems:\n- ◾ Planning: It was impossible to map out the complexity of the work to be done in a Gantt chart, resulting in missing tasks and dependencies.\n- ◾ Scheduling: Schedules changed continuously, resulting in an enormous waste of project management time.\n- ◾ Execution: There was no way to get an early warning that a project was potentially in trouble so that action could be taken before it became a problem, resulting in late project delivery.\n- ◾ Status: Status reporting by percent complete was essentially meaningless, as '90 percent complete' frequently persisted for extended periods of time.\n- ◾ Resources: Key resources were often unavailable when needed, resulting in continuously changing priorities and fights over resource assignments.\nAlong with the ever-  growing need to complete more projects faster with fewer resources these problems were seriously impacting their businesses. It was clear that simply tweaking the way projects were being managed would never produce the kind of leap in production that they were looking for. It required a completely new way of thinking about the problem.\nSo we set out to build a solution.\nIt was obvious that unless we found a completely new approach we would end up with another me-  too project management system based on the same ideas that haven't advanced significantly in decades and clearly weren't up to the task faced by these companies.\nI started by looking for new ideas in other industries. The obvious examples of radical change were new companies like Uber and AirBnB. What did they do that was so successful in disrupting their industries?\nThis led me to the relatively new world of Complexity Science.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/159",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 14,
+            "bbox": {
+              "l": 78.0,
+              "t": 479.512,
+              "r": 408.0000000000002,
+              "b": 454.7931844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              75
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/160",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 14,
+            "bbox": {
+              "l": 367.152,
+              "t": 449.512,
+              "r": 425.99999999999994,
+              "b": 439.813736903376,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/161",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 14,
+            "bbox": {
+              "l": 54.0,
+              "t": 419.512,
+              "r": 452.54399999999976,
+              "b": 394.7931844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              117
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/162",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 14,
+            "bbox": {
+              "l": 54.0,
+              "t": 389.512,
+              "r": 450.02399999999994,
+              "b": 274.7931844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              550
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/163",
+        "parent": {
+          "cref": "#/groups/5"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 14,
+            "bbox": {
+              "l": 54.0,
+              "t": 255.49599999999998,
+              "r": 453.86400000000026,
+              "b": 229.7931844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              141
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/164",
+        "parent": {
+          "cref": "#/groups/5"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 14,
+            "bbox": {
+              "l": 54.0,
+              "t": 225.49599999999998,
+              "r": 402.98400000000026,
+              "b": 199.7931844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              104
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/165",
+        "parent": {
+          "cref": "#/groups/5"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 14,
+            "bbox": {
+              "l": 54.0,
+              "t": 195.49599999999998,
+              "r": 408.0000000000002,
+              "b": 154.7931844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              189
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/166",
+        "parent": {
+          "cref": "#/groups/5"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 14,
+            "bbox": {
+              "l": 54.0,
+              "t": 150.49599999999998,
+              "r": 405.3600000000002,
+              "b": 109.79318448883669,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              151
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/167",
+        "parent": {
+          "cref": "#/groups/5"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 14,
+            "bbox": {
+              "l": 54.0,
+              "t": 105.49599999999998,
+              "r": 419.6520000000002,
+              "b": 64.79318448883669,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              146
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/170",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 15,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 451.58399999999995,
+              "b": 571.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              359
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/171",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 15,
+            "bbox": {
+              "l": 69.0,
+              "t": 566.0761,
+              "r": 238.55999999999997,
+              "b": 556.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              34
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/172",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 15,
+            "bbox": {
+              "l": 53.988,
+              "t": 551.0761,
+              "r": 436.16399999999993,
+              "b": 496.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              257
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/173",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 15,
+            "bbox": {
+              "l": 54.0,
+              "t": 491.07610000000005,
+              "r": 428.5319999999999,
+              "b": 451.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              207
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/174",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 15,
+            "bbox": {
+              "l": 69.0,
+              "t": 446.07610000000005,
+              "r": 391.75199999999995,
+              "b": 436.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              62
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Preface"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

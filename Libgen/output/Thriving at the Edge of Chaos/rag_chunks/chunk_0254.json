@@ -1,0 +1,255 @@
+{
+  "chunk_id": 254,
+  "text": "TOC is a thinking process that enables people to invent simple solutions to complex problems.\nEliyahu Goldratt, creator of the Theory of Constraints\nTheory of Constraints (TOC) is a holistic or systems-  oriented approach to process improvement. It identifies the few things (constraints) that make a difference in a system.\nTOC is based on the CAS understanding that complex systems exhibit inherent simplicity: that in any complex system at any point in time there is only one, or, at most, very few aspects of the system keeping that system from achieving more of its goal. So, even a very complex system made up of thousands of people and pieces of equipment can have at any given time only a very small number of variables that actually limits the ability to generate more of the systems goal.\nThese constraints, if properly identified and broken, provide the fastest route to significant improvement of the system and can provide the basis for long-  term, strategic improvement.\nThe corollary to this is that conventional wisdom which calls for lots of process improvements in areas that cannot optimize the enterprise are a waste of time. Indeed, conventional wisdom does not even acknowledge the system constraint, let alone target it for improvement.\n◾\nIn a manufacturing environment, the constraint may be the number of robots on the assembly line, or of a specific type of robot on the assembly line. In services, the constraint is the number and kinds of resources available at any specific time.\nWhat is the constraint in your organization that governs system capacity?",
+  "enriched_text": "The Theory of Constraints (TOC)\nTOC is a thinking process that enables people to invent simple solutions to complex problems.\nEliyahu Goldratt, creator of the Theory of Constraints\nTheory of Constraints (TOC) is a holistic or systems-  oriented approach to process improvement. It identifies the few things (constraints) that make a difference in a system.\nTOC is based on the CAS understanding that complex systems exhibit inherent simplicity: that in any complex system at any point in time there is only one, or, at most, very few aspects of the system keeping that system from achieving more of its goal. So, even a very complex system made up of thousands of people and pieces of equipment can have at any given time only a very small number of variables that actually limits the ability to generate more of the systems goal.\nThese constraints, if properly identified and broken, provide the fastest route to significant improvement of the system and can provide the basis for long-  term, strategic improvement.\nThe corollary to this is that conventional wisdom which calls for lots of process improvements in areas that cannot optimize the enterprise are a waste of time. Indeed, conventional wisdom does not even acknowledge the system constraint, let alone target it for improvement.\n◾\nIn a manufacturing environment, the constraint may be the number of robots on the assembly line, or of a specific type of robot on the assembly line. In services, the constraint is the number and kinds of resources available at any specific time.\nWhat is the constraint in your organization that governs system capacity?",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1880",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 171,
+            "bbox": {
+              "l": 78.0,
+              "t": 566.0761,
+              "r": 408.9600000000001,
+              "b": 541.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              93
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1881",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 171,
+            "bbox": {
+              "l": 152.50799999999998,
+              "t": 536.0761,
+              "r": 426.0000000000001,
+              "b": 526.3778369033761,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              54
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1882",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 171,
+            "bbox": {
+              "l": 53.999999999999986,
+              "t": 504.07210000000003,
+              "r": 437.3160000000001,
+              "b": 464.3532844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              175
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1883",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 171,
+            "bbox": {
+              "l": 53.999999999999986,
+              "t": 459.07210000000003,
+              "r": 446.24400000000037,
+              "b": 344.3532844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              473
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1884",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 171,
+            "bbox": {
+              "l": 54.0,
+              "t": 339.07210000000003,
+              "r": 450.03599999999994,
+              "b": 299.3532844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              186
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1885",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 171,
+            "bbox": {
+              "l": 54.0,
+              "t": 294.07210000000003,
+              "r": 452.60400000000004,
+              "b": 239.35328448883672,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              274
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1888",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 172,
+            "bbox": {
+              "l": 418.7423,
+              "t": 678.5101000000001,
+              "r": 424.3023,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1889",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 172,
+            "bbox": {
+              "l": 54.0,
+              "t": 461.0761,
+              "r": 442.24800000000005,
+              "b": 406.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              246
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1890",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 172,
+            "bbox": {
+              "l": 69.0,
+              "t": 401.0761,
+              "r": 442.296,
+              "b": 391.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              73
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Theory of Constraints (TOC)"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

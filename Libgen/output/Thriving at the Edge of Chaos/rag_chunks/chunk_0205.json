@@ -1,0 +1,99 @@
+{
+  "chunk_id": 205,
+  "text": "When a 'small' safety is added to estimates they are not considered unreasonable, because mentally we add safety assuming a normal distribution of time.\nIn a normal distribution, 50 percent of the time is to one side of the average and 50 percent of the time is to the other side of the average. Therefore, moving from a 50 peercent accuracy to 80 percent does not appear to be significant.\nHowever, task times are not 'normal'. In fact, there is no such thing as 'normal'.",
+  "enriched_text": "The Size of Padding is Underestimated\nWhen a 'small' safety is added to estimates they are not considered unreasonable, because mentally we add safety assuming a normal distribution of time.\nIn a normal distribution, 50 percent of the time is to one side of the average and 50 percent of the time is to the other side of the average. Therefore, moving from a 50 peercent accuracy to 80 percent does not appear to be significant.\nHowever, task times are not 'normal'. In fact, there is no such thing as 'normal'.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1551",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 134,
+            "bbox": {
+              "l": 54.0,
+              "t": 586.1506999999999,
+              "r": 406.0200000000001,
+              "b": 546.4318844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              152
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1552",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 134,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 541.1506999999999,
+              "r": 422.02800000000013,
+              "b": 486.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              237
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1553",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 134,
+            "bbox": {
+              "l": 54.0,
+              "t": 481.1507,
+              "r": 436.21200000000005,
+              "b": 456.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              82
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Size of Padding is Underestimated"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

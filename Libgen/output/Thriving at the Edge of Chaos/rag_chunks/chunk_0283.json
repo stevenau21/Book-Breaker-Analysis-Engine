@@ -1,0 +1,125 @@
+{
+  "chunk_id": 283,
+  "text": "In a complex world, conflicts are inevitable, making the ability to absorb shocks increasingly important. In engineering terms this is called resilience or the capacity to absorb energy elastically. The resilient model accepts that unpredicted threats will occur. Rather than establishing robust specialized defenses, a system that can encounter unforeseen events and can put the components back together and use the shocks to its benefit is required.\nIn project management, resilience is all about buffer management.\nMonitoring and responding to the condition of the buffer is the key to project success. Buffer management for managing the project in execution provides a mechanism for measuring the acceptable consumption of the buffer and monitoring the potential impact it will have on meeting the required due date to the customer.\nThe project buffer is a safety instrument that is constantly monitored. It protects the project from disruptions that might happen when the activities on the critical path are performed. It protects the due date, is used to coordinate resources on the critical path (and have them ready when needed), and to prioritize work. Any task consuming the buffer is given the highest priority. Rather than responding to individual tasks, the project team responds to the condition of the buffers. 1",
+  "enriched_text": "Project Progress\nIn a complex world, conflicts are inevitable, making the ability to absorb shocks increasingly important. In engineering terms this is called resilience or the capacity to absorb energy elastically. The resilient model accepts that unpredicted threats will occur. Rather than establishing robust specialized defenses, a system that can encounter unforeseen events and can put the components back together and use the shocks to its benefit is required.\nIn project management, resilience is all about buffer management.\nMonitoring and responding to the condition of the buffer is the key to project success. Buffer management for managing the project in execution provides a mechanism for measuring the acceptable consumption of the buffer and monitoring the potential impact it will have on meeting the required due date to the customer.\nThe project buffer is a safety instrument that is constantly monitored. It protects the project from disruptions that might happen when the activities on the critical path are performed. It protects the due date, is used to coordinate resources on the critical path (and have them ready when needed), and to prioritize work. Any task consuming the buffer is given the highest priority. Rather than responding to individual tasks, the project team responds to the condition of the buffers. 1",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2161",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 196,
+            "bbox": {
+              "l": 54.0,
+              "t": 237.35069999999996,
+              "r": 446.05199999999996,
+              "b": 152.6318844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              451
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2162",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 196,
+            "bbox": {
+              "l": 69.0,
+              "t": 147.35069999999996,
+              "r": 408.80400000000003,
+              "b": 137.6318844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              65
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2163",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 196,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 132.35069999999996,
+              "r": 438.49199999999996,
+              "b": 62.631884488836704,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              318
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2165",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 197,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 449.06399999999996,
+              "b": 541.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              490
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Project Progress"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

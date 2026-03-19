@@ -1,0 +1,151 @@
+{
+  "chunk_id": 330,
+  "text": "Routine checklist. With a routine checklist, you write down all the steps/ tasks needed to complete a certain project or process. The list of tasks never changes. You use the same checklist over and over again every time you do that particular process/project. 5\nSuccess checklist. This type of checklist describes the normal successful actions.\nFailure checklist. This type of checklist illuminates the negative scenarios we can anticipate.\nLearning checklist. When an incident or problem or change review captures that an error was made, we fix the checklist. And when a situation was created that we had never foreseen, we create a checklist for how to deal with it next time.\nAwareness checklist. This type of checklist is designed to make the person more aware of the current situation and act accordingly. For example, 'Please note the weather conditions. Based on these conditions, should the anti-  ice be on or off?' or 'How is the patient's skin color different from yesterday?' If you ask questions that encourage mindfulness, you bring people into the present and you're more likely to avoid bad results. 6",
+  "enriched_text": "Types of Checklists\nRoutine checklist. With a routine checklist, you write down all the steps/ tasks needed to complete a certain project or process. The list of tasks never changes. You use the same checklist over and over again every time you do that particular process/project. 5\nSuccess checklist. This type of checklist describes the normal successful actions.\nFailure checklist. This type of checklist illuminates the negative scenarios we can anticipate.\nLearning checklist. When an incident or problem or change review captures that an error was made, we fix the checklist. And when a situation was created that we had never foreseen, we create a checklist for how to deal with it next time.\nAwareness checklist. This type of checklist is designed to make the person more aware of the current situation and act accordingly. For example, 'Please note the weather conditions. Based on these conditions, should the anti-  ice be on or off?' or 'How is the patient's skin color different from yesterday?' If you ask questions that encourage mindfulness, you bring people into the present and you're more likely to avoid bad results. 6",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2496",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 227,
+            "bbox": {
+              "l": 54.0,
+              "t": 440.6228,
+              "r": 451.8359999999999,
+              "b": 384.6079844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              262
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2497",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 227,
+            "bbox": {
+              "l": 54.0,
+              "t": 378.8753,
+              "r": 400.9920000000001,
+              "b": 353.72448448883665,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              82
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2498",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 227,
+            "bbox": {
+              "l": 54.0,
+              "t": 348.0113,
+              "r": 411.80400000000014,
+              "b": 322.8604844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              95
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2499",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 227,
+            "bbox": {
+              "l": 53.99999999999997,
+              "t": 317.1473,
+              "r": 447.6360000000001,
+              "b": 261.1324844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              237
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2500",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 227,
+            "bbox": {
+              "l": 53.999999999999986,
+              "t": 255.41930000000002,
+              "r": 452.60400000000044,
+              "b": 153.10848448883667,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              438
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Types of Checklists"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

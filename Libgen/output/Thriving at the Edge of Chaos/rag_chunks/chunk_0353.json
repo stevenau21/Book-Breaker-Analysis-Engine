@@ -1,0 +1,281 @@
+{
+  "chunk_id": 353,
+  "text": "- Systems Thinking Made Simple - New Hope for Solving Wicked Problems , Second Edition, Derek Cabrera and Laura Cabrera, August 6, 2018, Plectica LLC.\n- Systems Thinking - Managing Chaos and Complexity - A Platform for Designing Business Architecture , Third Edition, Jamshid Gharajedaghi, August 9, 2011, Morgan Kaufmann.\n- The Billion Dollar Solution - Secrets of Prochain Project Management , Robert C Newbold, November 27, 2011, ProChain Solutions, Inc.\n- The Goal - A Process of Ongoing Improvement , Eliyahu M. Goldratt, July 1, 2014, North River Press.\n- The Critical Chain Implementation Handbook - Flow Is The Number One Consideration , David Updegrove, June 5, 2014.\n- The CIO's Guide to Breakthrough Project Portfolio Performance Applying the Best of Critical Chain, Agile, and Lean , Michael Hannan, Wolfram Muller, and Hilbert Robinson, August 7, 2014, Fortezza Consulting, LLC.\n- Theory of Constraints , Eliyahu M. Goldratt, January 1, 1990, North River Press.\n- Theory of Constraints Handbook , James F. Cox III and John G. Schleier, Jr., May 6, 2010, McGraw-  Hill Education.\n- Thinking in Systems - A Primer , Donella H. Meadows, February 5, 2009, Chelsea Green Publishing.\n- Visual Project Management: Simplifying Project Execution to Deliver on Time and on Budget , Mark J. Woeppel, December 1, 2005, Pinnacle Strategies.",
+  "enriched_text": "Bibliography\n- Systems Thinking Made Simple - New Hope for Solving Wicked Problems , Second Edition, Derek Cabrera and Laura Cabrera, August 6, 2018, Plectica LLC.\n- Systems Thinking - Managing Chaos and Complexity - A Platform for Designing Business Architecture , Third Edition, Jamshid Gharajedaghi, August 9, 2011, Morgan Kaufmann.\n- The Billion Dollar Solution - Secrets of Prochain Project Management , Robert C Newbold, November 27, 2011, ProChain Solutions, Inc.\n- The Goal - A Process of Ongoing Improvement , Eliyahu M. Goldratt, July 1, 2014, North River Press.\n- The Critical Chain Implementation Handbook - Flow Is The Number One Consideration , David Updegrove, June 5, 2014.\n- The CIO's Guide to Breakthrough Project Portfolio Performance Applying the Best of Critical Chain, Agile, and Lean , Michael Hannan, Wolfram Muller, and Hilbert Robinson, August 7, 2014, Fortezza Consulting, LLC.\n- Theory of Constraints , Eliyahu M. Goldratt, January 1, 1990, North River Press.\n- Theory of Constraints Handbook , James F. Cox III and John G. Schleier, Jr., May 6, 2010, McGraw-  Hill Education.\n- Thinking in Systems - A Primer , Donella H. Meadows, February 5, 2009, Chelsea Green Publishing.\n- Visual Project Management: Simplifying Project Execution to Deliver on Time and on Budget , Mark J. Woeppel, December 1, 2005, Pinnacle Strategies.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/3057",
+        "parent": {
+          "cref": "#/groups/150"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 251,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 425.3159999999998,
+              "b": 601.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              148
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3058",
+        "parent": {
+          "cref": "#/groups/150"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 251,
+            "bbox": {
+              "l": 54.0,
+              "t": 596.0761,
+              "r": 439.3319999999999,
+              "b": 556.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              169
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3059",
+        "parent": {
+          "cref": "#/groups/150"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 251,
+            "bbox": {
+              "l": 54.0,
+              "t": 551.0761,
+              "r": 431.71200000000005,
+              "b": 511.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              132
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3060",
+        "parent": {
+          "cref": "#/groups/150"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 251,
+            "bbox": {
+              "l": 54.0,
+              "t": 506.07610000000005,
+              "r": 440.24400000000014,
+              "b": 481.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              99
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3061",
+        "parent": {
+          "cref": "#/groups/150"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 251,
+            "bbox": {
+              "l": 54.0,
+              "t": 476.07610000000005,
+              "r": 452.48399999999987,
+              "b": 451.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              114
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3062",
+        "parent": {
+          "cref": "#/groups/150"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 251,
+            "bbox": {
+              "l": 54.0,
+              "t": 446.07610000000005,
+              "r": 438.34799999999996,
+              "b": 391.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              212
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3063",
+        "parent": {
+          "cref": "#/groups/150"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 251,
+            "bbox": {
+              "l": 54.0,
+              "t": 386.07610000000005,
+              "r": 443.3639999999999,
+              "b": 361.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              80
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3064",
+        "parent": {
+          "cref": "#/groups/150"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 251,
+            "bbox": {
+              "l": 54.0,
+              "t": 356.07610000000005,
+              "r": 450.8519999999999,
+              "b": 331.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              114
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3065",
+        "parent": {
+          "cref": "#/groups/150"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 251,
+            "bbox": {
+              "l": 54.0,
+              "t": 326.07610000000005,
+              "r": 453.80400000000003,
+              "b": 301.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              96
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3066",
+        "parent": {
+          "cref": "#/groups/150"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 251,
+            "bbox": {
+              "l": 54.0,
+              "t": 296.07610000000005,
+              "r": 453.16799999999984,
+              "b": 256.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              147
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Bibliography"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

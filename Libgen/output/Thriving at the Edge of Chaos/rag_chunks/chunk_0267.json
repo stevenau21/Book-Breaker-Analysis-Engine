@@ -1,0 +1,47 @@
+{
+  "chunk_id": 267,
+  "text": "A goal of 100 percent utilization for all resources is an effective way to ensure the fastest project throughput.",
+  "enriched_text": "Common Practice\nA goal of 100 percent utilization for all resources is an effective way to ensure the fastest project throughput.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2001",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 182,
+            "bbox": {
+              "l": 54.0,
+              "t": 83.75779999999997,
+              "r": 420.27599999999995,
+              "b": 58.79898448883671,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              113
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Common Practice"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

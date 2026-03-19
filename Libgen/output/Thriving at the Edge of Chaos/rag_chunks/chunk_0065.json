@@ -1,0 +1,99 @@
+{
+  "chunk_id": 65,
+  "text": "Tim Lister, senior consultant and Fellow of the Cutter Consortium, calls the compulsive need to beat a complex project into a straight line Newtonian neurosis . Sufferers of Newtonian neurosis are called Flatliners. Flatliners relentlessly try to bludgeon every squiggly line in a project into submission through the excessive use of project management tools, rules, templates, policies, and procedures.\nSooner or later, Flatliners realize it's not working. They typically complain that the organization is not properly supporting them and does not believe in project management. They also admit their own shortcomings. If you were to peek into the head of a despondent project manager, the self-  talk you hear might go something like this: 'The world is not conforming to my plan. I must not be a good planner or project manager after all. I'd better take more project management courses and get more PDUs [professional development units]. I will do better and promise to use more templates and tools.'\nNewtonian neurosis leads to the futile practice of attempting to change the world to fit your plan, which is fiction in the first place. Why would anyone want to change reality to conform to fiction? Newtonian neurosis, that's why.",
+  "enriched_text": "NEWTONIAN NEUROSIS 1\nTim Lister, senior consultant and Fellow of the Cutter Consortium, calls the compulsive need to beat a complex project into a straight line Newtonian neurosis . Sufferers of Newtonian neurosis are called Flatliners. Flatliners relentlessly try to bludgeon every squiggly line in a project into submission through the excessive use of project management tools, rules, templates, policies, and procedures.\nSooner or later, Flatliners realize it's not working. They typically complain that the organization is not properly supporting them and does not believe in project management. They also admit their own shortcomings. If you were to peek into the head of a despondent project manager, the self-  talk you hear might go something like this: 'The world is not conforming to my plan. I must not be a good planner or project manager after all. I'd better take more project management courses and get more PDUs [professional development units]. I will do better and promise to use more templates and tools.'\nNewtonian neurosis leads to the futile practice of attempting to change the world to fit your plan, which is fiction in the first place. Why would anyone want to change reality to conform to fiction? Newtonian neurosis, that's why.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/440",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 43,
+            "bbox": {
+              "l": 66.0,
+              "t": 291.2762,
+              "r": 421.45200000000006,
+              "b": 206.55738448883665,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              403
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/441",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 43,
+            "bbox": {
+              "l": 66.0,
+              "t": 201.27620000000002,
+              "r": 424.80000000000007,
+              "b": 71.55738448883665,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              600
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/444",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 44,
+            "bbox": {
+              "l": 66.0,
+              "t": 629.0761,
+              "r": 419.0400000000001,
+              "b": 574.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              231
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "NEWTONIAN NEUROSIS 1"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

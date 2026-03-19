@@ -1,0 +1,73 @@
+{
+  "chunk_id": 208,
+  "text": "The knowledge that there is so much safety time built into tasks results in various time-  wasting practices (e.g., waiting until the last moment to complete a task). As a result, all the safety time can be wasted at the start of the task so that, if problems are encountered, the task overruns.\nOf course, this reflects the time wasted in the student world. In the business world there may be legitimate reasons why people will delay the start of a task because of other higher priority tasks. Nevertheless, the impact is the same.",
+  "enriched_text": "Task Padding Leads to Student Syndrome\nThe knowledge that there is so much safety time built into tasks results in various time-  wasting practices (e.g., waiting until the last moment to complete a task). As a result, all the safety time can be wasted at the start of the task so that, if problems are encountered, the task overruns.\nOf course, this reflects the time wasted in the student world. In the business world there may be legitimate reasons why people will delay the start of a task because of other higher priority tasks. Nevertheless, the impact is the same.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1567",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 135,
+            "bbox": {
+              "l": 53.999999999999986,
+              "t": 266.0761,
+              "r": 450.0840000000001,
+              "b": 211.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              295
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1569",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 136,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 436.93199999999996,
+              "b": 586.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              236
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Task Padding Leads to Student Syndrome"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

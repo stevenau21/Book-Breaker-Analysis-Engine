@@ -1,0 +1,177 @@
+{
+  "chunk_id": 97,
+  "text": "Complexity is a given in today's world and it is increasing every day. To gain a competitive advantage in this ever more competitive environment, companies need to master complexity.\nBoston Consulting Group\n◾\nThe paradigm shift starts with understanding the difference between something that is complicated and something that is complex.\nComplexity is a word that is thrown around a lot, but surprisingly few people understand what it really means and how it differs from something that is complicated.\nKnowing the difference between something that is complex versus something that is complicated is one of the keys to better project management. Treating complex problems as if they are complicated is a sure-  fire recipe for failure.",
+  "enriched_text": "Complicated vs. Complex: An Alternate Reality\nComplexity is a given in today's world and it is increasing every day. To gain a competitive advantage in this ever more competitive environment, companies need to master complexity.\nBoston Consulting Group\n◾\nThe paradigm shift starts with understanding the difference between something that is complicated and something that is complex.\nComplexity is a word that is thrown around a lot, but surprisingly few people understand what it really means and how it differs from something that is complicated.\nKnowing the difference between something that is complex versus something that is complicated is one of the keys to better project management. Treating complex problems as if they are complicated is a sure-  fire recipe for failure.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/747",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 63,
+            "bbox": {
+              "l": 78.0,
+              "t": 116.61210000000005,
+              "r": 414.24,
+              "b": 76.89328448883668,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              182
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/748",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 63,
+            "bbox": {
+              "l": 296.364,
+              "t": 71.61210000000005,
+              "r": 426.0,
+              "b": 61.91383690337602,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              23
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/751",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 64,
+            "bbox": {
+              "l": 423.4945,
+              "t": 678.5101000000001,
+              "r": 429.0545,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/752",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 64,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 411.0240000000003,
+              "b": 616.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              128
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/753",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 64,
+            "bbox": {
+              "l": 54.0,
+              "t": 611.0761,
+              "r": 440.88000000000005,
+              "b": 571.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              164
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/754",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 64,
+            "bbox": {
+              "l": 54.0,
+              "t": 566.0761,
+              "r": 426.8639999999998,
+              "b": 511.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              232
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Complicated vs. Complex: An Alternate Reality"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

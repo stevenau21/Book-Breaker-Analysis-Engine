@@ -1,0 +1,125 @@
+{
+  "chunk_id": 14,
+  "text": "To adopt complexity thinking, you first need to understand the basics of Complexity Science. If you don't understand how complexity works, you cannot understand how your management approach impacts the complexity of your work environment.\nWe can then apply this knowledge to the management of projects.\nThis book exposes the assumptions underlying the accepted paradigm of project management, describes the common practices that are based on those assumptions, analyzes why these practices are unhelpful and even harmful, and proposes alternative, sometimes seemingly counter-  intuitive approaches to work management.\nBy the end of the book, you will have a completely new perspective on the way projects can be managed in your organization, and how you can quickly start reaping the benefits provided by a project management methodology and supporting toolset that is more in tune with the demands of the twenty-  first century, and turns complexity into a competitive advantage.",
+  "enriched_text": "Conclusion\nTo adopt complexity thinking, you first need to understand the basics of Complexity Science. If you don't understand how complexity works, you cannot understand how your management approach impacts the complexity of your work environment.\nWe can then apply this knowledge to the management of projects.\nThis book exposes the assumptions underlying the accepted paradigm of project management, describes the common practices that are based on those assumptions, analyzes why these practices are unhelpful and even harmful, and proposes alternative, sometimes seemingly counter-  intuitive approaches to work management.\nBy the end of the book, you will have a completely new perspective on the way projects can be managed in your organization, and how you can quickly start reaping the benefits provided by a project management methodology and supporting toolset that is more in tune with the demands of the twenty-  first century, and turns complexity into a competitive advantage.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/232",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 25,
+            "bbox": {
+              "l": 54.0,
+              "t": 536.0761,
+              "r": 449.6519999999997,
+              "b": 481.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              238
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/233",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 25,
+            "bbox": {
+              "l": 69.0,
+              "t": 476.07610000000005,
+              "r": 411.09599999999995,
+              "b": 466.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              63
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/234",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 25,
+            "bbox": {
+              "l": 54.0,
+              "t": 461.07610000000005,
+              "r": 440.69999999999993,
+              "b": 391.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              315
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/235",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 25,
+            "bbox": {
+              "l": 54.0,
+              "t": 386.07610000000005,
+              "r": 446.04000000000013,
+              "b": 301.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              362
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Conclusion"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

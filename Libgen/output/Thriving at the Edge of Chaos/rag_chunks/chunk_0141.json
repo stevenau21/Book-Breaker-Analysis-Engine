@@ -1,0 +1,125 @@
+{
+  "chunk_id": 141,
+  "text": "The problem for Cemex, a global building materials company, was how to improve the delivery of wet cement to construction sites at the precise point in time that it is needed.\nThese deliveries never proceed on schedule because construction sites' state of readiness is dependent on so many unpredictable elements, resulting in ever-  changing schedules of building sites. The difficulties in timing are compounded by traffic delays, poor roads, a truck breaking down, lost paperwork, bad weather, etc.\nThe result is that sites are often ready earlier than planned (high-  cost workers then hang around awaiting the delivery with nothing to do), or are not ready as planned (the cement then starts to harden in the truck).\nTo avoid uncertainty, customers placed multiple orders, hoping one would showed up at the right time and cancelling others when they did not, causing further chaos for Cemex.",
+  "enriched_text": "The Problem\nThe problem for Cemex, a global building materials company, was how to improve the delivery of wet cement to construction sites at the precise point in time that it is needed.\nThese deliveries never proceed on schedule because construction sites' state of readiness is dependent on so many unpredictable elements, resulting in ever-  changing schedules of building sites. The difficulties in timing are compounded by traffic delays, poor roads, a truck breaking down, lost paperwork, bad weather, etc.\nThe result is that sites are often ready earlier than planned (high-  cost workers then hang around awaiting the delivery with nothing to do), or are not ready as planned (the cement then starts to harden in the truck).\nTo avoid uncertainty, customers placed multiple orders, hoping one would showed up at the right time and cancelling others when they did not, causing further chaos for Cemex.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1140",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 94,
+            "bbox": {
+              "l": 54.0,
+              "t": 524.5193999999999,
+              "r": 449.56800000000004,
+              "b": 484.51258448883664,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              175
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1141",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 94,
+            "bbox": {
+              "l": 53.988,
+              "t": 479.0874,
+              "r": 453.192,
+              "b": 408.7925844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              325
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1142",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 94,
+            "bbox": {
+              "l": 54.0,
+              "t": 403.3674,
+              "r": 444.876,
+              "b": 363.36058448883665,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              219
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1143",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 94,
+            "bbox": {
+              "l": 54.0,
+              "t": 357.9354,
+              "r": 450.6600000000002,
+              "b": 317.92858448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              174
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Problem"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "chunk_id": 37,
+  "text": "If a project can go down different paths (with an alternate set of tasks) based on conditions that become apparent as the project progresses, there is no way to depict this on a Gantt chart.",
+  "enriched_text": "It Doesn't Reveal Conditional Paths\nIf a project can go down different paths (with an alternate set of tasks) based on conditions that become apparent as the project progresses, there is no way to depict this on a Gantt chart.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/309",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 32,
+            "bbox": {
+              "l": 78.0,
+              "t": 626.0761,
+              "r": 415.6800000000001,
+              "b": 586.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              190
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "It Doesn't Reveal Conditional Paths"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "chunk_id": 67,
+  "text": "The key underpinnings of the theory of project management derive from the principles of 'scientific management'.\nThe core belief of the Project Management Institute (PMI) and many practitioners is that projects are logically deterministic initiatives which can be managed and controlled by a project manager with the appropriate skills. This assumes a perfect world: you create a good plan, track, and projects will get done.\nThis accounts for the existence of inappropriate and monumental project management methodologies and explains why organizations develop elaborate systems, procedures, and policies in a futile attempt to get a grip on complex projects.",
+  "enriched_text": "Project Management Manifestation\nThe key underpinnings of the theory of project management derive from the principles of 'scientific management'.\nThe core belief of the Project Management Institute (PMI) and many practitioners is that projects are logically deterministic initiatives which can be managed and controlled by a project manager with the appropriate skills. This assumes a perfect world: you create a good plan, track, and projects will get done.\nThis accounts for the existence of inappropriate and monumental project management methodologies and explains why organizations develop elaborate systems, procedures, and policies in a futile attempt to get a grip on complex projects.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/458",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 45,
+            "bbox": {
+              "l": 54.0,
+              "t": 386.0761,
+              "r": 453.2519999999999,
+              "b": 361.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              112
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/459",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 45,
+            "bbox": {
+              "l": 54.0,
+              "t": 356.0761,
+              "r": 452.21999999999986,
+              "b": 286.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              312
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/460",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 45,
+            "bbox": {
+              "l": 54.0,
+              "t": 281.0761,
+              "r": 447.08399999999995,
+              "b": 226.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              234
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Project Management Manifestation"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

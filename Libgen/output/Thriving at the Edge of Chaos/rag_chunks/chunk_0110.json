@@ -1,0 +1,125 @@
+{
+  "chunk_id": 110,
+  "text": "More than 60 years ago, scientists knew that Newton was wrong about the way the world worked. It turns out that we do not live in an even remotely linear world; in fact, our world should be categorized as non-  linear. But despite the fact that the machine metaphor has been all but abandoned by twentieth-  century science, project management methodologies continue to clutch the reassuring image of a clockwork system. We have to come to grips with the fact that we are not cogs in a timepiece, but integral participants in a distinctly living, growing, and ever-  changing whole being what scientists call a Complex Adaptive System.\nOver the past two or three decades, scientists have explored living systems in many fields - as diverse as biology and economics - to search for common properties that explain complex phenomena such as Darwinian natural selection and increasing returns on the stock market. They have uncovered the knowledge that that many natural systems (brains, immune systems, ecologies, societies) and many artificial systems (parallel and distributed computing systems, artificial intelligence systems, artificial neural networks, evolutionary programs) are characterized by complex behaviors that emerge as a result of interactions among their component systems at different levels of organization.\nThese results have been used to unravel the mysteries of the collective behavior of living systems in nature such as the flocking of birds, schooling of fish, marching of ants, and swarming of bees for strategic purposes.\nWhile the individual 'agents' in these groups possess only local strategic rules and capacity, their collective behavior is characterized by an overlaying order, self-  organization, and a collective intelligence that is greater than the sum of the parts. In addition, these living systems regularly display a remarkable ability to adapt to a complex and dynamic environment. 1",
+  "enriched_text": "What is a CAS?\nMore than 60 years ago, scientists knew that Newton was wrong about the way the world worked. It turns out that we do not live in an even remotely linear world; in fact, our world should be categorized as non-  linear. But despite the fact that the machine metaphor has been all but abandoned by twentieth-  century science, project management methodologies continue to clutch the reassuring image of a clockwork system. We have to come to grips with the fact that we are not cogs in a timepiece, but integral participants in a distinctly living, growing, and ever-  changing whole being what scientists call a Complex Adaptive System.\nOver the past two or three decades, scientists have explored living systems in many fields - as diverse as biology and economics - to search for common properties that explain complex phenomena such as Darwinian natural selection and increasing returns on the stock market. They have uncovered the knowledge that that many natural systems (brains, immune systems, ecologies, societies) and many artificial systems (parallel and distributed computing systems, artificial intelligence systems, artificial neural networks, evolutionary programs) are characterized by complex behaviors that emerge as a result of interactions among their component systems at different levels of organization.\nThese results have been used to unravel the mysteries of the collective behavior of living systems in nature such as the flocking of birds, schooling of fish, marching of ants, and swarming of bees for strategic purposes.\nWhile the individual 'agents' in these groups possess only local strategic rules and capacity, their collective behavior is characterized by an overlaying order, self-  organization, and a collective intelligence that is greater than the sum of the parts. In addition, these living systems regularly display a remarkable ability to adapt to a complex and dynamic environment. 1",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/923",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 75,
+            "bbox": {
+              "l": 54.0,
+              "t": 611.1506999999999,
+              "r": 449.4240000000001,
+              "b": 481.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              635
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/924",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 75,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 476.1507,
+              "r": 451.536,
+              "b": 331.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              688
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/925",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 75,
+            "bbox": {
+              "l": 54.0,
+              "t": 326.1507,
+              "r": 446.7960000000003,
+              "b": 286.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              221
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/926",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 75,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 281.1507,
+              "r": 451.4759999999999,
+              "b": 211.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              377
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "What is a CAS?"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "chunk_id": 101,
+  "text": "The two ways of thinking involve different mindsets, different expectations, and different tolerances of ambiguity. They involve different attributes and skills. They require dramatically different management techniques.\nRick Nason, It's not complicated: The Art and Science of Complexity in Business\n◾\nThis could be dismissed as an exercise in semantics, except for one thing: when facing a problem, managers tend to automatically default to complicated thinking. Instead, they should be 'consciously managing complexity'.\nAs Nason points out in his book, solutions to complicated problems don't work well with complex problems. Complex problems involve too many unknowns and too many interrelated factors to reduce to rules and processes.\nIt's like trying to fit a square peg in a round hole. Indeed, attempting to solve a complex problem with a complicated solution could result in perverse behaviors leading to poor complex outcomes.\n- ◾ Complicated thinking leads managers to think that they are doing something purposeful when in reality they are not, and in fact they are likely doing more harm than good. We try to design, specify, impose, dictate when we should be designing, enabling, intervening, stabilizing. The former is a different skill set and has a different set of tools from the latter.\n- ◾ Complicated thinkers tend to get too intellectually invested in an idea and refuse to let go, despite sometimes overwhelming evidence that the plan is not working. Complexity thinkers have the humility and flexibility not to get trapped into this lowprobability strategy.\n- ◾ Complexity thinkers understand that it is all about the creation of a context that enables the emergence of the desired outcomes. We may not be able to intervene or directly control the outcome to events but we can manage the initial conditions, the tools, protocols, and connections, all of which influence the context within which the organization's elements generate outcomes.\n- ◾ Complexity implies that there is a level of control available; but it is not complete control, and the situation is not completely manageable. This mode of management can be quite stressful if the manager has a complicated mindset that abhors ambiguity and uncertainty.",
+  "enriched_text": "Why Is This Important?\nThe two ways of thinking involve different mindsets, different expectations, and different tolerances of ambiguity. They involve different attributes and skills. They require dramatically different management techniques.\nRick Nason, It's not complicated: The Art and Science of Complexity in Business\n◾\nThis could be dismissed as an exercise in semantics, except for one thing: when facing a problem, managers tend to automatically default to complicated thinking. Instead, they should be 'consciously managing complexity'.\nAs Nason points out in his book, solutions to complicated problems don't work well with complex problems. Complex problems involve too many unknowns and too many interrelated factors to reduce to rules and processes.\nIt's like trying to fit a square peg in a round hole. Indeed, attempting to solve a complex problem with a complicated solution could result in perverse behaviors leading to poor complex outcomes.\n- ◾ Complicated thinking leads managers to think that they are doing something purposeful when in reality they are not, and in fact they are likely doing more harm than good. We try to design, specify, impose, dictate when we should be designing, enabling, intervening, stabilizing. The former is a different skill set and has a different set of tools from the latter.\n- ◾ Complicated thinkers tend to get too intellectually invested in an idea and refuse to let go, despite sometimes overwhelming evidence that the plan is not working. Complexity thinkers have the humility and flexibility not to get trapped into this lowprobability strategy.\n- ◾ Complexity thinkers understand that it is all about the creation of a context that enables the emergence of the desired outcomes. We may not be able to intervene or directly control the outcome to events but we can manage the initial conditions, the tools, protocols, and connections, all of which influence the context within which the organization's elements generate outcomes.\n- ◾ Complexity implies that there is a level of control available; but it is not complete control, and the situation is not completely manageable. This mode of management can be quite stressful if the manager has a complicated mindset that abhors ambiguity and uncertainty.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/821",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 66,
+            "bbox": {
+              "l": 78.0,
+              "t": 146.88020000000006,
+              "r": 418.5600000000001,
+              "b": 92.16138448883669,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              220
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/822",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 66,
+            "bbox": {
+              "l": 188.07599999999996,
+              "t": 86.88020000000006,
+              "r": 432.57599999999996,
+              "b": 62.18193690337603,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              79
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/823",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 66,
+            "bbox": {
+              "l": 423.8095,
+              "t": 678.5101000000001,
+              "r": 429.3695,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/825",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 67,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 450.63599999999957,
+              "b": 601.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              220
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/826",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 67,
+            "bbox": {
+              "l": 54.0,
+              "t": 596.0761,
+              "r": 434.56800000000004,
+              "b": 541.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              216
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/827",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 67,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 536.0761,
+              "r": 427.0440000000001,
+              "b": 496.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              196
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/828",
+        "parent": {
+          "cref": "#/groups/22"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 67,
+            "bbox": {
+              "l": 54.0,
+              "t": 477.06010000000003,
+              "r": 427.92000000000013,
+              "b": 391.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              366
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/829",
+        "parent": {
+          "cref": "#/groups/22"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 67,
+            "bbox": {
+              "l": 54.0,
+              "t": 387.06010000000003,
+              "r": 415.44000000000017,
+              "b": 316.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              273
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/830",
+        "parent": {
+          "cref": "#/groups/22"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 67,
+            "bbox": {
+              "l": 54.0,
+              "t": 312.06010000000003,
+              "r": 420.48000000000013,
+              "b": 226.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              381
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/831",
+        "parent": {
+          "cref": "#/groups/22"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 67,
+            "bbox": {
+              "l": 54.0,
+              "t": 222.06010000000003,
+              "r": 427.2000000000002,
+              "b": 151.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              271
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Why Is This Important?"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

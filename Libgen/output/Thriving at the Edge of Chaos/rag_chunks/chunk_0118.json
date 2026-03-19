@@ -1,0 +1,151 @@
+{
+  "chunk_id": 118,
+  "text": "We are often challenged by unintended system-  level consequences arising from well-  intentioned individual-  level actions. The explanation lies in the concept of non-  linearity.\nIn complex systems, there is a tenuous connection between cause and effect. Small changes can have huge effects. Alternatively, large changes may have little effect. Attempts to direct result in unintended consequences - the belief that more sophisticated systems will result in greater efficiency can have the opposite effect.\nNon-  linear effects arise when a small change in one aspect of a system results in a disproportionate response from the system. In other words, the small effort put into the system is magnified in its impact, giving rise to a larger or more energetic response than the effort initially put in to trigger the response.\nNon-  linearity and unpredictability proliferate because there is no simple relationship between cause and effect.\nIn these systems agents in the system adjust to every stimulus in ways that are not linear. That is, small input changes can produce large output changes. This is actually very encouraging, since it suggests that small inputs into a protracted or intractable conflict can conceivably produce large effects. 6",
+  "enriched_text": "Non-  linearity\nWe are often challenged by unintended system-  level consequences arising from well-  intentioned individual-  level actions. The explanation lies in the concept of non-  linearity.\nIn complex systems, there is a tenuous connection between cause and effect. Small changes can have huge effects. Alternatively, large changes may have little effect. Attempts to direct result in unintended consequences - the belief that more sophisticated systems will result in greater efficiency can have the opposite effect.\nNon-  linear effects arise when a small change in one aspect of a system results in a disproportionate response from the system. In other words, the small effort put into the system is magnified in its impact, giving rise to a larger or more energetic response than the effort initially put in to trigger the response.\nNon-  linearity and unpredictability proliferate because there is no simple relationship between cause and effect.\nIn these systems agents in the system adjust to every stimulus in ways that are not linear. That is, small input changes can produce large output changes. This is actually very encouraging, since it suggests that small inputs into a protracted or intractable conflict can conceivably produce large effects. 6",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/989",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 80,
+            "bbox": {
+              "l": 54.0,
+              "t": 175.6042,
+              "r": 438.87600000000003,
+              "b": 135.88538448883662,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              181
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/990",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 80,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 130.6042,
+              "r": 450.6119999999999,
+              "b": 60.88538448883662,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              327
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/992",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 81,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 453.6720000000001,
+              "b": 571.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              318
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/993",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 81,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 566.0761,
+              "r": 442.032,
+              "b": 541.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              114
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/994",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 81,
+            "bbox": {
+              "l": 54.0,
+              "t": 536.0761,
+              "r": 447.5399999999996,
+              "b": 481.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              308
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Non-  linearity"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

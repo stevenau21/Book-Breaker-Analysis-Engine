@@ -1,0 +1,151 @@
+{
+  "chunk_id": 279,
+  "text": "You cannot understand a CAS by studying the individual parts. In Complex Adaptive Systems there is no simple method for understanding the whole by studying the parts, so searching for simple agent-  level causes of system-  level effects is useless.\nIf you run your project like a train schedule, a delay in a single segment on the journey is going to make the entire journey late. It therefore makes sense to focus on the individual segments and make sure they complete their part on time. It you remove a cog from a machine, the watch stops working.\nBut if a project is seen as a CAS, individual components of the system do not necessarily impact the overall system. If a duck falls out of a flock of ducks, the flock doesn't stop flying - the pattern changes but the flock continues on.\nTherefore, monitoring a CAS requires a holistic view of the system. The focus is on the systems pattern of behavior rather than on the behavior of a single component.\nFor projects, the key is to focus on the project goal rather than on the individual tasks. Individual tasks can be late without having any impact on the project being completed on time.",
+  "enriched_text": "How Do You Determine the Status of a Project when Task Dates are no Longer Important?\nYou cannot understand a CAS by studying the individual parts. In Complex Adaptive Systems there is no simple method for understanding the whole by studying the parts, so searching for simple agent-  level causes of system-  level effects is useless.\nIf you run your project like a train schedule, a delay in a single segment on the journey is going to make the entire journey late. It therefore makes sense to focus on the individual segments and make sure they complete their part on time. It you remove a cog from a machine, the watch stops working.\nBut if a project is seen as a CAS, individual components of the system do not necessarily impact the overall system. If a duck falls out of a flock of ducks, the flock doesn't stop flying - the pattern changes but the flock continues on.\nTherefore, monitoring a CAS requires a holistic view of the system. The focus is on the systems pattern of behavior rather than on the behavior of a single component.\nFor projects, the key is to focus on the project goal rather than on the individual tasks. Individual tasks can be late without having any impact on the project being completed on time.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2134",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 194,
+            "bbox": {
+              "l": 53.988000000000056,
+              "t": 402.9203,
+              "r": 450.45600000000024,
+              "b": 348.2014844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              249
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2135",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 194,
+            "bbox": {
+              "l": 53.98800000000001,
+              "t": 342.9203,
+              "r": 444.132,
+              "b": 273.2014844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              301
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2136",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 194,
+            "bbox": {
+              "l": 53.988,
+              "t": 267.9203,
+              "r": 434.736,
+              "b": 213.20148448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              237
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2137",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 194,
+            "bbox": {
+              "l": 53.988,
+              "t": 207.9203,
+              "r": 447.6360000000001,
+              "b": 168.20148448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              166
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2138",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 194,
+            "bbox": {
+              "l": 53.98799999999999,
+              "t": 162.9203,
+              "r": 442.248,
+              "b": 123.20148448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              185
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How Do You Determine the Status of a Project when Task Dates are no Longer Important?"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

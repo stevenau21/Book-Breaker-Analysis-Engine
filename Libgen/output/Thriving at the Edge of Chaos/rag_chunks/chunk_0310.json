@@ -1,0 +1,203 @@
+{
+  "chunk_id": 310,
+  "text": "The system prompts the participants for the number of days remaining on their current task(s) on a daily basis. They can ignore this prompt if the number of days remaining hasn't changed. The system automatically updates the buffers and schedule with any changes, and warns the manager if a boundary has been crossed in the fever chart.\nThis:\n- ◾ Eliminates the need for participants to remember to report status.\n- ◾ Keeps status up to date on a daily basis.\n- ◾ Eliminates the need for project managers to ask for status or have status meetings.\n- ◾ Eliminates the need for managers to get involved unless tasks start consuming significant buffer.\nWith this kind of visual reporting, status meetings, review meetings, etc. can be focused on the troubled spots. The approach will also give ideas about where help can come from and prevents team territoriality from developing. The common agreement is about everybody collaborating and collectively taking the best actions that benefit the organization as a whole, rather than just a single team or project. 12",
+  "enriched_text": "Status Reporting is Simplified\nThe system prompts the participants for the number of days remaining on their current task(s) on a daily basis. They can ignore this prompt if the number of days remaining hasn't changed. The system automatically updates the buffers and schedule with any changes, and warns the manager if a boundary has been crossed in the fever chart.\nThis:\n- ◾ Eliminates the need for participants to remember to report status.\n- ◾ Keeps status up to date on a daily basis.\n- ◾ Eliminates the need for project managers to ask for status or have status meetings.\n- ◾ Eliminates the need for managers to get involved unless tasks start consuming significant buffer.\nWith this kind of visual reporting, status meetings, review meetings, etc. can be focused on the troubled spots. The approach will also give ideas about where help can come from and prevents team territoriality from developing. The common agreement is about everybody collaborating and collectively taking the best actions that benefit the organization as a whole, rather than just a single team or project. 12",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2348",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 214,
+            "bbox": {
+              "l": 54.0,
+              "t": 252.7,
+              "r": 452.7239999999999,
+              "b": 182.35718448883665,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              336
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2349",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 214,
+            "bbox": {
+              "l": 69.0,
+              "t": 176.91999999999996,
+              "r": 93.732,
+              "b": 167.2011844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2350",
+        "parent": {
+          "cref": "#/groups/115"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 214,
+            "bbox": {
+              "l": 54.0,
+              "t": 147.74800000000005,
+              "r": 416.4000000000001,
+              "b": 136.72766492146593,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              68
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2351",
+        "parent": {
+          "cref": "#/groups/115"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 214,
+            "bbox": {
+              "l": 54.0,
+              "t": 132.59199999999998,
+              "r": 287.0400000000001,
+              "b": 121.57166492146598,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              43
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2352",
+        "parent": {
+          "cref": "#/groups/115"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 214,
+            "bbox": {
+              "l": 54.0,
+              "t": 117.43600000000004,
+              "r": 422.64000000000016,
+              "b": 91.57718448883668,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              85
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2353",
+        "parent": {
+          "cref": "#/groups/115"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 214,
+            "bbox": {
+              "l": 54.0,
+              "t": 87.12400000000002,
+              "r": 426.7200000000002,
+              "b": 61.26518448883667,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              99
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2355",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 215,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 450.86400000000003,
+              "b": 556.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              410
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Status Reporting is Simplified"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

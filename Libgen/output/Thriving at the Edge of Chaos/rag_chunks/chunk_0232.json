@@ -1,0 +1,99 @@
+{
+  "chunk_id": 232,
+  "text": "1. The relay race is defined by the critical path. This is the longest chain of tasks through the project at any given point in time. The critical path makes clear which tasks need to be focused on to complete a project in time. Any day of slippage on a critical path task will cause slippage on the overall project. The critical path may change frequently when the project is emergent - when tasks are decided only during the course of the project. This is okay, since the system will automatically recalculate the critical path so that it's always clear which tasks are critical and need to be completed as quickly as possible. The critical path becomes the guide for allocation of resources and prioritization. Tasks on the critical path obviously get a higher priority than tasks not on the critical path.\n2. Task due dates are neither given nor monitored. The completion of each task determines the start of the next step instead of using dates to determine when tasks start. This is what you do anyway when you keep on changing the dates to match reality. So why not let the system do it for you?\n3. The system provides a heads-  up notification to the person responsible for the following step by constantly monitoring step completions. The output of a step needs to be handed over to the next person assigned to the follow-  up task. This is 'running the relay race'.",
+  "enriched_text": "How it Works\n1. The relay race is defined by the critical path. This is the longest chain of tasks through the project at any given point in time. The critical path makes clear which tasks need to be focused on to complete a project in time. Any day of slippage on a critical path task will cause slippage on the overall project. The critical path may change frequently when the project is emergent - when tasks are decided only during the course of the project. This is okay, since the system will automatically recalculate the critical path so that it's always clear which tasks are critical and need to be completed as quickly as possible. The critical path becomes the guide for allocation of resources and prioritization. Tasks on the critical path obviously get a higher priority than tasks not on the critical path.\n2. Task due dates are neither given nor monitored. The completion of each task determines the start of the next step instead of using dates to determine when tasks start. This is what you do anyway when you keep on changing the dates to match reality. So why not let the system do it for you?\n3. The system provides a heads-  up notification to the person responsible for the following step by constantly monitoring step completions. The output of a step needs to be handed over to the next person assigned to the follow-  up task. This is 'running the relay race'.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1745",
+        "parent": {
+          "cref": "#/groups/74"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 156,
+            "bbox": {
+              "l": 64.1161,
+              "t": 615.2502,
+              "r": 429.56399999999996,
+              "b": 440.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              809
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1746",
+        "parent": {
+          "cref": "#/groups/74"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 156,
+            "bbox": {
+              "l": 63.995999999999995,
+              "t": 435.2502,
+              "r": 420.2400000000001,
+              "b": 365.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              292
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1747",
+        "parent": {
+          "cref": "#/groups/74"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 156,
+            "bbox": {
+              "l": 64.272,
+              "t": 360.2502,
+              "r": 428.388,
+              "b": 305.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              272
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How it Works"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

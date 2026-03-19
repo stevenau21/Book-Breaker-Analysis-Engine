@@ -1,0 +1,47 @@
+{
+  "chunk_id": 72,
+  "text": "The reductionist model to organization is built on the axiom of a relatively static system in a relatively static environment. The primary focus of this form of control is to remove surprise, to dampen down change, and keep an organization moving stably through time according to the prior intentions of its members. All of these features mean that these systems are resistant to change, innovation, and evolution, and are thus inept at dealing with the dynamic and volatile environment we face today.",
+  "enriched_text": "The End of Stability\nThe reductionist model to organization is built on the axiom of a relatively static system in a relatively static environment. The primary focus of this form of control is to remove surprise, to dampen down change, and keep an organization moving stably through time according to the prior intentions of its members. All of these features mean that these systems are resistant to change, innovation, and evolution, and are thus inept at dealing with the dynamic and volatile environment we face today.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/480",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 47,
+            "bbox": {
+              "l": 54.0,
+              "t": 521.0761,
+              "r": 451.76400000000007,
+              "b": 421.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              501
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The End of Stability"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

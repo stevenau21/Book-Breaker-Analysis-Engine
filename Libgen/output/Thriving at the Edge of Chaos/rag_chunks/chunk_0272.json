@@ -1,0 +1,281 @@
+{
+  "chunk_id": 272,
+  "text": "Once the constrained resources are properly identified and managed, the scheduling of the projects typically allows the remaining resources to be scheduled as is convenient. When one looks at the new schedule of projects it becomes obvious that there is excess capacity in the non-  constrained resources. This is not only okay; it is a necessary condition for success.\nOf course, if the critically constrained resources are optimally loaded, the non-  constrained resources will be less than optimally loaded; even idle!\nBut as queueing theory shows, this is critical for faster throughput, because once you go above 80 percent utilization, queues grow exponentially.\nQueuing theory requires that in order to achieve a systems maximum throughput, many parts of the system be idle at times.\nRemoving 'excess' capacity does two things:\n- ◾ it tells the employees that they must never be idle (and consequentially slow down the project stream);\n- ◾ it makes every resource a constraint.\nThe little savings realized by reducing excess capacities will inevitably be rewarded with a major reduction in the enterprise's overall capacity.\nThis may feel inefficient to managers schooled in local optimization, but without subordinating the protective capacity, the smallest hiccup can cause them to become temporary roadblocks affecting the constraint and seizing up projects.\n◾",
+  "enriched_text": "Underutilize Non-  constrained Resources\nOnce the constrained resources are properly identified and managed, the scheduling of the projects typically allows the remaining resources to be scheduled as is convenient. When one looks at the new schedule of projects it becomes obvious that there is excess capacity in the non-  constrained resources. This is not only okay; it is a necessary condition for success.\nOf course, if the critically constrained resources are optimally loaded, the non-  constrained resources will be less than optimally loaded; even idle!\nBut as queueing theory shows, this is critical for faster throughput, because once you go above 80 percent utilization, queues grow exponentially.\nQueuing theory requires that in order to achieve a systems maximum throughput, many parts of the system be idle at times.\nRemoving 'excess' capacity does two things:\n- ◾ it tells the employees that they must never be idle (and consequentially slow down the project stream);\n- ◾ it makes every resource a constraint.\nThe little savings realized by reducing excess capacities will inevitably be rewarded with a major reduction in the enterprise's overall capacity.\nThis may feel inefficient to managers schooled in local optimization, but without subordinating the protective capacity, the smallest hiccup can cause them to become temporary roadblocks affecting the constraint and seizing up projects.\n◾",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2036",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 187,
+            "bbox": {
+              "l": 54.0,
+              "t": 491.07610000000005,
+              "r": 453.516,
+              "b": 406.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              369
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2037",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 187,
+            "bbox": {
+              "l": 54.0,
+              "t": 401.07610000000005,
+              "r": 450.048,
+              "b": 376.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              151
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2038",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 187,
+            "bbox": {
+              "l": 54.0,
+              "t": 371.07610000000005,
+              "r": 450.11999999999966,
+              "b": 346.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              146
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2039",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 187,
+            "bbox": {
+              "l": 54.0,
+              "t": 341.07610000000005,
+              "r": 430.41599999999977,
+              "b": 316.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              121
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2042",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 188,
+            "bbox": {
+              "l": 69.0,
+              "t": 641.0761,
+              "r": 298.3320000000001,
+              "b": 631.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              43
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2043",
+        "parent": {
+          "cref": "#/groups/89"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 188,
+            "bbox": {
+              "l": 54.0,
+              "t": 612.0601,
+              "r": 453.8520000000001,
+              "b": 586.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              105
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2044",
+        "parent": {
+          "cref": "#/groups/89"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 188,
+            "bbox": {
+              "l": 54.0,
+              "t": 582.0601,
+              "r": 267.60000000000014,
+              "b": 571.039764921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              39
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2045",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 188,
+            "bbox": {
+              "l": 54.0,
+              "t": 554.0761,
+              "r": 433.81199999999995,
+              "b": 529.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              146
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2046",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 188,
+            "bbox": {
+              "l": 54.0,
+              "t": 328.4216,
+              "r": 447.8159999999999,
+              "b": 273.7027844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              236
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2047",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 188,
+            "bbox": {
+              "l": 418.4673,
+              "t": 678.5101000000001,
+              "r": 424.0273,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Underutilize Non-  constrained Resources"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

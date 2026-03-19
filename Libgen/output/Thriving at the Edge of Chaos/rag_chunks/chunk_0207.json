@@ -1,0 +1,99 @@
+{
+  "chunk_id": 207,
+  "text": "The question ' How long will it take to get this task done ?' really means ' What commitment will you make to getting this task done ?'\nEstimates become commitments and the people giving them are automatically held accountable for meeting these estimates.\nBut an estimate is not a commitment. It is a range of possibilities. There is no such thing as an accurate estimate! (If there was, it wouldn't be an estimate.)",
+  "enriched_text": "Task Estimates Become Commitments\nThe question ' How long will it take to get this task done ?' really means ' What commitment will you make to getting this task done ?'\nEstimates become commitments and the people giving them are automatically held accountable for meeting these estimates.\nBut an estimate is not a commitment. It is a range of possibilities. There is no such thing as an accurate estimate! (If there was, it wouldn't be an estimate.)",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1563",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 135,
+            "bbox": {
+              "l": 54.0,
+              "t": 416.0761,
+              "r": 451.956,
+              "b": 391.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              135
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1564",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 135,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 386.0761,
+              "r": 403.164,
+              "b": 361.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              119
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1565",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 135,
+            "bbox": {
+              "l": 54.0,
+              "t": 356.0761,
+              "r": 442.60799999999995,
+              "b": 316.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              160
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Task Estimates Become Commitments"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "chunk_id": 304,
+  "text": "Users have their own visualization of how much buffer their task is consuming:\nIf users are given a visualization of the status of their tasks on an ongoing basis, they will be more inclined to try to stay within the challenge time, and, if that's not possible, to ask for the necessary help.\nThe key to effective buffer management is frequent status collection. The remaining duration may be a different number every day. The task being worked on depends on the difficulties and successes that have been achieved that day as well as the best estimate of how many days remain from right now. The remaining duration may therefore be a different number every day.\nSince this approach is so simple, it can be updated daily without wasting anyone's time. The quicker managers are aware of potential problems, the faster they can shift priorities to accommodate and get the schedule back on track.\nThis is an example of a high leverage point in the information structure of the system. It's not a parameter adjustment, nor a strengthening or weakening of an existing feedback loop. It's a new loop, delivering feedback to a place where it wasn't going before. This simple difference resulted in significant benefit - a perfect example of CAS non-  linearity.\nStatus reporting is integral to the final project deadline: expected start and end dates are automatically recalculated by the system based on estimated completion date. The calculation would take into account any kind of relative scheduling (e.g. Task B must start before Task F can begin).\n◾",
+  "enriched_text": "Status Reporting on the Critical Path\nUsers have their own visualization of how much buffer their task is consuming:\nIf users are given a visualization of the status of their tasks on an ongoing basis, they will be more inclined to try to stay within the challenge time, and, if that's not possible, to ask for the necessary help.\nThe key to effective buffer management is frequent status collection. The remaining duration may be a different number every day. The task being worked on depends on the difficulties and successes that have been achieved that day as well as the best estimate of how many days remain from right now. The remaining duration may therefore be a different number every day.\nSince this approach is so simple, it can be updated daily without wasting anyone's time. The quicker managers are aware of potential problems, the faster they can shift priorities to accommodate and get the schedule back on track.\nThis is an example of a high leverage point in the information structure of the system. It's not a parameter adjustment, nor a strengthening or weakening of an existing feedback loop. It's a new loop, delivering feedback to a place where it wasn't going before. This simple difference resulted in significant benefit - a perfect example of CAS non-  linearity.\nStatus reporting is integral to the final project deadline: expected start and end dates are automatically recalculated by the system based on estimated completion date. The calculation would take into account any kind of relative scheduling (e.g. Task B must start before Task F can begin).\n◾",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2281",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 209,
+            "bbox": {
+              "l": 54.0,
+              "t": 551.0761,
+              "r": 403.308,
+              "b": 526.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              78
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2282",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 209,
+            "bbox": {
+              "l": 54.0,
+              "t": 371.0761,
+              "r": 453.78000000000014,
+              "b": 331.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              213
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2283",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 209,
+            "bbox": {
+              "l": 54.0,
+              "t": 326.0761,
+              "r": 448.59599999999966,
+              "b": 256.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              368
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2284",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 209,
+            "bbox": {
+              "l": 54.0,
+              "t": 251.0761,
+              "r": 450.73200000000014,
+              "b": 196.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              230
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2285",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 209,
+            "bbox": {
+              "l": 54.0,
+              "t": 191.0761,
+              "r": 452.31599999999986,
+              "b": 121.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              360
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2286",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 209,
+            "bbox": {
+              "l": 54.0,
+              "t": 116.0761,
+              "r": 453.7440000000001,
+              "b": 61.357284488836626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              291
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2289",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 210,
+            "bbox": {
+              "l": 418.3203,
+              "t": 678.5101000000001,
+              "r": 423.8803,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Status Reporting on the Critical Path"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

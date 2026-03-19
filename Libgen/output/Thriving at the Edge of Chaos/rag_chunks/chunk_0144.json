@@ -1,0 +1,99 @@
+{
+  "chunk_id": 144,
+  "text": "Cemex implemented a self-  organizing distributed intelligence model. Instead of rigidly trying to schedule everything ahead of time in an environment of chaos, Cemex lets the drivers themselves schedule deliveries ad hoc and\n◾\nin real time. The drivers form a flock of trucks criss-  crossing the town. If a contractor calls in an order, the available truck closest to the site at that time makes the delivery. Dispatchers ensure customer creditworthiness and guard against omissions, but the agents in the field have permission and the information they need to schedule orders on the fly.",
+  "enriched_text": "The Complex Solution\nCemex implemented a self-  organizing distributed intelligence model. Instead of rigidly trying to schedule everything ahead of time in an environment of chaos, Cemex lets the drivers themselves schedule deliveries ad hoc and\n◾\nin real time. The drivers form a flock of trucks criss-  crossing the town. If a contractor calls in an order, the available truck closest to the site at that time makes the delivery. Dispatchers ensure customer creditworthiness and guard against omissions, but the agents in the field have permission and the information they need to schedule orders on the fly.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1149",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 94,
+            "bbox": {
+              "l": 54.0,
+              "t": 101.30430000000001,
+              "r": 450.79200000000014,
+              "b": 61.29748448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              225
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1150",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 94,
+            "bbox": {
+              "l": 423.4863,
+              "t": 678.5101000000001,
+              "r": 429.04630000000003,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1152",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 95,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 449.64000000000004,
+              "b": 571.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              362
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Complex Solution"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

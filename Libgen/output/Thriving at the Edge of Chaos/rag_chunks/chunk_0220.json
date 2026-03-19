@@ -1,0 +1,113 @@
+{
+  "chunk_id": 220,
+  "text": "The project buffer is visible, and therefore manageable. It provides the project manager with a clear indication of the health of the project at any point in time. The tracking of the consumption of these buffers provides warnings and indications of potential problems well before the project promise is in real trouble, allowing for the development of recovery plans in an atmosphere other than one of crisis.\nThere is a highly visible early warning of slippage. Using these buffers as protective 'shock absorbers' safeguards the project from statistical fluctuation and resource contention. The project manager can use these newly developed measurements for early intervention, which will correctly focus management attention on tasks that keep the project on time and within budget. 1\nFigure 7.2 Not enough buffer.",
+  "enriched_text": "Benefits\nThe project buffer is visible, and therefore manageable. It provides the project manager with a clear indication of the health of the project at any point in time. The tracking of the consumption of these buffers provides warnings and indications of potential problems well before the project promise is in real trouble, allowing for the development of recovery plans in an atmosphere other than one of crisis.\nThere is a highly visible early warning of slippage. Using these buffers as protective 'shock absorbers' safeguards the project from statistical fluctuation and resource contention. The project manager can use these newly developed measurements for early intervention, which will correctly focus management attention on tasks that keep the project on time and within budget. 1\nFigure 7.2 Not enough buffer.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1651",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 144,
+            "bbox": {
+              "l": 54.0,
+              "t": 371.07610000000005,
+              "r": 437.0640000000005,
+              "b": 316.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              273
+            ]
+          },
+          {
+            "page_no": 144,
+            "bbox": {
+              "l": 54.0,
+              "t": 311.07610000000005,
+              "r": 255.2280000000002,
+              "b": 256.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              274,
+              410
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1652",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 144,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 251.07610000000005,
+              "r": 256.248,
+              "b": 91.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              376
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1653",
+        "parent": {
+          "cref": "#/pictures/48"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "caption",
+        "prov": [
+          {
+            "page_no": 144,
+            "bbox": {
+              "l": 260.16,
+              "t": 74.90160000000003,
+              "r": 404.5035000000001,
+              "b": 65.7150462540717,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              29
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Benefits"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

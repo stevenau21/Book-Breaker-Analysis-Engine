@@ -1,0 +1,229 @@
+{
+  "chunk_id": 198,
+  "text": "Other reasons include the following:\n- ◾ Lack  of  awareness. You  cannot  choose  what  you  are  unaware  of. Remarkably few project managers have ever heard of CCPM.\n- ◾ Improving throughput is not important. Improving project throughput may not be highly valuable in all project environments. Cost management, for example, may be the factor which organizations are focusing on rather than project throughput.\n- ◾ It's 'too hard'. Project managers have looked at CCPM and decided it would be too hard to implement in their environment.\n- ◾ Don't see the value. Project managers don't believe CCPM has anything new or better to offer.\n- ◾ No constrained resources. The organization has unlimited resources.\n- ◾ Resources not shared across projects. Each project has its own set of resources.\n- ◾ Maybe it's too simple! CCPM concepts are basic common sense. Sometimes it takes a beginner's mind to see the value. As Groucho Marx once said: 'A child of five would understand this. Send someone to fetch a child of five.'",
+  "enriched_text": "Other Reasons\nOther reasons include the following:\n- ◾ Lack  of  awareness. You  cannot  choose  what  you  are  unaware  of. Remarkably few project managers have ever heard of CCPM.\n- ◾ Improving throughput is not important. Improving project throughput may not be highly valuable in all project environments. Cost management, for example, may be the factor which organizations are focusing on rather than project throughput.\n- ◾ It's 'too hard'. Project managers have looked at CCPM and decided it would be too hard to implement in their environment.\n- ◾ Don't see the value. Project managers don't believe CCPM has anything new or better to offer.\n- ◾ No constrained resources. The organization has unlimited resources.\n- ◾ Resources not shared across projects. Each project has its own set of resources.\n- ◾ Maybe it's too simple! CCPM concepts are basic common sense. Sometimes it takes a beginner's mind to see the value. As Groucho Marx once said: 'A child of five would understand this. Send someone to fetch a child of five.'",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1503",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 128,
+            "bbox": {
+              "l": 54.0,
+              "t": 190.0761,
+              "r": 240.84,
+              "b": 180.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              36
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1504",
+        "parent": {
+          "cref": "#/groups/60"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 128,
+            "bbox": {
+              "l": 54.0,
+              "t": 161.06010000000003,
+              "r": 453.8160000000002,
+              "b": 135.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              129
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1505",
+        "parent": {
+          "cref": "#/groups/60"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 128,
+            "bbox": {
+              "l": 54.0,
+              "t": 131.06010000000003,
+              "r": 402.24000000000007,
+              "b": 60.357284488836626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              241
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1507",
+        "parent": {
+          "cref": "#/groups/61"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 129,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.4121,
+              "r": 415.6800000000002,
+              "b": 615.7092844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              123
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1508",
+        "parent": {
+          "cref": "#/groups/61"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 129,
+            "bbox": {
+              "l": 54.0,
+              "t": 611.4121,
+              "r": 414.37200000000007,
+              "b": 585.7092844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              95
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1509",
+        "parent": {
+          "cref": "#/groups/61"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 129,
+            "bbox": {
+              "l": 54.0,
+              "t": 581.4121,
+              "r": 395.85600000000017,
+              "b": 555.7092844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              69
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1510",
+        "parent": {
+          "cref": "#/groups/61"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 129,
+            "bbox": {
+              "l": 54.0,
+              "t": 551.4121,
+              "r": 428.13599999999997,
+              "b": 525.7092844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              82
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1511",
+        "parent": {
+          "cref": "#/groups/61"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 129,
+            "bbox": {
+              "l": 54.0,
+              "t": 521.4121,
+              "r": 429.1200000000002,
+              "b": 465.7092844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              224
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Other Reasons"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

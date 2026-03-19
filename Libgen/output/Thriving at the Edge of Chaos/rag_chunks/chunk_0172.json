@@ -1,0 +1,177 @@
+{
+  "chunk_id": 172,
+  "text": "1.    Julia Wester, Understanding the Cynefin Framework - A Basic Introduction. www.everydaykanban.com/2013/09/29/understanding-  the-cynefinframework/.\n2.    Figuring Out Your Project's Landscape Using the Cynefin. http:// quantmleap.com/blog/2014/03/figuring-  out-your-  projects-landscapeusing-the-  cynefin-framework/.\n3.    Explaining Cynefin for Strategy and Decision Making. www.chriscorrigan. com/parkinglot/explaining-  cynefin-for-  strategy-and-  decision-making/.\n4.    Cynefin Framework - Wikipedia. https://en.wikipedia.org/wiki/ Cynefin_Framework.\n5.    Cynefin Framework - Wikipedia. https://en.wikipedia.org/wiki/ Cynefin_Framework.\n6.    The Critical Difference between Complex and Complicated. https:// sloanreview.mit.edu/article/the-  critical-difference-  between-complex-  andcomplicated/.",
+  "enriched_text": "Notes\n1.    Julia Wester, Understanding the Cynefin Framework - A Basic Introduction. www.everydaykanban.com/2013/09/29/understanding-  the-cynefinframework/.\n2.    Figuring Out Your Project's Landscape Using the Cynefin. http:// quantmleap.com/blog/2014/03/figuring-  out-your-  projects-landscapeusing-the-  cynefin-framework/.\n3.    Explaining Cynefin for Strategy and Decision Making. www.chriscorrigan. com/parkinglot/explaining-  cynefin-for-  strategy-and-  decision-making/.\n4.    Cynefin Framework - Wikipedia. https://en.wikipedia.org/wiki/ Cynefin_Framework.\n5.    Cynefin Framework - Wikipedia. https://en.wikipedia.org/wiki/ Cynefin_Framework.\n6.    The Critical Difference between Complex and Complicated. https:// sloanreview.mit.edu/article/the-  critical-difference-  between-complex-  andcomplicated/.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1329",
+        "parent": {
+          "cref": "#/groups/46"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 111,
+            "bbox": {
+              "l": 76.0,
+              "t": 446.4501,
+              "r": 453.22299999999996,
+              "b": 409.53518578143365,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              152
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1330",
+        "parent": {
+          "cref": "#/groups/46"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 111,
+            "bbox": {
+              "l": 76.0,
+              "t": 404.4411,
+              "r": 418.903,
+              "b": 367.52618578143364,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              170
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1331",
+        "parent": {
+          "cref": "#/groups/46"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 111,
+            "bbox": {
+              "l": 76.0,
+              "t": 362.43210000000005,
+              "r": 440.2430000000002,
+              "b": 339.5201857814336,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              152
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1332",
+        "parent": {
+          "cref": "#/groups/46"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 111,
+            "bbox": {
+              "l": 76.0,
+              "t": 334.4261,
+              "r": 393.6030000000001,
+              "b": 311.51418578143364,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              86
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1333",
+        "parent": {
+          "cref": "#/groups/46"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 111,
+            "bbox": {
+              "l": 76.0,
+              "t": 306.42010000000005,
+              "r": 393.6030000000001,
+              "b": 283.50818578143367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              86
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1334",
+        "parent": {
+          "cref": "#/groups/46"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 111,
+            "bbox": {
+              "l": 76.0,
+              "t": 278.4141,
+              "r": 438.263,
+              "b": 241.49918578143365,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              162
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Notes"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

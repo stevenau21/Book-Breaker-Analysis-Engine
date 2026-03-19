@@ -1,0 +1,671 @@
+{
+  "chunk_id": 38,
+  "text": "These assumptions may have worked in a world that moved slower, but they are wildly lacking for today's business environment.\n- ◾ Planning: It was impossible to map out the complexity of the work to be done on a Gantt chart, resulting in missing tasks and dependencies.\n- ◾ Scheduling: Schedules changed continuously, resulting in an enormous waste of project management time.\n- ◾ Execution: There was no way to get an early warning that a project was potentially in trouble so that action could be taken before it became a problem, resulting in late project delivery.\n- ◾ Resources: Key resources were often unavailable when needed, resulting in continuously changing priorities and fights over resource assignments.\nAs a result, they lead to a plethora of common project management problems, including the following:\n- ◾ Task durations padded with contingency still miss their dates.\n- ◾ There are too many schedule changes.\n- ◾ There are fights about priorities between projects.\n- ◾ Resources are not available to work when needed.\n- ◾ Shifting priorities cause widespread multi-  tasking.\n- ◾ More work is pushed into the system than the system can successfully handle.\n- ◾ There are too many status meetings that are too frequent and too long.\n- ◾ Managers over-  react to noise and under-  react to real risks.\n- ◾ Status reporting is painful.\n- ◾ Status reporting by percent complete was essentially meaningless, as '90 percent complete' frequently persisted for extended periods of time.\n◾\n- ◾ There are tasks that are critical bottlenecks and hurt the entire operation due to their limited capacity.\n- ◾ There is a lot of waiting for all feeding legs of the project to come together at integration points.\n- ◾ There is a lot of waiting for decisions or for issues to be resolved, because managers have too much on their plates.\n- ◾ Not all the necessary information is transitioned among workers upon completion of steps.\n- ◾ Team members forget to do necessary steps, or do them out of sequence.\n- ◾ Project managers fail to take advantage of early task completions.\n- ◾ Team members are measured on metrics that encourage bad behavior.\n- ◾ Solving these types of problems can only be done by challenging the underlying assumptions on which project management systems are built. Without doing this, it is impossible for organizations to make a quantum leap forward in project performance.",
+  "enriched_text": "Typical Problems with Traditional Project Management\nThese assumptions may have worked in a world that moved slower, but they are wildly lacking for today's business environment.\n- ◾ Planning: It was impossible to map out the complexity of the work to be done on a Gantt chart, resulting in missing tasks and dependencies.\n- ◾ Scheduling: Schedules changed continuously, resulting in an enormous waste of project management time.\n- ◾ Execution: There was no way to get an early warning that a project was potentially in trouble so that action could be taken before it became a problem, resulting in late project delivery.\n- ◾ Resources: Key resources were often unavailable when needed, resulting in continuously changing priorities and fights over resource assignments.\nAs a result, they lead to a plethora of common project management problems, including the following:\n- ◾ Task durations padded with contingency still miss their dates.\n- ◾ There are too many schedule changes.\n- ◾ There are fights about priorities between projects.\n- ◾ Resources are not available to work when needed.\n- ◾ Shifting priorities cause widespread multi-  tasking.\n- ◾ More work is pushed into the system than the system can successfully handle.\n- ◾ There are too many status meetings that are too frequent and too long.\n- ◾ Managers over-  react to noise and under-  react to real risks.\n- ◾ Status reporting is painful.\n- ◾ Status reporting by percent complete was essentially meaningless, as '90 percent complete' frequently persisted for extended periods of time.\n◾\n- ◾ There are tasks that are critical bottlenecks and hurt the entire operation due to their limited capacity.\n- ◾ There is a lot of waiting for all feeding legs of the project to come together at integration points.\n- ◾ There is a lot of waiting for decisions or for issues to be resolved, because managers have too much on their plates.\n- ◾ Not all the necessary information is transitioned among workers upon completion of steps.\n- ◾ Team members forget to do necessary steps, or do them out of sequence.\n- ◾ Project managers fail to take advantage of early task completions.\n- ◾ Team members are measured on metrics that encourage bad behavior.\n- ◾ Solving these types of problems can only be done by challenging the underlying assumptions on which project management systems are built. Without doing this, it is impossible for organizations to make a quantum leap forward in project performance.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/311",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 32,
+            "bbox": {
+              "l": 54.0,
+              "t": 512.0761,
+              "r": 452.89199999999994,
+              "b": 487.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              125
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/312",
+        "parent": {
+          "cref": "#/groups/9"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 32,
+            "bbox": {
+              "l": 54.0,
+              "t": 470.0641,
+              "r": 453.86400000000026,
+              "b": 444.3612844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              141
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/313",
+        "parent": {
+          "cref": "#/groups/9"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 32,
+            "bbox": {
+              "l": 54.0,
+              "t": 440.0641,
+              "r": 402.98400000000026,
+              "b": 414.36128448883665,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              104
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/314",
+        "parent": {
+          "cref": "#/groups/9"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 32,
+            "bbox": {
+              "l": 54.0,
+              "t": 410.0641,
+              "r": 408.0000000000002,
+              "b": 369.36128448883665,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              189
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/315",
+        "parent": {
+          "cref": "#/groups/9"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 32,
+            "bbox": {
+              "l": 54.0,
+              "t": 365.0641,
+              "r": 419.6520000000002,
+              "b": 324.36128448883665,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              146
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/316",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 32,
+            "bbox": {
+              "l": 54.0,
+              "t": 309.0841,
+              "r": 405.33599999999984,
+              "b": 284.36528448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              100
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/317",
+        "parent": {
+          "cref": "#/groups/10"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 32,
+            "bbox": {
+              "l": 54.0,
+              "t": 267.0721,
+              "r": 397.92000000000013,
+              "b": 256.051764921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              64
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/318",
+        "parent": {
+          "cref": "#/groups/10"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 32,
+            "bbox": {
+              "l": 54.0,
+              "t": 252.07209999999998,
+              "r": 278.4000000000001,
+              "b": 241.05176492146597,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              38
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/319",
+        "parent": {
+          "cref": "#/groups/10"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 32,
+            "bbox": {
+              "l": 54.0,
+              "t": 237.07209999999998,
+              "r": 336.48000000000013,
+              "b": 226.05176492146597,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              53
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/320",
+        "parent": {
+          "cref": "#/groups/10"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 32,
+            "bbox": {
+              "l": 54.0,
+              "t": 222.07209999999998,
+              "r": 341.28000000000014,
+              "b": 211.05176492146597,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              50
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/321",
+        "parent": {
+          "cref": "#/groups/10"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 32,
+            "bbox": {
+              "l": 54.0,
+              "t": 207.07209999999998,
+              "r": 335.2800000000001,
+              "b": 196.05176492146597,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              55
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/322",
+        "parent": {
+          "cref": "#/groups/10"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 32,
+            "bbox": {
+              "l": 54.0,
+              "t": 192.07209999999998,
+              "r": 381.36000000000007,
+              "b": 166.36928448883668,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              78
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/323",
+        "parent": {
+          "cref": "#/groups/10"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 32,
+            "bbox": {
+              "l": 54.0,
+              "t": 162.07209999999998,
+              "r": 400.08000000000015,
+              "b": 136.36928448883668,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              72
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/324",
+        "parent": {
+          "cref": "#/groups/10"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 32,
+            "bbox": {
+              "l": 54.0,
+              "t": 132.07209999999998,
+              "r": 379.91999999999996,
+              "b": 121.05176492146597,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              65
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/325",
+        "parent": {
+          "cref": "#/groups/10"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 32,
+            "bbox": {
+              "l": 54.0,
+              "t": 117.07209999999998,
+              "r": 213.60000000000008,
+              "b": 106.05176492146586,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              30
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/326",
+        "parent": {
+          "cref": "#/groups/10"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 32,
+            "bbox": {
+              "l": 54.0,
+              "t": 102.07209999999998,
+              "r": 429.1200000000002,
+              "b": 61.36928448883668,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              143
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/327",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 32,
+            "bbox": {
+              "l": 428.8844,
+              "t": 678.5101000000001,
+              "r": 434.44440000000003,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/329",
+        "parent": {
+          "cref": "#/groups/11"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 33,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.4121,
+              "r": 403.9200000000002,
+              "b": 615.7092844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              108
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/330",
+        "parent": {
+          "cref": "#/groups/11"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 33,
+            "bbox": {
+              "l": 54.0,
+              "t": 611.4121,
+              "r": 425.0400000000001,
+              "b": 585.7092844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              103
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/331",
+        "parent": {
+          "cref": "#/groups/11"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 33,
+            "bbox": {
+              "l": 54.0,
+              "t": 581.4121,
+              "r": 423.12000000000023,
+              "b": 555.7092844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              119
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/332",
+        "parent": {
+          "cref": "#/groups/11"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 33,
+            "bbox": {
+              "l": 54.0,
+              "t": 551.4121,
+              "r": 413.76000000000016,
+              "b": 525.7092844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              91
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/333",
+        "parent": {
+          "cref": "#/groups/11"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 33,
+            "bbox": {
+              "l": 54.0,
+              "t": 521.4121,
+              "r": 409.4400000000001,
+              "b": 495.7092844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              72
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/334",
+        "parent": {
+          "cref": "#/groups/11"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 33,
+            "bbox": {
+              "l": 54.0,
+              "t": 491.4121,
+              "r": 418.08000000000004,
+              "b": 480.39176492146595,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              68
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/335",
+        "parent": {
+          "cref": "#/groups/11"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 33,
+            "bbox": {
+              "l": 54.0,
+              "t": 476.4121,
+              "r": 396.4800000000001,
+              "b": 450.70928448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              67
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/336",
+        "parent": {
+          "cref": "#/groups/11"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 33,
+            "bbox": {
+              "l": 54.0,
+              "t": 446.4121,
+              "r": 429.84000000000003,
+              "b": 390.70928448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              249
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Typical Problems with Traditional Project Management"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "chunk_id": 325,
+  "text": "This is the most important and the most difficult of the five focusing steps to accomplish. Why is it so difficult? Because:\n1. It requires everyone and every part of the system not directly involved with the constraint to subordinate, or 'put in second place', their own cherished success measures, efficiencies, and egos.\n2. It requires everyone, starting from top management going down to all levels, to accept the idea that excess capacity in the system at most locations is not just acceptable - it's actually a good and necessary thing! 3\n3. Subordination formally relegates all parts of the system that are not constraints to the role of supporters of the constraint. This can create behavioral problems at almost all levels of the company.\n4. It is very difficult for most people to accept that they and their part of the organization aren't just as critical to the success of the system as any other. Consequently, most people at non-  constraints\n◾\nwill resist doing the things necessary to subordinate the rest of the system to the constraint.",
+  "enriched_text": "How easy is it to subordinate?\nThis is the most important and the most difficult of the five focusing steps to accomplish. Why is it so difficult? Because:\n1. It requires everyone and every part of the system not directly involved with the constraint to subordinate, or 'put in second place', their own cherished success measures, efficiencies, and egos.\n2. It requires everyone, starting from top management going down to all levels, to accept the idea that excess capacity in the system at most locations is not just acceptable - it's actually a good and necessary thing! 3\n3. Subordination formally relegates all parts of the system that are not constraints to the role of supporters of the constraint. This can create behavioral problems at almost all levels of the company.\n4. It is very difficult for most people to accept that they and their part of the organization aren't just as critical to the success of the system as any other. Consequently, most people at non-  constraints\n◾\nwill resist doing the things necessary to subordinate the rest of the system to the constraint.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2449",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 224,
+            "bbox": {
+              "l": 54.0,
+              "t": 300.6431,
+              "r": 453.07200000000023,
+              "b": 275.5882844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              124
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2450",
+        "parent": {
+          "cref": "#/groups/124"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 224,
+            "bbox": {
+              "l": 63.996,
+              "t": 254.97109999999998,
+              "r": 453.88800000000026,
+              "b": 214.5802844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              198
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2451",
+        "parent": {
+          "cref": "#/groups/124"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 224,
+            "bbox": {
+              "l": 63.996,
+              "t": 208.9631,
+              "r": 418.32,
+              "b": 153.23628448883665,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              220
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2452",
+        "parent": {
+          "cref": "#/groups/124"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 224,
+            "bbox": {
+              "l": 63.996,
+              "t": 147.66599999999994,
+              "r": 426.00000000000017,
+              "b": 107.27518448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              202
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2453",
+        "parent": {
+          "cref": "#/groups/124"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 224,
+            "bbox": {
+              "l": 63.996,
+              "t": 101.65800000000002,
+              "r": 428.4000000000001,
+              "b": 61.26718448883662,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              208
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2454",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 224,
+            "bbox": {
+              "l": 418.3456,
+              "t": 678.5101000000001,
+              "r": 423.9056,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2456",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 225,
+            "bbox": {
+              "l": 78.0,
+              "t": 641.0761,
+              "r": 426.72000000000025,
+              "b": 616.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              95
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How easy is it to subordinate?"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

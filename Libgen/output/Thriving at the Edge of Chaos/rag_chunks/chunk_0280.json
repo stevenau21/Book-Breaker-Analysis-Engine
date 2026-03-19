@@ -1,0 +1,177 @@
+{
+  "chunk_id": 280,
+  "text": "The typical way to measure progress and provide current status goes something like this:\n1. Measuring project progress against task deadlines gives a true picture of project status.\n2. Identifying risks is a subjective exercise.\n3. Setting task priorities is driven by task deadlines.\n4. Measuring task progress by percent complete provides an accurate forecast of task completion.\n5. Evaluating team members by their ability to hit deadlines ensures faster project completion.",
+  "enriched_text": "Common Practice\nThe typical way to measure progress and provide current status goes something like this:\n1. Measuring project progress against task deadlines gives a true picture of project status.\n2. Identifying risks is a subjective exercise.\n3. Setting task priorities is driven by task deadlines.\n4. Measuring task progress by percent complete provides an accurate forecast of task completion.\n5. Evaluating team members by their ability to hit deadlines ensures faster project completion.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2142",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 195,
+            "bbox": {
+              "l": 54.0,
+              "t": 611.1506999999999,
+              "r": 412.62000000000006,
+              "b": 586.4318844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              88
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2143",
+        "parent": {
+          "cref": "#/groups/97"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 195,
+            "bbox": {
+              "l": 63.995999999999995,
+              "t": 566.1506999999999,
+              "r": 429.81600000000003,
+              "b": 541.4318844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              92
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2144",
+        "parent": {
+          "cref": "#/groups/97"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 195,
+            "bbox": {
+              "l": 63.995999999999995,
+              "t": 536.1506999999999,
+              "r": 298.65600000000006,
+              "b": 526.4318844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              46
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2145",
+        "parent": {
+          "cref": "#/groups/97"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 195,
+            "bbox": {
+              "l": 63.995999999999995,
+              "t": 521.1506999999999,
+              "r": 347.98800000000017,
+              "b": 511.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              55
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2146",
+        "parent": {
+          "cref": "#/groups/97"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 195,
+            "bbox": {
+              "l": 63.995999999999995,
+              "t": 506.1507,
+              "r": 398.412,
+              "b": 481.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              96
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2147",
+        "parent": {
+          "cref": "#/groups/97"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 195,
+            "bbox": {
+              "l": 63.995999999999995,
+              "t": 476.1507,
+              "r": 392.8200000000001,
+              "b": 451.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              95
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Common Practice"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

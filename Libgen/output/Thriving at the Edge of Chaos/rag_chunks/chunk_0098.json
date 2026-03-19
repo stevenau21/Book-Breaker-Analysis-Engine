@@ -1,0 +1,125 @@
+{
+  "chunk_id": 98,
+  "text": "There are two contrasting worldviews. On the one hand, there is the 'mechanical' view of the world, the idea that the world works like a machine. In this view the future is a predetermined path inexorably unfolding from the present. We can analyze the facts, predict the future, decide how to intervene, make and execute plans and control and measure outcomes. The world can be understood by breaking it down into constituent parts, and these can be dealt with in piecemeal fashion. There is no learning, variety, adaptation, innovation or surprise.\nThis pervasive mechanical worldview maintains its attraction as it provides a sense of order, purpose and control. It makes analyses tractable. It underpins processes of management and policy making and it defines, for many, how they view their role in the world, and shapes how they engage with life and work.\nIn contrast a complexity worldview sees the world as essentially interconnected and rich with forms and patterns that have been shaped by history and context. A complexity worldview reminds us of the limits to certainty, it emphasizes that things are in a continual process of 'becoming' and that there is potential for startlingly new futures where what emerges can be unexpected and astonishing.\nJean Boulton, Peter Allen and Cliff Bowman, Embracing Complexity: Strategic Perspectives for an Age of Turbulence",
+  "enriched_text": "An Alternate Reality\nThere are two contrasting worldviews. On the one hand, there is the 'mechanical' view of the world, the idea that the world works like a machine. In this view the future is a predetermined path inexorably unfolding from the present. We can analyze the facts, predict the future, decide how to intervene, make and execute plans and control and measure outcomes. The world can be understood by breaking it down into constituent parts, and these can be dealt with in piecemeal fashion. There is no learning, variety, adaptation, innovation or surprise.\nThis pervasive mechanical worldview maintains its attraction as it provides a sense of order, purpose and control. It makes analyses tractable. It underpins processes of management and policy making and it defines, for many, how they view their role in the world, and shapes how they engage with life and work.\nIn contrast a complexity worldview sees the world as essentially interconnected and rich with forms and patterns that have been shaped by history and context. A complexity worldview reminds us of the limits to certainty, it emphasizes that things are in a continual process of 'becoming' and that there is potential for startlingly new futures where what emerges can be unexpected and astonishing.\nJean Boulton, Peter Allen and Cliff Bowman, Embracing Complexity: Strategic Perspectives for an Age of Turbulence",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/756",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 64,
+            "bbox": {
+              "l": 78.0,
+              "t": 461.0761,
+              "r": 427.92000000000013,
+              "b": 331.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              549
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/757",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 64,
+            "bbox": {
+              "l": 78.0,
+              "t": 326.0761,
+              "r": 417.8400000000001,
+              "b": 256.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              310
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/758",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 64,
+            "bbox": {
+              "l": 78.0,
+              "t": 251.0761,
+              "r": 427.4400000000001,
+              "b": 151.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              397
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/759",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 64,
+            "bbox": {
+              "l": 123.072,
+              "t": 146.0761,
+              "r": 432.576,
+              "b": 121.37783690337596,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              113
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "An Alternate Reality"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

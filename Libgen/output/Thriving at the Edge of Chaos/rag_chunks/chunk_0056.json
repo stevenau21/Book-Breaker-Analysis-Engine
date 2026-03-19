@@ -1,0 +1,47 @@
+{
+  "chunk_id": 56,
+  "text": "How can you implement these ideas in your organization in an effective and non-  disruptive manner?",
+  "enriched_text": "Implement\nHow can you implement these ideas in your organization in an effective and non-  disruptive manner?",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/389",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 37,
+            "bbox": {
+              "l": 54.0,
+              "t": 205.9832,
+              "r": 452.0520000000001,
+              "b": 181.26438448883664,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              99
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Implement"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

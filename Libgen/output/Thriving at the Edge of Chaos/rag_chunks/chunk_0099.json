@@ -1,0 +1,99 @@
+{
+  "chunk_id": 99,
+  "text": "A complicated system is one in which the components can be separated and dealt with in a systematic and logical way based on rules and algorithms. It may be hard to see, but there's a fixed order in something that is merely complicated and that allows you to deal with it in a repeatable manner.\nComplicated systems require more expertise in their management, but as long as the proper expertise is available and used, the attractiveness of complicated systems is that they can generally be successfully managed. It is simply a matter of making sure that the proper models are being used for the situation at hand.\nComplicated systems are all fully predictable. For example, the wiring on an aircraft is complicated. To figure out where everything goes would take a long time. But if you studied it for long enough, you could know with (near) certainty what each electrical circuit does and how to control it. The system is ultimately knowable. If understanding it is important, the effort to study it and make a detailed diagram of it would be worthwhile.",
+  "enriched_text": "Complicated Systems\nA complicated system is one in which the components can be separated and dealt with in a systematic and logical way based on rules and algorithms. It may be hard to see, but there's a fixed order in something that is merely complicated and that allows you to deal with it in a repeatable manner.\nComplicated systems require more expertise in their management, but as long as the proper expertise is available and used, the attractiveness of complicated systems is that they can generally be successfully managed. It is simply a matter of making sure that the proper models are being used for the situation at hand.\nComplicated systems are all fully predictable. For example, the wiring on an aircraft is complicated. To figure out where everything goes would take a long time. But if you studied it for long enough, you could know with (near) certainty what each electrical circuit does and how to control it. The system is ultimately knowable. If understanding it is important, the effort to study it and make a detailed diagram of it would be worthwhile.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/762",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 65,
+            "bbox": {
+              "l": 54.0,
+              "t": 615.2502,
+              "r": 452.52000000000004,
+              "b": 560.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              295
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/763",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 65,
+            "bbox": {
+              "l": 54.0,
+              "t": 555.2502,
+              "r": 448.872,
+              "b": 485.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              318
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/764",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 65,
+            "bbox": {
+              "l": 54.0,
+              "t": 480.2502,
+              "r": 451.38000000000005,
+              "b": 395.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              441
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Complicated Systems"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

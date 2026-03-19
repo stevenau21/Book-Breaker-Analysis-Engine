@@ -1,0 +1,151 @@
+{
+  "chunk_id": 77,
+  "text": "The concept that is hardest to explain with a reductionist point of view is that of emergent phenomenon.\nThe Newtonian perspective assumes that all can be explained by the careful examination of the parts. Yet that does not work for many aspects of human behavior. We have all experienced situations in which the whole is not the sum of the parts - where we cannot explain the outcomes of a situation by studying the individual elements.\nFor example, when a natural disaster strikes a community, we have seen spontaneous organization where there is no obvious leader, controller, or designer. In these contexts, we find that groups of people create outcomes and have impacts which are far greater than would have been predicted by summing up the resources and skills available within the group. In these cases there is self-  organization in which outcomes emerge which are highly dependent on the relationships and context rather than merely the parts. Stuart Kauffman calls this 'order for free' and Kevin Kelly refers to it as 'creating something out of nothing'.\nA whirlpool is a phenomenon that is hard to explain by breaking down into component parts. Instead, the whirlpool depends in a non-  trivial way on the shape of the riverbed that the water is flowing over. It is even hard to describe the exact edge where a whirlpool stops and the regular river begins.\nIn the nineteenth century some phenomena, like turbulence, were believed to be caused by the 'breakdown' of the normal rules. Somehow, the simple rules exist to a point, and then the rules stop applying.",
+  "enriched_text": "The Inability to Explain Emergence\nThe concept that is hardest to explain with a reductionist point of view is that of emergent phenomenon.\nThe Newtonian perspective assumes that all can be explained by the careful examination of the parts. Yet that does not work for many aspects of human behavior. We have all experienced situations in which the whole is not the sum of the parts - where we cannot explain the outcomes of a situation by studying the individual elements.\nFor example, when a natural disaster strikes a community, we have seen spontaneous organization where there is no obvious leader, controller, or designer. In these contexts, we find that groups of people create outcomes and have impacts which are far greater than would have been predicted by summing up the resources and skills available within the group. In these cases there is self-  organization in which outcomes emerge which are highly dependent on the relationships and context rather than merely the parts. Stuart Kauffman calls this 'order for free' and Kevin Kelly refers to it as 'creating something out of nothing'.\nA whirlpool is a phenomenon that is hard to explain by breaking down into component parts. Instead, the whirlpool depends in a non-  trivial way on the shape of the riverbed that the water is flowing over. It is even hard to describe the exact edge where a whirlpool stops and the regular river begins.\nIn the nineteenth century some phenomena, like turbulence, were believed to be caused by the 'breakdown' of the normal rules. Somehow, the simple rules exist to a point, and then the rules stop applying.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/494",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 48,
+            "bbox": {
+              "l": 54.0,
+              "t": 297.9987,
+              "r": 435.9000000000001,
+              "b": 273.14788448883667,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              104
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/495",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 48,
+            "bbox": {
+              "l": 54.0,
+              "t": 267.7347,
+              "r": 443.22000000000014,
+              "b": 197.48788448883658,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              332
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/496",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 48,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 192.0747,
+              "r": 446.87999999999994,
+              "b": 61.2998844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              628
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/498",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 49,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 441.588,
+              "b": 571.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              302
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/499",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 49,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 566.0761,
+              "r": 437.808,
+              "b": 526.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              203
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Inability to Explain Emergence"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

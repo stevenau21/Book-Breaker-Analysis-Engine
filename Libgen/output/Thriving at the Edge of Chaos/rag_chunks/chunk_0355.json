@@ -1,0 +1,73 @@
+{
+  "chunk_id": 355,
+  "text": "```\nassumptions 2, 7, 10, 16, 18, 28, 30, 36-7 , 126, of resources 148, 151, 159 boundaries 46, 54-5, 65, 77, 98, 147 , 185, 189, buffer consumption 115, 118, 173, 176-7, 189,\n```\n```\nB BBR see buffer burn ratio behaviors 8, 21, 27 , 29, 32, 35-7 , 49, 53-4, 57-8, 64, 71, 110, 169, 211-12, 218 bad 3, 171 changing 211 complex 50 human 23, 211 negative 104 random 35 system's 35 blueprints 41, 44, 53, 76, 98 bottleneck resources 219 195, 201 and attractors 54, 77 , 195 of discrete packages of work 66, 83 establishing 214 soft 195 buffer burn ratio 172-3 191, 193, 213, 221 buffer flexibility 188 buffer management 171-2, 177-8, 180, 190-2 alerts 190 areas 118, 192 effective 184, 186 fact-based and objective 191 freeing up management time 192 buffer penetration 178, 218\n```",
+  "enriched_text": "awareness checklist 202\n```\nassumptions 2, 7, 10, 16, 18, 28, 30, 36-7 , 126, of resources 148, 151, 159 boundaries 46, 54-5, 65, 77, 98, 147 , 185, 189, buffer consumption 115, 118, 173, 176-7, 189,\n```\n```\nB BBR see buffer burn ratio behaviors 8, 21, 27 , 29, 32, 35-7 , 49, 53-4, 57-8, 64, 71, 110, 169, 211-12, 218 bad 3, 171 changing 211 complex 50 human 23, 211 negative 104 random 35 system's 35 blueprints 41, 44, 53, 76, 98 bottleneck resources 219 195, 201 and attractors 54, 77 , 195 of discrete packages of work 66, 83 establishing 214 soft 195 buffer burn ratio 172-3 191, 193, 213, 221 buffer flexibility 188 buffer management 171-2, 177-8, 180, 190-2 alerts 190 areas 118, 192 effective 184, 186 fact-based and objective 191 freeing up management time 192 buffer penetration 178, 218\n```",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/3071",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "code",
+        "prov": [
+          {
+            "page_no": 252,
+            "bbox": {
+              "l": 54.0,
+              "t": 308.0601,
+              "r": 451.04999999999995,
+              "b": 61.56668036677456,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              171
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3072",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "code",
+        "prov": [
+          {
+            "page_no": 252,
+            "bbox": {
+              "l": 258.0,
+              "t": 453.0000999999999,
+              "r": 432.6,
+              "b": 60.1366803667745,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              590
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "awareness checklist 202"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

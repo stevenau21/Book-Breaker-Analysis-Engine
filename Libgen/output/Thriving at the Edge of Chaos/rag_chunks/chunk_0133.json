@@ -1,0 +1,151 @@
+{
+  "chunk_id": 133,
+  "text": "Sensitivity to initial conditions. No project is going to play out the same way every time.\nThis porous nature of CAS has severe implications for managing the system and is the primary reason for uncertainty and unpredictability. All systems exist within their own environment, and they are also part of that environment. Therefore, as the environment changes, they need to co-  evolve - change to ensure a best fit. But because they are part of their environment, when they change they change their environment, and as it changes they need to change again; and so it goes on as a constant process (that's why the most successful systems are ironically those that change most often).\nSo, you need to build solutions that recognize and adapt to constant flux.\nAlso, a CAS is embedded or nested in another CAS. Each individual agent in a CAS is itself a CAS. In an ecosystem, a tree in a forest is a CAS and is also an agent in the CAS of the forest which is an agent in the larger ecosystem of the island, and so on. Complex systems have fuzzy boundaries. Membership can change and agents can simultaneously be members of several systems.\nBecause of these open boundaries, there is no single centralized control mechanism that governs CAS behavior. Although the interrelationships between elements of the system produce coherence, the overall behavior usually cannot be explained merely as the sum of each part.",
+  "enriched_text": "Accept Uncertainty\nSensitivity to initial conditions. No project is going to play out the same way every time.\nThis porous nature of CAS has severe implications for managing the system and is the primary reason for uncertainty and unpredictability. All systems exist within their own environment, and they are also part of that environment. Therefore, as the environment changes, they need to co-  evolve - change to ensure a best fit. But because they are part of their environment, when they change they change their environment, and as it changes they need to change again; and so it goes on as a constant process (that's why the most successful systems are ironically those that change most often).\nSo, you need to build solutions that recognize and adapt to constant flux.\nAlso, a CAS is embedded or nested in another CAS. Each individual agent in a CAS is itself a CAS. In an ecosystem, a tree in a forest is a CAS and is also an agent in the CAS of the forest which is an agent in the larger ecosystem of the island, and so on. Complex systems have fuzzy boundaries. Membership can change and agents can simultaneously be members of several systems.\nBecause of these open boundaries, there is no single centralized control mechanism that governs CAS behavior. Although the interrelationships between elements of the system produce coherence, the overall behavior usually cannot be explained merely as the sum of each part.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1080",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 89,
+            "bbox": {
+              "l": 54.0,
+              "t": 403.676,
+              "r": 449.27999999999986,
+              "b": 378.83718448883667,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              91
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1081",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 89,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 373.436,
+              "r": 452.0400000000001,
+              "b": 242.75718448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              591
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1082",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 89,
+            "bbox": {
+              "l": 54.0,
+              "t": 237.356,
+              "r": 384.04800000000023,
+              "b": 212.51718448883662,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              74
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1083",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 89,
+            "bbox": {
+              "l": 54.0,
+              "t": 207.11599999999999,
+              "r": 435.3959999999999,
+              "b": 121.79718448883659,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              378
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1084",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 89,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 116.39599999999996,
+              "r": 443.868,
+              "b": 61.317184488836574,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              272
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Accept Uncertainty"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

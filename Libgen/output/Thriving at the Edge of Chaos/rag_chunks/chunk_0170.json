@@ -1,0 +1,99 @@
+{
+  "chunk_id": 170,
+  "text": "The skills required to address the ordered domains (simple and complicated) are very different from those required to handle the unordered (complex and chaotic) domains.\nIn the same way that you wouldn't want a business analyst to be the one to resolve a chaotic situation, you wouldn't want a project manager to get into the weeds of how the business works.\nA project manager does not have the same set of skills as a business process analyst and vice versa. Having a project manager doing business analysis, or a business analyst doing project management - what could go wrong?",
+  "enriched_text": "A Difference in Skill Sets\nThe skills required to address the ordered domains (simple and complicated) are very different from those required to handle the unordered (complex and chaotic) domains.\nIn the same way that you wouldn't want a business analyst to be the one to resolve a chaotic situation, you wouldn't want a project manager to get into the weeds of how the business works.\nA project manager does not have the same set of skills as a business process analyst and vice versa. Having a project manager doing business analysis, or a business analyst doing project management - what could go wrong?",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1319",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 110,
+            "bbox": {
+              "l": 54.0,
+              "t": 356.0761,
+              "r": 453.59999999999997,
+              "b": 316.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              169
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1320",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 110,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 311.0761,
+              "r": 448.848,
+              "b": 271.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              188
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1321",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 110,
+            "bbox": {
+              "l": 54.0,
+              "t": 266.0761,
+              "r": 438.53999999999996,
+              "b": 211.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              220
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "A Difference in Skill Sets"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

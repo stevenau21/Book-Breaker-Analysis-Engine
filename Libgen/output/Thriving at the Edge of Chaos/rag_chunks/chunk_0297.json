@@ -1,0 +1,229 @@
+{
+  "chunk_id": 297,
+  "text": "Percent complete is a poor measure of progress Percent complete:\n- ◾ cannot be challenged - only the task owner knows;\n- ◾ is often simply aligned with time used;\n- ◾ doesn't tell when a task will be completed;\n- ◾ leads to persisting '90 percent complete';\n- ◾ is not an objective metric, so can cause major/incorrect re-  scheduling.\nWhen looking at the percent complete of multiple tasks, percentage complete for each task in terms of the project status becomes meaningless.\n◾",
+  "enriched_text": "The Problem with Percent Complete\nPercent complete is a poor measure of progress Percent complete:\n- ◾ cannot be challenged - only the task owner knows;\n- ◾ is often simply aligned with time used;\n- ◾ doesn't tell when a task will be completed;\n- ◾ leads to persisting '90 percent complete';\n- ◾ is not an objective metric, so can cause major/incorrect re-  scheduling.\nWhen looking at the percent complete of multiple tasks, percentage complete for each task in terms of the project status becomes meaningless.\n◾",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2246",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 206,
+            "bbox": {
+              "l": 54.0,
+              "t": 413.4212,
+              "r": 308.2375,
+              "b": 383.7643844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              64
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2247",
+        "parent": {
+          "cref": "#/groups/104"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 206,
+            "bbox": {
+              "l": 54.0,
+              "t": 364.4672,
+              "r": 347.2800000000002,
+              "b": 353.446864921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              51
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2248",
+        "parent": {
+          "cref": "#/groups/104"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 206,
+            "bbox": {
+              "l": 54.0,
+              "t": 349.4672,
+              "r": 279.1200000000001,
+              "b": 338.446864921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              41
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2249",
+        "parent": {
+          "cref": "#/groups/104"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 206,
+            "bbox": {
+              "l": 54.0,
+              "t": 334.4672,
+              "r": 301.2000000000001,
+              "b": 323.446864921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              45
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2250",
+        "parent": {
+          "cref": "#/groups/104"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 206,
+            "bbox": {
+              "l": 54.0,
+              "t": 319.4672,
+              "r": 293.28000000000014,
+              "b": 308.446864921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              44
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2251",
+        "parent": {
+          "cref": "#/groups/104"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 206,
+            "bbox": {
+              "l": 54.0,
+              "t": 304.4672,
+              "r": 368.1600000000001,
+              "b": 278.7643844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              75
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2252",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 206,
+            "bbox": {
+              "l": 54.0,
+              "t": 261.4832,
+              "r": 438.9600000000001,
+              "b": 236.76438448883664,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              141
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2253",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 206,
+            "bbox": {
+              "l": 418.4563,
+              "t": 678.5101000000001,
+              "r": 424.0163,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Problem with Percent Complete"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,109 @@
+Question 1: What is a Project?
+Question 2: The Current Paradigm Falls Apart ...........................................................20 Why has the Current Paradigm been so Dominant?
+Question 3: The Properties of a CAS ...........................................................................52 Adopting a Complexity Mindset ..............................................................62 CAS in Action ............................................................................................67 4 A Sense- making Framework for Project Management ...............75 Cynefin ......................................................................................................75 Cynefin for Project Management .............................................................80 A Difference in Skill Sets ..........................................................................85 Summary ...................................................................................................85 5 The DNA of Projects: How Do We Create a Work Environment that Can Effectively Absorb Complexity?
+Question 4: 93 6 Design: How Do We Create a Project Environment that Can Effectively Absorb Complexity?
+Question 5: Estimates: How Do You Accommodate Unpredictability, Variability, and Uncertainty in Task Estimates?
+Question 6: How Do You Eliminate the Need for Constant Scheduling and Rescheduling of Tasks when Task Dates are Meaningless?
+Question 7: Summary .................................................................................................135 9 Execution: How Can You Ensure that Projects are Completed as Quickly as Possible in a Complex Multi- project Environment with Shared Resources?
+Question 8: What did they do that was so successful in disrupting their industries?
+Question 9: The question then became: How can CAS thinking be applied to the field of project management?
+Question 10: For example, instead of constantly scheduling and re- scheduling task deadlines, what if we do away with task deadlines altogether?
+Question 11: What if we eliminate the need to match resources with constantly changing schedules and priorities?
+Question 12: What if we dispensed with Gantt charts, a 100-plus- year-old invention designed for a different time and a different purpose, as a way to plan and manage projects?
+Question 13: What if we recognize that percent complete is a subjective, backward- looking metric that isn't much better than a set of random numbers?
+Question 14: What is a Project?
+Question 15: But what do you think would be the outcome if the project system itself rather than the people were better able to absorb that uncertainty and complexity the way a building's seismic dampeners do in an earthquake?
+Question 16: How does Complexity Science help us rethink the traditional ways in which we manage work so that we can better respond to the challenges of work management in the twenty- first century?
+Question 17: How do you design a system capable of handling any type of work?
+Question 18: ## Design How can an organization be more flexible and adaptive in a dynamic, volatile business environment?
+Question 19: ## Estimate How can you manage the inevitable variation in task estimates so that (1) time is not wasted, and (2) that don't cause a project to be late?
+Question 20: ## Schedule How can you eliminate the drain of scheduling and re- scheduling on the project manager's time?
+Question 21: ## Execute How do you ensure that work can navigate through layers of complexity so that it can move smoothly across the organization as quickly as possible?
+Question 22: ## Resource How can you manage resources effectively when change is constant without spending an inordinate amount of time?
+Question 23: How can you objectively measure how a project is progressing and get an early warning when things need management attention?
+Question 24: How can you maximize your resources to increase throughput?
+Question 25: ## Implement How can you implement these ideas in your organization in an effective and non- disruptive manner?
+Question 26: What is a Paradigm?
+Question 27: So how did we get here?
+Question 28: Why would anyone want to change reality to conform to fiction?
+Question 29: ## Why has the Current Paradigm been so Dominant?
+Question 30: For example, does spending time developing a detailed plan make sense when we know things are going to change?
+Question 31: Instead of constantly scheduling and re- scheduling task deadlines, what if we do away with them altogether?
+Question 32: What if we eliminate the need to match resources with constantly changing schedules and priorities, like playing a game of Tetris?
+Question 33: What if we dispensed with Gantt charts, a 100-plus- year-old invention designed for a different time and a different purpose, as a way to plan and manage projects?
+Question 34: What if we recognize that percent complete is a subjective, backward- looking metric that isn't much better than a set of random numbers?
+Question 35: What is a System?
+Question 36: Donella Meadows, Thinking in Systems ## What is Systems Thinking?
+Question 37: What Happens When You Saw a Cow in Half?
+Question 38: Steven Phelan, What is complexity science, really?
+Question 39: | |---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------| ## Why Is This Important?
+Question 40: Why is this?
+Question 41: What is a CAS?
+Question 42: Simple Rules offers a fresh perspective on a fundamental question: How can people manage the complexity inherent in the modern world?
+Question 43: If your project assignment is to get geese to fly in a 'V' formation, how would you do it?
+Question 44: Having a project manager doing business analysis, or a business analyst doing project management - what could go wrong?
+Question 45: How Do We Create a Work Environment that Can Effectively Absorb Complexity?
+Question 46: Because, after all, what is work?
+Question 47: Why not treat it that way?
+Question 48: Why adopt all these different approaches to work task management, project management, process management, case management, etc. when the underlying elements are simple and can be combined in any number of ways?
+Question 49: What needs to be done, how long should it take, and what skills are needed to accomplish it?
+Question 50: What sequence does the work follow?
+Question 51: When does the work need to be completed?
+Question 52: How Do We Create a Project Environment that Can Effectively Absorb Complexity?
+Question 53: How do you build a company that can identify and capitalize on opportunities, navigate around risks and other challenges, and respond quickly to changes in the environment?
+Question 54: So the obvious question to ask is: CCPM has been around for 30 years - why is it not more popular?
+Question 55: How Do You Accommodate Unpredictability, Variability, and Uncertainty in Task Estimates?
+Question 56: How much time do you give yourself to make sure you get from your house to the airport on time?
+Question 57: <!-- image --> Which time do you choose?
+Question 58: What happens to that extra 40 minutes you just wasted?
+Question 59: But if you finish early, are you rewarded?
+Question 60: SCOTTY: How long will it really take?
+Question 61: Oh, you didn't tell him how long it would really take, did ya?
+Question 62: How Do You Eliminate the Need for Constant Scheduling and Rescheduling of Tasks when Task Dates are Meaningless?
+Question 63: Why?
+Question 64: When a worker finishes a task early, what happens?
+Question 65: So why not let the system do it for you?
+Question 66: How Can You Ensure that Projects are Completed as Quickly as Possible in a Complex Multiproject Environment with Shared Resources?
+Question 67: The question is: How do you find the constraint limiting production?
+Question 68: What is the system capacity?
+Question 69: What is the constraint in your organization that governs system capacity?
+Question 70: There are a number of ways to identify the constraint (other than by manager intuition): - ◾ Where is there a work backlog?
+Question 71: - ◾ Where do most problems occur?
+Question 72: - ◾ Which resources or tasks require the most management attention?
+Question 73: - ◾ Which resources are heavily utilized?
+Question 74: - ◾ Which resource is strategic and whose capacity cannot easily be augmented, is expensive, difficult to get, or cannot be easily outsourced?
+Question 75: - ◾ Which resources are used by the majority of the projects?
+Question 76: www.coursehero.com/file/p33rld4r/about- contention-for- other-resourceswill-be- with-the- ability-of- buffer/. ## Chapter 10 ## Resources How Do You Schedule Resources in a Complex Environment that is Constantly Changing, and where Resource Requirements are Impossible to Effectively Determine Ahead of Time?
+Question 77: Ask yourself this question: Where do you get better service?
+Question 78: At the store where all the assistants are busy, or the store where they are available to help you?
+Question 79: At the restaurant where the wait staff have too many tables to serve, or where they have less tables to serve?
+Question 80: At the call- center with the elevator music, or the call center with an open line?
+Question 81: Which highway flows the best?
+Question 82: The one where all the lanes are occupied or the one where there is excess capacity?
+Question 83: So why treat project resources differently?
+Question 84: What makes you believe that pushing resource utilization to the maximum would yield larger profits for the company?
+Question 85: ## Is the Goal of the Organization Faster Throughput or Better Resource Utilization?
+Question 86: Still Pushing Resource Utilization?
+Question 87: How Do You Determine the Status of a Project when Task Dates are no Longer Important?
+Question 88: Most importantly, it doesn't answer the main question: Are we on target?
+Question 89: How can this be achieved without information overload?
+Question 90: So what happens when trends penetrate through the various zones of the buffer?
+Question 91: What Happens when Trends Penetrate Through the Various Zones of the Buffer?
+Question 92: The key question is: ## Project C is late?
+Question 93: What We Really Need to Know?
+Question 94: <!-- image --> Instead of asking for the percent complete for a task, the question to ask is: ## When Will This Task be Completed?
+Question 95: It prompts asking: What can we do to help?
+Question 96: What is holding you up?
+Question 97: What help would be useful?
+Question 98: The project buffer, together with the status of current tasks being based on remaining duration, gives us two key measurements: - ◾ How much contingency is left?
+Question 99: - ◾ How far are we in the project?
+Question 100: The key is to track the only most meaningful measure of project status: When will the project actually be complete?
+Question 101: It prompts asking: What can we do to help?
+Question 102: How Do You Optimize a Complex Environment?
+Question 103: ## Step 2: Maximize the Constraint How should we manage the constraints, the things that we do not have enough of?
+Question 104: What is subordination?
+Question 105: Subordination means, for example: making sure that the constraint is not waiting for work; helping the constraint to work faster by offloading unnecessary work; and linking the output of other operations to suit the constraint; ## How easy is it to subordinate?
+Question 106: Why is it so difficult?
+Question 107: Can we stop here or must we add a fifth step?
+Question 108: The performance of the company will rise, but will it jump to infinity?
+Question 109: Why not give it a try?

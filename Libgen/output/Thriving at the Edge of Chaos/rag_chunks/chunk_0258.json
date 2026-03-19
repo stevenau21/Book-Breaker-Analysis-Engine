@@ -1,0 +1,385 @@
+{
+  "chunk_id": 258,
+  "text": "The first step is to identify the resource that is commonly used across projects and relatively heavily used compared to other resources. Critically constrained resources are those who typically have the highest workload and the fewest resource numbers.\n◾\nIn some organizations the constraint is obvious. For example, in a medical setting, the constrained resource may be something like the surgeon resource pool:\nThe constraint could be a specific resource, resource pool, group, etc., the capacity of which cannot be easily increased (e.g. it may be expensive, difficult to get, or cannot be easily outsourced); a recurrently overloaded resource or resource pool producing peaks and troughs within the project flow destroying the working pace; or a visible waiting queue or bottleneck in the project flow. The root cause will be the constraint.\nThere are a number of ways to identify the constraint (other than by manager intuition):\n- ◾ Where is there a work backlog?\n- ◾ Where do most problems occur?\n- ◾ Which resources or tasks require the most management attention?\n- ◾ Which resources are heavily utilized?\n- ◾ Which resource is strategic and whose capacity cannot easily be augmented, is expensive, difficult to get, or cannot be easily outsourced?\n- ◾ Which resources are used by the majority of the projects? Choose a resource that should be an internal constraint at peak time.\nWhile there will always be constrained resources, it is possible that there is no clear limiting resource. There are other possibilities that can be considered. For example, the constraint could be a policy such as limiting the number of projects in execution at one time and not starting a new one until another is complete.\nThe question becomes: 'How many projects can our organization handle effectively and efficiently at the integration point?'\nThe key is that you have to find a way to stagger (pipeline) the introduction of new projects into the system so you don't have too much WIP and overload your resources.",
+  "enriched_text": "Finding the Constraint\nThe first step is to identify the resource that is commonly used across projects and relatively heavily used compared to other resources. Critically constrained resources are those who typically have the highest workload and the fewest resource numbers.\n◾\nIn some organizations the constraint is obvious. For example, in a medical setting, the constrained resource may be something like the surgeon resource pool:\nThe constraint could be a specific resource, resource pool, group, etc., the capacity of which cannot be easily increased (e.g. it may be expensive, difficult to get, or cannot be easily outsourced); a recurrently overloaded resource or resource pool producing peaks and troughs within the project flow destroying the working pace; or a visible waiting queue or bottleneck in the project flow. The root cause will be the constraint.\nThere are a number of ways to identify the constraint (other than by manager intuition):\n- ◾ Where is there a work backlog?\n- ◾ Where do most problems occur?\n- ◾ Which resources or tasks require the most management attention?\n- ◾ Which resources are heavily utilized?\n- ◾ Which resource is strategic and whose capacity cannot easily be augmented, is expensive, difficult to get, or cannot be easily outsourced?\n- ◾ Which resources are used by the majority of the projects? Choose a resource that should be an internal constraint at peak time.\nWhile there will always be constrained resources, it is possible that there is no clear limiting resource. There are other possibilities that can be considered. For example, the constraint could be a policy such as limiting the number of projects in execution at one time and not starting a new one until another is complete.\nThe question becomes: 'How many projects can our organization handle effectively and efficiently at the integration point?'\nThe key is that you have to find a way to stagger (pipeline) the introduction of new projects into the system so you don't have too much WIP and overload your resources.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1910",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 173,
+            "bbox": {
+              "l": 54.0,
+              "t": 117.0761,
+              "r": 438.9719999999998,
+              "b": 62.357284488836626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              253
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1913",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 174,
+            "bbox": {
+              "l": 418.5973,
+              "t": 678.5101000000001,
+              "r": 424.1573,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1914",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 174,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 453.13200000000006,
+              "b": 601.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              157
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1915",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 174,
+            "bbox": {
+              "l": 54.0,
+              "t": 341.0761,
+              "r": 444.58800000000036,
+              "b": 241.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              432
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1916",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 174,
+            "bbox": {
+              "l": 54.0,
+              "t": 236.0761,
+              "r": 424.8480000000001,
+              "b": 211.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              88
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1917",
+        "parent": {
+          "cref": "#/groups/81"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 174,
+            "bbox": {
+              "l": 54.0,
+              "t": 192.06010000000003,
+              "r": 241.68000000000004,
+              "b": 181.03976492146603,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              32
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1918",
+        "parent": {
+          "cref": "#/groups/81"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 174,
+            "bbox": {
+              "l": 54.0,
+              "t": 177.06010000000003,
+              "r": 245.7600000000001,
+              "b": 166.03976492146603,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              31
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1919",
+        "parent": {
+          "cref": "#/groups/81"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 174,
+            "bbox": {
+              "l": 54.0,
+              "t": 162.06010000000003,
+              "r": 419.04000000000025,
+              "b": 151.03976492146603,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              65
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1920",
+        "parent": {
+          "cref": "#/groups/81"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 174,
+            "bbox": {
+              "l": 54.0,
+              "t": 147.06010000000003,
+              "r": 269.04000000000013,
+              "b": 136.03976492146603,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              39
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1921",
+        "parent": {
+          "cref": "#/groups/81"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 174,
+            "bbox": {
+              "l": 54.0,
+              "t": 132.06010000000003,
+              "r": 411.1200000000001,
+              "b": 91.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              140
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1922",
+        "parent": {
+          "cref": "#/groups/81"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 174,
+            "bbox": {
+              "l": 54.0,
+              "t": 87.06010000000003,
+              "r": 420.96000000000015,
+              "b": 61.357284488836626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              129
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1925",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 175,
+            "bbox": {
+              "l": 54.0,
+              "t": 311.0761,
+              "r": 446.9040000000001,
+              "b": 241.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              325
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1926",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 175,
+            "bbox": {
+              "l": 54.0,
+              "t": 236.0761,
+              "r": 448.2,
+              "b": 211.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              123
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1927",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 175,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 206.0761,
+              "r": 440.09999999999974,
+              "b": 166.43000909090915,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              169
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Finding the Constraint"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

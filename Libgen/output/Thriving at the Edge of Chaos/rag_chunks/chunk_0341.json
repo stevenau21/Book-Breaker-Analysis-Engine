@@ -1,0 +1,203 @@
+{
+  "chunk_id": 341,
+  "text": "People don't resist change. They resist being changed.\nPeter Senge, The Fifth Discipline\nMany of the ideas presented in this book would seem to require changes in human behavior - things like procrastination, multi-  tasking, unnecessary polishing of already finished work, etc.\nBut the behaviors that support conventional project management are deeply embedded as a result of decades of past experience and training, formal processes, and performance measures. To make a quantum leap difference to the success rate of your projects, these behaviors need to change.\nBut trying to change behavior directly usually meets with strong resistance, and changing behaviors in a large organization can take forever. Yes, you might get some initial successes by focusing on behaviors, but they won't last.\nComplexity Science suggests that we can create small, non-  threatening changes that attract people, instead of implementing large-  scale change that excites resistance.\nSo, the answer is to 'nudge' employees to adopt new behavior by implementing new policies, systems, and measurements in ways that don't change them.",
+  "enriched_text": "Implementation\nPeople don't resist change. They resist being changed.\nPeter Senge, The Fifth Discipline\nMany of the ideas presented in this book would seem to require changes in human behavior - things like procrastination, multi-  tasking, unnecessary polishing of already finished work, etc.\nBut the behaviors that support conventional project management are deeply embedded as a result of decades of past experience and training, formal processes, and performance measures. To make a quantum leap difference to the success rate of your projects, these behaviors need to change.\nBut trying to change behavior directly usually meets with strong resistance, and changing behaviors in a large organization can take forever. Yes, you might get some initial successes by focusing on behaviors, but they won't last.\nComplexity Science suggests that we can create small, non-  threatening changes that attract people, instead of implementing large-  scale change that excites resistance.\nSo, the answer is to 'nudge' employees to adopt new behavior by implementing new policies, systems, and measurements in ways that don't change them.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2581",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 236,
+            "bbox": {
+              "l": 78.0,
+              "t": 443.9203,
+              "r": 360.24000000000024,
+              "b": 434.2014844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              54
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2582",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 236,
+            "bbox": {
+              "l": 261.552,
+              "t": 428.9203,
+              "r": 426.00000000000006,
+              "b": 419.222036903376,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              33
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2583",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 236,
+            "bbox": {
+              "l": 54.0,
+              "t": 396.9163,
+              "r": 444.9840000000001,
+              "b": 357.19748448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              189
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2584",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 236,
+            "bbox": {
+              "l": 54.0,
+              "t": 351.91630000000004,
+              "r": 431.5199999999999,
+              "b": 282.1974844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              286
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2585",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 236,
+            "bbox": {
+              "l": 54.0,
+              "t": 276.91630000000004,
+              "r": 449.9880000000002,
+              "b": 222.19748448883672,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              230
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2586",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 236,
+            "bbox": {
+              "l": 54.0,
+              "t": 216.91629999999998,
+              "r": 447.29999999999995,
+              "b": 177.1974844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              170
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2587",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 236,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 171.91629999999998,
+              "r": 440.112,
+              "b": 132.1974844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              148
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Implementation"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

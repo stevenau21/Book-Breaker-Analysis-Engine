@@ -1,0 +1,47 @@
+{
+  "chunk_id": 53,
+  "text": "How can you manage resources effectively when change is constant without spending an inordinate amount of time?",
+  "enriched_text": "Resource\nHow can you manage resources effectively when change is constant without spending an inordinate amount of time?",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/383",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 37,
+            "bbox": {
+              "l": 54.0,
+              "t": 403.9832,
+              "r": 450.63600000000014,
+              "b": 379.2643844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              111
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Resource"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

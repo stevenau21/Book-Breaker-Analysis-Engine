@@ -1,0 +1,73 @@
+{
+  "chunk_id": 224,
+  "text": "This means that you're constantly moving things around on your calendar, trying to find the perfect way to squeeze everything into place in a way that makes sense, when most of those things don't actually need to be squeezed in at all.\nWhen you only set deadlines for things that actually need them, you're free to prioritize the rest of your projects as needed - and it's a lot easier to keep them organized than you may think. It's a lot easier to solve a jigsaw puzzle with 100 pieces than one with 10,000 pieces. 2",
+  "enriched_text": "Deadlines get moved around so much because only a few of them actually matter.\nThis means that you're constantly moving things around on your calendar, trying to find the perfect way to squeeze everything into place in a way that makes sense, when most of those things don't actually need to be squeezed in at all.\nWhen you only set deadlines for things that actually need them, you're free to prioritize the rest of your projects as needed - and it's a lot easier to keep them organized than you may think. It's a lot easier to solve a jigsaw puzzle with 100 pieces than one with 10,000 pieces. 2",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1669",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 146,
+            "bbox": {
+              "l": 54.0,
+              "t": 113.9203,
+              "r": 452.92800000000005,
+              "b": 59.20148448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              235
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1672",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 147,
+            "bbox": {
+              "l": 54.0,
+              "t": 422.0564,
+              "r": 445.49999999999994,
+              "b": 367.3375844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              282
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Deadlines get moved around so much because only a few of them actually matter."
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

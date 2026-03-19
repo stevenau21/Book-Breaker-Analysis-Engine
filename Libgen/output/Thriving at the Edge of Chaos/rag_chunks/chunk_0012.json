@@ -1,0 +1,125 @@
+{
+  "chunk_id": 12,
+  "text": "CAS thinking is a way of challenging taken-  for-granted assumptions about how people, organizations, and systems interact. Viewing an organization as a Complex Adaptive System drives a new philosophy of project management.\nSo, to get the quantum leap improvement in work and project production that we are looking for, we need to question the underlying assumptions that support the paradigm and replace them with something that is more likely to give us the results we are looking for. This requires killing the sacred cows upon which traditional project management is based, and indeed, by establishing a different mindset or worldview - by shifting paradigms.\nFor example, instead of constantly scheduling and re-  scheduling task deadlines, what if we do away with task deadlines altogether? What if we eliminate the need to match resources with constantly changing schedules and priorities? What if we dispensed with Gantt charts, a 100-plus-  year-old invention designed for a different time and a different purpose, as a way to plan and manage projects? What if we recognize that percent complete is a subjective, backward-  looking metric that isn't much better than a set of random numbers?\nOnly by asking questions like these will we be able to shift the paradigm that governs how we currently manage projects in the enterprise and replace it with a radically different solution that is much better suited to the needs of the twenty-  first-century organization.",
+  "enriched_text": "Applying a Complexity Mindset\nCAS thinking is a way of challenging taken-  for-granted assumptions about how people, organizations, and systems interact. Viewing an organization as a Complex Adaptive System drives a new philosophy of project management.\nSo, to get the quantum leap improvement in work and project production that we are looking for, we need to question the underlying assumptions that support the paradigm and replace them with something that is more likely to give us the results we are looking for. This requires killing the sacred cows upon which traditional project management is based, and indeed, by establishing a different mindset or worldview - by shifting paradigms.\nFor example, instead of constantly scheduling and re-  scheduling task deadlines, what if we do away with task deadlines altogether? What if we eliminate the need to match resources with constantly changing schedules and priorities? What if we dispensed with Gantt charts, a 100-plus-  year-old invention designed for a different time and a different purpose, as a way to plan and manage projects? What if we recognize that percent complete is a subjective, backward-  looking metric that isn't much better than a set of random numbers?\nOnly by asking questions like these will we be able to shift the paradigm that governs how we currently manage projects in the enterprise and replace it with a radically different solution that is much better suited to the needs of the twenty-  first-century organization.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/222",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 24,
+            "bbox": {
+              "l": 54.0,
+              "t": 551.0761,
+              "r": 439.1640000000001,
+              "b": 496.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              223
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/223",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 24,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 491.07610000000005,
+              "r": 451.21199999999993,
+              "b": 391.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              439
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/224",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 24,
+            "bbox": {
+              "l": 54.0,
+              "t": 386.07610000000005,
+              "r": 443.7,
+              "b": 271.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              536
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/225",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 24,
+            "bbox": {
+              "l": 54.0,
+              "t": 266.07610000000005,
+              "r": 450.32400000000007,
+              "b": 211.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              272
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Applying a Complexity Mindset"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

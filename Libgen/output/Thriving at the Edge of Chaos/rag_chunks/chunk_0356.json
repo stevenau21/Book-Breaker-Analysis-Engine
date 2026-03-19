@@ -1,0 +1,73 @@
+{
+  "chunk_id": 356,
+  "text": "```\nimprovements 4, 10, 27, 30, 101, 144, 146, 155, 170, 191, 197 , 205, 207 , 217 incentives 38, 67-8, 71, 110, 127 , 183, 212, 218 information 56, 70, 126, 128, 174, 189, 191, 200 complete 52 current 164 flows 100 local-level 22 necessary 8, 126, 190 new 65 overload 175 structure 184 innovation 22, 39, 45, 62, 100 disruptive 61, 63 managing 59 instability 64, 190 insurance 113, 119 integrate checklists 201 integration points 6, 150 intelligence 30, 50, 59, 65, 99 interactions 36, 38, 50-1, 53, 55, 58-9, 65 between projects fighting for shared resources 206 local 63 regular iterative 34 and self-organization 66 within a CAS 83 interrelationships 34, 51, 58, 64, 84, 142 interventions 33, 45, 119, 177 K key measurements 158, 186 knowledge 50, 80, 99-100, 110 advanced 192 of CAS 49 demanding unrealistic levels in leaders' 43 in leaders' 43 and skills 9 workers 15, 65 L lateness (levels of)",
+  "enriched_text": "E\n```\nimprovements 4, 10, 27, 30, 101, 144, 146, 155, 170, 191, 197 , 205, 207 , 217 incentives 38, 67-8, 71, 110, 127 , 183, 212, 218 information 56, 70, 126, 128, 174, 189, 191, 200 complete 52 current 164 flows 100 local-level 22 necessary 8, 126, 190 new 65 overload 175 structure 184 innovation 22, 39, 45, 62, 100 disruptive 61, 63 managing 59 instability 64, 190 insurance 113, 119 integrate checklists 201 integration points 6, 150 intelligence 30, 50, 59, 65, 99 interactions 36, 38, 50-1, 53, 55, 58-9, 65 between projects fighting for shared resources 206 local 63 regular iterative 34 and self-organization 66 within a CAS 83 interrelationships 34, 51, 58, 64, 84, 142 interventions 33, 45, 119, 177 K key measurements 158, 186 knowledge 50, 80, 99-100, 110 advanced 192 of CAS 49 demanding unrealistic levels in leaders' 43 in leaders' 43 and skills 9 workers 15, 65 L lateness (levels of)",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/3168",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "code",
+        "prov": [
+          {
+            "page_no": 256,
+            "bbox": {
+              "l": 54.001300000000015,
+              "t": 641.6301,
+              "r": 450.7213000000001,
+              "b": 58.886680366774385,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              2156
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3168",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "code",
+        "prov": [
+          {
+            "page_no": 256,
+            "bbox": {
+              "l": 54.001300000000015,
+              "t": 641.6301,
+              "r": 450.7213000000001,
+              "b": 58.886680366774385,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              2156
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "E"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

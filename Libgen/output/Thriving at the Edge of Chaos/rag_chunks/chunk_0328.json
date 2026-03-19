@@ -1,0 +1,125 @@
+{
+  "chunk_id": 328,
+  "text": "By the fourth step, we have helped the company move forward. Can we stop here or must we add a fifth step?\nThe answer is once again intuitively obvious. If we elevate the constraint, if we add more and more to the things that we didn't have enough of, there must come a time when we do have enough.\nThe constraint is broken. The performance of the company will rise, but will it jump to infinity? Obviously not. The performance of the entire company will be restricted by something else. The constraint has moved.\nSo, if, in the previous step, a constraint has been broken, go back to step 1. Do not let inertia to set in!",
+  "enriched_text": "Step 5: Go back to Step 1 (Do Not Let Inertia Set In)\nBy the fourth step, we have helped the company move forward. Can we stop here or must we add a fifth step?\nThe answer is once again intuitively obvious. If we elevate the constraint, if we add more and more to the things that we didn't have enough of, there must come a time when we do have enough.\nThe constraint is broken. The performance of the company will rise, but will it jump to infinity? Obviously not. The performance of the entire company will be restricted by something else. The constraint has moved.\nSo, if, in the previous step, a constraint has been broken, go back to step 1. Do not let inertia to set in!",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2480",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 226,
+            "bbox": {
+              "l": 54.0,
+              "t": 490.4281,
+              "r": 430.0319999999998,
+              "b": 465.70928448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              106
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2481",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 226,
+            "bbox": {
+              "l": 54.0,
+              "t": 460.4281,
+              "r": 450.6240000000001,
+              "b": 420.70928448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              191
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2482",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 226,
+            "bbox": {
+              "l": 54.0,
+              "t": 415.4281,
+              "r": 431.85600000000005,
+              "b": 375.70928448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              214
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2483",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 226,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 370.4281,
+              "r": 449.14800000000014,
+              "b": 345.70928448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              108
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Step 5: Go back to Step 1 (Do Not Let Inertia Set In)"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

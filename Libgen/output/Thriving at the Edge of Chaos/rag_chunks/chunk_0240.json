@@ -1,0 +1,177 @@
+{
+  "chunk_id": 240,
+  "text": "The core problem of project portfolio management isn't planning (or budgeting); it's directing shared resources to the right projects at the right time in a constantly changing environment.\nMost project environments do not have the luxury of being able to focus on only one effort - they are usually multi-  project environments, where key resources are shared across projects and have to compete for their attention.\nAs a result, while a particular single project may be carefully planned, with effective risk management applied within its borders, it may still be subject to programmatic risk, particularly related to availability of resources that are involved in other, equally important projects.\nSo even with safeguards at the individual project and task level, the pressures to jump from a task on one project to another - to multi-  task\nacross projects - can still be overwhelming and distracting if resources are faced with an overflowing in-  box of tasks clamoring for their attention. 2\nIt is therefore necessary to look beyond the individual projects, or even pairs of them, to the larger system encompassed by the organization responsible for accomplishing many projects.",
+  "enriched_text": "A Holistic Perspective\nThe core problem of project portfolio management isn't planning (or budgeting); it's directing shared resources to the right projects at the right time in a constantly changing environment.\nMost project environments do not have the luxury of being able to focus on only one effort - they are usually multi-  project environments, where key resources are shared across projects and have to compete for their attention.\nAs a result, while a particular single project may be carefully planned, with effective risk management applied within its borders, it may still be subject to programmatic risk, particularly related to availability of resources that are involved in other, equally important projects.\nSo even with safeguards at the individual project and task level, the pressures to jump from a task on one project to another - to multi-  task\nacross projects - can still be overwhelming and distracting if resources are faced with an overflowing in-  box of tasks clamoring for their attention. 2\nIt is therefore necessary to look beyond the individual projects, or even pairs of them, to the larger system encompassed by the organization responsible for accomplishing many projects.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1802",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 162,
+            "bbox": {
+              "l": 54.0,
+              "t": 233.9203,
+              "r": 435.036,
+              "b": 194.20148448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              189
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1803",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 162,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 188.9203,
+              "r": 448.0439999999999,
+              "b": 149.20148448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              227
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1804",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 162,
+            "bbox": {
+              "l": 54.0,
+              "t": 143.9203,
+              "r": 443.976,
+              "b": 89.20148448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              283
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1805",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 162,
+            "bbox": {
+              "l": 54.0,
+              "t": 83.9203,
+              "r": 435.66,
+              "b": 59.20148448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              143
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1808",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 163,
+            "bbox": {
+              "l": 53.988,
+              "t": 641.0761,
+              "r": 434.1600000000005,
+              "b": 601.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              153
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1809",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 163,
+            "bbox": {
+              "l": 54.0,
+              "t": 596.0761,
+              "r": 437.72400000000005,
+              "b": 556.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              186
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "A Holistic Perspective"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

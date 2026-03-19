@@ -1,0 +1,125 @@
+{
+  "chunk_id": 311,
+  "text": "Too often project management artifacts are backward-  looking and record historic or past effort. They do not provide the visibility to effectively manage current and remaining task durations or resource contention. This results in switching task priorities, instability, and ever-  increasing chaos.\nWhen we have early warning about these things the chances of finding a solution or work-  around are far greater. No one would dream of building a military base without a radar system to provide advance warning of a threat. It would be too vulnerable and it's unlikely it would survive. Running our mission-  critical projects without early-  warning radar is just as dangerous. By the time we can see it, it's probably too late to do much about it. 13\nIt is not responding after the problem has done damage; it is to find the area of risk and respond before the damage occurs.\nBuffer management provides the necessary forward-  looking information to overcome emerging sources of delays with greater flexibility, resulting in keeping projects on schedule, within budget, and delivered on time. Just as importantly, buffer management alerts you to when no additional extraordinary actions are required if the project is within the previously established control limits.",
+  "enriched_text": "Buffer Management Provides Early Warning\nToo often project management artifacts are backward-  looking and record historic or past effort. They do not provide the visibility to effectively manage current and remaining task durations or resource contention. This results in switching task priorities, instability, and ever-  increasing chaos.\nWhen we have early warning about these things the chances of finding a solution or work-  around are far greater. No one would dream of building a military base without a radar system to provide advance warning of a threat. It would be too vulnerable and it's unlikely it would survive. Running our mission-  critical projects without early-  warning radar is just as dangerous. By the time we can see it, it's probably too late to do much about it. 13\nIt is not responding after the problem has done damage; it is to find the area of risk and respond before the damage occurs.\nBuffer management provides the necessary forward-  looking information to overcome emerging sources of delays with greater flexibility, resulting in keeping projects on schedule, within budget, and delivered on time. Just as importantly, buffer management alerts you to when no additional extraordinary actions are required if the project is within the previously established control limits.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2357",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 215,
+            "bbox": {
+              "l": 54.0,
+              "t": 506.0761,
+              "r": 439.71600000000007,
+              "b": 451.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              300
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2358",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 215,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 446.0761,
+              "r": 451.752,
+              "b": 361.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              452
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2359",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 215,
+            "bbox": {
+              "l": 78.0,
+              "t": 341.0761,
+              "r": 408.9239999999999,
+              "b": 316.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              124
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2360",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 215,
+            "bbox": {
+              "l": 54.0,
+              "t": 299.0761,
+              "r": 430.0200000000001,
+              "b": 214.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              391
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Buffer Management Provides Early Warning"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

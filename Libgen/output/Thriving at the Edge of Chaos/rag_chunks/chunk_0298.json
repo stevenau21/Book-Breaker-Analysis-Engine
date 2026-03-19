@@ -1,0 +1,47 @@
+{
+  "chunk_id": 298,
+  "text": "Asking a task owner about percent complete simply focuses their mind on the past and it is impossible to change what has already happened.",
+  "enriched_text": "Percent complete has no relevance to the future\nAsking a task owner about percent complete simply focuses their mind on the past and it is impossible to change what has already happened.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2256",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 207,
+            "bbox": {
+              "l": 54.0,
+              "t": 621.3496,
+              "r": 440.46,
+              "b": 596.6307844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              138
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Percent complete has no relevance to the future"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

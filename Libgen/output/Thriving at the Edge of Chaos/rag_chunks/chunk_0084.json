@@ -1,0 +1,359 @@
+{
+  "chunk_id": 84,
+  "text": "New business models like Uber and AirBnB show us that the most efficient operations behave like Complex Adaptive Systems (CAS), where selfmanaging participants, following a set of simple rules, organize themselves to solve incredibly complex problems.\nUber is the perfect example of a company which understood that simply tweaking the way things were being done in their industry would not be able to meet the needs and possibilities of their marketplace. Therefore, Uber looked at how it could shift the paradigm by taking a radically different approach.\nInstead of trying to function like a 'well-  oiled machine' where things 'work like clockwork', Uber functions more like a living organism. It fully embraces characteristics of a CAS.\nWith Uber, order does not come about as a result of careful planning and effective execution, but rather from the inherent capacity of living systems to find new forms of order.\nUber was able to:\n- ◾ eliminate the need for centralized command and control;\n- ◾ make transactions between providers and consumers frictionless;\n- ◾ make onboarding of providers and customers effortless;\n- ◾ eliminate the need for complicated regulations to govern collective behavior;\n- ◾ make scheduling irrelevant;\n- ◾ keep the amount of management oversight needed to a bare minimum.\nIt did this by creating a platform that allows self-  managing participants, following a set of simple rules, to organize themselves to provide the best service possible to its consumers.\n◾",
+  "enriched_text": "A New Paradigm\nNew business models like Uber and AirBnB show us that the most efficient operations behave like Complex Adaptive Systems (CAS), where selfmanaging participants, following a set of simple rules, organize themselves to solve incredibly complex problems.\nUber is the perfect example of a company which understood that simply tweaking the way things were being done in their industry would not be able to meet the needs and possibilities of their marketplace. Therefore, Uber looked at how it could shift the paradigm by taking a radically different approach.\nInstead of trying to function like a 'well-  oiled machine' where things 'work like clockwork', Uber functions more like a living organism. It fully embraces characteristics of a CAS.\nWith Uber, order does not come about as a result of careful planning and effective execution, but rather from the inherent capacity of living systems to find new forms of order.\nUber was able to:\n- ◾ eliminate the need for centralized command and control;\n- ◾ make transactions between providers and consumers frictionless;\n- ◾ make onboarding of providers and customers effortless;\n- ◾ eliminate the need for complicated regulations to govern collective behavior;\n- ◾ make scheduling irrelevant;\n- ◾ keep the amount of management oversight needed to a bare minimum.\nIt did this by creating a platform that allows self-  managing participants, following a set of simple rules, to organize themselves to provide the best service possible to its consumers.\n◾",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/538",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 54,
+            "bbox": {
+              "l": 54.0,
+              "t": 566.0761,
+              "r": 445.23600000000016,
+              "b": 511.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              251
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/539",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 54,
+            "bbox": {
+              "l": 54.0,
+              "t": 506.07610000000005,
+              "r": 446.5320000000001,
+              "b": 436.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              303
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/540",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 54,
+            "bbox": {
+              "l": 54.0,
+              "t": 431.07610000000005,
+              "r": 439.35599999999994,
+              "b": 391.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              183
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/541",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 54,
+            "bbox": {
+              "l": 54.0,
+              "t": 386.07610000000005,
+              "r": 452.19599999999997,
+              "b": 346.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              177
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/542",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 54,
+            "bbox": {
+              "l": 69.0,
+              "t": 341.07610000000005,
+              "r": 158.988,
+              "b": 331.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              17
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/543",
+        "parent": {
+          "cref": "#/groups/15"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 54,
+            "bbox": {
+              "l": 54.0,
+              "t": 312.06010000000003,
+              "r": 373.44000000000017,
+              "b": 301.039764921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              57
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/544",
+        "parent": {
+          "cref": "#/groups/15"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 54,
+            "bbox": {
+              "l": 54.0,
+              "t": 297.06010000000003,
+              "r": 414.9600000000002,
+              "b": 286.039764921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              65
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/545",
+        "parent": {
+          "cref": "#/groups/15"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 54,
+            "bbox": {
+              "l": 54.0,
+              "t": 282.06010000000003,
+              "r": 367.6800000000002,
+              "b": 271.039764921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              56
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/546",
+        "parent": {
+          "cref": "#/groups/15"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 54,
+            "bbox": {
+              "l": 54.0,
+              "t": 267.06010000000003,
+              "r": 429.1200000000002,
+              "b": 241.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              79
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/547",
+        "parent": {
+          "cref": "#/groups/15"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 54,
+            "bbox": {
+              "l": 54.0,
+              "t": 237.06010000000003,
+              "r": 220.80000000000007,
+              "b": 226.03976492146597,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              29
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/548",
+        "parent": {
+          "cref": "#/groups/15"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 54,
+            "bbox": {
+              "l": 54.0,
+              "t": 222.06010000000003,
+              "r": 397.2000000000001,
+              "b": 196.35728448883663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              67
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/549",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 54,
+            "bbox": {
+              "l": 54.0,
+              "t": 179.0761,
+              "r": 437.052,
+              "b": 139.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              187
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/552",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 55,
+            "bbox": {
+              "l": 75.1,
+              "t": 678.5101000000001,
+              "r": 80.66,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "A New Paradigm"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

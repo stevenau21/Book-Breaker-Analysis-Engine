@@ -1,0 +1,281 @@
+{
+  "chunk_id": 229,
+  "text": "Deadline scheduling defuses focus. Tracking individual task deadlines results in an ever-  increasing fog of information as the project progresses. What makes this problem worse is the constant need to shuffle the schedule owing to date changes, as well as the lack of distinction between critical and non-  critical tasks. With so much detail to track, project managers struggle to analyze data and transform it into useful information that can drive focused decision making.\nDeadline scheduling guarantees frequent schedule changes. Since the plan is based on tasks following each other, the first task that is late makes all the ones that follow late. With no buffer, later tasks are forced to make up any slide. So, the project becomes a moving target, and the schedule requires constant updating.\nDeadline scheduling encourages premature hand-  offs. Under pressure to meet a due date, there is a temptation to declare the task 'done' when in fact it is not 100 percent complete. It pushes problems downstream, where the person doing the next task risks being late because they don't have what they need to get their task done on time.\n◾\nDeadline scheduling hides the level of lateness. The level of lateness is sometimes hard to identify clearly, because when it is obvious that dates will be missed they often change. The date is no longer considered late if the date is moved out.\nDeadline scheduling makes conditional path scheduling difficult. If you have conditional paths in your project plan, task deadlines make no sense, because you don't know which path will be taken, and therefore which tasks will be executed by what date.\nDeadline scheduling fosters 'schedule chicken'. People are reluctant to report that they are going to miss their deadline. But they will not have to do so if someone else reports a delay first and thereby takes the blame for the project being late. This may result in serious problems until it's too late to recover from them.\nDeadline scheduling leads to multi-  tasking. Starting work as early as possible, even when not scheduled, is a response to worst-  case estimates. When workers give worst-  case estimates, they don't expect to stay busy with just one task - so they multi-  task, working on several tasks at once by\nswitching between them. The result is that everything takes a long time to complete and very little completes early. 4\nDeadline scheduling is self-  perpetuating.",
+  "enriched_text": "The Problem\nDeadline scheduling defuses focus. Tracking individual task deadlines results in an ever-  increasing fog of information as the project progresses. What makes this problem worse is the constant need to shuffle the schedule owing to date changes, as well as the lack of distinction between critical and non-  critical tasks. With so much detail to track, project managers struggle to analyze data and transform it into useful information that can drive focused decision making.\nDeadline scheduling guarantees frequent schedule changes. Since the plan is based on tasks following each other, the first task that is late makes all the ones that follow late. With no buffer, later tasks are forced to make up any slide. So, the project becomes a moving target, and the schedule requires constant updating.\nDeadline scheduling encourages premature hand-  offs. Under pressure to meet a due date, there is a temptation to declare the task 'done' when in fact it is not 100 percent complete. It pushes problems downstream, where the person doing the next task risks being late because they don't have what they need to get their task done on time.\n◾\nDeadline scheduling hides the level of lateness. The level of lateness is sometimes hard to identify clearly, because when it is obvious that dates will be missed they often change. The date is no longer considered late if the date is moved out.\nDeadline scheduling makes conditional path scheduling difficult. If you have conditional paths in your project plan, task deadlines make no sense, because you don't know which path will be taken, and therefore which tasks will be executed by what date.\nDeadline scheduling fosters 'schedule chicken'. People are reluctant to report that they are going to miss their deadline. But they will not have to do so if someone else reports a delay first and thereby takes the blame for the project being late. This may result in serious problems until it's too late to recover from them.\nDeadline scheduling leads to multi-  tasking. Starting work as early as possible, even when not scheduled, is a response to worst-  case estimates. When workers give worst-  case estimates, they don't expect to stay busy with just one task - so they multi-  task, working on several tasks at once by\nswitching between them. The result is that everything takes a long time to complete and very little completes early. 4\nDeadline scheduling is self-  perpetuating.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1722",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 153,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 538.4281000000001,
+              "r": 453.3480000000001,
+              "b": 438.7092844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              476
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1723",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 153,
+            "bbox": {
+              "l": 54.0,
+              "t": 433.42810000000003,
+              "r": 449.06399999999996,
+              "b": 363.7092844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              324
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1724",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 153,
+            "bbox": {
+              "l": 54.0,
+              "t": 358.42810000000003,
+              "r": 451.452,
+              "b": 288.7092844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              338
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1727",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 154,
+            "bbox": {
+              "l": 418.5502,
+              "t": 678.5101000000001,
+              "r": 424.1102,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1728",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 154,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 432.24000000000007,
+              "b": 586.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              245
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1729",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 154,
+            "bbox": {
+              "l": 54.00000000000006,
+              "t": 581.0761,
+              "r": 446.11199999999985,
+              "b": 526.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              252
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1730",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 154,
+            "bbox": {
+              "l": 54.0,
+              "t": 521.0761,
+              "r": 453.156,
+              "b": 451.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              326
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1731",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 154,
+            "bbox": {
+              "l": 54.0,
+              "t": 289.6476,
+              "r": 450.948,
+              "b": 234.92878448883664,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              299
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1733",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 155,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 440.2440000000001,
+              "b": 616.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              118
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1734",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 155,
+            "bbox": {
+              "l": 69.0,
+              "t": 611.0761,
+              "r": 278.1840000000001,
+              "b": 601.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              43
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Problem"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

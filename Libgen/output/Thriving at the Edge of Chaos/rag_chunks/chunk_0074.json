@@ -1,0 +1,47 @@
+{
+  "chunk_id": 74,
+  "text": "Because a system is a set of relationships - deeply nested interdependent relationships - every action will affect multiple relationships throughout the system. Moreover, one action has multiple effects and those effects are nonlocal and non-  linear. Understanding the emergent properties of the system cannot be realized by breaking things apart. Reductionism as an approach to managing systems diminishes understanding and thus reduces the soundness of decisions.",
+  "enriched_text": "Reductionism Diminishes Understanding\nBecause a system is a set of relationships - deeply nested interdependent relationships - every action will affect multiple relationships throughout the system. Moreover, one action has multiple effects and those effects are nonlocal and non-  linear. Understanding the emergent properties of the system cannot be realized by breaking things apart. Reductionism as an approach to managing systems diminishes understanding and thus reduces the soundness of decisions.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/485",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 47,
+            "bbox": {
+              "l": 54.0,
+              "t": 161.0761,
+              "r": 447.384,
+              "b": 61.357284488836626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              466
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Reductionism Diminishes Understanding"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

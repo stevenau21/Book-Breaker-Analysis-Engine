@@ -1,0 +1,73 @@
+{
+  "chunk_id": 249,
+  "text": "When the number of resources remains static, increasing the volume of work-  in-progress merely increases confusion, increases conflict - and decreases real productivity.\nWhile everyone looks busy, the true picture often remains obscure until deadlines approach, when the failure to complete projects becomes all too visible.",
+  "enriched_text": "Decreased Productivity\nWhen the number of resources remains static, increasing the volume of work-  in-progress merely increases confusion, increases conflict - and decreases real productivity.\nWhile everyone looks busy, the true picture often remains obscure until deadlines approach, when the failure to complete projects becomes all too visible.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1846",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 167,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 424.248,
+              "b": 601.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              170
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1847",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 167,
+            "bbox": {
+              "l": 53.99999999999999,
+              "t": 596.0761,
+              "r": 443.5560000000001,
+              "b": 556.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              154
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Decreased Productivity"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

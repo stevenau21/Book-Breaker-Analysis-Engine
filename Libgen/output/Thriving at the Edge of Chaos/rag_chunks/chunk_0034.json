@@ -1,0 +1,47 @@
+{
+  "chunk_id": 34,
+  "text": "For example, if a milestone has multiple tasks required for its completion, and each of those tasks has sub-  tasks, the Gantt chart cannot depict this well.",
+  "enriched_text": "It Doesn't Show Integration Points\nFor example, if a milestone has multiple tasks required for its completion, and each of those tasks has sub-  tasks, the Gantt chart cannot depict this well.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/301",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 31,
+            "bbox": {
+              "l": 78.0,
+              "t": 296.07610000000005,
+              "r": 425.04,
+              "b": 256.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              157
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "It Doesn't Show Integration Points"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

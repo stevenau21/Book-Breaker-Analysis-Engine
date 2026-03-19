@@ -1,0 +1,307 @@
+{
+  "chunk_id": 204,
+  "text": "1. The best way to ensure that a project will finish on time is to make every task finish on time.\n2. The best way to ensure that every task finishes on time is to add enough safety to task estimates to cover potential problems. For example:\nYou can't afford to miss your flight. How much time do you give yourself to make sure you get from your house to the airport on time?\n1. The shortest time, with no traffic, is 20 minutes.\n2. But on average, it takes 30 minutes.\n3. However, if there is any kind of problem (construction, accident, weather, traffic), it could take as long as 60 minutes.\nWhich time do you choose?\nObviously, if you absolutely want to make sure you make your flight, you give yourself 60 minutes. Even then, you may not make it given extraordinary circumstances, but there is nothing you can do about that. But at 60 minutes, you have a 95 percent chance of being on time.\nSo you get lucky and arrive in 20 minutes. What happens to that extra 40 minutes you just wasted? Nothing. You get to hang out at the airport. There is no reward for being early, and you cannot change the departure time of your flight.\nThis is exactly what happens with task-  level contingencies. The estimate you make needs to be in the 90 percent confidence range so that you can be sure you will complete the task 'on time'. There are consequences for being late. But if you finish early, are you rewarded? Probably not. Maybe you get to spend some time hanging out in the cafeteria. But the project cannot take advantage of the time you just saved.\nSo when a task owner is asked for an 'estimate' (i.e. a commitment), they typically arrive at their number based on the following type of probability.",
+  "enriched_text": "Common practice believes:\n1. The best way to ensure that a project will finish on time is to make every task finish on time.\n2. The best way to ensure that every task finishes on time is to add enough safety to task estimates to cover potential problems. For example:\nYou can't afford to miss your flight. How much time do you give yourself to make sure you get from your house to the airport on time?\n1. The shortest time, with no traffic, is 20 minutes.\n2. But on average, it takes 30 minutes.\n3. However, if there is any kind of problem (construction, accident, weather, traffic), it could take as long as 60 minutes.\nWhich time do you choose?\nObviously, if you absolutely want to make sure you make your flight, you give yourself 60 minutes. Even then, you may not make it given extraordinary circumstances, but there is nothing you can do about that. But at 60 minutes, you have a 95 percent chance of being on time.\nSo you get lucky and arrive in 20 minutes. What happens to that extra 40 minutes you just wasted? Nothing. You get to hang out at the airport. There is no reward for being early, and you cannot change the departure time of your flight.\nThis is exactly what happens with task-  level contingencies. The estimate you make needs to be in the 90 percent confidence range so that you can be sure you will complete the task 'on time'. There are consequences for being late. But if you finish early, are you rewarded? Probably not. Maybe you get to spend some time hanging out in the cafeteria. But the project cannot take advantage of the time you just saved.\nSo when a task owner is asked for an 'estimate' (i.e. a commitment), they typically arrive at their number based on the following type of probability.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1535",
+        "parent": {
+          "cref": "#/groups/63"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 132,
+            "bbox": {
+              "l": 63.996,
+              "t": 382.4562,
+              "r": 453.8399999999999,
+              "b": 357.6533844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              98
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1536",
+        "parent": {
+          "cref": "#/groups/63"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 132,
+            "bbox": {
+              "l": 63.996,
+              "t": 352.2882,
+              "r": 417.3600000000002,
+              "b": 312.4013844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              142
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1537",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 132,
+            "bbox": {
+              "l": 54.0,
+              "t": 298.0362,
+              "r": 447.984,
+              "b": 273.2333844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              133
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1538",
+        "parent": {
+          "cref": "#/groups/64"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 132,
+            "bbox": {
+              "l": 63.996,
+              "t": 257.8722,
+              "r": 325.4400000000001,
+              "b": 248.15338448883665,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              53
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1539",
+        "parent": {
+          "cref": "#/groups/64"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 132,
+            "bbox": {
+              "l": 63.996,
+              "t": 242.78819999999996,
+              "r": 263.7600000000001,
+              "b": 233.06938448883665,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              39
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1540",
+        "parent": {
+          "cref": "#/groups/64"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 132,
+            "bbox": {
+              "l": 63.996,
+              "t": 227.70420000000001,
+              "r": 419.28000000000014,
+              "b": 202.9013844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              124
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1541",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 132,
+            "bbox": {
+              "l": 54.0,
+              "t": 71.01199999999994,
+              "r": 196.452,
+              "b": 61.29318448883669,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              25
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1543",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 133,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.0761,
+              "r": 451.62000000000023,
+              "b": 586.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              274
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1544",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 133,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 581.0761,
+              "r": 450.684,
+              "b": 526.3572844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              235
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1545",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 133,
+            "bbox": {
+              "l": 54.0,
+              "t": 521.0761,
+              "r": 435.27600000000047,
+              "b": 421.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              417
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1546",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 133,
+            "bbox": {
+              "l": 54.0,
+              "t": 416.07610000000005,
+              "r": 434.4120000000001,
+              "b": 376.35728448883674,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              150
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Common practice believes:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

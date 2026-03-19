@@ -1,0 +1,47 @@
+{
+  "chunk_id": 140,
+  "text": "This example illustrates the attempt to apply a complicated solution to a complex problem vs. the utilization of a complexity mindset to solve a complex problem.",
+  "enriched_text": "Cemex\nThis example illustrates the attempt to apply a complicated solution to a complex problem vs. the utilization of a complexity mindset to solve a complex problem.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1138",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 94,
+            "bbox": {
+              "l": 54.0,
+              "t": 615.104,
+              "r": 428.00399999999996,
+              "b": 575.0971844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              161
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Cemex"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

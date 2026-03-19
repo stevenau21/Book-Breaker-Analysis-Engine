@@ -1,0 +1,255 @@
+{
+  "chunk_id": 306,
+  "text": "- ◾ How often status is communicated is a critical prerequisite for effective buffer management. A key to effective buffer management is frequent status collection. Since this approach is so simple, it can be updated daily without wasting anyone's time.\n- ◾ Instead of reporting task status in terms of work done on a weekly basis, status is reported as work remaining on a much more frequent basis.\n- ◾ Daily status helps keep people's attention on one task. Asking the person for remaining duration has them thinking about what they still have to do. It also becomes a subtle commitment for them.\n◾\n- ◾ If you get a frequent status update from everyone working on tasks, you have a much better chance of catching problems early, especially if you use buffer penetration as your metric.\n- ◾ This also gives the next person a more accurate heads-  up when things will be coming.\n- ◾ As tasks are completed, we know how much they have eaten into or replenished the buffers. Because we are now getting updated estimates of time-  to-completion from currently active tasks, we can stay on top of how much of the buffers are consumed in an ongoing fashion. As long as there is some predetermined proportion of the buffer remaining, all is well. 11\n- ◾ If task variation consumes a buffer by a certain amount, we raise a flag to determine what we might need to do to if the situation continues to deteriorate. If it deteriorates past another point in the buffer, we put those plans into effect.\n- ◾ This process allows us to stay out of the way of the project resources if things are on track, build a contingency plan in something other than a crisis atmosphere, and implement that plan (disrupting everyone's life) only if necessary.",
+  "enriched_text": "Reporting Frequency\n- ◾ How often status is communicated is a critical prerequisite for effective buffer management. A key to effective buffer management is frequent status collection. Since this approach is so simple, it can be updated daily without wasting anyone's time.\n- ◾ Instead of reporting task status in terms of work done on a weekly basis, status is reported as work remaining on a much more frequent basis.\n- ◾ Daily status helps keep people's attention on one task. Asking the person for remaining duration has them thinking about what they still have to do. It also becomes a subtle commitment for them.\n◾\n- ◾ If you get a frequent status update from everyone working on tasks, you have a much better chance of catching problems early, especially if you use buffer penetration as your metric.\n- ◾ This also gives the next person a more accurate heads-  up when things will be coming.\n- ◾ As tasks are completed, we know how much they have eaten into or replenished the buffers. Because we are now getting updated estimates of time-  to-completion from currently active tasks, we can stay on top of how much of the buffers are consumed in an ongoing fashion. As long as there is some predetermined proportion of the buffer remaining, all is well. 11\n- ◾ If task variation consumes a buffer by a certain amount, we raise a flag to determine what we might need to do to if the situation continues to deteriorate. If it deteriorates past another point in the buffer, we put those plans into effect.\n- ◾ This process allows us to stay out of the way of the project resources if things are on track, build a contingency plan in something other than a crisis atmosphere, and implement that plan (disrupting everyone's life) only if necessary.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2306",
+        "parent": {
+          "cref": "#/groups/109"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 211,
+            "bbox": {
+              "l": 54.0,
+              "t": 209.71519999999998,
+              "r": 428.6400000000001,
+              "b": 153.1123844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              251
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2307",
+        "parent": {
+          "cref": "#/groups/109"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 211,
+            "bbox": {
+              "l": 54.0,
+              "t": 148.51520000000005,
+              "r": 429.1200000000002,
+              "b": 107.21238448883673,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              143
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2308",
+        "parent": {
+          "cref": "#/groups/109"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 211,
+            "bbox": {
+              "l": 54.0,
+              "t": 102.61519999999996,
+              "r": 424.8000000000003,
+              "b": 61.31238448883664,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              196
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2311",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 212,
+            "bbox": {
+              "l": 418.4463,
+              "t": 678.5101000000001,
+              "r": 424.0063,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2312",
+        "parent": {
+          "cref": "#/groups/110"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 212,
+            "bbox": {
+              "l": 54.0,
+              "t": 641.4121,
+              "r": 422.40000000000003,
+              "b": 599.8452844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              184
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2313",
+        "parent": {
+          "cref": "#/groups/110"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 212,
+            "bbox": {
+              "l": 54.0,
+              "t": 595.1161,
+              "r": 413.52000000000004,
+              "b": 568.9812844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              88
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2314",
+        "parent": {
+          "cref": "#/groups/110"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 212,
+            "bbox": {
+              "l": 54.0,
+              "t": 564.2521,
+              "r": 425.52000000000015,
+              "b": 476.38928448883667,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              362
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2315",
+        "parent": {
+          "cref": "#/groups/110"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 212,
+            "bbox": {
+              "l": 54.0,
+              "t": 471.60679999999996,
+              "r": 425.28000000000014,
+              "b": 414.6079844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              243
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2316",
+        "parent": {
+          "cref": "#/groups/110"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 212,
+            "bbox": {
+              "l": 54.0,
+              "t": 409.87879999999996,
+              "r": 429.8400000000001,
+              "b": 352.8799844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              238
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Reporting Frequency"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

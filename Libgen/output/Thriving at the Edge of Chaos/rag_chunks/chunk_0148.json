@@ -1,0 +1,151 @@
+{
+  "chunk_id": 148,
+  "text": "- ◾ Gather traffic engineering specialists;\n- ◾ Look at the most advanced traffic light systems with proven algorithms for traffic management.\nThe result:\n- ◾ Traffic build-  up for miles because the system is not able to anticipate and account for the high variability in traffic patterns.\n- ◾ Higher incidence of accidents because people are paying more attention to the rules of the stop lights than the cars around them.",
+  "enriched_text": "The Complicated Approach\n- ◾ Gather traffic engineering specialists;\n- ◾ Look at the most advanced traffic light systems with proven algorithms for traffic management.\nThe result:\n- ◾ Traffic build-  up for miles because the system is not able to anticipate and account for the high variability in traffic patterns.\n- ◾ Higher incidence of accidents because people are paying more attention to the rules of the stop lights than the cars around them.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1173",
+        "parent": {
+          "cref": "#/groups/32"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 96,
+            "bbox": {
+              "l": 54.0,
+              "t": 556.2233,
+              "r": 268.8000000000001,
+              "b": 545.202964921466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              41
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1174",
+        "parent": {
+          "cref": "#/groups/32"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 96,
+            "bbox": {
+              "l": 54.0,
+              "t": 541.1753,
+              "r": 391.4400000000001,
+              "b": 515.4244844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              96
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1175",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 96,
+            "bbox": {
+              "l": 54.0,
+              "t": 500.0993,
+              "r": 108.17999999999998,
+              "b": 490.3804844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1176",
+        "parent": {
+          "cref": "#/groups/33"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 96,
+            "bbox": {
+              "l": 54.0,
+              "t": 475.0313,
+              "r": 453.8639999999999,
+              "b": 449.2804844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              133
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1177",
+        "parent": {
+          "cref": "#/groups/33"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 96,
+            "bbox": {
+              "l": 54.0,
+              "t": 444.9353,
+              "r": 420.24000000000024,
+              "b": 419.1844844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              131
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The Complicated Approach"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

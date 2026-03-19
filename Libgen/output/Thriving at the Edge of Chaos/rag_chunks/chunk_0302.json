@@ -1,0 +1,203 @@
+{
+  "chunk_id": 302,
+  "text": "Progress measurement by deadline encourages the wrong behavior.\nPeople are accountable for meeting their individual deadlines instead of being accountable for their overall contribution to the success of the project. It makes people defensive, forcing them to defend their original delivery promises, and giving 'reasons' for why things haven't quite worked out.\nTo be effective, measurements should:\n- ◾ induce the parts to do what is good for the whole;\n- ◾ direct managers to those parts that need their attention.\nWhat We Really Need to Know?\nInstead of asking for the percent complete for a task, the question to ask is:",
+  "enriched_text": "Other Problems with Measurement and Metrics\nProgress measurement by deadline encourages the wrong behavior.\nPeople are accountable for meeting their individual deadlines instead of being accountable for their overall contribution to the success of the project. It makes people defensive, forcing them to defend their original delivery promises, and giving 'reasons' for why things haven't quite worked out.\nTo be effective, measurements should:\n- ◾ induce the parts to do what is good for the whole;\n- ◾ direct managers to those parts that need their attention.\nWhat We Really Need to Know?\nInstead of asking for the percent complete for a task, the question to ask is:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2267",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 208,
+            "bbox": {
+              "l": 54.0,
+              "t": 531.3496,
+              "r": 401.21999999999997,
+              "b": 521.6307844888366,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              63
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2268",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 208,
+            "bbox": {
+              "l": 54.0,
+              "t": 516.3496,
+              "r": 449.4120000000001,
+              "b": 461.63078448883664,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              298
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2269",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 208,
+            "bbox": {
+              "l": 69.0,
+              "t": 456.3496,
+              "r": 265.092,
+              "b": 446.63078448883664,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              37
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2270",
+        "parent": {
+          "cref": "#/groups/105"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 208,
+            "bbox": {
+              "l": 54.0,
+              "t": 427.3336,
+              "r": 340.80000000000024,
+              "b": 416.31326492146593,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              52
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2271",
+        "parent": {
+          "cref": "#/groups/105"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 208,
+            "bbox": {
+              "l": 54.0,
+              "t": 412.3336,
+              "r": 365.52000000000027,
+              "b": 401.31326492146593,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              59
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2272",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 208,
+            "bbox": {
+              "l": 54.0,
+              "t": 376.6257,
+              "r": 240.00400000000008,
+              "b": 365.24278013172335,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              28
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2273",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 208,
+            "bbox": {
+              "l": 54.0,
+              "t": 191.19900000000007,
+              "r": 441.7080000000001,
+              "b": 181.4801844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              78
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Other Problems with Measurement and Metrics"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

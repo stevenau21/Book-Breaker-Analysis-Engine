@@ -1,0 +1,307 @@
+{
+  "chunk_id": 115,
+  "text": "Simple clear purpose and principles give rise to complex intelligent behaviors. Complex rules and regulations give rise to simple, stupid behaviors.\nDee Hock, Institutions in the Age of Marketing\nSimple rules provide a powerful weapon against the complexity. Simple rules guide complex collective behavior.\nComplex Adaptive Systems are not complicated. The emerging patterns may have a rich variety, but like a kaleidoscope the rules governing the function of the system are quite simple. 4  Simple rules govern the interaction between agents. These rules determine how agents synchronize their state or cooperate.\nThis is completely counter-  intuitive to conventional wisdom. We usually think that complex structures will only work if we have detailed blueprints or a comprehensive set of rules and regulations. While this is generally true for mechanical tasks, it is not the way the open systems of biology work. 5\nIn the organic world, the secret to the effective execution of complex tasks is that order is created by the collaborative application of a few simple rules rather than by compliance with a complex set of controls. Thus, one of the distinguishing features of Complex Adaptive Systems is that responsibility for control and coordination rests with each of the individual participants rather than with one central executive.\nSo, while applying complicated solutions to complex problems is an understandable approach, the parts of a complex system can interact with one another in many different ways. This quickly overwhelms our ability to envision all possible outcomes.\nSimple Rules offers a fresh perspective on a fundamental question: How can people manage the complexity inherent in the modern world? Our answer, grounded in research and real-  world results, is that simple rules tame complexity better than complicated solutions.\nBy limiting the number of guidelines, simple rules help maintain a strict focus on what matters most while remaining easy to remember and use. In a wide range of decisions, simple rules can guide choice while leaving ample room to exercise judgment and creativity.\nDon Sull and Kathy Eisenhardt, Simple Rules\n◾",
+  "enriched_text": "Simple Rules\nSimple clear purpose and principles give rise to complex intelligent behaviors. Complex rules and regulations give rise to simple, stupid behaviors.\nDee Hock, Institutions in the Age of Marketing\nSimple rules provide a powerful weapon against the complexity. Simple rules guide complex collective behavior.\nComplex Adaptive Systems are not complicated. The emerging patterns may have a rich variety, but like a kaleidoscope the rules governing the function of the system are quite simple. 4  Simple rules govern the interaction between agents. These rules determine how agents synchronize their state or cooperate.\nThis is completely counter-  intuitive to conventional wisdom. We usually think that complex structures will only work if we have detailed blueprints or a comprehensive set of rules and regulations. While this is generally true for mechanical tasks, it is not the way the open systems of biology work. 5\nIn the organic world, the secret to the effective execution of complex tasks is that order is created by the collaborative application of a few simple rules rather than by compliance with a complex set of controls. Thus, one of the distinguishing features of Complex Adaptive Systems is that responsibility for control and coordination rests with each of the individual participants rather than with one central executive.\nSo, while applying complicated solutions to complex problems is an understandable approach, the parts of a complex system can interact with one another in many different ways. This quickly overwhelms our ability to envision all possible outcomes.\nSimple Rules offers a fresh perspective on a fundamental question: How can people manage the complexity inherent in the modern world? Our answer, grounded in research and real-  world results, is that simple rules tame complexity better than complicated solutions.\nBy limiting the number of guidelines, simple rules help maintain a strict focus on what matters most while remaining easy to remember and use. In a wide range of decisions, simple rules can guide choice while leaving ample room to exercise judgment and creativity.\nDon Sull and Kathy Eisenhardt, Simple Rules\n◾",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/954",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 78,
+            "bbox": {
+              "l": 78.0,
+              "t": 615.2502,
+              "r": 412.8000000000001,
+              "b": 575.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              148
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/955",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 78,
+            "bbox": {
+              "l": 189.432,
+              "t": 570.2502,
+              "r": 426.00000000000017,
+              "b": 560.551936903376,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              46
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/956",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 78,
+            "bbox": {
+              "l": 54.0,
+              "t": 538.2462,
+              "r": 426.50399999999985,
+              "b": 513.5273844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              110
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/957",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 78,
+            "bbox": {
+              "l": 53.9965,
+              "t": 508.2462,
+              "r": 447.1284999999999,
+              "b": 438.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              307
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/958",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 78,
+            "bbox": {
+              "l": 53.99649999999997,
+              "t": 433.2502,
+              "r": 446.8885000000001,
+              "b": 378.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              303
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/959",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 78,
+            "bbox": {
+              "l": 54.0,
+              "t": 373.2502,
+              "r": 448.5359999999999,
+              "b": 288.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              422
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/960",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 78,
+            "bbox": {
+              "l": 54.00000000000001,
+              "t": 283.2502,
+              "r": 446.7120000000001,
+              "b": 228.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              246
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/961",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 78,
+            "bbox": {
+              "l": 78.0,
+              "t": 208.2502,
+              "r": 420.1559999999999,
+              "b": 153.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              264
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/962",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 78,
+            "bbox": {
+              "l": 78.0,
+              "t": 148.25019999999995,
+              "r": 428.64000000000004,
+              "b": 78.5313844888367,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              264
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/963",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 78,
+            "bbox": {
+              "l": 194.61599999999999,
+              "t": 73.25019999999995,
+              "r": 425.99999999999994,
+              "b": 63.55193690337603,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              43
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/964",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 78,
+            "bbox": {
+              "l": 423.6983,
+              "t": 678.5101000000001,
+              "r": 429.2583,
+              "b": 669.326487434555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Simple Rules"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}

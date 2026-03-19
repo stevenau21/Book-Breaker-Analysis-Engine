@@ -1,0 +1,177 @@
+{
+  "chunk_id": 187,
+  "text": "- ◾ Encourages team ownership. The people assigned to tasks in a module are collectively responsible as a team for the successful completion of the module. Modules facilitate team ownership of team commitments instead of individual ownership of individual commitments. In a modular system, the burden of creativity and intelligence is on the people in the module. In a module, your focus is on solving problems and delivering value rather than executing previously defined steps. The module provides the 'self  ' in self-  organization.\n- ◾ Facilitates experimentation. One of the key approaches to mastering complexity is experimentation. When modules are autonomous, they can try new things without worrying about a 'ripple effect' that will disrupt the activities of other units. They can adopt new tools and practices quickly without having to ask permission. 2  They can be flexible in the ways that they choose to respond to customer requests. This means that each module can be free to innovate, try new things, adjust its work process, and so on. The flexibility this provides gives participants the ability to apply their knowledge and not simply follow rules.\n- ◾ Establishes a standard approach. The ability to create a library of process fragments or sub-  processes that can be linked together as required helps avoid inconsistencies, errors, and ambiguities, thus ensuring that the project plan follows process standards.\n- ◾ Facilitates versioning. The ability to maintain multiple versions of a process. This provides enormous flexibility in maintaining processes and eliminating the need for duplication and manual changes to a project plan if modules change while in progress.\n- ◾ Distributes control. Control is distributed so that decisions can be made as quickly and as closely to customers as possible.\n- ◾ Enables faster decision making. One of the key goals of modular design is to reduce interdependency by enabling autonomous modules to focus on clear outcomes that deliver value to the project. This way, decisions can be made as quickly and as close to customers as possible. There is no way for people to respond and adapt quickly if they have to get permission before they can do anything.",
+  "enriched_text": "Benefits of Modularization\n- ◾ Encourages team ownership. The people assigned to tasks in a module are collectively responsible as a team for the successful completion of the module. Modules facilitate team ownership of team commitments instead of individual ownership of individual commitments. In a modular system, the burden of creativity and intelligence is on the people in the module. In a module, your focus is on solving problems and delivering value rather than executing previously defined steps. The module provides the 'self  ' in self-  organization.\n- ◾ Facilitates experimentation. One of the key approaches to mastering complexity is experimentation. When modules are autonomous, they can try new things without worrying about a 'ripple effect' that will disrupt the activities of other units. They can adopt new tools and practices quickly without having to ask permission. 2  They can be flexible in the ways that they choose to respond to customer requests. This means that each module can be free to innovate, try new things, adjust its work process, and so on. The flexibility this provides gives participants the ability to apply their knowledge and not simply follow rules.\n- ◾ Establishes a standard approach. The ability to create a library of process fragments or sub-  processes that can be linked together as required helps avoid inconsistencies, errors, and ambiguities, thus ensuring that the project plan follows process standards.\n- ◾ Facilitates versioning. The ability to maintain multiple versions of a process. This provides enormous flexibility in maintaining processes and eliminating the need for duplication and manual changes to a project plan if modules change while in progress.\n- ◾ Distributes control. Control is distributed so that decisions can be made as quickly and as closely to customers as possible.\n- ◾ Enables faster decision making. One of the key goals of modular design is to reduce interdependency by enabling autonomous modules to focus on clear outcomes that deliver value to the project. This way, decisions can be made as quickly and as close to customers as possible. There is no way for people to respond and adapt quickly if they have to get permission before they can do anything.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1449",
+        "parent": {
+          "cref": "#/groups/56"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 124,
+            "bbox": {
+              "l": 54.0,
+              "t": 612.1347,
+              "r": 420.9600000000001,
+              "b": 481.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              534
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1450",
+        "parent": {
+          "cref": "#/groups/56"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 124,
+            "bbox": {
+              "l": 54.0,
+              "t": 477.13469999999995,
+              "r": 426.1688000000006,
+              "b": 316.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              630
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1451",
+        "parent": {
+          "cref": "#/groups/56"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 124,
+            "bbox": {
+              "l": 54.0008,
+              "t": 312.13469999999995,
+              "r": 424.53679999999986,
+              "b": 256.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              263
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1452",
+        "parent": {
+          "cref": "#/groups/56"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 124,
+            "bbox": {
+              "l": 54.0008,
+              "t": 252.1347,
+              "r": 420.54080000000005,
+              "b": 196.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              256
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1453",
+        "parent": {
+          "cref": "#/groups/56"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 124,
+            "bbox": {
+              "l": 54.0008,
+              "t": 192.13470000000007,
+              "r": 417.4568000000002,
+              "b": 166.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              127
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1454",
+        "parent": {
+          "cref": "#/groups/56"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 124,
+            "bbox": {
+              "l": 54.0008,
+              "t": 162.13470000000007,
+              "r": 429.84080000000006,
+              "b": 61.43188448883666,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              392
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Benefits of Modularization"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2628020220568180105,
+      "filename": "Thriving at the Edge of Chaos - Managing Projects As Complex -- Jonathan Sapir (Author) -- ( WeLib.org ).pdf",
+      "uri": null
+    }
+  }
+}
