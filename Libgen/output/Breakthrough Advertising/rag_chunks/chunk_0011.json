@@ -1,0 +1,125 @@
+{
+  "chunk_id": 11,
+  "text": "What Is This  Mass  Desire-and  How  Is  It  Created? 4 Permanent  Forces 6\nThe  Forces  of Change 6\nHow  to  Channel  Mass  Desire  Onto Your  Particular  Product 7\nThe Analysis  of Your  Product:  What  It  Is-and  What  It  Does 9",
+  "enriched_text": "1  MASS DESntE: THE FORCE THAT MAKES ADVERTISING WORK-AND HOW TO FOCUS IT ONTO YOUR PRODUCT 3\nWhat Is This  Mass  Desire-and  How  Is  It  Created? 4 Permanent  Forces 6\nThe  Forces  of Change 6\nHow  to  Channel  Mass  Desire  Onto Your  Particular  Product 7\nThe Analysis  of Your  Product:  What  It  Is-and  What  It  Does 9",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/83",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 13,
+            "bbox": {
+              "l": 133.68,
+              "t": 516.3499829101563,
+              "r": 364.0431000000002,
+              "b": 494.14998291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              75
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/84",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 13,
+            "bbox": {
+              "l": 133.44,
+              "t": 489.9499829101563,
+              "r": 241.02527999999978,
+              "b": 480.9499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              24
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/85",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 13,
+            "bbox": {
+              "l": 133.44,
+              "t": 476.5099829101563,
+              "r": 393.6367500000002,
+              "b": 467.5099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              64
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/86",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 13,
+            "bbox": {
+              "l": 133.44,
+              "t": 463.0699829101563,
+              "r": 402.9813599999997,
+              "b": 454.0699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              67
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "1  MASS DESntE: THE FORCE THAT MAKES ADVERTISING WORK-AND HOW TO FOCUS IT ONTO YOUR PRODUCT 3"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

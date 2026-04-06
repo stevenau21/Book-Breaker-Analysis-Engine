@@ -1,0 +1,385 @@
+{
+  "chunk_id": 29,
+  "text": "79. Nowuse  then  alone  in  the  middie  ofa  sentence,  to  link two thoughts  in  a  straight  line  within  that  sentence:\n80. Use  then  to  link  two  sentences  together.  Start  the  sec- ond  sentence  with  then:\n81. There  are  other  words  that  can  be  used  with  and  to  link your  thoughts  together.  One  of  them  is  now  ~-which  gives us  and  now.\nAnd  now also tells your  listener that  your  thought  is proceeding  ahead  in a straight line. Use  it  here to link two  sentences  together:\n82. Then  we  have  and  so.  This  road-sign  Connector  is  doubly  valuable,  since  it  combines  straight-line  thought-flow (and)  with  cause-and-effect (so),\nThis time, use and  so in the  middle of  a  sentence, to connect  two  thoughts  within  it:\n83. So  we  have  these  straight-line  Connectors  so  far:and... and  then... and  now... and  so. 1  think  you  understand now  how  they  work.\nBut they  only  scratch the surface of  the  number  of straight-line Connectors  that  our  language  provides  for us. Let  me  list  several others  here,  so  you  can  use  them whenever  you  need  them:\nAs  you  can  see,  some  of  these  straight-line  Connectors have  one  word,  and  some  have  more.  Some  are  made  of pure Connecting  Words. Some  have Picture  Words  in them  as  well.\nAgain...  also...  and  also...  as  well... besides... beyond that... equally important...  further... furthermore... in addition... likewise... moreover... next... now... on top of  that... above that... over  and above that...s0...0r...andsoon,\n84,\nBut they all have the same  purpose: To show  your reader, in  advance,  that  the  thought  that's  coming  is  going  in  the  same  direction  as  the  thought  that  just  passed.\nThus,  they  do  a  different  job  from  our  next  kind  of  roadsign  Connector.  This  is  the  road-sign  Connector  (like  but) that  signals  your  reader  in advance  that  a  change  of  direction  is  coming.\nThat  change may  be a  complete  U-turn, such  as but. Or,  it  may  be  a  lesser  change  in  direction, such  as  still. In any  case,  the  reader  is  forewarned,  and  a  possible  confusion  prevented.",
+  "enriched_text": "Exercises  and  Applications for  Chapter  2\n79. Nowuse  then  alone  in  the  middie  ofa  sentence,  to  link two thoughts  in  a  straight  line  within  that  sentence:\n80. Use  then  to  link  two  sentences  together.  Start  the  sec- ond  sentence  with  then:\n81. There  are  other  words  that  can  be  used  with  and  to  link your  thoughts  together.  One  of  them  is  now  ~-which  gives us  and  now.\nAnd  now also tells your  listener that  your  thought  is proceeding  ahead  in a straight line. Use  it  here to link two  sentences  together:\n82. Then  we  have  and  so.  This  road-sign  Connector  is  doubly  valuable,  since  it  combines  straight-line  thought-flow (and)  with  cause-and-effect (so),\nThis time, use and  so in the  middle of  a  sentence, to connect  two  thoughts  within  it:\n83. So  we  have  these  straight-line  Connectors  so  far:and... and  then... and  now... and  so. 1  think  you  understand now  how  they  work.\nBut they  only  scratch the surface of  the  number  of straight-line Connectors  that  our  language  provides  for us. Let  me  list  several others  here,  so  you  can  use  them whenever  you  need  them:\nAs  you  can  see,  some  of  these  straight-line  Connectors have  one  word,  and  some  have  more.  Some  are  made  of pure Connecting  Words. Some  have Picture  Words  in them  as  well.\nAgain...  also...  and  also...  as  well... besides... beyond that... equally important...  further... furthermore... in addition... likewise... moreover... next... now... on top of  that... above that... over  and above that...s0...0r...andsoon,\n84,\nBut they all have the same  purpose: To show  your reader, in  advance,  that  the  thought  that's  coming  is  going  in  the  same  direction  as  the  thought  that  just  passed.\nThus,  they  do  a  different  job  from  our  next  kind  of  roadsign  Connector.  This  is  the  road-sign  Connector  (like  but) that  signals  your  reader  in advance  that  a  change  of  direction  is  coming.\nThat  change may  be a  complete  U-turn, such  as but. Or,  it  may  be  a  lesser  change  in  direction, such  as  still. In any  case,  the  reader  is  forewarned,  and  a  possible  confusion  prevented.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/654",
+        "parent": {
+          "cref": "#/groups/121"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 45,
+            "bbox": {
+              "l": 67.67965200000003,
+              "t": 281.439975583125,
+              "r": 362.63996,
+              "b": 243.22930058312517,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              127
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/655",
+        "parent": {
+          "cref": "#/groups/122"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 45,
+            "bbox": {
+              "l": 64.79962300000003,
+              "t": 213.279975583125,
+              "r": 360.72002000000003,
+              "b": 155.392975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              95
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/656",
+        "parent": {
+          "cref": "#/groups/123"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 45,
+            "bbox": {
+              "l": 61.91966400000003,
+              "t": 145.599975583125,
+              "r": 357.35996000000006,
+              "b": 98.76604838312494,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              150
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/657",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 45,
+            "bbox": {
+              "l": 77.03970000000004,
+              "t": 98.4978915831249,
+              "r": 355.183716,
+              "b": 32.75197558312493,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              145
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/660",
+        "parent": {
+          "cref": "#/groups/124"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 46,
+            "bbox": {
+              "l": 24.355995120000006,
+              "t": 524.279975583125,
+              "r": 318.43433311999996,
+              "b": 483.7857486231252,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              165
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/661",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 46,
+            "bbox": {
+              "l": 40.64463511999997,
+              "t": 481.999135583125,
+              "r": 316.98070112,
+              "b": 456.77536054312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              93
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/662",
+        "parent": {
+          "cref": "#/groups/125"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 46,
+            "bbox": {
+              "l": 21.58599512000001,
+              "t": 414.599975583125,
+              "r": 315.06135612000014,
+              "b": 375.223949583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              148
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/663",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 46,
+            "bbox": {
+              "l": 37.29974012000002,
+              "t": 374.51866558312497,
+              "r": 315.54126612,
+              "b": 320.8688942631249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              209
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/664",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 46,
+            "bbox": {
+              "l": 35.32538511999986,
+              "t": 252.11434558312504,
+              "r": 312.6829851199999,
+              "b": 198.9950359831252,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              194
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/665",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 46,
+            "bbox": {
+              "l": 31.999865120000017,
+              "t": 321.27970758312506,
+              "r": 313.1850251199999,
+              "b": 251.81733718312574,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              247
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/666",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 46,
+            "bbox": {
+              "l": 18.079995120000028,
+              "t": 158.279975583125,
+              "r": 31.039995120000036,
+              "b": 146.267975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/667",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 46,
+            "bbox": {
+              "l": 34.35090511999975,
+              "t": 198.35278558312513,
+              "r": 311.6947151199997,
+              "b": 156.32559718312496,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              183
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/668",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 46,
+            "bbox": {
+              "l": 33.367275119999796,
+              "t": 158.79268558312504,
+              "r": 309.7693751199998,
+              "b": 104.47829438312516,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              218
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/669",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 46,
+            "bbox": {
+              "l": 32.386025119999815,
+              "t": 104.03094558312512,
+              "r": 309.2599851199999,
+              "b": 51.37596158312488,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              209
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Exercises  and  Applications for  Chapter  2"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "chunk_id": 214,
+  "text": "Notice  how  similar  Gradualization  and  Redefinition  are.  No­ tice  how  each  operates  below  the  surface  of the  conscious  mind. Gradualization  by  its  structure-by  its  arrangement  of  facts  and phrases.  Redefinition  by  its  rearrangement  of perspective.\nEach  is  an  extremely  subtle  and  powerful  wav  of  building belief.  Each  deserves  much  more  study  than  we  can  give  it  in this  book.\nLet  us  now  turn  to  some  equally  powerful  but  more  appar­ ent  mechanisms  that  also  build  belief.",
+  "enriched_text": "3. Price  Reduction\nNotice  how  similar  Gradualization  and  Redefinition  are.  No­ tice  how  each  operates  below  the  surface  of the  conscious  mind. Gradualization  by  its  structure-by  its  arrangement  of  facts  and phrases.  Redefinition  by  its  rearrangement  of perspective.\nEach  is  an  extremely  subtle  and  powerful  wav  of  building belief.  Each  deserves  much  more  study  than  we  can  give  it  in this  book.\nLet  us  now  turn  to  some  equally  powerful  but  more  appar­ ent  mechanisms  that  also  build  belief.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1674",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 177,
+            "bbox": {
+              "l": 160.8,
+              "t": 519.9129829101563,
+              "r": 472.69539000000003,
+              "b": 468.9729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              275
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1675",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 177,
+            "bbox": {
+              "l": 160.32,
+              "t": 463.03298291015625,
+              "r": 472.3692899999997,
+              "b": 425.7729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              149
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1676",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 177,
+            "bbox": {
+              "l": 160.08,
+              "t": 420.79298291015624,
+              "r": 468.9074100000001,
+              "b": 397.45298291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              110
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "3. Price  Reduction"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

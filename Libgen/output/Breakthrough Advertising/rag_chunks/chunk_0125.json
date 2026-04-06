@@ -1,0 +1,177 @@
+{
+  "chunk_id": 125,
+  "text": "2. Now that you have presented your main description, you are ready to expand the image. One of  the most effective ways to  do  this  is  to  PUT  THE  PRODUCT  IN  ACTION  for  your  reader. To show, not only how the product looks, and what benefits it gives the reader, hut exactly how it does this. As one example, let's  continue  with  our  model  jet  airplane  ad:\n2. No  Fuel!  No  Danger!  No  Crack-Ups!  Yet  It  Flies  600 Scale  Miles  An  Hour,  All  Under  Your  Complete  Control!\n3. Pick  this  magnificent  plastic  model  up  from  the  table. and  hand  it  to  your  child.  While  he  holds  it,  simply  attach the  U-Control  Line  as  we  show  vou  to  the  left  wing.  Then suspend  the  model  from  this  control  line,  and  begin  slowlv to  swing  it  through  the  air. Before  your  astonished  eyes. you  will  see  one  of the  most  thrilling  sights  of vour  entire life!\nThis  model  is  perfectly  designed  for  high-speed  flight! As  soon  as  it  picks  up  power  from  the  motion  of vour  hand, it  will  lift  up  its  nose,  its  wings  will  begin  to  cut  through the  air,  it  will  flash  upward  and  streak  ahead  of vou!  As  vou give  it  more  and  more  line,  it  will  turn  wider  and  wider. fly  faster  and faster .  .  . You  can flv it  in  circles  only five  feet wide,  or  you  can  take  it  outdoors  and  flv  it  in  gigantic  arcs one  hundred  feet  wide-the  size  of an  entire  eitv  lot .  .  .\nYou  can  make  this  plane  soar  upward-stall  at  fantas­ tic  heights-dive  toward  the  ground-and  then  pick  up speed and flash upward again  in a breath-taking rescue!  .  .  . You  can  spiral  this  magnificent  model  down  into  a  perfect landing!  You  can  fly  two  or  more  planes  in  formation!  You can  have  jet  races!  You  can  have  an  entire  fleet  of  breath­ taking  models  flown  by  every  member  of vour  family-and you  can  have  them  for  only  $1  apiece-less  than  ONEFIFTH  the  price  you'd  pay  for  a  plastic  model  of  this  size and performance! . . .\nOr, as another  example, this product-in-action description from  a  brochure  selling  a  self-propelled  fish lure:",
+  "enriched_text": "Put  the  Claims  in  Action\n2. Now that you have presented your main description, you are ready to expand the image. One of  the most effective ways to  do  this  is  to  PUT  THE  PRODUCT  IN  ACTION  for  your  reader. To show, not only how the product looks, and what benefits it gives the reader, hut exactly how it does this. As one example, let's  continue  with  our  model  jet  airplane  ad:\n2. No  Fuel!  No  Danger!  No  Crack-Ups!  Yet  It  Flies  600 Scale  Miles  An  Hour,  All  Under  Your  Complete  Control!\n3. Pick  this  magnificent  plastic  model  up  from  the  table. and  hand  it  to  your  child.  While  he  holds  it,  simply  attach the  U-Control  Line  as  we  show  vou  to  the  left  wing.  Then suspend  the  model  from  this  control  line,  and  begin  slowlv to  swing  it  through  the  air. Before  your  astonished  eyes. you  will  see  one  of the  most  thrilling  sights  of vour  entire life!\nThis  model  is  perfectly  designed  for  high-speed  flight! As  soon  as  it  picks  up  power  from  the  motion  of vour  hand, it  will  lift  up  its  nose,  its  wings  will  begin  to  cut  through the  air,  it  will  flash  upward  and  streak  ahead  of vou!  As  vou give  it  more  and  more  line,  it  will  turn  wider  and  wider. fly  faster  and faster .  .  . You  can flv it  in  circles  only five  feet wide,  or  you  can  take  it  outdoors  and  flv  it  in  gigantic  arcs one  hundred  feet  wide-the  size  of an  entire  eitv  lot .  .  .\nYou  can  make  this  plane  soar  upward-stall  at  fantas­ tic  heights-dive  toward  the  ground-and  then  pick  up speed and flash upward again  in a breath-taking rescue!  .  .  . You  can  spiral  this  magnificent  model  down  into  a  perfect landing!  You  can  fly  two  or  more  planes  in  formation!  You can  have  jet  races!  You  can  have  an  entire  fleet  of  breath­ taking  models  flown  by  every  member  of vour  family-and you  can  have  them  for  only  $1  apiece-less  than  ONEFIFTH  the  price  you'd  pay  for  a  plastic  model  of  this  size and performance! . . .\nOr, as another  example, this product-in-action description from  a  brochure  selling  a  self-propelled  fish lure:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/924",
+        "parent": {
+          "cref": "#/groups/33"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 97,
+            "bbox": {
+              "l": 127.92,
+              "t": 385.78998291015625,
+              "r": 440.0003700000002,
+              "b": 308.3899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              372
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/925",
+        "parent": {
+          "cref": "#/groups/33"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 97,
+            "bbox": {
+              "l": 151.92,
+              "t": 296.02998291015626,
+              "r": 414.91352999999964,
+              "b": 275.2699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              121
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/926",
+        "parent": {
+          "cref": "#/groups/33"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 97,
+            "bbox": {
+              "l": 149.52,
+              "t": 271.78998291015625,
+              "r": 414.3004500000002,
+              "b": 192.2299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              411
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/929",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 98,
+            "bbox": {
+              "l": 171.12,
+              "t": 686.9899829101563,
+              "r": 435.81603000000024,
+              "b": 593.9899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              569
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/930",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 98,
+            "bbox": {
+              "l": 170.4,
+              "t": 590.0299829101564,
+              "r": 434.3332800000001,
+              "b": 473.02998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              605
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/931",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 98,
+            "bbox": {
+              "l": 145.92,
+              "t": 451.78998291015625,
+              "r": 456.84578999999997,
+              "b": 429.10998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              117
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Put  the  Claims  in  Action"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

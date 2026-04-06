@@ -1,0 +1,73 @@
+{
+  "chunk_id": 14,
+  "text": "The  Three  Levels  of Creativity 5. 9\nOn  Motivation  Research  and  Its  Relation  to  the  Copy  Writer 61 On  Expressing  the  Personality  of a  Product  in  Your  Headline 63 On  the  Only  Type  of Prevention  Headline  That  Will  Sell 64 On  the  Selection  of  Splinter  Markets  to  Avoid  Competition 65 In  Summary 66",
+  "enriched_text": "5  SUMMARY: THE ART OF CREATIVE  PLANNINGHOW TO MAKE AN IDEA GROW  59\nThe  Three  Levels  of Creativity 5. 9\nOn  Motivation  Research  and  Its  Relation  to  the  Copy  Writer 61 On  Expressing  the  Personality  of a  Product  in  Your  Headline 63 On  the  Only  Type  of Prevention  Headline  That  Will  Sell 64 On  the  Selection  of  Splinter  Markets  to  Avoid  Competition 65 In  Summary 66",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/115",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 14,
+            "bbox": {
+              "l": 142.32,
+              "t": 377.8699829101563,
+              "r": 290.1804599999999,
+              "b": 368.8699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              38
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/116",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 14,
+            "bbox": {
+              "l": 141.6,
+              "t": 362.9899829101563,
+              "r": 414.28800000000007,
+              "b": 302.14998291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              291
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "5  SUMMARY: THE ART OF CREATIVE  PLANNINGHOW TO MAKE AN IDEA GROW  59"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

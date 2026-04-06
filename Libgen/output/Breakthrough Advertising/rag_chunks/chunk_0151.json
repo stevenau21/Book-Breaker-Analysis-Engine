@@ -1,0 +1,281 @@
+{
+  "chunk_id": 151,
+  "text": "At  the  other  extreme,  however,  the  dominant  image  mav  not even  appear  in  the  advertisements  themselves,  but  mav  merelv be  the  underlying  theme  for  the  campaign  as  a  whole.  Here  the continuity is  retained-not by a precisely-repeated slogan or state­ ment-but  by  a  single,  rigidly-maintained  focal  point.  This  focal point  may  be  a  dominant  product  appeal-such  as  the  Cadillac quality 7 ,  which  is  symbolized  in  every  Cadillac  advertisement  in the  identification  background  photography,  in  the  typography,  in the  copy  style,  in  the  fashions  and jewelry  that  are  chosen  to  ap­ pear  with  the  car,  and  the  credit  lines  that  are  given  to  themeven  to  the  highly-stylized  pen-and-ink  drawings  that  are  used when  the  campaign  shifts  to  newspapers.\nOr,  if it  so  merits,  the  focal  point  may  be  simply  the  prod­ uct  itself. In  such  a  campaign,  each  succeeding  advertisement reveals  another  fact  about  the  product.  Each  is  completely differ­ ent;  no  single  phrase  or  slogan  is  repeated  twice.  Here  trie  varia­ tions  comprise  the  entire verbal content of the  advertisements.  But\ntheir  subject-matter,  and  the  illustrations,  are  alwavs  the  samethe  product.\nPerhaps  the  best  example  of  this  technique  is  the  magnifi­ cent  Volkswagen  magazine  campaign. Here  the  advertisements are  reduced  to  severe  simplicity.  There  is  no  background  identi­ fication whatsoever. Different perspectives of  the product are shown  as  close-up  as  possible  (except  in  the  \"Think  Small\"  ad­ vertisement)  against  an  absolutely  bare  background.\nAgainst  this  rigid  focus  on  the  car  itself,  to  the  exclusion  of every  other  visual  element,  the  series  of  copv  messages  presents a  complete  exploration  of  even facet  of  the  car's  performance, utility,  economy,  durability  service  facilities  and  what-have-vou. Any  single  advertisement  is  sufficient  to  interest  a  prospective buyer.  Together,  especially when  concentrated  in  the  same  media and reaching the same  audience week after week,  the series builds an  overwhelming  impression  of novelty  and  value-the  theme  of an Honest  Car. Here,  as  examples,  are  only  a  few  of the  dozens of  different  headlines:\n\"THINK  SMALL.\"\n(The first  in  the  series,  discussing  the  merits  of  compactness as  an  asset.)\n\"Lemon.\"\n(Showing  what appears to be a perfectly  good car, and discussing the  microscopic,  almost  unnoticeable  flaw in  it that  dis­ qualified  it.)\n\"Our  new  model.\"",
+  "enriched_text": "\"Gardol-the Invisible Shield that Protects Your Teeth.\"\nAt  the  other  extreme,  however,  the  dominant  image  mav  not even  appear  in  the  advertisements  themselves,  but  mav  merelv be  the  underlying  theme  for  the  campaign  as  a  whole.  Here  the continuity is  retained-not by a precisely-repeated slogan or state­ ment-but  by  a  single,  rigidly-maintained  focal  point.  This  focal point  may  be  a  dominant  product  appeal-such  as  the  Cadillac quality 7 ,  which  is  symbolized  in  every  Cadillac  advertisement  in the  identification  background  photography,  in  the  typography,  in the  copy  style,  in  the  fashions  and jewelry  that  are  chosen  to  ap­ pear  with  the  car,  and  the  credit  lines  that  are  given  to  themeven  to  the  highly-stylized  pen-and-ink  drawings  that  are  used when  the  campaign  shifts  to  newspapers.\nOr,  if it  so  merits,  the  focal  point  may  be  simply  the  prod­ uct  itself. In  such  a  campaign,  each  succeeding  advertisement reveals  another  fact  about  the  product.  Each  is  completely differ­ ent;  no  single  phrase  or  slogan  is  repeated  twice.  Here  trie  varia­ tions  comprise  the  entire verbal content of the  advertisements.  But\ntheir  subject-matter,  and  the  illustrations,  are  alwavs  the  samethe  product.\nPerhaps  the  best  example  of  this  technique  is  the  magnifi­ cent  Volkswagen  magazine  campaign. Here  the  advertisements are  reduced  to  severe  simplicity.  There  is  no  background  identi­ fication whatsoever. Different perspectives of  the product are shown  as  close-up  as  possible  (except  in  the  \"Think  Small\"  ad­ vertisement)  against  an  absolutely  bare  background.\nAgainst  this  rigid  focus  on  the  car  itself,  to  the  exclusion  of every  other  visual  element,  the  series  of  copv  messages  presents a  complete  exploration  of  even facet  of  the  car's  performance, utility,  economy,  durability  service  facilities  and  what-have-vou. Any  single  advertisement  is  sufficient  to  interest  a  prospective buyer.  Together,  especially when  concentrated  in  the  same  media and reaching the same  audience week after week,  the series builds an  overwhelming  impression  of novelty  and  value-the  theme  of an Honest  Car. Here,  as  examples,  are  only  a  few  of the  dozens of  different  headlines:\n\"THINK  SMALL.\"\n(The first  in  the  series,  discussing  the  merits  of  compactness as  an  asset.)\n\"Lemon.\"\n(Showing  what appears to be a perfectly  good car, and discussing the  microscopic,  almost  unnoticeable  flaw in  it that  dis­ qualified  it.)\n\"Our  new  model.\"",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1115",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 118,
+            "bbox": {
+              "l": 167.76,
+              "t": 432.5529829101563,
+              "r": 480.91337999999945,
+              "b": 269.5329829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              834
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1116",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 118,
+            "bbox": {
+              "l": 167.28,
+              "t": 262.3929829101562,
+              "r": 479.1011399999992,
+              "b": 196.81298291015628,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              367
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1119",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 119,
+            "bbox": {
+              "l": 154.56,
+              "t": 689.5929829101564,
+              "r": 465.82788000000005,
+              "b": 665.7729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              85
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1120",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 119,
+            "bbox": {
+              "l": 153.84,
+              "t": 660.7929829101563,
+              "r": 465.82391999999976,
+              "b": 581.2929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              399
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1121",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 119,
+            "bbox": {
+              "l": 153.84,
+              "t": 576.0729829101563,
+              "r": 465.6482700000001,
+              "b": 440.89298291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              670
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1122",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 119,
+            "bbox": {
+              "l": 175.92,
+              "t": 434.95298291015627,
+              "r": 270.3006600000001,
+              "b": 425.0529829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1123",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 119,
+            "bbox": {
+              "l": 153.84,
+              "t": 420.5529829101563,
+              "r": 464.8647899999997,
+              "b": 396.7329829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              86
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1124",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 119,
+            "bbox": {
+              "l": 176.4,
+              "t": 391.9929829101563,
+              "r": 220.52392182,
+              "b": 382.0929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1125",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 119,
+            "bbox": {
+              "l": 153.6,
+              "t": 377.59298291015625,
+              "r": 464.9307000000003,
+              "b": 339.8529829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              146
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1126",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 119,
+            "bbox": {
+              "l": 176.16,
+              "t": 335.59298291015625,
+              "r": 263.01369,
+              "b": 325.6929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              18
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "\"Gardol-the Invisible Shield that Protects Your Teeth.\""
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,477 @@
+{
+  "chunk_id": 106,
+  "text": "We  first encountered  this simplification structure in Chapter  4.  As  you  remember, it starts  with the normal sentence structure. Then  splits off  the last  phrase of  that sentence  ...and  repeats  its  structure  in  as  many  continuing  sentences  as are needed  to make a  series of  points completely  clear.\nFor  example:\nOr:\nNow  it  makes  sense. Perfect  sense.\nYou  can  see  it, Smell  it, Taste  it. Touch  it,  Draw  it.  Show  it on  movie  film.\nYou  can  make  this  image-expansion  with  any  part  of the  sentence  you  wish.  It  can  be  a  single  Picture  Word  at the  end  of  the  sentence.  Or  a  connecting  phrase.  Or  the entire  sentence  outside  of  the  first  word.\nThese  follow-up  sentences  give  you  several  possible  advantages  to  choose  from:\nIn any  case,  you  take the  structure  you have  set  up in your  first  sentence,  and  carry  it  over  into  a  series  of  smaller, reinforcing,  and  expanding  follow-up  sentences.\nFirst, they  allow  you to vary the  length of  your  sentences.  To  break  up  a  monotonous  sentence  flow.  To  build pace  and  variety  into  the  type  of  sentences  you  feed  your reader.  (We'll  see  several  examples  of this  in  the  next  chapter.) ,\nThird,  they  allow  you  to  'walk  your  reader  around'  that important  point.  To  examine  it  from  every  angle.  To  give as many  reinforcing  examples as  you  wish. ( ... see it Smell  it, Taste  it. Touch  it. Draw  it, Show  it  on  movie film.\nSecond,  they  allow  you  to  concentrate  your  reader's  attention  on  an  important  point.  Short  sentences  give  em~ phasis  to  individual  details.  Your  reader  stops.  Gives  her complete attention  to each detail, Digests  it  thoroughly before  she  goes  on  to  the  next.\nAnd  fourth,  they  lead  directly  into  the  next  simplification  structure. Which  is:\n3. Repetition  of Key  Phrases.\nThis  is  simply  the  carrying  over  of  a  key  image  or  phrase from  one  sentence to a  second, and then perhaps  to a third, fourth, and  so  on. But each  time  the  phrase  is repeated,  it  is  also  expanded.  So  that  each  time  the  reader gains  more  information  about  it,  at  the  same  time  that  it is  kept  constantly  in  front  of  him.\nFor  example,  from  Chapter  1:\n'There  are  Picture  Words that  show  us things. Ship. World.  Betty...\nThere  are  Picture  Words  that  show us actions. Hit. Sleep.  Run...",
+  "enriched_text": "Expansion  of Normal  Sentence  Structure.\nWe  first encountered  this simplification structure in Chapter  4.  As  you  remember, it starts  with the normal sentence structure. Then  splits off  the last  phrase of  that sentence  ...and  repeats  its  structure  in  as  many  continuing  sentences  as are needed  to make a  series of  points completely  clear.\nFor  example:\nOr:\nNow  it  makes  sense. Perfect  sense.\nYou  can  see  it, Smell  it, Taste  it. Touch  it,  Draw  it.  Show  it on  movie  film.\nYou  can  make  this  image-expansion  with  any  part  of the  sentence  you  wish.  It  can  be  a  single  Picture  Word  at the  end  of  the  sentence.  Or  a  connecting  phrase.  Or  the entire  sentence  outside  of  the  first  word.\nThese  follow-up  sentences  give  you  several  possible  advantages  to  choose  from:\nIn any  case,  you  take the  structure  you have  set  up in your  first  sentence,  and  carry  it  over  into  a  series  of  smaller, reinforcing,  and  expanding  follow-up  sentences.\nFirst, they  allow  you to vary the  length of  your  sentences.  To  break  up  a  monotonous  sentence  flow.  To  build pace  and  variety  into  the  type  of  sentences  you  feed  your reader.  (We'll  see  several  examples  of this  in  the  next  chapter.) ,\nThird,  they  allow  you  to  'walk  your  reader  around'  that important  point.  To  examine  it  from  every  angle.  To  give as many  reinforcing  examples as  you  wish. ( ... see it Smell  it, Taste  it. Touch  it. Draw  it, Show  it  on  movie film.\nSecond,  they  allow  you  to  concentrate  your  reader's  attention  on  an  important  point.  Short  sentences  give  em~ phasis  to  individual  details.  Your  reader  stops.  Gives  her complete attention  to each detail, Digests  it  thoroughly before  she  goes  on  to  the  next.\nAnd  fourth,  they  lead  directly  into  the  next  simplification  structure. Which  is:\n3. Repetition  of Key  Phrases.\nThis  is  simply  the  carrying  over  of  a  key  image  or  phrase from  one  sentence to a  second, and then perhaps  to a third, fourth, and  so  on. But each  time  the  phrase  is repeated,  it  is  also  expanded.  So  that  each  time  the  reader gains  more  information  about  it,  at  the  same  time  that  it is  kept  constantly  in  front  of  him.\nFor  example,  from  Chapter  1:\n'There  are  Picture  Words that  show  us things. Ship. World.  Betty...\nThere  are  Picture  Words  that  show us actions. Hit. Sleep.  Run...",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1983",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 138,
+            "bbox": {
+              "l": 37.00574512000002,
+              "t": 507.51610058312497,
+              "r": 315.84059011999994,
+              "b": 424.1323715831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              321
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1984",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 138,
+            "bbox": {
+              "l": 47.564370120000014,
+              "t": 423.93122558312496,
+              "r": 110.99900511999998,
+              "b": 410.45193658312485,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1985",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 138,
+            "bbox": {
+              "l": 47.553595120000004,
+              "t": 396.3232505831249,
+              "r": 62.262055120000014,
+              "b": 383.95104658312493,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1986",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 138,
+            "bbox": {
+              "l": 47.55947012000001,
+              "t": 410.7271005831249,
+              "r": 206.54697511999998,
+              "b": 395.00908358312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              38
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1987",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 138,
+            "bbox": {
+              "l": 35.05904512000006,
+              "t": 384.11912558312486,
+              "r": 312.45551012000004,
+              "b": 356.0684115831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              89
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1988",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 138,
+            "bbox": {
+              "l": 33.59764511999998,
+              "t": 355.2699755831249,
+              "r": 311.91704012,
+              "b": 298.40289008312476,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              242
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1989",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 138,
+            "bbox": {
+              "l": 31.166670119999985,
+              "t": 260.20357558312475,
+              "r": 307.55569012,
+              "b": 232.3768205831248,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              88
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1990",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 138,
+            "bbox": {
+              "l": 32.139070119999985,
+              "t": 300.53630058312484,
+              "r": 309.4958801199999,
+              "b": 256.3534225831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              189
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1991",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 138,
+            "bbox": {
+              "l": 29.702395120000073,
+              "t": 233.83675058312468,
+              "r": 306.60957011999994,
+              "b": 164.5099005831247,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              267
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1992",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 138,
+            "bbox": {
+              "l": 26.29817012000014,
+              "t": 99.39397558312453,
+              "r": 303.2014451200001,
+              "b": 39.697074583124504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              258
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1993",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 138,
+            "bbox": {
+              "l": 27.757645120000134,
+              "t": 166.3772255831247,
+              "r": 304.6655601200001,
+              "b": 96.00093058312427,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              290
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1994",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 138,
+            "bbox": {
+              "l": 25.3278201200002,
+              "t": 44.37970058312453,
+              "r": 300.75509012000003,
+              "b": 16.24812558312476,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              90
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1997",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 139,
+            "bbox": {
+              "l": 66.132,
+              "t": 564.3999755831251,
+              "r": 367.92,
+              "b": 532.907975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              31
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1998",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 139,
+            "bbox": {
+              "l": 90.48000000000002,
+              "t": 532.6589755831251,
+              "r": 367.4406499999999,
+              "b": 519.226975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              68
+            ]
+          },
+          {
+            "page_no": 139,
+            "bbox": {
+              "l": 77.99800000000018,
+              "t": 518.549975583125,
+              "r": 367.9196000000003,
+              "b": 448.1879755831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              69,
+              365
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1999",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 139,
+            "bbox": {
+              "l": 90.47800000000016,
+              "t": 446.8009755831249,
+              "r": 240.47812000000013,
+              "b": 433.7879755831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              32
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2000",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 139,
+            "bbox": {
+              "l": 77.99800000000015,
+              "t": 432.8369755831249,
+              "r": 348.47770000000025,
+              "b": 405.22697558312484,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              73
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2001",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 139,
+            "bbox": {
+              "l": 78.47900000000008,
+              "t": 404.98697558312494,
+              "r": 348.47965000000005,
+              "b": 377.1479755831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              70
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Expansion  of Normal  Sentence  Structure."
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

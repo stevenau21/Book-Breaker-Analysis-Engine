@@ -1,0 +1,453 @@
+{
+  "chunk_id": 225,
+  "text": "Ifhe'd  said,  'What's  your  name?'  for  example,  he  would have  gotten  brushed  off, and  the reader  would  have  left your  story. So  he  had  to  say  something  no one  had  said to her  before,\nThat  something  was:\n'Tm  sorry,'  he  said.  'T  don't  mean  to  intrude. But  I  do  have a  problem.'\n''T  don't  understand,'  she  said.\n'I'm European.  And  I'd  like to  have  my  dinner  now. But  I can't, unless  you  do.'\nLet's  pick  out  the  hooks  from  his  two  sentences,  They are:\n...  Sorry... won't intrude...  problem... European... like to  have  dinner, but  can't  unless  you  do.\nNotice  that  these  words  establish  the correct  distance away  from  'intruding'  upon  her  privacy. Since he  is so correct,  he  assumes  she  will  be  correct  too,  and  he's  right. But  then,  from  this  'correct'  distance, he  begins  to  draw her  in.\nWhat  he  tells  her  then  is  a  series  of  incomplete  sentences.\nHe  says  he  has a  problem,  but  he  doesn't  say  what  that problem  is.  That  he's  European, but  not  what  being  European  means  in  this  situation. That  she's  keeping  him from  his  dinner,  but  not  how  she's  doing  this.\nAfter  each of  these  sentences, she has  to listen on, to discover  the thought  that  completes  it. Each  is  melodramatic, and  charming,  enough  to  make  her  want  to  keep listening. She  is  hooked  by  the  mystery  and  charm  of  the verbal  universe  he  is  building  for  her. .\nHis  hooks,  like  all  hooks,  depend  on  incompleteness.  They rules:  Make  every  image  complete  when  your  listener first  hears therefore seem  to deliberately  reverse one of  our basic it.\nBut  look  at  them  again.  They  are  all  complete  enough\nSo,  just  as  punch  relies  on  an  unstated  sentence, so a  hook to  be  understood,  but  they  are  understood  as  questions. When,  for  example,  he  says, 'I  have  a  problem,'  she understands  that  he  has  it,  but  she  asks  herself  what  it  is.\nrelies  on  an  unstated  question.  A  hook, therefore, is a sentence  that  contains  an  unstated  question.  And  which  therefore  impels  your  reader  to  Feed  Forward  to  answer  it.",
+  "enriched_text": "9. First  get  the  idea  down. Then  sharpen  it.\nIfhe'd  said,  'What's  your  name?'  for  example,  he  would have  gotten  brushed  off, and  the reader  would  have  left your  story. So  he  had  to  say  something  no one  had  said to her  before,\nThat  something  was:\n'Tm  sorry,'  he  said.  'T  don't  mean  to  intrude. But  I  do  have a  problem.'\n''T  don't  understand,'  she  said.\n'I'm European.  And  I'd  like to  have  my  dinner  now. But  I can't, unless  you  do.'\nLet's  pick  out  the  hooks  from  his  two  sentences,  They are:\n...  Sorry... won't intrude...  problem... European... like to  have  dinner, but  can't  unless  you  do.\nNotice  that  these  words  establish  the correct  distance away  from  'intruding'  upon  her  privacy. Since he  is so correct,  he  assumes  she  will  be  correct  too,  and  he's  right. But  then,  from  this  'correct'  distance, he  begins  to  draw her  in.\nWhat  he  tells  her  then  is  a  series  of  incomplete  sentences.\nHe  says  he  has a  problem,  but  he  doesn't  say  what  that problem  is.  That  he's  European, but  not  what  being  European  means  in  this  situation. That  she's  keeping  him from  his  dinner,  but  not  how  she's  doing  this.\nAfter  each of  these  sentences, she has  to listen on, to discover  the thought  that  completes  it. Each  is  melodramatic, and  charming,  enough  to  make  her  want  to  keep listening. She  is  hooked  by  the  mystery  and  charm  of  the verbal  universe  he  is  building  for  her. .\nHis  hooks,  like  all  hooks,  depend  on  incompleteness.  They rules:  Make  every  image  complete  when  your  listener first  hears therefore seem  to deliberately  reverse one of  our basic it.\nBut  look  at  them  again.  They  are  all  complete  enough\nSo,  just  as  punch  relies  on  an  unstated  sentence, so a  hook to  be  understood,  but  they  are  understood  as  questions. When,  for  example,  he  says, 'I  have  a  problem,'  she understands  that  he  has  it,  but  she  asks  herself  what  it  is.\nrelies  on  an  unstated  question.  A  hook, therefore, is a sentence  that  contains  an  unstated  question.  And  which  therefore  impels  your  reader  to  Feed  Forward  to  answer  it.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/4270",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 292,
+            "bbox": {
+              "l": 31.81136611999997,
+              "t": 180.5655715831249,
+              "r": 310.77905712,
+              "b": 128.05115826312493,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              205
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4271",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 292,
+            "bbox": {
+              "l": 43.34013512000003,
+              "t": 128.08585158312496,
+              "r": 145.91633812000003,
+              "b": 114.57146638312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              21
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4272",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 292,
+            "bbox": {
+              "l": 31.828401120000013,
+              "t": 113.40579158312494,
+              "r": 309.8359041200001,
+              "b": 87.81277938312519,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              84
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4273",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 292,
+            "bbox": {
+              "l": 43.83359112000002,
+              "t": 85.28639858312499,
+              "r": 183.83646912,
+              "b": 73.7589406631248,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              36
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4274",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 292,
+            "bbox": {
+              "l": 30.88175912000002,
+              "t": 73.08507958312498,
+              "r": 309.85637712000005,
+              "b": 46.701962503124946,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              89
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4276",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 293,
+            "bbox": {
+              "l": 50.63995200000001,
+              "t": 529.799975583125,
+              "r": 314.93100000000004,
+              "b": 516.731003583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              62
+            ]
+          },
+          {
+            "page_no": 293,
+            "bbox": {
+              "l": 39.116019999999956,
+              "t": 517.363855583125,
+              "r": 56.44962199999996,
+              "b": 504.281729383125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              63,
+              67
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4277",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 293,
+            "bbox": {
+              "l": 38.627579999999966,
+              "t": 502.919499583125,
+              "r": 313.48871600000024,
+              "b": 476.424967583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              106
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4278",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 293,
+            "bbox": {
+              "l": 37.162872,
+              "t": 476.559015583125,
+              "r": 313.4805539999997,
+              "b": 409.070143583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              267
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4279",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 293,
+            "bbox": {
+              "l": 48.198268000000006,
+              "t": 408.63778758312503,
+              "r": 311.5327380000001,
+              "b": 393.9836485031249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              69
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4280",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 293,
+            "bbox": {
+              "l": 35.69913199999991,
+              "t": 393.962587583125,
+              "r": 312.00500000000005,
+              "b": 339.922218783125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              242
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4281",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 293,
+            "bbox": {
+              "l": 34.24050399999994,
+              "t": 339.23754758312515,
+              "r": 311.0265799999999,
+              "b": 272.4287397431251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              295
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4282",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 293,
+            "bbox": {
+              "l": 29.426327999999906,
+              "t": 271.55538758312514,
+              "r": 310.5244159999998,
+              "b": 230.68291998312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              137
+            ]
+          },
+          {
+            "page_no": 293,
+            "bbox": {
+              "l": 34.2225399999999,
+              "t": 259.1182715831251,
+              "r": 310.04524799999996,
+              "b": 218.71514006312498,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              138,
+              200
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4283",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 293,
+            "bbox": {
+              "l": 44.777971999999906,
+              "t": 218.074419583125,
+              "r": 309.07336199999986,
+              "b": 203.59143962312498,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              61
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4284",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 293,
+            "bbox": {
+              "l": 44.764067999999966,
+              "t": 163.59760358312508,
+              "r": 308.58044799999993,
+              "b": 149.08653918312518,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              68
+            ]
+          },
+          {
+            "page_no": 293,
+            "bbox": {
+              "l": 33.24661199999993,
+              "t": 204.399375583125,
+              "r": 308.588132,
+              "b": 162.98013622312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              69,
+              264
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4285",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 293,
+            "bbox": {
+              "l": 32.272780000000004,
+              "t": 148.68339158312511,
+              "r": 308.09462,
+              "b": 107.80276758312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              192
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "9. First  get  the  idea  down. Then  sharpen  it."
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

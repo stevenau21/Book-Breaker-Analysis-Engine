@@ -1,0 +1,177 @@
+{
+  "chunk_id": 245,
+  "text": "You use body  copy  to accomplish  this second  objectiveperhaps a lot of it, perhaps very little. In either case, we've examined the three interlocking paths by  which this effective demand  is created: first, the intensification of desire; then the creation  of  an  acceptable  product  personality-  or  role  with  which\nthe prospect  will  want  to identify; and  then the rather  abstract structure underlying  your copy  arrangement  that  produces believability of  vour story.\nSo  now  we  Ye  seen  how  to  reach  out  to  your  prospects  mind on all three emotional lex-els: Desire  .  .  .  Identification  .  .  .  and Belieyabilirv.\nNow,  as  our  last  problem, we  have  to  put  all  tliese  elements together. We  haxe  to  take  all  these  promises,  these  images,  these devices,  these  structures-and  weave  them  together  into  one  co­ hesive unit, that  holds  your  prospect's attention from  beginning to  end.\nIn  other  words,  having  broken  down  the  ad  to  analyze  the elements  that  make  it  work-we  now  have  to  deal  with  the  re­ verse  problem:  tying  it  together  once  again.\nWe have several  additional  devices  that  help  us  do  this.  We  Ye already  touched  on  them  in  passing  in  previous  chapters.  Now let's  examine  them  more  closely  see  what  makes  them  operate. formalize  them  into  working  rules. Like  this:",
+  "enriched_text": "TO  THE  MAN  WHO  WILL  SETTLE  FOR  NOTHING LESS  THAN  THE  PRESIDENCY  OF  HIS  FIRM\nYou use body  copy  to accomplish  this second  objectiveperhaps a lot of it, perhaps very little. In either case, we've examined the three interlocking paths by  which this effective demand  is created: first, the intensification of desire; then the creation  of  an  acceptable  product  personality-  or  role  with  which\nthe prospect  will  want  to identify; and  then the rather  abstract structure underlying  your copy  arrangement  that  produces believability of  vour story.\nSo  now  we  Ye  seen  how  to  reach  out  to  your  prospects  mind on all three emotional lex-els: Desire  .  .  .  Identification  .  .  .  and Belieyabilirv.\nNow,  as  our  last  problem, we  have  to  put  all  tliese  elements together. We  haxe  to  take  all  these  promises,  these  images,  these devices,  these  structures-and  weave  them  together  into  one  co­ hesive unit, that  holds  your  prospect's attention from  beginning to  end.\nIn  other  words,  having  broken  down  the  ad  to  analyze  the elements  that  make  it  work-we  now  have  to  deal  with  the  re­ verse  problem:  tying  it  together  once  again.\nWe have several  additional  devices  that  help  us  do  this.  We  Ye already  touched  on  them  in  passing  in  previous  chapters.  Now let's  examine  them  more  closely  see  what  makes  them  operate. formalize  them  into  working  rules. Like  this:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1972",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 207,
+            "bbox": {
+              "l": 158.4,
+              "t": 254.50998291015628,
+              "r": 469.3243500000002,
+              "b": 189.82998291015633,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              325
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1976",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 208,
+            "bbox": {
+              "l": 162.72,
+              "t": 683.8699829101563,
+              "r": 473.33574,
+              "b": 647.9899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              160
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1977",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 208,
+            "bbox": {
+              "l": 162.72,
+              "t": 640.9099829101564,
+              "r": 473.3264399999999,
+              "b": 605.5099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              162
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1978",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 208,
+            "bbox": {
+              "l": 161.52,
+              "t": 598.9099829101564,
+              "r": 472.91997000000003,
+              "b": 535.1899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              294
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1979",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 208,
+            "bbox": {
+              "l": 160.56,
+              "t": 528.1099829101563,
+              "r": 472.20536999999973,
+              "b": 491.7499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              188
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1980",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 208,
+            "bbox": {
+              "l": 160.32,
+              "t": 485.6299829101563,
+              "r": 471.4760400000005,
+              "b": 434.8699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              262
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "TO  THE  MAN  WHO  WILL  SETTLE  FOR  NOTHING LESS  THAN  THE  PRESIDENCY  OF  HIS  FIRM"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

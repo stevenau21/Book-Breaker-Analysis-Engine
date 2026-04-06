@@ -1,0 +1,151 @@
+{
+  "chunk_id": 185,
+  "text": "No  claim. No  promise-except  that  of  disclosure. But  here is an  implication  of  foul  plav,  which  echoed  the  existing  suspi­ cion  in  the  TV  owner  himself. Here  is  a  crystallization  and  out­ right  expression  that  the  average  owner  felt  toward  being  taken. Facts  have  been  withheld.  This  is  something  he  can  agree  with!\nThus,  having  achieved  its first  acceptance  by  its  suspicionheadline, the ad  reinforces that effect by  an inclusion-question. It  asks  a  questions  which,  in form, seems  to  limit  the  market;  but which,  in content, actually  assures  the  correct  answer  by  the  over­ whelming  majority  of  it:\n\"Was  i/our  set  purchased  after  the  spring  of  1947?\"\n95%  of television  owners  would  answer  Yes.  Thus  the  ad  has built  two  acceptances  in  its  first  two  sentences. It  has  started  a Habit  of  Agreement  in  its  reader.  It  now  exploits  that  agreement by  making  its  first  definite  promise  in the  third  sentence:\n\"Then here is the  full, uncensored  stonj of  how yon can avoid  those $15-$20  repair  bills -avoid  those  $30-$60 a year  service  fees -and  still get the perfect, movie-clear pictures you've dreamed  about!\"",
+  "enriched_text": "\"WHY HAVEN'T TV OWNERS  BEEN  TOLD THESE FACTS?\"\nNo  claim. No  promise-except  that  of  disclosure. But  here is an  implication  of  foul  plav,  which  echoed  the  existing  suspi­ cion  in  the  TV  owner  himself. Here  is  a  crystallization  and  out­ right  expression  that  the  average  owner  felt  toward  being  taken. Facts  have  been  withheld.  This  is  something  he  can  agree  with!\nThus,  having  achieved  its first  acceptance  by  its  suspicionheadline, the ad  reinforces that effect by  an inclusion-question. It  asks  a  questions  which,  in form, seems  to  limit  the  market;  but which,  in content, actually  assures  the  correct  answer  by  the  over­ whelming  majority  of  it:\n\"Was  i/our  set  purchased  after  the  spring  of  1947?\"\n95%  of television  owners  would  answer  Yes.  Thus  the  ad  has built  two  acceptances  in  its  first  two  sentences. It  has  started  a Habit  of  Agreement  in  its  reader.  It  now  exploits  that  agreement by  making  its  first  definite  promise  in the  third  sentence:\n\"Then here is the  full, uncensored  stonj of  how yon can avoid  those $15-$20  repair  bills -avoid  those  $30-$60 a year  service  fees -and  still get the perfect, movie-clear pictures you've dreamed  about!\"",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1399",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 151,
+            "bbox": {
+              "l": 173.76,
+              "t": 678.8299829101563,
+              "r": 485.01543,
+              "b": 613.1899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              358
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1400",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 151,
+            "bbox": {
+              "l": 173.04,
+              "t": 608.0299829101564,
+              "r": 484.61858999999976,
+              "b": 542.3899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              314
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1401",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 151,
+            "bbox": {
+              "l": 220.08,
+              "t": 532.1899829101563,
+              "r": 454.3209299999999,
+              "b": 523.1899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              59
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1402",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 151,
+            "bbox": {
+              "l": 173.04,
+              "t": 511.3099829101563,
+              "r": 484.4157899999999,
+              "b": 459.8299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              287
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1403",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 151,
+            "bbox": {
+              "l": 196.32,
+              "t": 449.14998291015627,
+              "r": 460.46373000000017,
+              "b": 404.14998291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              213
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "\"WHY HAVEN'T TV OWNERS  BEEN  TOLD THESE FACTS?\""
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

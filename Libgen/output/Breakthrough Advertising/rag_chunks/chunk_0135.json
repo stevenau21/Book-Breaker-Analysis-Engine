@@ -1,0 +1,203 @@
+{
+  "chunk_id": 135,
+  "text": "8. Each  new  approach  suggests  others. The  competition can be carried into contrast. The disadvantages of  the old product or service can he laid  side by side with the  advantages of  the  new -throwing these advantages into sharp relief. Here, as one ex­ ample,  is  a  brief,  three-sentence  passage  from  a  book-club  radio commercial  that  establishes  the  difference  between  random  buy­ ing  and  book-club  savings  indelibly  on  the  listener's  mind:\n2. .  .  .  Yes! While vour friends were paying $3.95 for their copies  of  Frank  Yerbv's  run-away  best  seller, The  Golden Hawk, Dollar  Book  Club  members  were  getting  the  same exact  book  for  only  99c  ·  While  your  friends  were  paying $4.95 for  John  O'Hara's  flaming  new  thriller,  A Rage  to Live, Dollar  Book  Club  members  were  getting  the  same exact  book  for  only  99c 1 .  And  while  your  friends  were  pay­ ing  $5.95  for  Thomas  B.  Costain's  towering  new  triumph. High Toicers, Dollar  Book  Club  members  were  enjoying exactly  the  same  book-for only 990! · · ·\nOr,  as  another  example,  here  is  a  passage  from  a  direct  mail piece  selling  a  Fuel  Reclaimer-a  device  for  the  engine  of  your car  that  feeds  escaping  crankcase  gases  back  into  your  carburetor:\n.  .  . This  device  uses  the  suction-power  of  your  own motor to  scoop up that  smoke.  And then-in  one  of the  most brilliant  ideas  in  engineering  history-it  destroys  that  smoke\nby  feeding  it  back  into  your  engine,  where  it  is  burned  up again  as  a  continuous,  extra  flow  of fuel!\nThink  of  it! Instead  of  polluted  oil,  polluted  engine, polluted  air-vou  get  a  constant  stream  of  extra  gasoline flowing  into  your  engine,  almost  as  though  vou  had  a  free, second  gas  tank  connected  to  vour  car!\nInstead of one breakdown  after  another, one more repair  bill  after  another,  each  more  expensive  than  before you  get  young-car  power,  young-car  economy, voung-car resistance  to  repair bills,  because  the  deadlv  sludge-causers, acid-causers,  filth-causers that  used  to ruin  vour  car, are now  being  burned  up  as  fuel  in  vour  engine!.  .  ,  .",
+  "enriched_text": "Compare,  Contrast,  Prove  Superiority\n8. Each  new  approach  suggests  others. The  competition can be carried into contrast. The disadvantages of  the old product or service can he laid  side by side with the  advantages of  the  new -throwing these advantages into sharp relief. Here, as one ex­ ample,  is  a  brief,  three-sentence  passage  from  a  book-club  radio commercial  that  establishes  the  difference  between  random  buy­ ing  and  book-club  savings  indelibly  on  the  listener's  mind:\n2. .  .  .  Yes! While vour friends were paying $3.95 for their copies  of  Frank  Yerbv's  run-away  best  seller, The  Golden Hawk, Dollar  Book  Club  members  were  getting  the  same exact  book  for  only  99c  ·  While  your  friends  were  paying $4.95 for  John  O'Hara's  flaming  new  thriller,  A Rage  to Live, Dollar  Book  Club  members  were  getting  the  same exact  book  for  only  99c 1 .  And  while  your  friends  were  pay­ ing  $5.95  for  Thomas  B.  Costain's  towering  new  triumph. High Toicers, Dollar  Book  Club  members  were  enjoying exactly  the  same  book-for only 990! · · ·\nOr,  as  another  example,  here  is  a  passage  from  a  direct  mail piece  selling  a  Fuel  Reclaimer-a  device  for  the  engine  of  your car  that  feeds  escaping  crankcase  gases  back  into  your  carburetor:\n.  .  . This  device  uses  the  suction-power  of  your  own motor to  scoop up that  smoke.  And then-in  one  of the  most brilliant  ideas  in  engineering  history-it  destroys  that  smoke\nby  feeding  it  back  into  your  engine,  where  it  is  burned  up again  as  a  continuous,  extra  flow  of fuel!\nThink  of  it! Instead  of  polluted  oil,  polluted  engine, polluted  air-vou  get  a  constant  stream  of  extra  gasoline flowing  into  your  engine,  almost  as  though  vou  had  a  free, second  gas  tank  connected  to  vour  car!\nInstead of one breakdown  after  another, one more repair  bill  after  another,  each  more  expensive  than  before you  get  young-car  power,  young-car  economy, voung-car resistance  to  repair bills,  because  the  deadlv  sludge-causers, acid-causers,  filth-causers that  used  to ruin  vour  car, are now  being  burned  up  as  fuel  in  vour  engine!.  .  ,  .",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/993",
+        "parent": {
+          "cref": "#/groups/36"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 105,
+            "bbox": {
+              "l": 147.6,
+              "t": 542.0299829101564,
+              "r": 459.5219699999994,
+              "b": 448.0699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              472
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/994",
+        "parent": {
+          "cref": "#/groups/36"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 105,
+            "bbox": {
+              "l": 172.8,
+              "t": 428.9899829101563,
+              "r": 436.8239399999999,
+              "b": 309.82998291015633,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              612
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/995",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 105,
+            "bbox": {
+              "l": 149.76,
+              "t": 289.06998291015634,
+              "r": 460.97583000000003,
+              "b": 251.7499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              220
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/996",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 105,
+            "bbox": {
+              "l": 174.24,
+              "t": 232.90998291015626,
+              "r": 437.6296199999997,
+              "b": 199.42998291015624,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              194
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/999",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 106,
+            "bbox": {
+              "l": 182.4,
+              "t": 692.2699829101564,
+              "r": 445.6093200000001,
+              "b": 671.5099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              118
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1000",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 106,
+            "bbox": {
+              "l": 181.68,
+              "t": 667.5499829101564,
+              "r": 445.0813799999999,
+              "b": 622.5499829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              240
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1001",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 106,
+            "bbox": {
+              "l": 180.48,
+              "t": 619.0699829101563,
+              "r": 444.3626700000003,
+              "b": 550.0699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              372
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Compare,  Contrast,  Prove  Superiority"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

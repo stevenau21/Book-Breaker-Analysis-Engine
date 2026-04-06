@@ -1,0 +1,425 @@
+{
+  "chunk_id": 11,
+  "text": "Now.  ONCE  AGAIN,  what  we  do  with  these  wordparts  -  these  Picture  Words  and  Connecting  Words  - is  this: We  put  them  together.\nWe  put  them  together  into those  larger  units  of  thought  that\nWe  put  them  together  to  tell  other  people  our  thoughts.\nwe  call  sentences.\nWe  have  three  steps:  First,  we  have  the  word-parts  themselves.  Then  we  string  those  word-parts  together  to  form  larger units  of  thought  called  sentences, And  then  we  string  these sentences  together  to  form  even  larger  units  of  thought  called communications  ---  stories, or explanations, or business  reports,  or  poems. . :\nThus,  by  building  words  into  sentences,  and  sentences  into stories,  we  share  our  thoughts  with  other  people.\nIn  the  last  chapter,  we  examined  the  first  step  -~  the  wordparts  themselves.  In  this  chapter  and  the  next,  we're  going  to examine  the  second  step  -  building  these  word-parts  into  a single  sentence.  And  then,  starting  in  Chapter  4,  we're  going to  examine  the  final  step  -  stringing  those  sentences  together so  that  they  make  sense.  So  that  other  people  understand  them. Share  them.  Act  on  them.\nThis  is all  there  is  to  grammar,  or  writing, or  communication.  This  is  how  we  tell  other  people  our  thoughts.\nSo we  are now  on  the second  step.  We are  now  about  to take our  two  kinds  of  words, and  use them  to  build  our  next larger  unit  of  thought,  the  sentence.\nOnce again, you are trying to tell  someone else your thoughts. But  you can't tell him  all of  your  thoughts  at  one time.  There  are  simply  too  many  of  them.  So  you  tell  them  to him  thought  by  thought.\nNow,  what  is  this  sentence?  It  is  simply as  much  of your  thought as  you  can  effectively  give  the  other  person  at  one time. So  that  he can  understand  this  part  of your  thought  the  moment  he  hears  it. And  then  pass  on  to the  next.\nAnd  each  of  these  individual  thoughts  is  a  sentence.\nYou  choose  your  Pictures.  And  you  choose  your  Connections. And  you  put  them  together, to make  as  much  of  a thought  as  you believe  the  other  person  can  understand  at  one  time.\nYou  choose  these  sentences,  one  by  one.  You  compose  them, one  by  one.  You  make  them  up,  out  of  the  Picture  Words  and the  Connecting  Words  that  you  have  on  hand.\nAnd  then  you  pause.  You  pause  for  a  second, to  let  her  absorb this one  thought  before  you  go  on  to  the  next.",
+  "enriched_text": "How  to  Put  These Two  Word-Parts  Together to  Write  a  Single  Sentence\nNow.  ONCE  AGAIN,  what  we  do  with  these  wordparts  -  these  Picture  Words  and  Connecting  Words  - is  this: We  put  them  together.\nWe  put  them  together  into those  larger  units  of  thought  that\nWe  put  them  together  to  tell  other  people  our  thoughts.\nwe  call  sentences.\nWe  have  three  steps:  First,  we  have  the  word-parts  themselves.  Then  we  string  those  word-parts  together  to  form  larger units  of  thought  called  sentences, And  then  we  string  these sentences  together  to  form  even  larger  units  of  thought  called communications  ---  stories, or explanations, or business  reports,  or  poems. . :\nThus,  by  building  words  into  sentences,  and  sentences  into stories,  we  share  our  thoughts  with  other  people.\nIn  the  last  chapter,  we  examined  the  first  step  -~  the  wordparts  themselves.  In  this  chapter  and  the  next,  we're  going  to examine  the  second  step  -  building  these  word-parts  into  a single  sentence.  And  then,  starting  in  Chapter  4,  we're  going to  examine  the  final  step  -  stringing  those  sentences  together so  that  they  make  sense.  So  that  other  people  understand  them. Share  them.  Act  on  them.\nThis  is all  there  is  to  grammar,  or  writing, or  communication.  This  is  how  we  tell  other  people  our  thoughts.\nSo we  are now  on  the second  step.  We are  now  about  to take our  two  kinds  of  words, and  use them  to  build  our  next larger  unit  of  thought,  the  sentence.\nOnce again, you are trying to tell  someone else your thoughts. But  you can't tell him  all of  your  thoughts  at  one time.  There  are  simply  too  many  of  them.  So  you  tell  them  to him  thought  by  thought.\nNow,  what  is  this  sentence?  It  is  simply as  much  of your  thought as  you  can  effectively  give  the  other  person  at  one time. So  that  he can  understand  this  part  of your  thought  the  moment  he  hears  it. And  then  pass  on  to the  next.\nAnd  each  of  these  individual  thoughts  is  a  sentence.\nYou  choose  your  Pictures.  And  you  choose  your  Connections. And  you  put  them  together, to make  as  much  of  a thought  as  you believe  the  other  person  can  understand  at  one  time.\nYou  choose  these  sentences,  one  by  one.  You  compose  them, one  by  one.  You  make  them  up,  out  of  the  Picture  Words  and the  Connecting  Words  that  you  have  on  hand.\nAnd  then  you  pause.  You  pause  for  a  second, to  let  her  absorb this one  thought  before  you  go  on  to  the  next.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/301",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 19,
+            "bbox": {
+              "l": 40.32736511999993,
+              "t": 331.41361178312496,
+              "r": 348.08729511999985,
+              "b": 289.788410583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              144
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/302",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 19,
+            "bbox": {
+              "l": 51.83228511999999,
+              "t": 276.76050508312505,
+              "r": 348.5442301199999,
+              "b": 262.66028058312514,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              69
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/303",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 19,
+            "bbox": {
+              "l": 52.31669011999994,
+              "t": 290.7176775831254,
+              "r": 335.10861012000015,
+              "b": 276.58205058312507,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              64
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/304",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 19,
+            "bbox": {
+              "l": 40.30856512000005,
+              "t": 262.1853257331253,
+              "r": 123.17560012000001,
+              "b": 248.74631558312512,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/305",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 19,
+            "bbox": {
+              "l": 40.288155119999864,
+              "t": 249.2019593831252,
+              "r": 348.5290601200001,
+              "b": 166.29228558312502,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              361
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/306",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 19,
+            "bbox": {
+              "l": 51.792080119999895,
+              "t": 165.9257215831251,
+              "r": 347.54166511999983,
+              "b": 152.49832558312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              66
+            ]
+          },
+          {
+            "page_no": 19,
+            "bbox": {
+              "l": 40.266360119999916,
+              "t": 152.0869497831248,
+              "r": 287.05498512,
+              "b": 138.584350583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              67,
+              123
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/307",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 19,
+            "bbox": {
+              "l": 40.23076511999992,
+              "t": 137.15397558312503,
+              "r": 348.4794701200001,
+              "b": 42.462186883125014,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              455
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/308",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 19,
+            "bbox": {
+              "l": 39.73915511999994,
+              "t": 41.877386383124986,
+              "r": 347.4948501199999,
+              "b": 14.576398433125632,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              126
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/311",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 21,
+            "bbox": {
+              "l": 87.59435199999997,
+              "t": 528.639975583125,
+              "r": 393.5675939999999,
+              "b": 486.190277783125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              173
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/312",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 21,
+            "bbox": {
+              "l": 83.26907799999995,
+              "t": 432.63188558312504,
+              "r": 391.64231,
+              "b": 376.23924824312496,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              220
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/313",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 21,
+            "bbox": {
+              "l": 85.67061799999989,
+              "t": 487.835211583125,
+              "r": 393.0865719999999,
+              "b": 432.101967623125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              264
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/314",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 21,
+            "bbox": {
+              "l": 96.23178999999989,
+              "t": 376.667971583125,
+              "r": 356.10688000000005,
+              "b": 360.8430399831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              60
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/315",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 21,
+            "bbox": {
+              "l": 82.31080999999976,
+              "t": 321.22126758312487,
+              "r": 388.269254,
+              "b": 278.23802742312455,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              200
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/316",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 21,
+            "bbox": {
+              "l": 83.75008799999979,
+              "t": 363.74696158312497,
+              "r": 389.72257999999977,
+              "b": 319.7747874231248,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              188
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/317",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 21,
+            "bbox": {
+              "l": 81.82875399999986,
+              "t": 280.45553158312464,
+              "r": 387.80136199999987,
+              "b": 250.37083990312465,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              127
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How  to  Put  These Two  Word-Parts  Together to  Write  a  Single  Sentence"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

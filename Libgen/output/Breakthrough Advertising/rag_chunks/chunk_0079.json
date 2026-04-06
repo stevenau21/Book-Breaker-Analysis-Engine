@@ -1,0 +1,177 @@
+{
+  "chunk_id": 79,
+  "text": "At  this  point,  your  market  has  entered  into  its  Third  Stage of Sophistication.  Your prospects  have  now heard  all  the  claimsall  the  extremes.  Perhaps  they have  even bought  one  or two  com­ petitive  products. Every  time  they  open  a  newspaper,  another similar  headline  screams  out  at  them. How  are  they  to  distin­ guish  one  product from  the  mass?  How  do  you  break  through  to reach  them?\nOne  factor  is  vital  here.  That  is the  restorative  power of  the market you  are  dealing with.  It  may be  a  market  based  on  a  con­ stantly recurring mass instinct,  such as  reducing.  It may be  a mar­ ket  based  on  an  unsolved  technological  problem,  such  as  spark plug  replacement.  It  may  be  a  market  that  periodically wishes  to renew or improve  its  purchases,  such  as  cars,  homes,  appliances.\nIn  all  these  cases,  the  desire  never  fades;  the  market  continuallv  renews  itself.  New  prospects  come  into  the  market.  Old customers  become  dissatisfied  with  their  old  purchases,  their  old solutions,  and  begin  to  look  again.  The  mass  desire-the  tremen­ dous  profit  potential-still  exists. But  it  cannot  be  tapped  by  the old,  simple  methods  any  longer.\nWomen  still  want  to  lose  weight.  But  by  now  they've  read dozens  of  ads  for  reducing  aids-all  promising  them  to  take  off 20,  30,  40  pounds  in  a  matter  of weeks.  They no  longer  fully be­ lieve them.  Perhaps the}' believe these ads so little that they won't even  try  a  new  product  at  all.  For  months,  even  years,  they  may simplv  accept  their  overweight  condition  as  \"something  that  just can't  be  helped.\"\nBut  the  desire  never  fades. The  dissatisfaction builds up, month  after  month.  Secretly,  perhaps  even  unconsciously,  these women  are  hoping  to  find  a new product-a new headline-that promises  them a  new  way  to  satisfy  that  age-old  desire.\nAnd  on  this  fundamental  fact,  we  build  our  strategy  for  sell­ ing  a  market  in  its  Third  Stage  of  Sophistication.",
+  "enriched_text": "The  Third  Stage  of  Sophistication\nAt  this  point,  your  market  has  entered  into  its  Third  Stage of Sophistication.  Your prospects  have  now heard  all  the  claimsall  the  extremes.  Perhaps  they have  even bought  one  or two  com­ petitive  products. Every  time  they  open  a  newspaper,  another similar  headline  screams  out  at  them. How  are  they  to  distin­ guish  one  product from  the  mass?  How  do  you  break  through  to reach  them?\nOne  factor  is  vital  here.  That  is the  restorative  power of  the market you  are  dealing with.  It  may be  a  market  based  on  a  con­ stantly recurring mass instinct,  such as  reducing.  It may be  a mar­ ket  based  on  an  unsolved  technological  problem,  such  as  spark plug  replacement.  It  may  be  a  market  that  periodically wishes  to renew or improve  its  purchases,  such  as  cars,  homes,  appliances.\nIn  all  these  cases,  the  desire  never  fades;  the  market  continuallv  renews  itself.  New  prospects  come  into  the  market.  Old customers  become  dissatisfied  with  their  old  purchases,  their  old solutions,  and  begin  to  look  again.  The  mass  desire-the  tremen­ dous  profit  potential-still  exists. But  it  cannot  be  tapped  by  the old,  simple  methods  any  longer.\nWomen  still  want  to  lose  weight.  But  by  now  they've  read dozens  of  ads  for  reducing  aids-all  promising  them  to  take  off 20,  30,  40  pounds  in  a  matter  of weeks.  They no  longer  fully be­ lieve them.  Perhaps the}' believe these ads so little that they won't even  try  a  new  product  at  all.  For  months,  even  years,  they  may simplv  accept  their  overweight  condition  as  \"something  that  just can't  be  helped.\"\nBut  the  desire  never  fades. The  dissatisfaction builds up, month  after  month.  Secretly,  perhaps  even  unconsciously,  these women  are  hoping  to  find  a new product-a new headline-that promises  them a  new  way  to  satisfy  that  age-old  desire.\nAnd  on  this  fundamental  fact,  we  build  our  strategy  for  sell­ ing  a  market  in  its  Third  Stage  of  Sophistication.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/560",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 57,
+            "bbox": {
+              "l": 141.6,
+              "t": 611.3529829101564,
+              "r": 453.3747599999998,
+              "b": 516.4929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              433
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/561",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 57,
+            "bbox": {
+              "l": 142.32,
+              "t": 512.2329829101564,
+              "r": 454.0422900000001,
+              "b": 431.5329829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              434
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/562",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 57,
+            "bbox": {
+              "l": 142.8,
+              "t": 427.27298291015626,
+              "r": 454.1322300000004,
+              "b": 346.57298291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              399
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/563",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 57,
+            "bbox": {
+              "l": 143.28,
+              "t": 342.07298291015627,
+              "r": 454.7047200000001,
+              "b": 247.21298291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              454
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/564",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 57,
+            "bbox": {
+              "l": 143.76,
+              "t": 242.95298291015627,
+              "r": 454.96040999999974,
+              "b": 190.57298291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              261
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/567",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 58,
+            "bbox": {
+              "l": 166.56,
+              "t": 682.3929829101563,
+              "r": 475.6241699999999,
+              "b": 658.5729829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              130
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The  Third  Stage  of  Sophistication"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "chunk_id": 229,
+  "text": "- A fire  injector  never  needs  cleaning  or  setting. It  ac­ tually-  \"breaks  in\"  and  becomes  more  efficient  with  use.  It will  actually  outlast  your  car,  delivering  maximum  efficiency without  servicing  or  replacement.\n- A spark  plug  gives  you a  thin  skimpy  spark that  ac­ tually  blows  out  under  pressure  of  less  than  120  pounds.\n- A  fire  injector  gives  you  a  heavy  powerful  flame that will  not  blow  out  at  pressures  far  heavier  than  those  cre­ ated  bv  even  the  highest  compression  engine.  .  .  .\n- With ordinary  spark plugs you are using, or  should he  using  premium  gas which  costs  from  4  to  8  cents  more than ordinary  gas, and  despite this  you're getting  ineffi­ cient,  wasteful  gas  consumption.\n- With  fire injectors  regular  gas  will  give  you up  to  8 more  gas  miles  per  gallon,  up  to  31  more  horsepower, plus easier  starting  in  all  weather. Add  these  savings  together and  see  for  yourself  whv  I  sav  that  fire  injectors  will  pay for  themselves  every  single  month  that  you  drive  your  car.\n- Ordinary  spark  plugs have to he replaced regularly. In  some  of  the  new  high-compression  cars,  a  set  of  plugs will  burn  up  in  a  couple  of  months.\n- Afire injector  installation is  guaranteed for  the  life of your  car  without  cleaning, servicing, or  replacing.\n- These  are  some  of the  reasons  that  the U.S.  Air  Force pays premium prices for surface supported injectors for their  aircraft and  why  vou  will ultimately  find fire  injec­ tors  in  all  automobiles. . .  .",
+  "enriched_text": "MECHANICS  AND  ENGINEERS READ  THIS  CAREFULLY\n- A fire  injector  never  needs  cleaning  or  setting. It  ac­ tually-  \"breaks  in\"  and  becomes  more  efficient  with  use.  It will  actually  outlast  your  car,  delivering  maximum  efficiency without  servicing  or  replacement.\n- A spark  plug  gives  you a  thin  skimpy  spark that  ac­ tually  blows  out  under  pressure  of  less  than  120  pounds.\n- A  fire  injector  gives  you  a  heavy  powerful  flame that will  not  blow  out  at  pressures  far  heavier  than  those  cre­ ated  bv  even  the  highest  compression  engine.  .  .  .\n- With ordinary  spark plugs you are using, or  should he  using  premium  gas which  costs  from  4  to  8  cents  more than ordinary  gas, and  despite this  you're getting  ineffi­ cient,  wasteful  gas  consumption.\n- With  fire injectors  regular  gas  will  give  you up  to  8 more  gas  miles  per  gallon,  up  to  31  more  horsepower, plus easier  starting  in  all  weather. Add  these  savings  together and  see  for  yourself  whv  I  sav  that  fire  injectors  will  pay for  themselves  every  single  month  that  you  drive  your  car.\n- Ordinary  spark  plugs have to he replaced regularly. In  some  of  the  new  high-compression  cars,  a  set  of  plugs will  burn  up  in  a  couple  of  months.\n- Afire injector  installation is  guaranteed for  the  life of your  car  without  cleaning, servicing, or  replacing.\n- These  are  some  of the  reasons  that  the U.S.  Air  Force pays premium prices for surface supported injectors for their  aircraft and  why  vou  will ultimately  find fire  injec­ tors  in  all  automobiles. . .  .",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1815",
+        "parent": {
+          "cref": "#/groups/54"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 191,
+            "bbox": {
+              "l": 190.56,
+              "t": 618.1099829101563,
+              "r": 454.21383000000014,
+              "b": 573.1099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              237
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1816",
+        "parent": {
+          "cref": "#/groups/54"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 191,
+            "bbox": {
+              "l": 191.04,
+              "t": 569.3899829101563,
+              "r": 451.66856999999993,
+              "b": 548.3899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              124
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1817",
+        "parent": {
+          "cref": "#/groups/54"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 191,
+            "bbox": {
+              "l": 191.04,
+              "t": 545.1499829101564,
+              "r": 453.64758,
+              "b": 512.1499829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              190
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1818",
+        "parent": {
+          "cref": "#/groups/54"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 191,
+            "bbox": {
+              "l": 190.8,
+              "t": 509.14998291015627,
+              "r": 454.2033599999999,
+              "b": 464.14998291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              217
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1819",
+        "parent": {
+          "cref": "#/groups/54"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 191,
+            "bbox": {
+              "l": 191.52,
+              "t": 460.4299829101563,
+              "r": 454.69212000000033,
+              "b": 403.4299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              333
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1820",
+        "parent": {
+          "cref": "#/groups/54"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 191,
+            "bbox": {
+              "l": 191.28,
+              "t": 400.1899829101563,
+              "r": 454.50203999999957,
+              "b": 367.1899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              163
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1821",
+        "parent": {
+          "cref": "#/groups/54"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 191,
+            "bbox": {
+              "l": 191.76,
+              "t": 363.22998291015625,
+              "r": 454.38498000000016,
+              "b": 342.22998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              117
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1822",
+        "parent": {
+          "cref": "#/groups/54"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 191,
+            "bbox": {
+              "l": 191.28,
+              "t": 339.22998291015625,
+              "r": 454.95560999999987,
+              "b": 294.2299829101562,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              218
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "MECHANICS  AND  ENGINEERS READ  THIS  CAREFULLY"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,687 @@
+{
+  "chunk_id": 207,
+  "text": "'Bride:  A  woman  with  a  fine  prospect  of happiness  behind  her.'\n~~  A.  Bierce\nThis  contradiction  is  perfectly  logical,  and  totally  unexpected.  The  reader,  therefore,  can  have  no  complaint.  He was  fooled  here  by  nothing  more  than  his  own  preconceptions.\nEvery  time you learn of  such preconceptions  in your audience, you have a tool to trick  them, educate  them, shock  them,  amuse  them  in  a  way  that  would  not  be  possible  without  such  preconceptions.\n.\n'The first  and  worst  of all frauds  is to  cheat  oneself. All  sin is  easy  after  that.'\n--~  J. Bailey\nA  slight  modification of  this  category.  The  word  'sin' does  not quite come  at  the end  of  the epigram.  What  it does  come  after  -  the  first  sentence  - is  easily  accepted, and thus sets up  the  punch  of  all that is to follow. This statement  might  therefore have been more  powerful  if the  second  sentence  were  restructured:\n'After  that, all  sin is  easy.'\nHere  are  some  others:\n'Golden  shackles  are  far  worse  than  iron  ones,' ~~  M.  Gandhi\n'There  is  no  more  miserable  human  being  than  one  in whom  nothing  is  habitual  but  indecision.'\n-  W.  James\nA  more  erudite,  and  therefore  softer,  use  of  this  structure. It  is  especially  useful  when  sprinkled  throughout  a long  paper,  to  relieve  the  weight  of  fact  contained  in  it.  It obtains a wry  smile as the reader follows you along, through  page  after  page  of  intense  logic.  -\n'Tam free  of all  prejudice. I  hate  everyone  equally.' --  W.  C.  Fields\nBut  it hits  us  over  the head  like  a  hammer,  using  our  preconceptions  to  beat  us into  the  ground.\nThe  statement  is  perfectly  true.\n'Now  is  the  time for  all  good  men fo  come  to  the  aid  of themselves,'\nThis  is  the  restating  of  a  common  statement  to  express\nIncidentally, are you beginning  to\n-  F.  Nelson its  opposite  thought.  All  is  fine, as  we  have  seen  before, until  the  closing  word.\nsee  the  immense power  of  these  techniques,  in  these  repeated  examples?\n'In  matters  of conscience,\n-  M.  Gandhi the  law  of  the  majority  has  no  place.'",
+  "enriched_text": "Tools  that  Let  You Build  Implication into Your  Sentences\n'Bride:  A  woman  with  a  fine  prospect  of happiness  behind  her.'\n~~  A.  Bierce\nThis  contradiction  is  perfectly  logical,  and  totally  unexpected.  The  reader,  therefore,  can  have  no  complaint.  He was  fooled  here  by  nothing  more  than  his  own  preconceptions.\nEvery  time you learn of  such preconceptions  in your audience, you have a tool to trick  them, educate  them, shock  them,  amuse  them  in  a  way  that  would  not  be  possible  without  such  preconceptions.\n.\n'The first  and  worst  of all frauds  is to  cheat  oneself. All  sin is  easy  after  that.'\n--~  J. Bailey\nA  slight  modification of  this  category.  The  word  'sin' does  not quite come  at  the end  of  the epigram.  What  it does  come  after  -  the  first  sentence  - is  easily  accepted, and thus sets up  the  punch  of  all that is to follow. This statement  might  therefore have been more  powerful  if the  second  sentence  were  restructured:\n'After  that, all  sin is  easy.'\nHere  are  some  others:\n'Golden  shackles  are  far  worse  than  iron  ones,' ~~  M.  Gandhi\n'There  is  no  more  miserable  human  being  than  one  in whom  nothing  is  habitual  but  indecision.'\n-  W.  James\nA  more  erudite,  and  therefore  softer,  use  of  this  structure. It  is  especially  useful  when  sprinkled  throughout  a long  paper,  to  relieve  the  weight  of  fact  contained  in  it.  It obtains a wry  smile as the reader follows you along, through  page  after  page  of  intense  logic.  -\n'Tam free  of all  prejudice. I  hate  everyone  equally.' --  W.  C.  Fields\nBut  it hits  us  over  the head  like  a  hammer,  using  our  preconceptions  to  beat  us into  the  ground.\nThe  statement  is  perfectly  true.\n'Now  is  the  time for  all  good  men fo  come  to  the  aid  of themselves,'\nThis  is  the  restating  of  a  common  statement  to  express\nIncidentally, are you beginning  to\n-  F.  Nelson its  opposite  thought.  All  is  fine, as  we  have  seen  before, until  the  closing  word.\nsee  the  immense power  of  these  techniques,  in  these  repeated  examples?\n'In  matters  of conscience,\n-  M.  Gandhi the  law  of  the  majority  has  no  place.'",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/3961",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 272,
+            "bbox": {
+              "l": 121.05401712000004,
+              "t": 472.735722583125,
+              "r": 304.5101491200001,
+              "b": 444.79354408312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              71
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3962",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 272,
+            "bbox": {
+              "l": 243.2240331200001,
+              "t": 444.166223583125,
+              "r": 301.63257512,
+              "b": 431.4799393431249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3963",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 272,
+            "bbox": {
+              "l": 41.38874511999997,
+              "t": 428.03825658312496,
+              "r": 318.9176161199999,
+              "b": 375.39776558312496,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              198
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3964",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 272,
+            "bbox": {
+              "l": 52.916500119999924,
+              "t": 374.27588658312493,
+              "r": 318.93048512,
+              "b": 360.84539898312494,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              54
+            ]
+          },
+          {
+            "page_no": 272,
+            "bbox": {
+              "l": 40.92500411999992,
+              "t": 359.3508125831249,
+              "r": 317.49151411999975,
+              "b": 319.9363375831247,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              55,
+              213
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3965",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 272,
+            "bbox": {
+              "l": 64.40370012,
+              "t": 302.75982058312496,
+              "r": 64.94376012,
+              "b": 290.745420583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3966",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 272,
+            "bbox": {
+              "l": 65.83993012,
+              "t": 317.199975583125,
+              "r": 300.6277101199999,
+              "b": 289.3649957831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              94
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3967",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 272,
+            "bbox": {
+              "l": 245.60815511999994,
+              "t": 288.14445558312497,
+              "r": 300.62907012,
+              "b": 275.87665178312506,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3968",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 272,
+            "bbox": {
+              "l": 38.98369011999994,
+              "t": 272.518240583125,
+              "r": 317.44511511999985,
+              "b": 191.25644318312453,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              353
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3969",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 272,
+            "bbox": {
+              "l": 50.984400119999925,
+              "t": 189.96409558312484,
+              "r": 174.16584011999993,
+              "b": 177.26848698312506,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              33
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3970",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 272,
+            "bbox": {
+              "l": 50.02557511999992,
+              "t": 177.0035655831249,
+              "r": 158.32790012,
+              "b": 164.50335558312514,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              24
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3971",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 272,
+            "bbox": {
+              "l": 84.07996912000002,
+              "t": 160.719975583125,
+              "r": 299.1458651200001,
+              "b": 133.27379380312476,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              69
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3972",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 272,
+            "bbox": {
+              "l": 54.79994712000003,
+              "t": 127.07997558312502,
+              "r": 298.6930311200002,
+              "b": 100.47137750312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              107
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3973",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 272,
+            "bbox": {
+              "l": 236.00245112000007,
+              "t": 98.22973158312504,
+              "r": 297.7276111200002,
+              "b": 86.85100518312515,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3974",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 272,
+            "bbox": {
+              "l": 37.059610120000116,
+              "t": 83.39997558312496,
+              "r": 315.0508651200002,
+              "b": 16.272660833125087,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              306
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3977",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 273,
+            "bbox": {
+              "l": 233.999688,
+              "t": 550.959975583125,
+              "r": 356.02149599999984,
+              "b": 506.565653903125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              77
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3978",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 273,
+            "bbox": {
+              "l": 82.77855900000003,
+              "t": 504.441341583125,
+              "r": 372.84819999999996,
+              "b": 465.329168143125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              111
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3979",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 273,
+            "bbox": {
+              "l": 95.27970100000002,
+              "t": 508.239975583125,
+              "r": 255.93964000000005,
+              "b": 491.53868086312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              36
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3980",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 273,
+            "bbox": {
+              "l": 195.11974,
+              "t": 460.479975583125,
+              "r": 354.52711,
+              "b": 430.23441578312486,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              79
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3981",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 273,
+            "bbox": {
+              "l": 93.359727,
+              "t": 417.75997558312497,
+              "r": 370.4114799999998,
+              "b": 398.93462750312494,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              63
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3982",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 273,
+            "bbox": {
+              "l": 92.86958399999997,
+              "t": 375.26853358312496,
+              "r": 274.384641,
+              "b": 358.44345347312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              35
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3983",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 273,
+            "bbox": {
+              "l": 287.768,
+              "t": 430.928935583125,
+              "r": 353.08648999999986,
+              "b": 416.44470298312507,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              13
+            ]
+          },
+          {
+            "page_no": 273,
+            "bbox": {
+              "l": 80.86965199999997,
+              "t": 403.599759583125,
+              "r": 369.92844300000013,
+              "b": 373.9999932831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              14,
+              108
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3984",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 273,
+            "bbox": {
+              "l": 80.38490700000003,
+              "t": 371.349632583125,
+              "r": 369.922948,
+              "b": 342.5246825831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              79
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3985",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 273,
+            "bbox": {
+              "l": 231.11976000000004,
+              "t": 340.199975583125,
+              "r": 350.18379999999985,
+              "b": 325.811499583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              28
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3986",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 273,
+            "bbox": {
+              "l": 278.65344,
+              "t": 311.9229755831249,
+              "r": 350.69083,
+              "b": 297.36839058312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              13
+            ]
+          },
+          {
+            "page_no": 273,
+            "bbox": {
+              "l": 174.46992000000006,
+              "t": 327.98623558312494,
+              "r": 351.64648000000017,
+              "b": 311.4119003831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              14,
+              59
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Tools  that  Let  You Build  Implication into Your  Sentences"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

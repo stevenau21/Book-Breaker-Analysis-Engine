@@ -1,0 +1,177 @@
+{
+  "chunk_id": 189,
+  "text": "\"What TV Experts  Have  Learned  About  Your  Set!\" \"If  your set were properly cared  for -as these sets were  cared  for  in  these  tests-it  need  break  down  only  once during  the  entire year! In other  words, you may  actually have  to call in a repairman only once  during  the  entire year You  can  save  the  $30-$60 'service  fees  you  are  nowpaying-and  you  can  save  most  of the  SI OS 15  repair bills.\" \"If your set  was  properly  cared for.  if  can  actually  give you  perfect,  movie-clear  reception  the  other 364  days  a  year. to\n- It  can  give  you  this  perfect  reception without  special  'elec­ tronic  equipment-without  the help of  a repairman-up 100  miles away from  your  station.\"\nNotice  that  in  these  two  paragraphs,  the ad  returns to  the claims  made  in  the  third  sentence-repeats  them  almost  word  for word-and  then  gives  logical  proof, in logical form, for  each  of them.  As  we  have  pointed  out  before,  these  claims\"you  can  avoid those $15-420 repair bills-avoid those $30-$60 a year service\nfees -and  still get the perfect, movie-clear picture ijou've dreamed about!\" -were  stated  in  the  third  sentence  without  supporting  proof at  that  time;  but  with  strong  implication\"Here  is the  full, uncensored.  story  .  .  .\" -that  such  proof  would  follow.\nThat  proof is  now  submitted,  in  an  extremely  formal  and  log­ ical  structure.  Thus  the  ad  again  weaves  proof  into  promise-re­ peating  previous  claims  in  a  new  context  of  full  documentation, where  it  could  only  suggest  that  they  would  be  proven  before.\nNotice also that this logical proof\"If  your set were cared for. . . it need  break  down only once a year.  .  .  you need  call a repairman  only  once  a  year. . . you  save  the  service fees  and  most repair  bills.\" -is,  in  itself, solidly  grounded  in  the  test-proof  pre­ sented in the paragraphs before it\"being subjected to Break­ down tests  . . .  against almost every type of  viewing hazard  .  . . and produced perfect pictures, without breakdowns, for as much as  one  full  year\" Thus  a  chain  of  proof  upon  proof  is  constructedeach  new  statement  repeating  the  heart  of  the  proof  before  it.",
+  "enriched_text": "Goal Conclusions\n\"What TV Experts  Have  Learned  About  Your  Set!\" \"If  your set were properly cared  for -as these sets were  cared  for  in  these  tests-it  need  break  down  only  once during  the  entire year! In other  words, you may  actually have  to call in a repairman only once  during  the  entire year You  can  save  the  $30-$60 'service  fees  you  are  nowpaying-and  you  can  save  most  of the  SI OS 15  repair bills.\" \"If your set  was  properly  cared for.  if  can  actually  give you  perfect,  movie-clear  reception  the  other 364  days  a  year. to\n- It  can  give  you  this  perfect  reception without  special  'elec­ tronic  equipment-without  the help of  a repairman-up 100  miles away from  your  station.\"\nNotice  that  in  these  two  paragraphs,  the ad  returns to  the claims  made  in  the  third  sentence-repeats  them  almost  word  for word-and  then  gives  logical  proof, in logical form, for  each  of them.  As  we  have  pointed  out  before,  these  claims\"you  can  avoid those $15-420 repair bills-avoid those $30-$60 a year service\nfees -and  still get the perfect, movie-clear picture ijou've dreamed about!\" -were  stated  in  the  third  sentence  without  supporting  proof at  that  time;  but  with  strong  implication\"Here  is the  full, uncensored.  story  .  .  .\" -that  such  proof  would  follow.\nThat  proof is  now  submitted,  in  an  extremely  formal  and  log­ ical  structure.  Thus  the  ad  again  weaves  proof  into  promise-re­ peating  previous  claims  in  a  new  context  of  full  documentation, where  it  could  only  suggest  that  they  would  be  proven  before.\nNotice also that this logical proof\"If  your set were cared for. . . it need  break  down only once a year.  .  .  you need  call a repairman  only  once  a  year. . . you  save  the  service fees  and  most repair  bills.\" -is,  in  itself, solidly  grounded  in  the  test-proof  pre­ sented in the paragraphs before it\"being subjected to Break­ down tests  . . .  against almost every type of  viewing hazard  .  . . and produced perfect pictures, without breakdowns, for as much as  one  full  year\" Thus  a  chain  of  proof  upon  proof  is  constructedeach  new  statement  repeating  the  heart  of  the  proof  before  it.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1423",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 154,
+            "bbox": {
+              "l": 172.56,
+              "t": 411.9499829101563,
+              "r": 437.1219299999998,
+              "b": 282.9499829101562,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              563
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1424",
+        "parent": {
+          "cref": "#/groups/45"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 154,
+            "bbox": {
+              "l": 172.32,
+              "t": 303.9499829101562,
+              "r": 432.81318,
+              "b": 270.9499829101562,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              162
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1425",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 154,
+            "bbox": {
+              "l": 146.64,
+              "t": 256.66998291015625,
+              "r": 458.7612600000001,
+              "b": 191.9899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              344
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1427",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 155,
+            "bbox": {
+              "l": 163.44,
+              "t": 685.5499829101564,
+              "r": 475.97508000000005,
+              "b": 634.7899829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              277
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1428",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 155,
+            "bbox": {
+              "l": 165.36,
+              "t": 628.6699829101564,
+              "r": 476.7282899999998,
+              "b": 577.9099829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              287
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1429",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 155,
+            "bbox": {
+              "l": 163.44,
+              "t": 572.2699829101564,
+              "r": 476.6209499999994,
+              "b": 451.90998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              631
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Goal Conclusions"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

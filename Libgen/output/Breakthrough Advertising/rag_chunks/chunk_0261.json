@@ -1,0 +1,151 @@
+{
+  "chunk_id": 261,
+  "text": "An  ad  for  a  book  on  improving  the  power  of  vour  mind. Again the  promise-headline (A), intensified  by-this  time-an elaboration  of this  promise  (B).  (See  page  212.)\nNow,  using  its  first  transitional  sentence  (1),  the  ad  moves into  two  paragraphs  of negative  (C)  and  positive  (D)  redefinition. And  then,  with  a  single  transition-word {Simph/ -2),  again  elab­ orates  the  promise, making  it  stronger  and  stronger  and  more and more detailed,  and at the same time giving it the believabilitvtone  of  definition.\nThis definition-tone is unchanged  throughout (F),  where promise  is  again  interwoven  with  fact,  leading  immediately  into a  transition  (3)  in  which  the  tone  is  that  of  proof,  but  the  con­ tent  is  straight  promise  (G).\nThen  this  proof  is  connected  (4)  with  the  entire  promise catalog  (H)  which  fills  the  rest  of the  ad.\nThis  ad-enormously successful-is  one  of the  best  examples of interweaving we  have.  There  is  so  subtle  a  blending  here  of definition,  documentation  and  promise,  that  everv  word  of  the copy  soon  takes  on  the  aura  of pure  fact.",
+  "enriched_text": "Sample  Ad  #2\nAn  ad  for  a  book  on  improving  the  power  of  vour  mind. Again the  promise-headline (A), intensified  by-this  time-an elaboration  of this  promise  (B).  (See  page  212.)\nNow,  using  its  first  transitional  sentence  (1),  the  ad  moves into  two  paragraphs  of negative  (C)  and  positive  (D)  redefinition. And  then,  with  a  single  transition-word {Simph/ -2),  again  elab­ orates  the  promise, making  it  stronger  and  stronger  and  more and more detailed,  and at the same time giving it the believabilitvtone  of  definition.\nThis definition-tone is unchanged  throughout (F),  where promise  is  again  interwoven  with  fact,  leading  immediately  into a  transition  (3)  in  which  the  tone  is  that  of  proof,  but  the  con­ tent  is  straight  promise  (G).\nThen  this  proof  is  connected  (4)  with  the  entire  promise catalog  (H)  which  fills  the  rest  of the  ad.\nThis  ad-enormously successful-is  one  of the  best  examples of interweaving we  have.  There  is  so  subtle  a  blending  here  of definition,  documentation  and  promise,  that  everv  word  of  the copy  soon  takes  on  the  aura  of pure  fact.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2108",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 222,
+            "bbox": {
+              "l": 170.16,
+              "t": 586.3929829101563,
+              "r": 481.81442999999973,
+              "b": 548.6529829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              182
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2109",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 222,
+            "bbox": {
+              "l": 169.44,
+              "t": 543.4329829101563,
+              "r": 481.4223900000001,
+              "b": 463.9329829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              375
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2110",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 222,
+            "bbox": {
+              "l": 168.96,
+              "t": 458.71298291015626,
+              "r": 480.91989,
+              "b": 407.7729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              242
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2111",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 222,
+            "bbox": {
+              "l": 168.72,
+              "t": 402.07298291015627,
+              "r": 480.16116000000005,
+              "b": 378.4929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              116
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2112",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 222,
+            "bbox": {
+              "l": 168.24,
+              "t": 373.27298291015626,
+              "r": 479.9845199999999,
+              "b": 322.33298291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              253
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Sample  Ad  #2"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

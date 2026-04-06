@@ -1,0 +1,125 @@
+{
+  "chunk_id": 50,
+  "text": "Language,  like  the world  it reflects, is  adaptable. Its images, of course,  must  be  complete,  or  they can't  be  instantly  understood,  But a  complete  image  can  be  carried  best  in  one  case  with  the  actoraction  sequence  ...  and,  in  another,  without  it.\nIf it does, keep  it  -  whether  or  not  it has an actor-action sequence.\nThe  strategy  is  simple.  Write  the  sentence,  Read  its  images. See  if  each  one  of  them  forms  a  complete  image  in  your  own mind. .\nThe  important  thing  is  that  it  leaps the gap between  your mind  and  your  reader's  mind.  Everything  else  is  simply  a  tool for  doing  that.",
+  "enriched_text": "How  to  Build Understanding  into Every  Sentence  You  Use\nLanguage,  like  the world  it reflects, is  adaptable. Its images, of course,  must  be  complete,  or  they can't  be  instantly  understood,  But a  complete  image  can  be  carried  best  in  one  case  with  the  actoraction  sequence  ...  and,  in  another,  without  it.\nIf it does, keep  it  -  whether  or  not  it has an actor-action sequence.\nThe  strategy  is  simple.  Write  the  sentence,  Read  its  images. See  if  each  one  of  them  forms  a  complete  image  in  your  own mind. .\nThe  important  thing  is  that  it  leaps the gap between  your mind  and  your  reader's  mind.  Everything  else  is  simply  a  tool for  doing  that.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1091",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 73,
+            "bbox": {
+              "l": 38.13903200000012,
+              "t": 333.2583225831249,
+              "r": 340.56926400000003,
+              "b": 275.82998562312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              279
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1092",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 73,
+            "bbox": {
+              "l": 35.73470000000009,
+              "t": 237.96084458312492,
+              "r": 337.20387800000003,
+              "b": 210.68067618312477,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              75
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1093",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 73,
+            "bbox": {
+              "l": 31.892718000000077,
+              "t": 277.52822058312495,
+              "r": 338.14593400000007,
+              "b": 237.90440058312493,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              148
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1094",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 73,
+            "bbox": {
+              "l": 34.29273100000009,
+              "t": 209.59527658312476,
+              "r": 336.7037070000001,
+              "b": 169.2538721831247,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              154
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How  to  Build Understanding  into Every  Sentence  You  Use"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

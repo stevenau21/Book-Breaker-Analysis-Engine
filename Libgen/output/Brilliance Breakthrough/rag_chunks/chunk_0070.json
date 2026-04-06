@@ -1,0 +1,99 @@
+{
+  "chunk_id": 70,
+  "text": "We  now  have  the  first  rules  we need  to  do  this. Rules  that have taught  us  how  to  link  two  sentences together  in  complete understanding. Now  we  will go on, and learn  how  to write  as  clearly  and  as  simply  as  we  wish.  Or,  if  we  wish,  how to  write  with  symbolism  or  metaphor  or  wit.  And  how  to  gain emphasis  and  power  in  our  writing,  and  avoid  monotony.\nThe  rest  of  the  book  gives  you  these  guidelines.  You  provide the  images;  I  try  to  give  you  the  best  way  to  get  them  across.\nHow  To  Link  Your  Sentences  Together 95",
+  "enriched_text": "Or:\nWe  now  have  the  first  rules  we need  to  do  this. Rules  that have taught  us  how  to  link  two  sentences together  in  complete understanding. Now  we  will go on, and learn  how  to write  as  clearly  and  as  simply  as  we  wish.  Or,  if  we  wish,  how to  write  with  symbolism  or  metaphor  or  wit.  And  how  to  gain emphasis  and  power  in  our  writing,  and  avoid  monotony.\nThe  rest  of  the  book  gives  you  these  guidelines.  You  provide the  images;  I  try  to  give  you  the  best  way  to  get  them  across.\nHow  To  Link  Your  Sentences  Together 95",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1384",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 95,
+            "bbox": {
+              "l": 49.45630700000001,
+              "t": 333.32581388312497,
+              "r": 349.53854099999995,
+              "b": 246.76794258312498,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              403
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1385",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 95,
+            "bbox": {
+              "l": 50.90755499999998,
+              "t": 225.4943918631251,
+              "r": 350.26324699999986,
+              "b": 192.75429258312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              146
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1386",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 96,
+            "bbox": {
+              "l": 13.999995120000005,
+              "t": 591.5199755831251,
+              "r": 361.51997512,
+              "b": 543.228975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              43
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Or:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

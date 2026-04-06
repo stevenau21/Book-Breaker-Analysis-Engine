@@ -1,0 +1,531 @@
+{
+  "chunk_id": 149,
+  "text": "A  condensing  Connector  may  be  too  far  separated  from  its prime image, and therefore  not  show clearly  enough that it refers  back  to  that  image.\nFor  example:\n'This  is  simply  the  carrying  over  of  a  key  image  from one  sentence  to  a  second  sentence,  and  then  perhaps  to  a third  sentence, a fourth, and  so on. But every  time it is repeated,  it  is  also  expanded  . . .'\nHere,  if  refers  back  to  the  original  image,  the  key  image.\nBut  it is separated  from  that  original  image  by  twentyone  words.  And  those  words  all  convey  other  strong  images  that  cause  the  reader  to  forget  the  original  one.\nSo it  is  not  close  enough  to  its  original  image  to  do  its job.  So,  to  be  perfectly  clear,  we  have  to  pull  the  condensing  Connector it out, and put back  the original image, like  this:\n'This  is  simply  the carrying  over  of  a  key  image  from one  sentence  to  a  second  sentence,  and  then  perhaps  to  a third sentence, a fourth, and  so on. But  every  time that image  is  repeated,  it  is  also  expanded . . .'\nSo  there  you  have  them.  Six  different  types  of  double  mean- ings  that  can  make  even  simple  sentences  unclear.\nWhen  you  eliminate  these  double  meanings,  when  you  restrict  your key  images  to only  one meaning,  you  have  built verfect  claritv  into  vour  sentences.\n|\n190\n.\nAnd  when  you  combine  this  clarity  technique  with  the  simplification  techniques  you  have  already  learned,  it  will  be  impossible  for  your  sentences  to  be  misunderstood.\nWe could  stop  the  book  at  this  point.  But  there  are  two  other contributions  that  these  techniques  can  make  to  your  communication:\nSo  you  have  now  solved  the  understanding  problem  -  the key  problem of all  grammar, and all  communication.  For communication, after all, is the act  of  transmitting  your  own understanding  to  someone  else.  And  grammar  is  the collection of  techniques  that  you  use  to do  this.\nThey  can  allow  you  to  build  wit,  metaphor,  symbolism  and suspense  (in  other  words,  style)  into  your  communication. of  thought\nWe'll  see  how  in  the  next  two  chapters.\nAnd  they  can allow  you  to develop  your flow more deeply and completely  than  you might otherwise do without  them.",
+  "enriched_text": "Like  this:\nA  condensing  Connector  may  be  too  far  separated  from  its prime image, and therefore  not  show clearly  enough that it refers  back  to  that  image.\nFor  example:\n'This  is  simply  the  carrying  over  of  a  key  image  from one  sentence  to  a  second  sentence,  and  then  perhaps  to  a third  sentence, a fourth, and  so on. But every  time it is repeated,  it  is  also  expanded  . . .'\nHere,  if  refers  back  to  the  original  image,  the  key  image.\nBut  it is separated  from  that  original  image  by  twentyone  words.  And  those  words  all  convey  other  strong  images  that  cause  the  reader  to  forget  the  original  one.\nSo it  is  not  close  enough  to  its  original  image  to  do  its job.  So,  to  be  perfectly  clear,  we  have  to  pull  the  condensing  Connector it out, and put back  the original image, like  this:\n'This  is  simply  the carrying  over  of  a  key  image  from one  sentence  to  a  second  sentence,  and  then  perhaps  to  a third sentence, a fourth, and  so on. But  every  time that image  is  repeated,  it  is  also  expanded . . .'\nSo  there  you  have  them.  Six  different  types  of  double  mean- ings  that  can  make  even  simple  sentences  unclear.\nWhen  you  eliminate  these  double  meanings,  when  you  restrict  your key  images  to only  one meaning,  you  have  built verfect  claritv  into  vour  sentences.\n|\n190\n.\nAnd  when  you  combine  this  clarity  technique  with  the  simplification  techniques  you  have  already  learned,  it  will  be  impossible  for  your  sentences  to  be  misunderstood.\nWe could  stop  the  book  at  this  point.  But  there  are  two  other contributions  that  these  techniques  can  make  to  your  communication:\nSo  you  have  now  solved  the  understanding  problem  -  the key  problem of all  grammar, and all  communication.  For communication, after all, is the act  of  transmitting  your  own understanding  to  someone  else.  And  grammar  is  the collection of  techniques  that  you  use  to do  this.\nThey  can  allow  you  to  build  wit,  metaphor,  symbolism  and suspense  (in  other  words,  style)  into  your  communication. of  thought\nWe'll  see  how  in  the  next  two  chapters.\nAnd  they  can allow  you  to develop  your flow more deeply and completely  than  you might otherwise do without  them.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2807",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 190,
+            "bbox": {
+              "l": 91.94244112000007,
+              "t": 356.99914558312514,
+              "r": 383.0907171200001,
+              "b": 315.73748564312507,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              158
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2808",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 190,
+            "bbox": {
+              "l": 104.41584312000012,
+              "t": 314.79507958312513,
+              "r": 169.72296512000025,
+              "b": 301.6095172231252,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2809",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 190,
+            "bbox": {
+              "l": 91.92399912000009,
+              "t": 300.63407158312515,
+              "r": 382.6002031200001,
+              "b": 245.08639770312516,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              233
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2810",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 190,
+            "bbox": {
+              "l": 103.91872112000009,
+              "t": 244.23479158312517,
+              "r": 381.62797711999997,
+              "b": 230.43642420312517,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              68
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2811",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 190,
+            "bbox": {
+              "l": 91.43536112000005,
+              "t": 230.07970158312514,
+              "r": 381.6251251199999,
+              "b": 187.93844528312513,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              186
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2812",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 190,
+            "bbox": {
+              "l": 104.38048512000005,
+              "t": 187.11563958312513,
+              "r": 382.08651511999983,
+              "b": 173.52927950312517,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              68
+            ]
+          },
+          {
+            "page_no": 190,
+            "bbox": {
+              "l": 90.93560111999996,
+              "t": 173.20047358312513,
+              "r": 381.6052491199997,
+              "b": 131.81797146312516,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              69,
+              207
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2813",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 190,
+            "bbox": {
+              "l": 103.40616311999993,
+              "t": 130.95636358312504,
+              "r": 381.5945811199999,
+              "b": 116.93303698312502,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              62
+            ]
+          },
+          {
+            "page_no": 190,
+            "bbox": {
+              "l": 90.91848712000002,
+              "t": 116.80131358312497,
+              "r": 382.07071512000016,
+              "b": 75.16129952312451,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              63,
+              241
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2814",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 190,
+            "bbox": {
+              "l": 79.38876511999997,
+              "t": 74.80517358312454,
+              "r": 381.09703312,
+              "b": 60.77980746312426,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              69
+            ]
+          },
+          {
+            "page_no": 190,
+            "bbox": {
+              "l": 66.90592111999997,
+              "t": 60.4080815831245,
+              "r": 324.93303512,
+              "b": 46.228076803124736,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              70,
+              126
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2815",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 190,
+            "bbox": {
+              "l": 66.89196311999993,
+              "t": 46.24399358312451,
+              "r": 381.56354712000007,
+              "b": 4.4330163831245954,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              167
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2816",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 190,
+            "bbox": {
+              "l": 394.53096911999995,
+              "t": 144.77717158312504,
+              "r": 395.03695511999996,
+              "b": 131.76321166312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2818",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 191,
+            "bbox": {
+              "l": 6.960000000000002,
+              "t": 587.799975583125,
+              "r": 66.95976816,
+              "b": 536.964172863125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2819",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 191,
+            "bbox": {
+              "l": 106.29054899999998,
+              "t": 550.659077583125,
+              "r": 107.27457299999999,
+              "b": 538.638929583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2820",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 191,
+            "bbox": {
+              "l": 50.77948099999998,
+              "t": 528.9676029831251,
+              "r": 348.46900808000004,
+              "b": 475.31181058312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              190
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2821",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 191,
+            "bbox": {
+              "l": 54.12029300000004,
+              "t": 418.6585983831251,
+              "r": 351.7732508,
+              "b": 366.11125458312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              148
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2822",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 191,
+            "bbox": {
+              "l": 51.95753000000003,
+              "t": 486.22600774312497,
+              "r": 350.3646580800001,
+              "b": 407.150930583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              301
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2823",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 191,
+            "bbox": {
+              "l": 55.50367999999999,
+              "t": 377.338403783125,
+              "r": 353.1799712800001,
+              "b": 334.649846583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              142
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2824",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 191,
+            "bbox": {
+              "l": 68.71872599999995,
+              "t": 304.96299374312474,
+              "r": 262.43789735999985,
+              "b": 284.98560658312493,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              46
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2825",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 191,
+            "bbox": {
+              "l": 56.245913999999956,
+              "t": 347.5434011831249,
+              "r": 353.17650148,
+              "b": 298.1921435831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              120
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Like  this:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

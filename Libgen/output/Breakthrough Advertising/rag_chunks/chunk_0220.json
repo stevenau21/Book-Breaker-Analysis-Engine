@@ -1,0 +1,385 @@
+{
+  "chunk_id": 220,
+  "text": "1.  Because the prospect doesn't understand their mechanism And\n2.  Because  everybody else  has  the  same  mechanism,  and the same  promise,  and  the  same  price.  And  the  market  is  getting tired,  and  you  need  a  new  way  to  compete.\nLet's  look  at  the  simplest  case-case  #1-first:\nHere  your  mechanism  is  not  so  well  known,  or  not  known at  all,  and  you  can't  simply  name  it.  You  have  to  go  into  more detail;  you  have  to  describe  it.\nSo  you  have  the  classic  situation  of  Promise-Reason  Whv. You  build  a  strong,  quick  promise-and  then  you  follow  up  with the  reason  why  you  can  deliver  that  promise.\nThis  one-two  punch  of  promise  and  reason  whv  is  as  old  as advertising  itself.  Here,  for  instance,  is  how  Rinso  used  it  in  1926. First  thev  give  the promise, like 1 this:\nWho  else  wants  a  whiter  wash-with  no  hard  work? How  would  vou  like  to  see  vour  wash  come  out  of a  simple  soaking-whiter  than hours  of  scrubbing  could make  it!\nMillions  of  women  do  it  everv  week.  Thev've  given up  washboards  for  good.  ThevYe  freed  themselves forever from  the  hard  work  and  reddened  hands  of  washdav.\nNow  thev  just  soak-rinse-and  hang  out  to  drv!  In half  the  time,  without  a  hit  ol  hard  rubbing,  the  wash  is on  the  linewhiter  titan  ever!\nNotice  how  the  original promise  in the headline  has  been taken  and intensified in  these  first  thi'ee  paragraphs  of  copv.  The promise  is repeated,  in different  words  and from different  per­ spectives,  over  and  over  again  in  those  first  three  paragraphs.\nBut  notice  too  that-as  the  copv  builds  desire-it  also  builds a  growing  reaction  on  the  part  of  the  woman  reading  it.  This  re­ action  can  be  expressed  in  one  word: \"Hoic?\" This  promise  sounds better  and  better  . . .  it  begins to sound  too  good  to  be  true  .  .  . now  she  needs  reassurance  fast.\nSo  the  whiteness  claims  stop.  The  copv  shifts  direction-and now  begins  to sell  the mechanism, like this:\nDirt  floats  off-stains  <jo.\nThe  secret  is  simplv  Rinso-a  mild,  granulated  soap that  gives  rich,  lasting  suds  even  in  the  hardest  water.",
+  "enriched_text": "Stage  Two:  Describe  the  Mechanism\n1.  Because the prospect doesn't understand their mechanism And\n2.  Because  everybody else  has  the  same  mechanism,  and the same  promise,  and  the  same  price.  And  the  market  is  getting tired,  and  you  need  a  new  way  to  compete.\nLet's  look  at  the  simplest  case-case  #1-first:\nHere  your  mechanism  is  not  so  well  known,  or  not  known at  all,  and  you  can't  simply  name  it.  You  have  to  go  into  more detail;  you  have  to  describe  it.\nSo  you  have  the  classic  situation  of  Promise-Reason  Whv. You  build  a  strong,  quick  promise-and  then  you  follow  up  with the  reason  why  you  can  deliver  that  promise.\nThis  one-two  punch  of  promise  and  reason  whv  is  as  old  as advertising  itself.  Here,  for  instance,  is  how  Rinso  used  it  in  1926. First  thev  give  the promise, like 1 this:\nWho  else  wants  a  whiter  wash-with  no  hard  work? How  would  vou  like  to  see  vour  wash  come  out  of a  simple  soaking-whiter  than hours  of  scrubbing  could make  it!\nMillions  of  women  do  it  everv  week.  Thev've  given up  washboards  for  good.  ThevYe  freed  themselves forever from  the  hard  work  and  reddened  hands  of  washdav.\nNow  thev  just  soak-rinse-and  hang  out  to  drv!  In half  the  time,  without  a  hit  ol  hard  rubbing,  the  wash  is on  the  linewhiter  titan  ever!\nNotice  how  the  original promise  in the headline  has  been taken  and intensified in  these  first  thi'ee  paragraphs  of  copv.  The promise  is repeated,  in different  words  and from different  per­ spectives,  over  and  over  again  in  those  first  three  paragraphs.\nBut  notice  too  that-as  the  copv  builds  desire-it  also  builds a  growing  reaction  on  the  part  of  the  woman  reading  it.  This  re­ action  can  be  expressed  in  one  word: \"Hoic?\" This  promise  sounds better  and  better  . . .  it  begins to sound  too  good  to  be  true  .  .  . now  she  needs  reassurance  fast.\nSo  the  whiteness  claims  stop.  The  copv  shifts  direction-and now  begins  to sell  the mechanism, like this:\nDirt  floats  off-stains  <jo.\nThe  secret  is  simplv  Rinso-a  mild,  granulated  soap that  gives  rich,  lasting  suds  even  in  the  hardest  water.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1717",
+        "parent": {
+          "cref": "#/groups/51"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 181,
+            "bbox": {
+              "l": 156.96,
+              "t": 360.79298291015624,
+              "r": 465.7496399999996,
+              "b": 339.1329829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              63
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1718",
+        "parent": {
+          "cref": "#/groups/51"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 181,
+            "bbox": {
+              "l": 156.48,
+              "t": 332.95298291015627,
+              "r": 468.64073999999954,
+              "b": 295.6929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              184
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1719",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 181,
+            "bbox": {
+              "l": 178.8,
+              "t": 290.71298291015626,
+              "r": 404.90510999999987,
+              "b": 280.8129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              52
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1720",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 181,
+            "bbox": {
+              "l": 156.0,
+              "t": 276.07298291015627,
+              "r": 467.4375900000004,
+              "b": 239.2929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              178
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1721",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 181,
+            "bbox": {
+              "l": 155.28,
+              "t": 234.31298291015628,
+              "r": 466.93428000000006,
+              "b": 196.57298291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              188
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1724",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 182,
+            "bbox": {
+              "l": 144.48,
+              "t": 687.9499829101563,
+              "r": 455.2194000000001,
+              "b": 650.1499829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              194
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1725",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 182,
+            "bbox": {
+              "l": 168.24,
+              "t": 641.1499829101564,
+              "r": 431.43249000000003,
+              "b": 595.9099829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              183
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1726",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 182,
+            "bbox": {
+              "l": 168.0,
+              "t": 592.9099829101564,
+              "r": 431.19644999999946,
+              "b": 559.9099829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              177
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1727",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 182,
+            "bbox": {
+              "l": 168.0,
+              "t": 556.1899829101563,
+              "r": 430.9826100000001,
+              "b": 523.1899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              159
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1728",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 182,
+            "bbox": {
+              "l": 143.76,
+              "t": 512.0299829101563,
+              "r": 454.92533999999984,
+              "b": 460.5499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              280
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1729",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 182,
+            "bbox": {
+              "l": 143.76,
+              "t": 455.14998291015627,
+              "r": 454.74164999999954,
+              "b": 389.5099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              337
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1730",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 182,
+            "bbox": {
+              "l": 143.76,
+              "t": 384.10998291015625,
+              "r": 454.60601999999955,
+              "b": 360.9499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              115
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1731",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 182,
+            "bbox": {
+              "l": 190.08,
+              "t": 351.70998291015627,
+              "r": 304.85763,
+              "b": 342.70998291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              30
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1732",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 182,
+            "bbox": {
+              "l": 167.52,
+              "t": 339.70998291015627,
+              "r": 430.7313300000003,
+              "b": 318.7099829101562,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              123
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Stage  Two:  Describe  the  Mechanism"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

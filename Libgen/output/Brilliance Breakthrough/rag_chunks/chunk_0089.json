@@ -1,0 +1,359 @@
+{
+  "chunk_id": 89,
+  "text": "'Paris  fell.  Henry  wept.  1  wept.  My  father  wept.'\nThe  pattern  here: In  the first (or, in this  case,  second) sentence,  set  up  an  action. In  succeeding  sentences,  shift it  from  one  actor,  to  another, to  another.\nWrite  your  version  here:\n118\nOthers  have  almost  infinite  application,  such  as  the  setapart  detail.  For  example,  here  are  two  other  ways  it  can  be used:\nStill  shy,  respectful, holy.'\n'1  felt  her  slow  pulse. Still slow  and  erratic.\n'He  kept  avoiding  my  lips. Or:\nVery  slow.\nNotice,  in  this  second  example,  how  the  drama  grows by  the  use  of  nothing  more  than  added  details  to  the  Picture  Word  slow.\nToo  slow.'\nHere,  a detail (slow) is first set  apart  from  the original sentence,  and  then  elaborated  or  expanded  upon.  So  two patterns (4 and  9 above) are  used  here  to reinforce one another.  To  gain  an even  stronger  effect.\n14. Try  this  yourself. Take  any  two  of  the  patterns  you've learned  here.  And  weave  them  together  in  one  developing sequence:",
+  "enriched_text": "13. Repeated  Action.  For  example:\n'Paris  fell.  Henry  wept.  1  wept.  My  father  wept.'\nThe  pattern  here: In  the first (or, in this  case,  second) sentence,  set  up  an  action. In  succeeding  sentences,  shift it  from  one  actor,  to  another, to  another.\nWrite  your  version  here:\n118\nOthers  have  almost  infinite  application,  such  as  the  setapart  detail.  For  example,  here  are  two  other  ways  it  can  be used:\nStill  shy,  respectful, holy.'\n'1  felt  her  slow  pulse. Still slow  and  erratic.\n'He  kept  avoiding  my  lips. Or:\nVery  slow.\nNotice,  in  this  second  example,  how  the  drama  grows by  the  use  of  nothing  more  than  added  details  to  the  Picture  Word  slow.\nToo  slow.'\nHere,  a detail (slow) is first set  apart  from  the original sentence,  and  then  elaborated  or  expanded  upon.  So  two patterns (4 and  9 above) are  used  here  to reinforce one another.  To  gain  an even  stronger  effect.\n14. Try  this  yourself. Take  any  two  of  the  patterns  you've learned  here.  And  weave  them  together  in  one  developing sequence:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1681",
+        "parent": {
+          "cref": "#/groups/255"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 118,
+            "bbox": {
+              "l": 43.04028312000005,
+              "t": 173.15619558312505,
+              "r": 281.0598611199999,
+              "b": 158.62606810312514,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              57
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1682",
+        "parent": {
+          "cref": "#/groups/255"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 118,
+            "bbox": {
+              "l": 31.033267120000065,
+              "t": 159.23434858312504,
+              "r": 307.9211931200002,
+              "b": 118.41927126312493,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              177
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1683",
+        "parent": {
+          "cref": "#/groups/255"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 118,
+            "bbox": {
+              "l": 41.59196812000005,
+              "t": 119.91185458312509,
+              "r": 307.27999512,
+              "b": 88.43797558312508,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              27
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1686",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 119,
+            "bbox": {
+              "l": 3.600000000000002,
+              "t": 585.199975583125,
+              "r": 60.726984,
+              "b": 539.283003423125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1687",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 119,
+            "bbox": {
+              "l": 66.89985200000004,
+              "t": 525.5535119831251,
+              "r": 343.751938,
+              "b": 479.377347583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              141
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1688",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 119,
+            "bbox": {
+              "l": 215.02665800000005,
+              "t": 485.2588097231251,
+              "r": 341.358746,
+              "b": 469.330046583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              31
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1689",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 119,
+            "bbox": {
+              "l": 79.42205600000011,
+              "t": 455.84406546312493,
+              "r": 290.4743929999999,
+              "b": 438.57099758312506,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              53
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1690",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 119,
+            "bbox": {
+              "l": 78.91118700000006,
+              "t": 482.22856746312505,
+              "r": 210.52260900000005,
+              "b": 452.01501258312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              34
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1691",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 119,
+            "bbox": {
+              "l": 78.9459170000001,
+              "t": 437.97890498312495,
+              "r": 130.3586580000001,
+              "b": 424.64568958312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1692",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 119,
+            "bbox": {
+              "l": 67.89037100000012,
+              "t": 413.6969475231252,
+              "r": 344.7481690000001,
+              "b": 369.42699058312513,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              144
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1693",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 119,
+            "bbox": {
+              "l": 79.40623800000009,
+              "t": 425.1539464831251,
+              "r": 132.2880070000001,
+              "b": 410.72143858312506,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1694",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 119,
+            "bbox": {
+              "l": 68.86202400000015,
+              "t": 374.49179438312524,
+              "r": 345.7166220000001,
+              "b": 314.9335965831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              232
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1695",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 119,
+            "bbox": {
+              "l": 52.54718100000002,
+              "t": 321.02830382312504,
+              "r": 347.03999999999996,
+              "b": 258.355975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              140
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "13. Repeated  Action.  For  example:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "chunk_id": 2,
+  "text": "10.",
+  "enriched_text": "rrata:  Page  vi  should  read  as follows:\n10.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/83",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 5,
+            "bbox": {
+              "l": 17.93599512000001,
+              "t": 460.378332063125,
+              "r": 31.755570480000014,
+              "b": 447.94798758312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "rrata:  Page  vi  should  read  as follows:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

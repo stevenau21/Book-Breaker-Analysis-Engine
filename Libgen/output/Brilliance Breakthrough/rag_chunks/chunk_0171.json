@@ -1,0 +1,489 @@
+{
+  "chunk_id": 171,
+  "text": "This,  then, is  our  first  example  of  the  process  of  elaboration. The  process  of  developing  your flow  of  thought,  from  sentence  to sentence.\nAnd  the  general  rule  for  this  elaboration  process  is  simply this:\nChoose  a core idea. Tell  your listener all the details he has to know  about  it, in as  many  sentences  as this takes. Then  connect that  core  idea  on to  the  next  core  idea.  And  then  go  on from  there.\nSo  elaboration  involves  these  three  steps:\n- e Choosing  your  core  idea.\n* Choosing  the  way  you  want  to  elaborate  it.\n- e And  choosing  the  way  you're  going  to  bridge  it  into your  next  core  idea.\nIn  fact,  writing,  or  speaking,  or  communication  of  any  kind can  be  considered  a  continually  developing  stream  of  elaborations, And  each  of  these elaborations  may  consist  of  one  or more  sentences.\n- So  just  as  you  have  already  built  words  into  images,  and then  into  sentences -  now you  can  build  sentences  into  elaborations. .\nEach  of  these elaborations  takes  a  core  idea, and  tells  your reader  as much  about  it  as  you think he has  to  know.  And then  it  bridges  in  to  the next  core  idea.\nNow,  we  can  give  a  name  to  this  change from  one  core  idea  to another.  We  can  call  it  change  of focus.\nThis  name  is  a  metaphor,  of  course.  It  comes  from  the  movies.  From  that  moment,  for  example,  when  the  camera  changes focus  from  a  close-up  to  a  long-shot.\nBefore  that  moment,  the  movie  viewer  has  seen  one  kind  of picture.  After  it,  she  sees  another.  The  continuity  of  the  scene continues,  but  she  is  now  watching  it  from  another  viewpoint.\nWe  can  do  the  same  thing  in  verbal  communication,  in  talking  or  writing.  When  we  shift  from  one  core  idea  to  another, we  change  focus.  And  we  should  express  that  change  in  focus  by beginning  a  new  paragraph.\nIt  took  two  sentences  to  list  these  reasons-why.  Both  of  these sentences  were  contained  in  your  second  paragraph.\nAnd  this  third  paragraph  took  three  sentences.  But  they  all continued  the  same  narrative  sequence.\nThen  you  were  through  with  the  reasons-why,  and  wanted to  go  on  to  your  next  core  idea  -  the  narrative  sequence  of  what happened  next.  So  you  started  a  third  paragraph  to  show  this.\nHad  you  wanted  to  give  more  detail  to  each  of  these  narra-",
+  "enriched_text": "How  to  Develop Your  Flow  of  Thought From  Sentence  to  Sentence\nThis,  then, is  our  first  example  of  the  process  of  elaboration. The  process  of  developing  your flow  of  thought,  from  sentence  to sentence.\nAnd  the  general  rule  for  this  elaboration  process  is  simply this:\nChoose  a core idea. Tell  your listener all the details he has to know  about  it, in as  many  sentences  as this takes. Then  connect that  core  idea  on to  the  next  core  idea.  And  then  go  on from  there.\nSo  elaboration  involves  these  three  steps:\n- e Choosing  your  core  idea.\n* Choosing  the  way  you  want  to  elaborate  it.\n- e And  choosing  the  way  you're  going  to  bridge  it  into your  next  core  idea.\nIn  fact,  writing,  or  speaking,  or  communication  of  any  kind can  be  considered  a  continually  developing  stream  of  elaborations, And  each  of  these elaborations  may  consist  of  one  or more  sentences.\n- So  just  as  you  have  already  built  words  into  images,  and then  into  sentences -  now you  can  build  sentences  into  elaborations. .\nEach  of  these elaborations  takes  a  core  idea, and  tells  your reader  as much  about  it  as  you think he has  to  know.  And then  it  bridges  in  to  the next  core  idea.\nNow,  we  can  give  a  name  to  this  change from  one  core  idea  to another.  We  can  call  it  change  of focus.\nThis  name  is  a  metaphor,  of  course.  It  comes  from  the  movies.  From  that  moment,  for  example,  when  the  camera  changes focus  from  a  close-up  to  a  long-shot.\nBefore  that  moment,  the  movie  viewer  has  seen  one  kind  of picture.  After  it,  she  sees  another.  The  continuity  of  the  scene continues,  but  she  is  now  watching  it  from  another  viewpoint.\nWe  can  do  the  same  thing  in  verbal  communication,  in  talking  or  writing.  When  we  shift  from  one  core  idea  to  another, we  change  focus.  And  we  should  express  that  change  in  focus  by beginning  a  new  paragraph.\nIt  took  two  sentences  to  list  these  reasons-why.  Both  of  these sentences  were  contained  in  your  second  paragraph.\nAnd  this  third  paragraph  took  three  sentences.  But  they  all continued  the  same  narrative  sequence.\nThen  you  were  through  with  the  reasons-why,  and  wanted to  go  on  to  your  next  core  idea  -  the  narrative  sequence  of  what happened  next.  So  you  started  a  third  paragraph  to  show  this.\nHad  you  wanted  to  give  more  detail  to  each  of  these  narra-",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/3296",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 220,
+            "bbox": {
+              "l": 54.46458400000003,
+              "t": 519.035943583125,
+              "r": 368.022798,
+              "b": 477.133093983125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              156
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3297",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 220,
+            "bbox": {
+              "l": 53.975863999999994,
+              "t": 476.556167583125,
+              "r": 368.0136200000001,
+              "b": 449.4603535031251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              74
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3298",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 220,
+            "bbox": {
+              "l": 53.96538399999995,
+              "t": 448.236591583125,
+              "r": 367.9988559999998,
+              "b": 404.8508334231251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              216
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3299",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 220,
+            "bbox": {
+              "l": 66.43868799999994,
+              "t": 405.5169595831251,
+              "r": 273.18808800000005,
+              "b": 391.18281846312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              47
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3300",
+        "parent": {
+          "cref": "#/groups/399"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 220,
+            "bbox": {
+              "l": 66.43350399999994,
+              "t": 390.117079583125,
+              "r": 211.73384799999997,
+              "b": 377.47447958312506,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              29
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3301",
+        "parent": {
+          "cref": "#/groups/399"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 220,
+            "bbox": {
+              "l": 66.42913599999994,
+              "t": 377.19622358312506,
+              "r": 303.90164,
+              "b": 363.1143295031251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              51
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3302",
+        "parent": {
+          "cref": "#/groups/399"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 220,
+            "bbox": {
+              "l": 65.94667199999996,
+              "t": 363.51620758312504,
+              "r": 354.5420179999999,
+              "b": 335.6985896631252,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              86
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3303",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 220,
+            "bbox": {
+              "l": 52.491735999999875,
+              "t": 335.43630358312515,
+              "r": 367.0074819999999,
+              "b": 278.95282870312525,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              221
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3304",
+        "parent": {
+          "cref": "#/groups/400"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 220,
+            "bbox": {
+              "l": 51.99668799999988,
+              "t": 278.314607583125,
+              "r": 366.03927199999987,
+              "b": 234.963648063125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              145
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3305",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 220,
+            "bbox": {
+              "l": 51.980607999999954,
+              "t": 235.07283958312502,
+              "r": 366.49632799999983,
+              "b": 194.1346219831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              182
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3306",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 220,
+            "bbox": {
+              "l": 51.49311199999993,
+              "t": 193.8310955831251,
+              "r": 365.5328839999999,
+              "b": 165.1608119831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              119
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3307",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 220,
+            "bbox": {
+              "l": 49.081208,
+              "t": 164.27101558312506,
+              "r": 365.0397519999998,
+              "b": 122.61322678312507,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              180
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3308",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 220,
+            "bbox": {
+              "l": 50.508376000000055,
+              "t": 122.30835958312502,
+              "r": 365.5100320000001,
+              "b": 79.39592646312565,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              213
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3309",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 220,
+            "bbox": {
+              "l": 50.015544000000034,
+              "t": 80.78848758312506,
+              "r": 364.5296760000001,
+              "b": 23.649202783124792,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              242
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3312",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 221,
+            "bbox": {
+              "l": 51.602208000000005,
+              "t": 543.279975583125,
+              "r": 364.2419000000001,
+              "b": 513.302711223125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              129
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3313",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 221,
+            "bbox": {
+              "l": 50.177668999999966,
+              "t": 472.237306583125,
+              "r": 363.77846099999994,
+              "b": 442.97363878312507,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              111
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3314",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 221,
+            "bbox": {
+              "l": 50.648959999999974,
+              "t": 515.959037583125,
+              "r": 364.25921,
+              "b": 470.762256223125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              212
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3315",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 221,
+            "bbox": {
+              "l": 62.18076499999997,
+              "t": 443.916841583125,
+              "r": 362.8223189999999,
+              "b": 427.819385803125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              69
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How  to  Develop Your  Flow  of  Thought From  Sentence  to  Sentence"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

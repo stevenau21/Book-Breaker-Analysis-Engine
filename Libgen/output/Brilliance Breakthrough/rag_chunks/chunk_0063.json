@@ -1,0 +1,385 @@
+{
+  "chunk_id": 63,
+  "text": "And  -  notice  again  -  that  you  have  done  this  not  only  with condensing  Connectors,  but  also  in  each  sentence  with  linking  Connectors:  'And  then  1  hit  him  again. Until  he fell to the ground, with  his  mouth  bleeding. And  then  he looked  up  at me  and  begged  me  not  to  hit  him  again.'\nEach  step of  the  way, your sentences  are  connected. Your listener  knows  exactly  how  each  one  fits  into  the  sentence  before  it.\nFortunately,  our  language  is  almost  as  full  of  these  condensing  Connectors  as  it  is of  the  linking  Connectors. Here  are  a few  of  the  most  important:\nThis. For  example: 'Follow  this  road for a mile, and then turn  left  at thé first  stoplight.  This  is  by  far  the  best  way  to  get\nIt. For  example: 'The  table is genuine  Chippendale.  If  cost us  $3,000.'\nHow  To  Link  Your  Sentences  Together\n(Notice that this, tke many  other Connectors, can serve double duty. It can simply be part of  a sentence, as it is in 'Follow  this  road.'  Or  it can  serve a sa condens sing Connector between  two sentences, as  it  does in 'This is by far  the best way.'  It  all depends o a  how w you  choose  to  use  it.)\nThat,  For e  nl  a  am  staying  here. I  will never  move. And  that is all there is to  it.'\nThese.  For e  example:  You may leave  on  your  own  two  feet. Or  you will be carried  out. These  are  your two  choices.'\nBoth. For ex example:  'You  may  say,  jan  eand I will  go  to  school tomorrow,' or  'Jane and  I  shall  go to school  tomotrow.'  Both are correct.'\nOne. For  example: 'There  stands  Macbeth on the  brow  of the hill, and  there strides  Macduff  toward  him. One  shall  not live  till  morning.'\nWhich.  For  example:  ' 'But  you still  pleaded  with Bim  for  my life.  Which  shows  again how  insane your love for me  really is.'\nSuch,  For  example: 'He suffers  from gout,  diabetes,  and  perpetual  indigestion.  Such,  my  dear  Watson,  are  the  penalties  of gluttony.'\nNotice, incidentally,  that  these  condensing'  Connectors  do not  have to  be  used  alone to  link two  sentences  together.  You may  also join  t  them with a Picture  Word, to form  a linkingphrase.  like t",
+  "enriched_text": "Or:\nAnd  -  notice  again  -  that  you  have  done  this  not  only  with condensing  Connectors,  but  also  in  each  sentence  with  linking  Connectors:  'And  then  1  hit  him  again. Until  he fell to the ground, with  his  mouth  bleeding. And  then  he looked  up  at me  and  begged  me  not  to  hit  him  again.'\nEach  step of  the  way, your sentences  are  connected. Your listener  knows  exactly  how  each  one  fits  into  the  sentence  before  it.\nFortunately,  our  language  is  almost  as  full  of  these  condensing  Connectors  as  it  is of  the  linking  Connectors. Here  are  a few  of  the  most  important:\nThis. For  example: 'Follow  this  road for a mile, and then turn  left  at thé first  stoplight.  This  is  by  far  the  best  way  to  get\nIt. For  example: 'The  table is genuine  Chippendale.  If  cost us  $3,000.'\nHow  To  Link  Your  Sentences  Together\n(Notice that this, tke many  other Connectors, can serve double duty. It can simply be part of  a sentence, as it is in 'Follow  this  road.'  Or  it can  serve a sa condens sing Connector between  two sentences, as  it  does in 'This is by far  the best way.'  It  all depends o a  how w you  choose  to  use  it.)\nThat,  For e  nl  a  am  staying  here. I  will never  move. And  that is all there is to  it.'\nThese.  For e  example:  You may leave  on  your  own  two  feet. Or  you will be carried  out. These  are  your two  choices.'\nBoth. For ex example:  'You  may  say,  jan  eand I will  go  to  school tomorrow,' or  'Jane and  I  shall  go to school  tomotrow.'  Both are correct.'\nOne. For  example: 'There  stands  Macbeth on the  brow  of the hill, and  there strides  Macduff  toward  him. One  shall  not live  till  morning.'\nWhich.  For  example:  ' 'But  you still  pleaded  with Bim  for  my life.  Which  shows  again how  insane your love for me  really is.'\nSuch,  For  example: 'He suffers  from gout,  diabetes,  and  perpetual  indigestion.  Such,  my  dear  Watson,  are  the  penalties  of gluttony.'\nNotice, incidentally,  that  these  condensing'  Connectors  do not  have to  be  used  alone to  link two  sentences  together.  You may  also join  t  them with a Picture  Word, to form  a linkingphrase.  like t",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1275",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 87,
+            "bbox": {
+              "l": 42.70981800000002,
+              "t": 185.69660638312473,
+              "r": 342.9198560000001,
+              "b": 114.0708715831247,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              321
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1276",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 87,
+            "bbox": {
+              "l": 42.21293600000004,
+              "t": 226.03272118312492,
+              "r": 342.884002,
+              "b": 182.47712958312474,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              142
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1277",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 87,
+            "bbox": {
+              "l": 42.72632000000003,
+              "t": 117.23434558312448,
+              "r": 342.456196,
+              "b": 73.26710158312471,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              170
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1278",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 87,
+            "bbox": {
+              "l": 43.74234800000008,
+              "t": 49.718821183124874,
+              "r": 342.5058720000001,
+              "b": 20.94788158312474,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              141
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1279",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 87,
+            "bbox": {
+              "l": 43.25050600000006,
+              "t": 78.20070928312441,
+              "r": 342.466324,
+              "b": 46.148935583124626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              77
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1281",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 88,
+            "bbox": {
+              "l": 5.359878120000004,
+              "t": 591.719975583125,
+              "r": 355.27999512,
+              "b": 544.906975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              40
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1282",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 88,
+            "bbox": {
+              "l": 4.427867120000056,
+              "t": 540.199975583125,
+              "r": 307.27999512,
+              "b": 456.6852257831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              315
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1283",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 88,
+            "bbox": {
+              "l": 3.724515120000137,
+              "t": 456.3598225831249,
+              "r": 303.80876312000004,
+              "b": 429.69036558312496,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              95
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1284",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 88,
+            "bbox": {
+              "l": 4.219841120000172,
+              "t": 429.7600465831249,
+              "r": 303.35426312000004,
+              "b": 402.10461338312496,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              127
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1285",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 88,
+            "bbox": {
+              "l": 3.285192120000236,
+              "t": 401.1765225831249,
+              "r": 302.88467712000016,
+              "b": 362.30462578312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              153
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1286",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 88,
+            "bbox": {
+              "l": 3.0596391200002464,
+              "t": 361.3588065831249,
+              "r": 303.15174812000026,
+              "b": 321.046046583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              149
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1287",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 88,
+            "bbox": {
+              "l": 2.6023851200002146,
+              "t": 320.2800595831249,
+              "r": 301.96707112000024,
+              "b": 293.208015183125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              137
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1288",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 88,
+            "bbox": {
+              "l": 2.136197120000211,
+              "t": 293.67763658312487,
+              "r": 301.7572001200003,
+              "b": 253.45187297312486,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              147
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1289",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 88,
+            "bbox": {
+              "l": 0.9711081200002091,
+              "t": 252.8685435831249,
+              "r": 300.3296581200002,
+              "b": 200.34953558312498,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              213
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Or:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

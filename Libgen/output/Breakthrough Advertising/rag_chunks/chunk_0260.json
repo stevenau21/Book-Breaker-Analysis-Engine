@@ -1,0 +1,177 @@
+{
+  "chunk_id": 260,
+  "text": "1\nHow to present your ideas  to  superiors  in a way  that  automatically  wins  acceptance. How  to  overcome  favoritism.\nHow to handle objections. Stop people from saying  no.  Make  it  eaty  for  them  to  say yes.\n{\nIt I»  estimated that Dr been  paid over  a  million  do the  executives  of  such  out porations  as  National  Cash Sears,  Roebuck & Co., The &  Pacific  Tea  Co.,  North  Am tion,  Inc.,  General  Motors C Kodak  Co.,  Crane  Co..  DuPo tal Bakeries, General Mills Co., Borden  Dairies,  CocaCo., StAndnrd Oil fA, Gor\nIncidentalh',  notice  how  the  negative  promises  (K),  and  the full  list  of  documentation  (L),  have  been  placed  out  of the  main stream  of the  ad  where  they  can  be  read,  or  not  read,  by  those that  are  interested  in  them.",
+  "enriched_text": "How to Reach People Who Really Count\n1\nHow to present your ideas  to  superiors  in a way  that  automatically  wins  acceptance. How  to  overcome  favoritism.\nHow to handle objections. Stop people from saying  no.  Make  it  eaty  for  them  to  say yes.\n{\nIt I»  estimated that Dr been  paid over  a  million  do the  executives  of  such  out porations  as  National  Cash Sears,  Roebuck & Co., The &  Pacific  Tea  Co.,  North  Am tion,  Inc.,  General  Motors C Kodak  Co.,  Crane  Co..  DuPo tal Bakeries, General Mills Co., Borden  Dairies,  CocaCo., StAndnrd Oil fA, Gor\nIncidentalh',  notice  how  the  negative  promises  (K),  and  the full  list  of  documentation  (L),  have  been  placed  out  of the  main stream  of the  ad  where  they  can  be  read,  or  not  read,  by  those that  are  interested  in  them.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2099",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 220,
+            "bbox": {
+              "l": 508.4444900000002,
+              "t": 44.863980468750015,
+              "r": 515.3166500000002,
+              "b": 37.463980468749924,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2100",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 220,
+            "bbox": {
+              "l": 376.32,
+              "t": 27.08538046875003,
+              "r": 511.7062910000004,
+              "b": 12.102880468749959,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              121
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2101",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 220,
+            "bbox": {
+              "l": 376.32,
+              "t": 11.965380468750027,
+              "r": 511.1854190000001,
+              "b": 2.0228804687500315,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              95
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2102",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 220,
+            "bbox": {
+              "l": 515.52,
+              "t": 49.185742468749936,
+              "r": 524.3375451692999,
+              "b": 34.05366746874995,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2103",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 220,
+            "bbox": {
+              "l": 534.0,
+              "t": 57.08538046875003,
+              "r": 619.3941170000012,
+              "b": 1.7828804687500224,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              321
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2106",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 222,
+            "bbox": {
+              "l": 170.88,
+              "t": 685.2729829101563,
+              "r": 482.79860999999954,
+              "b": 633.6129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              250
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How to Reach People Who Really Count"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

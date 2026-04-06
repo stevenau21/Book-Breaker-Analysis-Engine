@@ -1,0 +1,73 @@
+{
+  "chunk_id": 268,
+  "text": "\"Just  picture  the  scene  as  these  college  horticulturists began  this  amazing  flowering  test  of  roses. For  here  gath­ ered  in  a  test  field  were  all  the  highly-prized  queens  of rosedom .  .  .  rose  blends  that  today sell  for  as  high  as  83.75 for  a  single  plant.  Row upon  row of roses  .  .  . prize-winners in  international  competition  .  .  .  the  best  the  world  has  to offer .  .  .  AND  THEN, NEARLY-WILD  STARTED  TO BLOOM!\"\nAnd  so  on.  The  objective  here  is to  keep lite  reader  going -for  one  more  sentence,  one  more  paragraph,  one  more  sequence. Notice,  of course,  that  every  one  of these  examples  not  only  pro­ duces  momentum,  not  only  raises  questions  in  the  reader's  mind that  he  virtually  must  read  on  to  answer-but  is  also, at  exactly the same  time, loaded  with sell. Again,  interweaving-making each element  in the ad accomplish two objectives. No waste words.",
+  "enriched_text": "Momentum-How  to  Draw  Your  Reader  Deeper  and Deeper  Into  Your  Copy\n\"Just  picture  the  scene  as  these  college  horticulturists began  this  amazing  flowering  test  of  roses. For  here  gath­ ered  in  a  test  field  were  all  the  highly-prized  queens  of rosedom .  .  .  rose  blends  that  today sell  for  as  high  as  83.75 for  a  single  plant.  Row upon  row of roses  .  .  . prize-winners in  international  competition  .  .  .  the  best  the  world  has  to offer .  .  .  AND  THEN, NEARLY-WILD  STARTED  TO BLOOM!\"\nAnd  so  on.  The  objective  here  is to  keep lite  reader  going -for  one  more  sentence,  one  more  paragraph,  one  more  sequence. Notice,  of course,  that  every  one  of these  examples  not  only  pro­ duces  momentum,  not  only  raises  questions  in  the  reader's  mind that  he  virtually  must  read  on  to  answer-but  is  also, at  exactly the same  time, loaded  with sell. Again,  interweaving-making each element  in the ad accomplish two objectives. No waste words.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2178",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 234,
+            "bbox": {
+              "l": 179.52,
+              "t": 614.7499829101563,
+              "r": 443.46461999999974,
+              "b": 523.4299829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              473
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2179",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 234,
+            "bbox": {
+              "l": 153.36,
+              "t": 504.8299829101563,
+              "r": 466.0698900000001,
+              "b": 398.3899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              491
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Momentum-How  to  Draw  Your  Reader  Deeper  and Deeper  Into  Your  Copy"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

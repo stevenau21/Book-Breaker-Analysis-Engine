@@ -1,0 +1,437 @@
+{
+  "chunk_id": 33,
+  "text": "We  will  go  into  definitions  more  deeply  in  Chapter  10. Right  now, the  important  fact  for  you is that is serves  as the  Connecting  Word  in  every  definition.\n97.\n1.\nEach of  them  has  to use is, of  course. You  will notice also that the new  word  is explained in terms of  words that  should  be  familiar  to  you.\nIf  one of  the  old  words  in that definition, however,  is not  familiar  to  you,  then  you  have  to  look  that  up,  too.  So you keep searching  for  more and more  familiar words. Until  all  the  words  in  all  the  definitions  you  need  are  familiar  to  you.\nHere's  space  for  one  of  these double  definitions.  For  a definition that  contains a word  unfamiliar to you, and therefore  requires  you  to  look  up  that  word,  too.  The  next time  you encounter  one  of  these,  write it  here:\n1.\n98.\n- 99, Now  we  go  to  another  type  of  definition. And  that  is the identification-definition, where  both  words that are connected  by is are  familiar to your  reader. But  you are simply  saying  that  one is  identical, in this case, with  the other. For  example:  'She  is  my  wife.'\nYou are not describing, here. You are defining, or identifying.  Both  terms  of  the  definition,  or  identification, are  equally  familiar.  You  are  simply  joining  them  together, by is, to  show  that  they  are  interchangeable.\nWrite  an  identification-definition  here.  Use  it  to  state  a matter  of  fact:\n100. Such identification-definitions can also be used, not only  to state  matters  of  fact, but  also  matters  of  opinion. For  example, 'She  is a  bad  girl.'\nHere  the  opinion  may,  or  may  not,  equal  the  fact.  But  it is  stated  as  though  it  were  a fact,  because  of  the  identity Connector  is.  So  is  is  not  only  a  valuable  word,  but  a  slippery  and  perhaps  even  dangerous  one.\nWrite  an  opinion  sentence  here.  Feel  how  it  sounds  true:\nNow,  this  ability  of  is  to  express  opinion  as  well  as  fact is not all bad, of  course. It has a  marvelous use in our language. And  that  is to express new  meanings  for  old words,  as  new  facts  emerge.\nFor  example, the  old  meaning  of  atom  used  to  be: The smallest  possible  solid piece  of a  substance.  Today  that  meanIng  is: A  miniature  solar  system  that  makes  up  the fundamental  building  blocks  of all  substances.",
+  "enriched_text": "Exercises  and  Applications for  Chapter  2\nWe  will  go  into  definitions  more  deeply  in  Chapter  10. Right  now, the  important  fact  for  you is that is serves  as the  Connecting  Word  in  every  definition.\n97.\n1.\nEach of  them  has  to use is, of  course. You  will notice also that the new  word  is explained in terms of  words that  should  be  familiar  to  you.\nIf  one of  the  old  words  in that definition, however,  is not  familiar  to  you,  then  you  have  to  look  that  up,  too.  So you keep searching  for  more and more  familiar words. Until  all  the  words  in  all  the  definitions  you  need  are  familiar  to  you.\nHere's  space  for  one  of  these double  definitions.  For  a definition that  contains a word  unfamiliar to you, and therefore  requires  you  to  look  up  that  word,  too.  The  next time  you encounter  one  of  these,  write it  here:\n1.\n98.\n- 99, Now  we  go  to  another  type  of  definition. And  that  is the identification-definition, where  both  words that are connected  by is are  familiar to your  reader. But  you are simply  saying  that  one is  identical, in this case, with  the other. For  example:  'She  is  my  wife.'\nYou are not describing, here. You are defining, or identifying.  Both  terms  of  the  definition,  or  identification, are  equally  familiar.  You  are  simply  joining  them  together, by is, to  show  that  they  are  interchangeable.\nWrite  an  identification-definition  here.  Use  it  to  state  a matter  of  fact:\n100. Such identification-definitions can also be used, not only  to state  matters  of  fact, but  also  matters  of  opinion. For  example, 'She  is a  bad  girl.'\nHere  the  opinion  may,  or  may  not,  equal  the  fact.  But  it is  stated  as  though  it  were  a fact,  because  of  the  identity Connector  is.  So  is  is  not  only  a  valuable  word,  but  a  slippery  and  perhaps  even  dangerous  one.\nWrite  an  opinion  sentence  here.  Feel  how  it  sounds  true:\nNow,  this  ability  of  is  to  express  opinion  as  well  as  fact is not all bad, of  course. It has a  marvelous use in our language. And  that  is to express new  meanings  for  old words,  as  new  facts  emerge.\nFor  example, the  old  meaning  of  atom  used  to  be: The smallest  possible  solid piece  of a  substance.  Today  that  meanIng  is: A  miniature  solar  system  that  makes  up  the fundamental  building  blocks  of all  substances.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/745",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 51,
+            "bbox": {
+              "l": 96.24435700000033,
+              "t": 463.068691583125,
+              "r": 374.4425690000003,
+              "b": 420.10131646312493,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              174
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/746",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 51,
+            "bbox": {
+              "l": 78.48173300000033,
+              "t": 422.980659583125,
+              "r": 92.15188100000033,
+              "b": 410.7132631031251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/747",
+        "parent": {
+          "cref": "#/groups/136"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 51,
+            "bbox": {
+              "l": 106.81140400000042,
+              "t": 380.93577858312494,
+              "r": 371.76,
+              "b": 345.473975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/748",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 51,
+            "bbox": {
+              "l": 90.47943699999998,
+              "t": 280.479975583125,
+              "r": 369.59997999999996,
+              "b": 230.25740298312508,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              153
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/749",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 51,
+            "bbox": {
+              "l": 88.0740150000001,
+              "t": 232.99752858312496,
+              "r": 367.27180599999997,
+              "b": 163.35110798312485,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              275
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/750",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 51,
+            "bbox": {
+              "l": 86.634414,
+              "t": 162.77746658312492,
+              "r": 365.31340800000004,
+              "b": 105.65375194312475,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              243
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/751",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 51,
+            "bbox": {
+              "l": 98.63746199999999,
+              "t": 107.33207958312494,
+              "r": 363.12002000000007,
+              "b": 72.11297558312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/752",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 51,
+            "bbox": {
+              "l": 70.31029000000011,
+              "t": 163.3029385831249,
+              "r": 83.9804380000001,
+              "b": 151.03554210312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/755",
+        "parent": {
+          "cref": "#/groups/137"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 52,
+            "bbox": {
+              "l": 26.479983120000004,
+              "t": 524.519975583125,
+              "r": 319.78815512000006,
+              "b": 457.4900186831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              293
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/756",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 52,
+            "bbox": {
+              "l": 41.33347712000012,
+              "t": 457.35562758312494,
+              "r": 319.29360112000006,
+              "b": 403.04143866312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              238
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/757",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 52,
+            "bbox": {
+              "l": 40.845231120000115,
+              "t": 402.87235958312493,
+              "r": 317.8351571200001,
+              "b": 359.878975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              84
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/758",
+        "parent": {
+          "cref": "#/groups/138"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 52,
+            "bbox": {
+              "l": 17.890995120000017,
+              "t": 344.599975583125,
+              "r": 317.35999512,
+              "b": 294.0361412231253,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              164
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/759",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 52,
+            "bbox": {
+              "l": 38.939042120000025,
+              "t": 293.1565195831252,
+              "r": 316.4285221199998,
+              "b": 239.8075405831254,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              250
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/760",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 52,
+            "bbox": {
+              "l": 49.97580912000002,
+              "t": 238.91351258312528,
+              "r": 314.97572211999994,
+              "b": 225.66561698312518,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              65
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/761",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 52,
+            "bbox": {
+              "l": 37.538425119999886,
+              "t": 185.43997558312498,
+              "r": 314.5507451199999,
+              "b": 131.40005158312488,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              219
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/762",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 52,
+            "bbox": {
+              "l": 36.61401511999986,
+              "t": 78.15925558312517,
+              "r": 313.15827511999987,
+              "b": 22.311628133124827,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              238
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Exercises  and  Applications for  Chapter  2"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

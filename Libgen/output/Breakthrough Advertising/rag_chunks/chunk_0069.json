@@ -1,0 +1,151 @@
+{
+  "chunk_id": 69,
+  "text": "Every  day  new  solutions, new  patterns are being  created. Wherever  the  direct  appeal  fails,  or  loses  its  power,  you  should begin  to  explore  a  fifth  stage  headline.\nHowever,  there are two  vital  points to  remember  in  con­ nection  with  this  problem.  First  of all,  this  type  of headline  is  in-\nfinitely  more  difficult  to  bring  home  to  the  target  than  any  of  the other  four  types.  You  are  far  more  likely  to  miss  the  mark  on  this headline,  because  you  have  far  fewer  guideposts  to  direct  you. Your headline  no  longer  refers  to  i/our product,  but  it  must  there­ fore refer  even more  strongly  to  your  market. It  cannot  simply be  a  startler,  or  an  attention-getter,  or  humorous,  or  cute.  Nor can  it  mask  the  fact  that  it  has  no  headline  behind  a  prettv  pic­ ture. Most  copy  writers  use  a  fifth  stage  problem  to  write  an empty  headline,  and  are  therefore  simply  wasting  their  client's money.\nBecause  it  is  so  easy  to  wander  off  into  an  irrelevant  head­ line,  keep  this  one  cardinal  rule  in  mind. Your  prospect  must identify  with  your  headline  before  lie  can buy  from it. It  must be his headline, his problem, his state  of  mind  at  that  particular moment.  It  must  pick  out  the  product's  logical  prospects-and reject  as  many  people  as  it  attracts.\nAnd,  if  it  is  an  effective  headline,  and  it  works,  then  it  too will  become  outdated  as  your  market  moves  on  to  a  new  stage of  awareness.  And  you  will  be  presented  with  another  problem, just  as  challenging,  and  just  as  rewarding,  as  the  one  you  have solved  before.  You  never  step  in  the  same  river  twice.  No  mar­ ket  ever  stands  still.",
+  "enriched_text": "The  List  Never  Ends\nEvery  day  new  solutions, new  patterns are being  created. Wherever  the  direct  appeal  fails,  or  loses  its  power,  you  should begin  to  explore  a  fifth  stage  headline.\nHowever,  there are two  vital  points to  remember  in  con­ nection  with  this  problem.  First  of all,  this  type  of headline  is  in-\nfinitely  more  difficult  to  bring  home  to  the  target  than  any  of  the other  four  types.  You  are  far  more  likely  to  miss  the  mark  on  this headline,  because  you  have  far  fewer  guideposts  to  direct  you. Your headline  no  longer  refers  to  i/our product,  but  it  must  there­ fore refer  even more  strongly  to  your  market. It  cannot  simply be  a  startler,  or  an  attention-getter,  or  humorous,  or  cute.  Nor can  it  mask  the  fact  that  it  has  no  headline  behind  a  prettv  pic­ ture. Most  copy  writers  use  a  fifth  stage  problem  to  write  an empty  headline,  and  are  therefore  simply  wasting  their  client's money.\nBecause  it  is  so  easy  to  wander  off  into  an  irrelevant  head­ line,  keep  this  one  cardinal  rule  in  mind. Your  prospect  must identify  with  your  headline  before  lie  can buy  from it. It  must be his headline, his problem, his state  of  mind  at  that  particular moment.  It  must  pick  out  the  product's  logical  prospects-and reject  as  many  people  as  it  attracts.\nAnd,  if  it  is  an  effective  headline,  and  it  works,  then  it  too will  become  outdated  as  your  market  moves  on  to  a  new  stage of  awareness.  And  you  will  be  presented  with  another  problem, just  as  challenging,  and  just  as  rewarding,  as  the  one  you  have solved  before.  You  never  step  in  the  same  river  twice.  No  mar­ ket  ever  stands  still.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/501",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 50,
+            "bbox": {
+              "l": 158.16,
+              "t": 257.8699829101563,
+              "r": 469.9760699999998,
+              "b": 221.9899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              183
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/502",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 50,
+            "bbox": {
+              "l": 157.92,
+              "t": 215.8699829101563,
+              "r": 466.9459800000001,
+              "b": 192.70998291015633,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              141
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/505",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 51,
+            "bbox": {
+              "l": 143.28,
+              "t": 685.7529829101563,
+              "r": 457.3505700000002,
+              "b": 548.4129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              683
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/506",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 51,
+            "bbox": {
+              "l": 145.68,
+              "t": 544.1529829101563,
+              "r": 457.21517999999986,
+              "b": 463.45298291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              399
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/507",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 51,
+            "bbox": {
+              "l": 145.44,
+              "t": 459.1929829101563,
+              "r": 457.40487,
+              "b": 378.4929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              391
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The  List  Never  Ends"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

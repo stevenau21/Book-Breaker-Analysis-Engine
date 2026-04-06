@@ -1,0 +1,543 @@
+{
+  "chunk_id": 12,
+  "text": "If  you  are  speaking,  you  let  your  voice  lapse  for  a  second,  to mark  that  same  pause  at  the  end  of  each  sentence.\nIf  you are writing, you  put in a  period at the end  of  that sentence,  to  mark  that  pause.\n_ This  gives  her  mind  a  chance  to  go  over  that  sentence  -  to go  over  that  thought  -~  and  understand  it.  And  then  you  go on  to  the  next  sentence.  To  the  next  thought.\nLet's  see  how  you  do  this.\nAlways,  of  course,  your  goal  is  to  be  understood,  You  want to  transmit  pictures  -  thoughts  -  ideas  -  beliefs  -  from your  mind  to  her  mind.  And  you  want  to  transmit  them  as precisely  as  possible.\n.\nFirst  you  turn  to  the  Picture  Words.  You  ask  yourself:  'What are the  pictures  I  want to  convey in this  sentence?  How  detailed should  these  pictures  be?  Which  of  them  should  be  put  in this  sen-\nYou  have  your  Picture  Words,  and  you  have  your  Connecting  Words.  Now  you  begin  sorting  them  out,\ntence, and  which  should  be  left  over for  the  next  sentence?'\nsimplest  example.  Let's say  that  you  want  to  tell  someone  a story. You  want  to tell him  what  happened  to  you  the day before.  And  you  want  him  to  see  what  you  saw,  feel  what  you felt, experience  what  you  experienced.\nI  can  show  you  best  how  this  process  works  by  taking  the\nYou  would  probably  start, then, by locating  the story  for\nNext,  you  would  want  to  tell  him  who  the  story  was  about.\nhim  in  time.  To  do  this,  you  would  choose  the  Picture  Word Yesterday,  And  he  would  know  exactly  what  day  you  were  talking  about  -  exactly  on  what  day  your  story  began.\nSo  you  would  choose  the  Picture  Word  J.  And  he  would  again follow  your  train  of  thought  perfectly.\nSo  you  would  choose  the  Picture  Word  hit,  And  he  would  still understand  the  word-picture  you  are giving  him, as  you  develop  it  part  by  part.\nNext,  you  would  want  to  tell  him  what  it  was  that  you  did.\nThen, finally,  you  would  want  to tell  him  who  it  was that\nThus,  you  have  chosen  four  Picture  Words:  'Yesterday,  I  hit you  hit. So  you  would  choose  the  Picture  Word  Harry.  And this  would  finish  your  first  sentence  -  your  first  thought.  And' he  would  have  understood  it  completely.",
+  "enriched_text": "How  to  Put  These Two  Word-Parts  Together to  Write  a  Single  Sentence\nIf  you  are  speaking,  you  let  your  voice  lapse  for  a  second,  to mark  that  same  pause  at  the  end  of  each  sentence.\nIf  you are writing, you  put in a  period at the end  of  that sentence,  to  mark  that  pause.\n_ This  gives  her  mind  a  chance  to  go  over  that  sentence  -  to go  over  that  thought  -~  and  understand  it.  And  then  you  go on  to  the  next  sentence.  To  the  next  thought.\nLet's  see  how  you  do  this.\nAlways,  of  course,  your  goal  is  to  be  understood,  You  want to  transmit  pictures  -  thoughts  -  ideas  -  beliefs  -  from your  mind  to  her  mind.  And  you  want  to  transmit  them  as precisely  as  possible.\n.\nFirst  you  turn  to  the  Picture  Words.  You  ask  yourself:  'What are the  pictures  I  want to  convey in this  sentence?  How  detailed should  these  pictures  be?  Which  of  them  should  be  put  in this  sen-\nYou  have  your  Picture  Words,  and  you  have  your  Connecting  Words.  Now  you  begin  sorting  them  out,\ntence, and  which  should  be  left  over for  the  next  sentence?'\nsimplest  example.  Let's say  that  you  want  to  tell  someone  a story. You  want  to tell him  what  happened  to  you  the day before.  And  you  want  him  to  see  what  you  saw,  feel  what  you felt, experience  what  you  experienced.\nI  can  show  you  best  how  this  process  works  by  taking  the\nYou  would  probably  start, then, by locating  the story  for\nNext,  you  would  want  to  tell  him  who  the  story  was  about.\nhim  in  time.  To  do  this,  you  would  choose  the  Picture  Word Yesterday,  And  he  would  know  exactly  what  day  you  were  talking  about  -  exactly  on  what  day  your  story  began.\nSo  you  would  choose  the  Picture  Word  J.  And  he  would  again follow  your  train  of  thought  perfectly.\nSo  you  would  choose  the  Picture  Word  hit,  And  he  would  still understand  the  word-picture  you  are giving  him, as  you  develop  it  part  by  part.\nNext,  you  would  want  to  tell  him  what  it  was  that  you  did.\nThen, finally,  you  would  want  to tell  him  who  it  was that\nThus,  you  have  chosen  four  Picture  Words:  'Yesterday,  I  hit you  hit. So  you  would  choose  the  Picture  Word  Harry.  And this  would  finish  your  first  sentence  -  your  first  thought.  And' he  would  have  understood  it  completely.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/318",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 21,
+            "bbox": {
+              "l": 80.38644999999971,
+              "t": 225.72830358312473,
+              "r": 386.83916399999964,
+              "b": 195.24255558312444,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              133
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/319",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 21,
+            "bbox": {
+              "l": 81.34564399999982,
+              "t": 252.85187558312475,
+              "r": 387.7978459999998,
+              "b": 224.0670108631249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              97
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/320",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 21,
+            "bbox": {
+              "l": 79.42502999999957,
+              "t": 197.36644758312462,
+              "r": 386.3447039999996,
+              "b": 154.37729568312466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              196
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/321",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 21,
+            "bbox": {
+              "l": 89.50132799999966,
+              "t": 100.67589958312453,
+              "r": 219.5329279999997,
+              "b": 85.77199342312463,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              31
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/322",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 21,
+            "bbox": {
+              "l": 77.50085599999966,
+              "t": 156.36332358312455,
+              "r": 385.3966719999996,
+              "b": 99.97005958312445,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              227
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/323",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 21,
+            "bbox": {
+              "l": 286.0805079999997,
+              "t": 97.79376558312447,
+              "r": 286.74264999999974,
+              "b": 84.77404614312445,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/324",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 21,
+            "bbox": {
+              "l": 75.57537599999971,
+              "t": 59.392009583124604,
+              "r": 383.47217399999954,
+              "b": 13.768714703124829,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              220
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/325",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 21,
+            "bbox": {
+              "l": 76.53751599999961,
+              "t": 86.47404358312451,
+              "r": 383.45751799999965,
+              "b": 56.987599483124654,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              112
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/328",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 22,
+            "bbox": {
+              "l": 45.09199512000001,
+              "t": 521.860561263125,
+              "r": 69.70962311999999,
+              "b": 509.627975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              6
+            ]
+          },
+          {
+            "page_no": 22,
+            "bbox": {
+              "l": 73.90099511999999,
+              "t": 524.0808943831249,
+              "r": 316.4133031199998,
+              "b": 509.887256583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              7,
+              68
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/329",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 22,
+            "bbox": {
+              "l": 43.645775119999854,
+              "t": 497.448406103125,
+              "r": 352.4119521199999,
+              "b": 442.1885795831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              246
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/330",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 22,
+            "bbox": {
+              "l": 56.12250812000002,
+              "t": 511.912460903125,
+              "r": 351.93097512,
+              "b": 496.668273583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              67
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/331",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 22,
+            "bbox": {
+              "l": 55.168484119999846,
+              "t": 443.545674303125,
+              "r": 351.45878811999984,
+              "b": 428.990206583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              62
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/332",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 22,
+            "bbox": {
+              "l": 54.69972812000004,
+              "t": 387.9132947631249,
+              "r": 350.02826312000013,
+              "b": 373.06545858312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              68
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/333",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 22,
+            "bbox": {
+              "l": 43.18686812000001,
+              "t": 429.446247033125,
+              "r": 350.9826041200001,
+              "b": 386.50385858312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              197
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/334",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 22,
+            "bbox": {
+              "l": 43.18451212000006,
+              "t": 374.61057238312503,
+              "r": 350.5121971200001,
+              "b": 344.98355558312494,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              114
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/335",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 22,
+            "bbox": {
+              "l": 42.23523112000002,
+              "t": 332.64925642312477,
+              "r": 350.5213791200002,
+              "b": 289.77954158312474,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              162
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/336",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 22,
+            "bbox": {
+              "l": 54.22735412000004,
+              "t": 346.352690933125,
+              "r": 349.55737012000003,
+              "b": 331.54384458312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              70
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/337",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 22,
+            "bbox": {
+              "l": 53.75878012000004,
+              "t": 291.39866753312464,
+              "r": 350.04935611999997,
+              "b": 276.82119558312473,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              65
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/338",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 22,
+            "bbox": {
+              "l": 53.77042912000009,
+              "t": 236.17928102312453,
+              "r": 350.05890112,
+              "b": 221.85584858312467,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              68
+            ]
+          },
+          {
+            "page_no": 22,
+            "bbox": {
+              "l": 42.24231112000005,
+              "t": 277.4715692631247,
+              "r": 351.49473212,
+              "b": 235.5345775831247,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              69,
+              254
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How  to  Put  These Two  Word-Parts  Together to  Write  a  Single  Sentence"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

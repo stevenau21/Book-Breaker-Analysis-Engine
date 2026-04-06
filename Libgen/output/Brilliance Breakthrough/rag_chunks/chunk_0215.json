@@ -1,0 +1,255 @@
+{
+  "chunk_id": 215,
+  "text": "Why?  Because,  again, there's an  echo effect. But  this time  you're  echoing  -  not  sound  -  but  structure. Each sentence is three  words. Each has actor... action... acted-upon.  The  actions  are  parallel, and  one  causes  the other  (kissed-slapped).  The  action  goes  out  from  the  nartrator in  the. first  sentence,  and.comes  back  to  him  in  the second.\nOther  Sentence  Strengtheners\nNothing  intervenes. There's  just action following  action.  Nothing  dilutes  the  immediacy  of  that  action-reaction.  Because  of  this,  much  nonforced  implication  emerges. She  doesn't  think  -~  she  acts, She  doesn't  have  to  make up her  mind  -  she  knows it. Therefore, much more  is said  in  this  briefer  sentence  than  in  the  second  one.\nStructure conveys  information. You can often say  as much  by  the  implication-gaps  between  words  as  by  their built-in  meanings.  The  most  beautiful  example  of  this  is the Bible. See how  little  narrative  is used  to  convey  vast amounts  of  meaning,  Notice  each  type  of  parallel  phrase that  allows  this  to  happen.\n4,\nIn  our  everyday  use  of  language,  synonyms  are  invaluable, because  they  allow  you  to  express  the  same  image, over  and  over  again,  in  different  words,  This anticipates, and eliminates, monotony.  It  gives  you a chance  to resubmit  the  same  image  in  different  words, so  that  if  one of  them doesn't  form  the  correct  image  in  your  reader's mind, another  may. a.\n-Split-apart  synonyms. Solution is usually  thought to mean the right answer  to a  problem. But in the example about  solutions, we saw  that it can be  profitably redefined  as  the  wrong  answer  toa  problem.\nSynonyms  often  work  together,  building  an  image  net around  an  idea,  synonym  after  synonym,  until  your  reader has  as  good  a  grasp  of  that  image  as  you  do.\nThat  is  why  you  repeat  at  least  your  main  points, over and  over  again  in  your  elaboration.  And  you  keep  searching  for  synonyms, and parallel phrases, to slip in that Meaning  until  they  see  its  newness,  and  understand  it.",
+  "enriched_text": "'I  kissed  her. She  slapped  me.'\nWhy?  Because,  again, there's an  echo effect. But  this time  you're  echoing  -  not  sound  -  but  structure. Each sentence is three  words. Each has actor... action... acted-upon.  The  actions  are  parallel, and  one  causes  the other  (kissed-slapped).  The  action  goes  out  from  the  nartrator in  the. first  sentence,  and.comes  back  to  him  in  the second.\nOther  Sentence  Strengtheners\nNothing  intervenes. There's  just action following  action.  Nothing  dilutes  the  immediacy  of  that  action-reaction.  Because  of  this,  much  nonforced  implication  emerges. She  doesn't  think  -~  she  acts, She  doesn't  have  to  make up her  mind  -  she  knows it. Therefore, much more  is said  in  this  briefer  sentence  than  in  the  second  one.\nStructure conveys  information. You can often say  as much  by  the  implication-gaps  between  words  as  by  their built-in  meanings.  The  most  beautiful  example  of  this  is the Bible. See how  little  narrative  is used  to  convey  vast amounts  of  meaning,  Notice  each  type  of  parallel  phrase that  allows  this  to  happen.\n4,\nIn  our  everyday  use  of  language,  synonyms  are  invaluable, because  they  allow  you  to  express  the  same  image, over  and  over  again,  in  different  words,  This anticipates, and eliminates, monotony.  It  gives  you a chance  to resubmit  the  same  image  in  different  words, so  that  if  one of  them doesn't  form  the  correct  image  in  your  reader's mind, another  may. a.\n-Split-apart  synonyms. Solution is usually  thought to mean the right answer  to a  problem. But in the example about  solutions, we saw  that it can be  profitably redefined  as  the  wrong  answer  toa  problem.\nSynonyms  often  work  together,  building  an  image  net around  an  idea,  synonym  after  synonym,  until  your  reader has  as  good  a  grasp  of  that  image  as  you  do.\nThat  is  why  you  repeat  at  least  your  main  points, over and  over  again  in  your  elaboration.  And  you  keep  searching  for  synonyms, and parallel phrases, to slip in that Meaning  until  they  see  its  newness,  and  understand  it.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/4109",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 281,
+            "bbox": {
+              "l": 40.351600000000175,
+              "t": 109.8398395831249,
+              "r": 317.960658,
+              "b": 15.745349983124697,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              377
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4111",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 282,
+            "bbox": {
+              "l": 11.119623120000004,
+              "t": 591.799975583125,
+              "r": 357.67999512,
+              "b": 548.987975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              30
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4112",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 282,
+            "bbox": {
+              "l": 29.83174011999999,
+              "t": 527.906975583125,
+              "r": 308.52374324,
+              "b": 439.735567583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              367
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4113",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 282,
+            "bbox": {
+              "l": 26.45990811999992,
+              "t": 445.86399658312496,
+              "r": 305.63145829999996,
+              "b": 361.204242943125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              342
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4114",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 282,
+            "bbox": {
+              "l": 13.999647120000017,
+              "t": 360.839975583125,
+              "r": 22.51135512000001,
+              "b": 348.59123814312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4115",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 282,
+            "bbox": {
+              "l": 20.748526120000065,
+              "t": 305.618124583125,
+              "r": 300.3171841200002,
+              "b": 208.15899374312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              399
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4116",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 282,
+            "bbox": {
+              "l": 24.08951712000006,
+              "t": 360.429306583125,
+              "r": 302.47075512,
+              "b": 302.2671275431251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              214
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4117",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 282,
+            "bbox": {
+              "l": 19.312710120000034,
+              "t": 211.017546583125,
+              "r": 297.45503712,
+              "b": 165.66069318312498,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              178
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4118",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 282,
+            "bbox": {
+              "l": 14.532507120000057,
+              "t": 102.25178758312495,
+              "r": 293.6312111200001,
+              "b": 42.97091222312531,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              248
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "'I  kissed  her. She  slapped  me.'"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "chunk_id": 200,
+  "text": "So  now  we  see  that  every  epigram  has  three  parts:  The  setting-up-the-punch  part  ...  the  throwing-the-punch  part... and the  landing-the-punch  part.  You can set up the  punch yourself, or  you  can  let  the  other  person  unwittingly  set  it  up for  you.  You  then  throw  the  punch, by  implication.  And  you let the  other  person  stick  her  jaw  right  into  it,  when  she  figures  out  (instantly  and  unconsciously)  what  that  next-to-final implication  leads  right  into.\nChapter  15  |",
+  "enriched_text": "Les  START  WITH  a  fundamental  definition:\nSo  now  we  see  that  every  epigram  has  three  parts:  The  setting-up-the-punch  part  ...  the  throwing-the-punch  part... and the  landing-the-punch  part.  You can set up the  punch yourself, or  you  can  let  the  other  person  unwittingly  set  it  up for  you.  You  then  throw  the  punch, by  implication.  And  you let the  other  person  stick  her  jaw  right  into  it,  when  she  figures  out  (instantly  and  unconsciously)  what  that  next-to-final implication  leads  right  into.\nChapter  15  |",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/3843",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 262,
+            "bbox": {
+              "l": 66.19742511999983,
+              "t": 367.943317583125,
+              "r": 382.29081511999965,
+              "b": 251.353890583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              509
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3844",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 264,
+            "bbox": {
+              "l": 18.211995120000005,
+              "t": 584.559975583125,
+              "r": 350.96007512,
+              "b": 497.14197558312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              14
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Les  START  WITH  a  fundamental  definition:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

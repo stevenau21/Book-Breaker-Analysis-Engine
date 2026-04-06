@@ -1,0 +1,151 @@
+{
+  "chunk_id": 66,
+  "text": "Edna's case was really a pathetic one. Like every woman,  her  primary  ambition  was  to  marry.  Most  of  the girls  in  her  set  were  married-or  about  to  be.  Yet  no  one possessed  more  charm  or  grace  or  loveliness  than  she.\nAnd  as  her birthdays  crept  gradually toward that  tragic thirtv-mark, marriage seemed  farther from her life than ever.\nShe  was  often  a  bridesmaid  but  never  a  bride.\nThat's  the  insidious  thing  about  halitosis  (unpleasant breath).  You,  yourself  rarely  know  when  vou  have  it.  And even  your  closest  friends  won't  tell  vou.\nSometimes, of course,  halitosis  comes  from  some deepseated  organic disorder  that requires  professional advice. But  usually-and  fortunately-halitosis  is  onlv  a  local  con­ dition  that  yields  to  the  regular  use  of  Listerine  as  a  mouth wash  and  gargle.  It  is  an  interesting  thing  that  this  wellknown  antiseptic  that  has  been  in  use  for  \\ ears  for  surgi­ cal  dressings,  possesses  these  unusual  properties  as  a breath deodorant...",
+  "enriched_text": "OFTEN  A  BRIDESMAID  BUT  NEVER  A  BRIDE\nEdna's case was really a pathetic one. Like every woman,  her  primary  ambition  was  to  marry.  Most  of  the girls  in  her  set  were  married-or  about  to  be.  Yet  no  one possessed  more  charm  or  grace  or  loveliness  than  she.\nAnd  as  her birthdays  crept  gradually toward that  tragic thirtv-mark, marriage seemed  farther from her life than ever.\nShe  was  often  a  bridesmaid  but  never  a  bride.\nThat's  the  insidious  thing  about  halitosis  (unpleasant breath).  You,  yourself  rarely  know  when  vou  have  it.  And even  your  closest  friends  won't  tell  vou.\nSometimes, of course,  halitosis  comes  from  some deepseated  organic disorder  that requires  professional advice. But  usually-and  fortunately-halitosis  is  onlv  a  local  con­ dition  that  yields  to  the  regular  use  of  Listerine  as  a  mouth wash  and  gargle.  It  is  an  interesting  thing  that  this  wellknown  antiseptic  that  has  been  in  use  for  \\ ears  for  surgi­ cal  dressings,  possesses  these  unusual  properties  as  a breath deodorant...",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/487",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 49,
+            "bbox": {
+              "l": 175.68,
+              "t": 301.78998291015625,
+              "r": 439.56179999999983,
+              "b": 256.78998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              242
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/488",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 49,
+            "bbox": {
+              "l": 176.88,
+              "t": 253.54998291015636,
+              "r": 440.07111,
+              "b": 217.66998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              123
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/489",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 49,
+            "bbox": {
+              "l": 199.68,
+              "t": 215.6299829101563,
+              "r": 412.85967000000005,
+              "b": 206.6299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              53
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/493",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 50,
+            "bbox": {
+              "l": 189.36,
+              "t": 683.6299829101563,
+              "r": 452.93607000000003,
+              "b": 651.1099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              174
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/494",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 50,
+            "bbox": {
+              "l": 187.92,
+              "t": 647.1499829101564,
+              "r": 452.2174500000001,
+              "b": 555.8299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              476
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "OFTEN  A  BRIDESMAID  BUT  NEVER  A  BRIDE"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

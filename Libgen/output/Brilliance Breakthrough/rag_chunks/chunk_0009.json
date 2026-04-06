@@ -1,0 +1,385 @@
+{
+  "chunk_id": 9,
+  "text": "17. Picture  Words  that  show  us  details  of judgments  are  very rare.  We  can  say  that  something  is  very  bad,  or  completely wrong,  or  intolerably  dull.  Can  you  list  three  more  details of  judgments  here?\n- . And  how  about  five  new  Picture  Words  that  show  us details  of  ideas:\n19. Andnowwecome  to  those  shifty  words  - the  Picture Words  that  show  more  than  one  kind  of  picture,  depend- ing  on  how  they  are  used  in  a  sentence.  For  example,  the word  blow.  It  can  give  you  one  picture in a  sentence  like this: *\n'I  struck  him  a  hard  blow  to  the  chin.'\nHere  it  shows  us  a  thing.  Now  write  another  sentence, using  the  same  word,  blow,  but  making  it  show  us  an  ac- tion:\n20. Now  write  two  sentences  for  the  Picture  Word  rock, Make  it  show  us  a  thing  in  the first  sen tence,  and  an  ac- tion  in  the second:\n|\n:\n21. Now  write  two  sentences  for  the Picture  Word  fast, Make  it  show  us  a  detail  of  an  action  in  the  first  sentence, and  an action (meaning  not  to  eat) in  the  second:\n22. But fast  can  also  have  another  meaning.  It  can  also  trans- form  itself  into  a  thing.  When  it  takes  on  this  meaning,  it is  equivalent  to  a prolonged  period  when  someone  does  not  eat. So  write  a  third  sentence  here  using  it  in  that  way:\n23. Nowlet's  play  with  the  Picture  Word fly.  In  its  first  sen- tence,  let  it be  an  action:\n- 24, Now  let's change  its picture. Let's make  it into a thing -  in  this case, a  small  insect:\n25. Now  let's  change  its  picture  again.  Let's  give  it  a  differ- ent  meaning.  This  time  let's  make  it  into  a detail  Picture Word -  detail  ofa  thing,  but  putting  itinto  this  sentence: 'Johnny  hit  a ball, but  it  was  caught  by  the center  fielder.'\n- 26, So  we  can  agree  by  now  that  Picture  Words  can  change their  meanings  over  and  over  again.  There  are  probably thousands  of  them  that  can  go  from  one  meaning  to  an- other,  depending  on  how  they  are  used  in  each  individual sentence.  Think  of  five more  that  have  more than  one meaning,  and  write  them  here:",
+  "enriched_text": "Exercises  and  Applications for  Chapter  1\n17. Picture  Words  that  show  us  details  of judgments  are  very rare.  We  can  say  that  something  is  very  bad,  or  completely wrong,  or  intolerably  dull.  Can  you  list  three  more  details of  judgments  here?\n- . And  how  about  five  new  Picture  Words  that  show  us details  of  ideas:\n19. Andnowwecome  to  those  shifty  words  - the  Picture Words  that  show  more  than  one  kind  of  picture,  depend- ing  on  how  they  are  used  in  a  sentence.  For  example,  the word  blow.  It  can  give  you  one  picture in a  sentence  like this: *\n'I  struck  him  a  hard  blow  to  the  chin.'\nHere  it  shows  us  a  thing.  Now  write  another  sentence, using  the  same  word,  blow,  but  making  it  show  us  an  ac- tion:\n20. Now  write  two  sentences  for  the  Picture  Word  rock, Make  it  show  us  a  thing  in  the first  sen tence,  and  an  ac- tion  in  the second:\n|\n:\n21. Now  write  two  sentences  for  the Picture  Word  fast, Make  it  show  us  a  detail  of  an  action  in  the  first  sentence, and  an action (meaning  not  to  eat) in  the  second:\n22. But fast  can  also  have  another  meaning.  It  can  also  trans- form  itself  into  a  thing.  When  it  takes  on  this  meaning,  it is  equivalent  to  a prolonged  period  when  someone  does  not  eat. So  write  a  third  sentence  here  using  it  in  that  way:\n23. Nowlet's  play  with  the  Picture  Word fly.  In  its  first  sen- tence,  let  it be  an  action:\n- 24, Now  let's change  its picture. Let's make  it into a thing -  in  this case, a  small  insect:\n25. Now  let's  change  its  picture  again.  Let's  give  it  a  differ- ent  meaning.  This  time  let's  make  it  into  a detail  Picture Word -  detail  ofa  thing,  but  putting  itinto  this  sentence: 'Johnny  hit  a ball, but  it  was  caught  by  the center  fielder.'\n- 26, So  we  can  agree  by  now  that  Picture  Words  can  change their  meanings  over  and  over  again.  There  are  probably thousands  of  them  that  can  go  from  one  meaning  to  an- other,  depending  on  how  they  are  used  in  each  individual sentence.  Think  of  five more  that  have  more than  one meaning,  and  write  them  here:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/270",
+        "parent": {
+          "cref": "#/groups/24"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 16,
+            "bbox": {
+              "l": 53.08099512000001,
+              "t": 411.31997558312503,
+              "r": 353.83999512,
+              "b": 328.677975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              227
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/271",
+        "parent": {
+          "cref": "#/groups/25"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 16,
+            "bbox": {
+              "l": 64.38899512000002,
+              "t": 313.399975583125,
+              "r": 352.87999512,
+              "b": 259.797975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              80
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/272",
+        "parent": {
+          "cref": "#/groups/26"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 16,
+            "bbox": {
+              "l": 51.91999512000002,
+              "t": 244.279975583125,
+              "r": 352.39999511999997,
+              "b": 165.94797558312501,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              265
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/273",
+        "parent": {
+          "cref": "#/groups/21"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 16,
+            "bbox": {
+              "l": 80.7209951200002,
+              "t": 165.99997558312504,
+              "r": 270.56172512000023,
+              "b": 152.5809755831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              47
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/274",
+        "parent": {
+          "cref": "#/groups/21"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 16,
+            "bbox": {
+              "l": 68.24099512000018,
+              "t": 150.0789755831251,
+              "r": 351.4399951200001,
+              "b": 93.47797558312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              135
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/275",
+        "parent": {
+          "cref": "#/groups/27"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 16,
+            "bbox": {
+              "l": 50.23995612000003,
+              "t": 78.43997558312503,
+              "r": 350.9599951200001,
+              "b": 10.917975583125099,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              154
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/276",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 16,
+            "bbox": {
+              "l": 357.88423412000003,
+              "t": 386.223406583125,
+              "r": 358.64027012,
+              "b": 374.20924658312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/277",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 16,
+            "bbox": {
+              "l": 359.31999512,
+              "t": 559.759991423125,
+              "r": 361.5239991199999,
+              "b": 548.7403515831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/280",
+        "parent": {
+          "cref": "#/groups/29"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 17,
+            "bbox": {
+              "l": 78.95987,
+              "t": 529.839975583125,
+              "r": 376.67971999999986,
+              "b": 486.96341918312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              190
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/281",
+        "parent": {
+          "cref": "#/groups/30"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 17,
+            "bbox": {
+              "l": 77.51987000000001,
+              "t": 454.599975583125,
+              "r": 376.55999999999995,
+              "b": 388.60078558312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              277
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/282",
+        "parent": {
+          "cref": "#/groups/31"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 17,
+            "bbox": {
+              "l": 75.59988000000001,
+              "t": 357.6399755831251,
+              "r": 374.64,
+              "b": 301.79597558312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              103
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/283",
+        "parent": {
+          "cref": "#/groups/32"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 17,
+            "bbox": {
+              "l": 74.63989200000002,
+              "t": 288.519975583125,
+              "r": 373.92,
+              "b": 251.821005583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              99
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/284",
+        "parent": {
+          "cref": "#/groups/33"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 17,
+            "bbox": {
+              "l": 73.19984600000004,
+              "t": 219.399975583125,
+              "r": 372.23999999999995,
+              "b": 141.78302908312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              278
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/285",
+        "parent": {
+          "cref": "#/groups/34"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 17,
+            "bbox": {
+              "l": 72.25617999999992,
+              "t": 141.9949335831252,
+              "r": 370.9811529999999,
+              "b": 58.659573563125264,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              353
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Exercises  and  Applications for  Chapter  1"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

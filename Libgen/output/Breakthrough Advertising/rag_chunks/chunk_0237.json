@@ -1,0 +1,47 @@
+{
+  "chunk_id": 237,
+  "text": "Thus,  you  have  waiting for your ad-if it is  adapted  the  right way-a  stored  believability.  A  believability  reflex.  Which  you  can tap  by adopting this  particular publication's  phraseology when you address  its  audience.",
+  "enriched_text": "How  to  Borrow  Conviction  for  Your  Copy\nThus,  you  have  waiting for your ad-if it is  adapted  the  right way-a  stored  believability.  A  believability  reflex.  Which  you  can tap  by adopting this  particular publication's  phraseology when you address  its  audience.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1896",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 198,
+            "bbox": {
+              "l": 160.32,
+              "t": 386.71298291015626,
+              "r": 471.9041399999997,
+              "b": 335.7729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              235
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How  to  Borrow  Conviction  for  Your  Copy"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

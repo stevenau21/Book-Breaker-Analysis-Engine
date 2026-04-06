@@ -1,0 +1,555 @@
+{
+  "chunk_id": 173,
+  "text": "2. Reasons-why.  This  elaboration-structure,  like  all  the  rest to follow, is  much  more  limited,  and  cannot  be  used  to organize  an  entire  thought-flow.  Instead,  it  organizes  part of  a  thought-flow,  and  then  gives  way  to  another  elabo-~ ration-structure.\nAs  we  have  seen  above,  reasons-why  are  both  a  person's motives  for  doing  something,  and  the  reasons  why  something  is so. In a narrative, such as  the  one  about  Harry, they  usually  come  after  the  action.  They  tell  why  it  was done.  And  then  they  give  way,  usually,  to  the  next  action.  _\n3.\n- Causes for  an  event.  This  elaboration-structure  is  closely related  to  the  reasons-why.  But  it  differs  from  it  in  that  it  deals  with  objective  events,  rather  than  personal  feelings.\nWhen  you  report  that  something  of  importance has happened,  your  reader  would  like  to  know  why  ithas  happened.  If  you  want  him  to  gain  an  understanding  of  the event,  your  job  then  is  to  give  him  its  causes  in  as  simple and  clear  and direct  a  manner  as  possible.\nSomething  like  this:\n'The  recent  stock  market  crash  was  caused  by  the following  factors:\n- '1. Tight  money.  Which  limited  the  funds  available  for  corporate  expansion.\n|\n|\n:\n|\n- '2. Declining  earnings  in  various  former  'growth areas'  of  the  economy.\n- '3. Asubsequent  collapse  of investor  confidence in  a  perpetual  growth  economy  ..  .'\nAnd  so  on. Notice  that  the  elaboration-structure  here is  merged  with  the  simplest possible form of  presentation. In  the  first  sentence, for  example,  the  reader  is  signaled  that  the  causes  are  to  come.  And  each  cause  is  given its  own  separate  paragraph.  And  each  paragraph  is  numbered.\nThus, a complicated  series of causes  is made  simple through  the  techniques  we  learned  in  Chapter  6.\nAnd  then,  once  all  the  pertinent  causes  have  been  listed, you  may  then,  if  you  wish,  pass  on  to:\n- 4, Effects  of  an  event.  This  shows  what  happened  because of  the  event.  It  shows  the  effects  in  the  future  of  the  event, just  as  the  causes  showed  its  growth  in  the  past.\nAnd, once again, it  should  be presented  as simply  as possible,  something  like  this:\n'Asa  result  of  the  crash,  the  following  effects  were felt  by  the  economic  community:",
+  "enriched_text": "How  to  Develop Your  Flow  of  Thought From  Sentence  to  Sentence\n2. Reasons-why.  This  elaboration-structure,  like  all  the  rest to follow, is  much  more  limited,  and  cannot  be  used  to organize  an  entire  thought-flow.  Instead,  it  organizes  part of  a  thought-flow,  and  then  gives  way  to  another  elabo-~ ration-structure.\nAs  we  have  seen  above,  reasons-why  are  both  a  person's motives  for  doing  something,  and  the  reasons  why  something  is so. In a narrative, such as  the  one  about  Harry, they  usually  come  after  the  action.  They  tell  why  it  was done.  And  then  they  give  way,  usually,  to  the  next  action.  _\n3.\n- Causes for  an  event.  This  elaboration-structure  is  closely related  to  the  reasons-why.  But  it  differs  from  it  in  that  it  deals  with  objective  events,  rather  than  personal  feelings.\nWhen  you  report  that  something  of  importance has happened,  your  reader  would  like  to  know  why  ithas  happened.  If  you  want  him  to  gain  an  understanding  of  the event,  your  job  then  is  to  give  him  its  causes  in  as  simple and  clear  and direct  a  manner  as  possible.\nSomething  like  this:\n'The  recent  stock  market  crash  was  caused  by  the following  factors:\n- '1. Tight  money.  Which  limited  the  funds  available  for  corporate  expansion.\n|\n|\n:\n|\n- '2. Declining  earnings  in  various  former  'growth areas'  of  the  economy.\n- '3. Asubsequent  collapse  of investor  confidence in  a  perpetual  growth  economy  ..  .'\nAnd  so  on. Notice  that  the  elaboration-structure  here is  merged  with  the  simplest possible form of  presentation. In  the  first  sentence, for  example,  the  reader  is  signaled  that  the  causes  are  to  come.  And  each  cause  is  given its  own  separate  paragraph.  And  each  paragraph  is  numbered.\nThus, a complicated  series of causes  is made  simple through  the  techniques  we  learned  in  Chapter  6.\nAnd  then,  once  all  the  pertinent  causes  have  been  listed, you  may  then,  if  you  wish,  pass  on  to:\n- 4, Effects  of  an  event.  This  shows  what  happened  because of  the  event.  It  shows  the  effects  in  the  future  of  the  event, just  as  the  causes  showed  its  growth  in  the  past.\nAnd, once again, it  should  be presented  as simply  as possible,  something  like  this:\n'Asa  result  of  the  crash,  the  following  effects  were felt  by  the  economic  community:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/3339",
+        "parent": {
+          "cref": "#/groups/402"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 222,
+            "bbox": {
+              "l": 78.72144512000014,
+              "t": 344.07926158312483,
+              "r": 380.66847512000015,
+              "b": 274.25351366312475,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              281
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3340",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 222,
+            "bbox": {
+              "l": 90.67316312000015,
+              "t": 273.02698958312493,
+              "r": 394.5400271200001,
+              "b": 202.76216578312494,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              326
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3341",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 222,
+            "bbox": {
+              "l": 78.66828512000014,
+              "t": 201.99879958312493,
+              "r": 87.09413112000016,
+              "b": 188.96899994312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3342",
+        "parent": {
+          "cref": "#/groups/403"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 222,
+            "bbox": {
+              "l": 90.65768312000013,
+              "t": 201.98879958312494,
+              "r": 394.5298851200001,
+              "b": 160.477626783125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              205
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3343",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 222,
+            "bbox": {
+              "l": 90.15056511999991,
+              "t": 159.267621583125,
+              "r": 380.1188991199999,
+              "b": 90.1024395831248,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              303
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3344",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 222,
+            "bbox": {
+              "l": 102.62576511999988,
+              "t": 89.1904335831249,
+              "r": 204.17319111999993,
+              "b": 76.104391303125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              22
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3345",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 222,
+            "bbox": {
+              "l": 114.6199651199999,
+              "t": 75.26638958312492,
+              "r": 361.3657511199999,
+              "b": 61.679949743124894,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              56
+            ]
+          },
+          {
+            "page_no": 222,
+            "bbox": {
+              "l": 102.13412511999995,
+              "t": 60.87130358312481,
+              "r": 189.76151711999992,
+              "b": 47.766101183124874,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              57,
+              76
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3346",
+        "parent": {
+          "cref": "#/groups/404"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 222,
+            "bbox": {
+              "l": 102.12248711999996,
+              "t": 46.946299583124755,
+              "r": 361.35588711999986,
+              "b": 19.39405474312457,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              84
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3347",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 222,
+            "bbox": {
+              "l": 386.56217912,
+              "t": 131.32973158312495,
+              "r": 394.26808512,
+              "b": 118.30137182312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3348",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 222,
+            "bbox": {
+              "l": 386.23622112000004,
+              "t": 525.851965583125,
+              "r": 394.18024512,
+              "b": 513.824125583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3349",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 222,
+            "bbox": {
+              "l": 394.62989912000006,
+              "t": 512.675121583125,
+              "r": 395.13588512000007,
+              "b": 499.661161663125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3350",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 222,
+            "bbox": {
+              "l": 394.47249711999996,
+              "t": 103.47279958312492,
+              "r": 394.97848311999996,
+              "b": 90.45883966312488,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3353",
+        "parent": {
+          "cref": "#/groups/405"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 223,
+            "bbox": {
+              "l": 87.36000000000004,
+              "t": 564.3999755831251,
+              "r": 363.84,
+              "b": 518.746975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              79
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3354",
+        "parent": {
+          "cref": "#/groups/405"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 223,
+            "bbox": {
+              "l": 86.88000000000008,
+              "t": 517.359975583125,
+              "r": 344.8803800000001,
+              "b": 490.427975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              92
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3355",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 223,
+            "bbox": {
+              "l": 74.88100000000016,
+              "t": 489.999975583125,
+              "r": 362.8813000000002,
+              "b": 405.46897558312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              322
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3356",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 223,
+            "bbox": {
+              "l": 74.88000000000015,
+              "t": 404.56197558312505,
+              "r": 362.88108,
+              "b": 377.14997558312507,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              109
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3357",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 223,
+            "bbox": {
+              "l": 74.40100000000014,
+              "t": 376.24297558312503,
+              "r": 362.4014,
+              "b": 349.0849755831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              113
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3358",
+        "parent": {
+          "cref": "#/groups/406"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 223,
+            "bbox": {
+              "l": 62.401000000000195,
+              "t": 348.40297558312506,
+              "r": 362.8814800000003,
+              "b": 307.0689755831252,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              198
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3359",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 223,
+            "bbox": {
+              "l": 74.88200000000013,
+              "t": 306.1619755831252,
+              "r": 362.8821800000002,
+              "b": 278.5429755831252,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              90
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3360",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 223,
+            "bbox": {
+              "l": 86.40200000000016,
+              "t": 276.3619755831252,
+              "r": 344.88320000000004,
+              "b": 250.11797558312526,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              96
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How  to  Develop Your  Flow  of  Thought From  Sentence  to  Sentence"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

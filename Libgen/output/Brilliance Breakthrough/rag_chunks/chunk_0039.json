@@ -1,0 +1,333 @@
+{
+  "chunk_id": 39,
+  "text": "These  Connecting  Words  are,  in  essence,  a  series  of  incredibly  flexible  joints.  They  allow  us  to  relate  our  Picture Words  to  each  other  in  an  almost  infinite  number  of  ways.\nSo now  we have our first  inventory of  Connecting Words.  These  consist  of  the  following: .\nThus,  we  can  experiment  with  one  new  meaning  after another  -  one  new  expression  of  our  thoughts  after  another.  We  do this  until  we  are satisfied that  we  have  the correct  one, and  that  the  other  person  can  understand  it the moment  we  tell  it  to  him.\nSpace  Connectors,\nTime  Connectors,\nCause-and-Effect  Connectors.\nIdentity  Connectors.\nPointer  Connectors,  And\nRoad-Sign Connectors,\nAll  of  them  have  a  common  function.  They  show  how your  Picture  Words,  and  even  your  whole  sentences,  are linked  together.\nTherefore, let's give them  all  a  common  name. Let's call  them  Linking  Connectors.  Because  their  primary  job  is to link together our  Picture  Words, and then our sentenices.\nAnd  now  let's  go  on,  in  Chapter  3,  to  use  these  linking Connectors  to  built  a  good  clear,  immediately  understandable  sentence.",
+  "enriched_text": "Exercises  and  Applications for  Chapter  2\nThese  Connecting  Words  are,  in  essence,  a  series  of  incredibly  flexible  joints.  They  allow  us  to  relate  our  Picture Words  to  each  other  in  an  almost  infinite  number  of  ways.\nSo now  we have our first  inventory of  Connecting Words.  These  consist  of  the  following: .\nThus,  we  can  experiment  with  one  new  meaning  after another  -  one  new  expression  of  our  thoughts  after  another.  We  do this  until  we  are satisfied that  we  have  the correct  one, and  that  the  other  person  can  understand  it the moment  we  tell  it  to  him.\nSpace  Connectors,\nTime  Connectors,\nCause-and-Effect  Connectors.\nIdentity  Connectors.\nPointer  Connectors,  And\nRoad-Sign Connectors,\nAll  of  them  have  a  common  function.  They  show  how your  Picture  Words,  and  even  your  whole  sentences,  are linked  together.\nTherefore, let's give them  all  a  common  name. Let's call  them  Linking  Connectors.  Because  their  primary  job  is to link together our  Picture  Words, and then our sentenices.\nAnd  now  let's  go  on,  in  Chapter  3,  to  use  these  linking Connectors  to  built  a  good  clear,  immediately  understandable  sentence.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/883",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 61,
+            "bbox": {
+              "l": 94.36238999999979,
+              "t": 441.744735583125,
+              "r": 371.0516199999998,
+              "b": 398.84668718312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              201
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/884",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 61,
+            "bbox": {
+              "l": 91.51866499999967,
+              "t": 333.2147205831251,
+              "r": 368.6836599999999,
+              "b": 304.4910405831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              97
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/885",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 61,
+            "bbox": {
+              "l": 92.46664499999972,
+              "t": 402.144810583125,
+              "r": 370.83431499999966,
+              "b": 332.972041083125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              286
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/886",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 61,
+            "bbox": {
+              "l": 102.56502999999962,
+              "t": 306.0900505831251,
+              "r": 184.3586049999997,
+              "b": 292.7868345831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              18
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/887",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 61,
+            "bbox": {
+              "l": 103.05056499999962,
+              "t": 292.6487455831251,
+              "r": 181.24134499999974,
+              "b": 279.4665865831254,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              17
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/888",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 61,
+            "bbox": {
+              "l": 102.57627499999963,
+              "t": 278.9667805831251,
+              "r": 236.9333849999995,
+              "b": 264.88411358312493,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              29
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/889",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 61,
+            "bbox": {
+              "l": 101.14215999999963,
+              "t": 265.0441555831251,
+              "r": 193.2542949999995,
+              "b": 251.64217378312532,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              21
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/890",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 61,
+            "bbox": {
+              "l": 101.14757499999962,
+              "t": 251.60205058312505,
+              "r": 215.3420099999996,
+              "b": 237.7448063831252,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              25
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/891",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 61,
+            "bbox": {
+              "l": 100.67328499999961,
+              "t": 237.92008558312511,
+              "r": 205.2686949999997,
+              "b": 224.18382158312534,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              21
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/892",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 61,
+            "bbox": {
+              "l": 88.68256999999963,
+              "t": 223.99807558312511,
+              "r": 366.33074999999957,
+              "b": 184.03550058312481,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              139
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/893",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 61,
+            "bbox": {
+              "l": 87.26957499999976,
+              "t": 182.19385558312507,
+              "r": 364.89070499999974,
+              "b": 129.8766948831253,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              185
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/894",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 61,
+            "bbox": {
+              "l": 86.32439499999978,
+              "t": 128.7070705831253,
+              "r": 362.7713099999995,
+              "b": 88.56990098312565,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              145
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Exercises  and  Applications for  Chapter  2"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

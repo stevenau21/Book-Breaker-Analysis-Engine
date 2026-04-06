@@ -1,0 +1,99 @@
+{
+  "chunk_id": 180,
+  "text": "We have already seen  that it is  the'dominating  desire  of your prospect  that  determines  the  content  of vour ad. It  is  his  long­ ings  for  identification  and  self-expression  that,  in  most  cases,  de­ termine  your  illustrations.\nBut  it  is  the  facts  that  he  believes  in  and  accepts,  and  the way  that he passes that acceptance along from one fact to\nanother,  that  determines  that  ad's  development-the  arrangement of your  claims  and  your  images  and  vour  proofs,  so  that  there  is a  step-bv-step  strengthening-not  only of your prospect's  desirebut  of his  conviction  that  the  satisfaction  of that  desire  will  come true  through  your  product.",
+  "enriched_text": "What  Exactly  Is  Belief?\nWe have already seen  that it is  the'dominating  desire  of your prospect  that  determines  the  content  of vour ad. It  is  his  long­ ings  for  identification  and  self-expression  that,  in  most  cases,  de­ termine  your  illustrations.\nBut  it  is  the  facts  that  he  believes  in  and  accepts,  and  the way  that he passes that acceptance along from one fact to\nanother,  that  determines  that  ad's  development-the  arrangement of your  claims  and  your  images  and  vour  proofs,  so  that  there  is a  step-bv-step  strengthening-not  only of your prospect's  desirebut  of his  conviction  that  the  satisfaction  of that  desire  will  come true  through  your  product.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1355",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 146,
+            "bbox": {
+              "l": 158.4,
+              "t": 276.3129829101563,
+              "r": 470.6571899999998,
+              "b": 226.81298291015628,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              246
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1356",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 146,
+            "bbox": {
+              "l": 157.44,
+              "t": 220.39298291015632,
+              "r": 469.11746999999986,
+              "b": 196.57298291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              131
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1359",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 147,
+            "bbox": {
+              "l": 162.96,
+              "t": 684.5529829101563,
+              "r": 474.6054899999998,
+              "b": 618.0129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              319
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "What  Exactly  Is  Belief?"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

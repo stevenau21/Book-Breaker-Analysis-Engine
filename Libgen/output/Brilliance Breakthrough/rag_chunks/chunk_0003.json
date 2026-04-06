@@ -1,0 +1,47 @@
+{
+  "chunk_id": 3,
+  "text": "Chapter  1",
+  "enriched_text": "HOW  TO  MAKE | WHAT YOU  SAY  OR  WRIT UNFORGETTABLE!\nChapter  1",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/177",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 9,
+            "bbox": {
+              "l": 42.49399512000001,
+              "t": 594.879975583125,
+              "r": 324.07999512000004,
+              "b": 508.901975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              10
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "HOW  TO  MAKE | WHAT YOU  SAY  OR  WRIT UNFORGETTABLE!"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

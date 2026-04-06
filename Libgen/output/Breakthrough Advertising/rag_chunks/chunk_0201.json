@@ -1,0 +1,281 @@
+{
+  "chunk_id": 201,
+  "text": "Now  we  go  from  the  language  of  logic  to  the  mechanisms of  logic.  This  is  the  role  that  reason  plays  in  your  ad.  This  is  the moment  when  you prove that  your  product  works, through the mechanism  of  logical reasoning.\nFor  example,  in one  of  the most  successful  automotive  ac­ cessory  ads  of  all  time,  the  copywriter  wanted  to  prove  that  his spark  plug  was superior to the ordinary  plug-even  though  it costs  twice as  much. Since the point of  difference  was simply that  his  plug  delivered  a  larger  spark,  the  copywriter  built  up  his case  in  this  way:\nYour  car  runs  because  gasoline  is  fed  into  the  cylin­ ders  where  a  spark  causes  it  to  fire.  This  action  causes  the gas  to  explode  .  .  .  this  explosion  pushes  down  the  piston. Now  here  is  the  important  thing  to  you. The  larger  the spark  is,  the  more  powerful  the  explosion. The  more  pow­ erful the explosion, the more  power  you  get  from your gasoline.\nPoor  explosion  means  wasted  gas-loss  of power,  poor getaway,  bad  starting,  a  sluggish  car.\nGood  explosion  means  more  miles  per  gallon-more horsepower;  a  more  exciting  car  to  drive!\nNotice  the  power  of  these  three  simple  paragraphs.  Power derived  as  much  from  their  underlying  formal  structure  as  from\ntheir  claims.  One  statement  inevitably  leads  into  another.  Evenword  is  logical.  There  is  a  constant  process  of equation:  spark  to power,  power  to  performance.  Size  equals  power-and  his  plug delivers  the  largest  size.\nSuch  structure-and  the  copv  based  on  such  a  structuredevelops  the feeling of  inevitability. The  reader  feels that  the product must work.  He  has  not  onlv  been told it  works;  he  has been  shown proof that  it  works.\nSuch  structure-though  hidden  behind  the  words  it  clothes itself  in-is  actually  a  physical  entity.  You  can  seek  it  out  of hun­ dreds  of  ads,  if you  look  beneath  the  words  themselves.  You  can trace  it,  codify  it,  and  then  repeat  it.  Once  learned,  it  becomes a  powerful  tool  in  selling  hundreds  of  products.\nWe  will  explore  these  structures  in  more  depth  in  the  next two  chapters-on  Redefinition  and  Mechanization.",
+  "enriched_text": "5. Svllogistic  Thinking\nNow  we  go  from  the  language  of  logic  to  the  mechanisms of  logic.  This  is  the  role  that  reason  plays  in  your  ad.  This  is  the moment  when  you prove that  your  product  works, through the mechanism  of  logical reasoning.\nFor  example,  in one  of  the most  successful  automotive  ac­ cessory  ads  of  all  time,  the  copywriter  wanted  to  prove  that  his spark  plug  was superior to the ordinary  plug-even  though  it costs  twice as  much. Since the point of  difference  was simply that  his  plug  delivered  a  larger  spark,  the  copywriter  built  up  his case  in  this  way:\nYour  car  runs  because  gasoline  is  fed  into  the  cylin­ ders  where  a  spark  causes  it  to  fire.  This  action  causes  the gas  to  explode  .  .  .  this  explosion  pushes  down  the  piston. Now  here  is  the  important  thing  to  you. The  larger  the spark  is,  the  more  powerful  the  explosion. The  more  pow­ erful the explosion, the more  power  you  get  from your gasoline.\nPoor  explosion  means  wasted  gas-loss  of power,  poor getaway,  bad  starting,  a  sluggish  car.\nGood  explosion  means  more  miles  per  gallon-more horsepower;  a  more  exciting  car  to  drive!\nNotice  the  power  of  these  three  simple  paragraphs.  Power derived  as  much  from  their  underlying  formal  structure  as  from\ntheir  claims.  One  statement  inevitably  leads  into  another.  Evenword  is  logical.  There  is  a  constant  process  of equation:  spark  to power,  power  to  performance.  Size  equals  power-and  his  plug delivers  the  largest  size.\nSuch  structure-and  the  copv  based  on  such  a  structuredevelops  the feeling of  inevitability. The  reader  feels that  the product must work.  He  has  not  onlv  been told it  works;  he  has been  shown proof that  it  works.\nSuch  structure-though  hidden  behind  the  words  it  clothes itself  in-is  actually  a  physical  entity.  You  can  seek  it  out  of hun­ dreds  of  ads,  if you  look  beneath  the  words  themselves.  You  can trace  it,  codify  it,  and  then  repeat  it.  Once  learned,  it  becomes a  powerful  tool  in  selling  hundreds  of  products.\nWe  will  explore  these  structures  in  more  depth  in  the  next two  chapters-on  Redefinition  and  Mechanization.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1523",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 163,
+            "bbox": {
+              "l": 160.8,
+              "t": 508.90998291015626,
+              "r": 471.72278999999986,
+              "b": 455.9899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              245
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1524",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 163,
+            "bbox": {
+              "l": 161.52,
+              "t": 450.58998291015627,
+              "r": 472.93581000000023,
+              "b": 369.58998291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              371
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1525",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 163,
+            "bbox": {
+              "l": 186.48,
+              "t": 359.14998291015627,
+              "r": 450.01685999999984,
+              "b": 276.7099829101562,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              402
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1526",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 163,
+            "bbox": {
+              "l": 187.44,
+              "t": 273.7099829101562,
+              "r": 450.25433999999984,
+              "b": 252.70998291015633,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              101
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1527",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 163,
+            "bbox": {
+              "l": 187.68,
+              "t": 249.70998291015633,
+              "r": 450.6016799999998,
+              "b": 228.70998291015633,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              101
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1528",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 163,
+            "bbox": {
+              "l": 164.4,
+              "t": 214.66998291015625,
+              "r": 474.97448999999995,
+              "b": 191.26998291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              136
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1530",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 164,
+            "bbox": {
+              "l": 153.36,
+              "t": 683.3529829101564,
+              "r": 465.1678499999999,
+              "b": 631.6929829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              245
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1531",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 164,
+            "bbox": {
+              "l": 153.12,
+              "t": 626.4729829101564,
+              "r": 464.6247900000001,
+              "b": 574.8129829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              235
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1532",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 164,
+            "bbox": {
+              "l": 152.88,
+              "t": 570.0729829101563,
+              "r": 464.38379999999967,
+              "b": 504.4929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              350
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1533",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 164,
+            "bbox": {
+              "l": 152.64,
+              "t": 499.51298291015627,
+              "r": 463.7401800000001,
+              "b": 475.6929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              120
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "5. Svllogistic  Thinking"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

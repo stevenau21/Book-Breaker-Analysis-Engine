@@ -1,0 +1,255 @@
+{
+  "chunk_id": 146,
+  "text": "Yes!  You  try  these  amazing  POWER  FLASH  SPARK PLUGS  for  two  full  years  entirely  at  our  risk! First, test them  for  one  full  month  for  surging  power,  thrilling  new driving  performance,  breath-taking  gas-savings  alone!  D ing  that  very  first  month  alone ur-\n1.  These  plugs  must  give  you  up  to  9  miles  more  per gallon  instantly-or  your  full  purchase  price  back!\n2.  These  plugs  must  give  vou  up  to  31 more  horse­ power  instantly-or  your  full  purchase  price  back!\n3.  As  an  extra added assurance-these plugs  must con­ tinue  to  give  vou  this  power,  performance  and  gas  savings FOR  TWO  FULL  YEARS  -or  we  will  send  vou  a  brandnew  set  ABSOLUTELY  FREE!  ...\nOr, as an even  better  example  of  the full impact  vou  can gain  by  using  your  guarantee  as  a  summarv  device,  here  is  the guarantee  passage  from  the  plant  food  ad  quoted  above:\n.  .  .  These  Magic English  Pellets .  .  . cost onlv S2.98 for a  package  of  144  pellets .  .  .  Since  onlv  one  or  two  pellets are  required  to  treat  the  average  plant, this  is  an  invest­ ment  of  only  a  few  pennies  a  plant  for  the  most  astound­ ing  beautv  vou  have  ever  seen!\nAnd  these  results  are  completelv  guaranteed!  Here  is what  we  ask  you  to  do,  when  vou  receive  vour  Magic  Pel­ lets  next  week-\nUSE THEM TO CREATE  SUPER-FLOYYERS!  Place one tiny pellet besides  each  of your hvdrangeas.  zinneas  .  .  . any  kind  of  flower  that  you  want  super-blooms!  And  if vou don't  see  fantastic  new  growth  within  a  few  short  weeks  .  .  . ii  you  don't  watch  with  amazement  while  handfuls  of  new blossoms  burst  forth  from  these  old  plants-then  simplv  re­ turn  the  emptv  package  for  everv  cent  of vour  monev  back!\nUSE  THEM  TO  CREATE  SUPER-VEGETABLES! And  pick  huge,  breath-taking  beauties  within  a  few  short weeks .  .  .  thrill  your  family  with  the  sweetest,  juiciest,  tenderest  vegetables  you've  ever  known-or  everv  cent  of vour money  back!",
+  "enriched_text": ".  .  .  Guaranteed  For  Two  Full  Years!\nYes!  You  try  these  amazing  POWER  FLASH  SPARK PLUGS  for  two  full  years  entirely  at  our  risk! First, test them  for  one  full  month  for  surging  power,  thrilling  new driving  performance,  breath-taking  gas-savings  alone!  D ing  that  very  first  month  alone ur-\n1.  These  plugs  must  give  you  up  to  9  miles  more  per gallon  instantly-or  your  full  purchase  price  back!\n2.  These  plugs  must  give  vou  up  to  31 more  horse­ power  instantly-or  your  full  purchase  price  back!\n3.  As  an  extra added assurance-these plugs  must con­ tinue  to  give  vou  this  power,  performance  and  gas  savings FOR  TWO  FULL  YEARS  -or  we  will  send  vou  a  brandnew  set  ABSOLUTELY  FREE!  ...\nOr, as an even  better  example  of  the full impact  vou  can gain  by  using  your  guarantee  as  a  summarv  device,  here  is  the guarantee  passage  from  the  plant  food  ad  quoted  above:\n.  .  .  These  Magic English  Pellets .  .  . cost onlv S2.98 for a  package  of  144  pellets .  .  .  Since  onlv  one  or  two  pellets are  required  to  treat  the  average  plant, this  is  an  invest­ ment  of  only  a  few  pennies  a  plant  for  the  most  astound­ ing  beautv  vou  have  ever  seen!\nAnd  these  results  are  completelv  guaranteed!  Here  is what  we  ask  you  to  do,  when  vou  receive  vour  Magic  Pel­ lets  next  week-\nUSE THEM TO CREATE  SUPER-FLOYYERS!  Place one tiny pellet besides  each  of your hvdrangeas.  zinneas  .  .  . any  kind  of  flower  that  you  want  super-blooms!  And  if vou don't  see  fantastic  new  growth  within  a  few  short  weeks  .  .  . ii  you  don't  watch  with  amazement  while  handfuls  of  new blossoms  burst  forth  from  these  old  plants-then  simplv  re­ turn  the  emptv  package  for  everv  cent  of vour  monev  back!\nUSE  THEM  TO  CREATE  SUPER-VEGETABLES! And  pick  huge,  breath-taking  beauties  within  a  few  short weeks .  .  .  thrill  your  family  with  the  sweetest,  juiciest,  tenderest  vegetables  you've  ever  known-or  everv  cent  of vour money  back!",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1072",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 113,
+            "bbox": {
+              "l": 171.84,
+              "t": 269.3899829101563,
+              "r": 435.2730599999997,
+              "b": 212.38998291015628,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              286
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1073",
+        "parent": {
+          "cref": "#/groups/40"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 113,
+            "bbox": {
+              "l": 172.56,
+              "t": 201.2299829101563,
+              "r": 435.6157500000001,
+              "b": 179.50998291015628,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              119
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1076",
+        "parent": {
+          "cref": "#/groups/41"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 114,
+            "bbox": {
+              "l": 167.04,
+              "t": 687.7099829101563,
+              "r": 428.06880000000007,
+              "b": 666.7099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              114
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1077",
+        "parent": {
+          "cref": "#/groups/41"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 114,
+            "bbox": {
+              "l": 167.04,
+              "t": 663.2299829101563,
+              "r": 430.26219000000015,
+              "b": 618.2299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              213
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1078",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 114,
+            "bbox": {
+              "l": 142.56,
+              "t": 602.0299829101564,
+              "r": 453.7243499999999,
+              "b": 564.7099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              198
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1079",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 114,
+            "bbox": {
+              "l": 166.08,
+              "t": 545.1499829101564,
+              "r": 430.32417000000027,
+              "b": 488.14998291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              312
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1080",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 114,
+            "bbox": {
+              "l": 165.6,
+              "t": 484.90998291015626,
+              "r": 429.0622200000002,
+              "b": 451.90998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              144
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1081",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 114,
+            "bbox": {
+              "l": 165.12,
+              "t": 447.9499829101563,
+              "r": 428.79009000000013,
+              "b": 366.9499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              451
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1082",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 114,
+            "bbox": {
+              "l": 164.64,
+              "t": 362.5099829101563,
+              "r": 428.3733300000004,
+              "b": 305.5099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              256
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      ".  .  .  Guaranteed  For  Two  Full  Years!"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

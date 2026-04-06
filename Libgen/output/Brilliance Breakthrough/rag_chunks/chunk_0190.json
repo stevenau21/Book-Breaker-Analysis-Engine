@@ -1,0 +1,321 @@
+{
+  "chunk_id": 190,
+  "text": "have a  backhand  now,  but  far  too  weak and  too  undependable  a  one. So  you  go  to  a  pro,  and  then  the  pro  shows  you  the right commands  to  give  your  body  to  build  power  into that backhand.  They  consist  of  a new  way  to grip the racket, fo position  yourself  toward  the  ball, to set  your  arm, to hit the ball,  to  follow  through,  etc.  And,  at  the  beginning,  each  one of these commands  has  to  be given, and obeyed, consciously. And, if  they are so given and  obeyed, then they  provide the solution  to  that  particular  shot, coming  to  you  at  that  particular  position  on  the  court, for  individual  shot  after  shot.\nBut  after  a  while,  as  you  grow  more  familiar  with  them,  they ee\n-\n|\nfade  out  of  your  conscious  mind,  and  into  your  unconscious. And  then  they  work  faster  and  better  for  you.\nAnd  the  same  thing  happens  here.  First,  you  learn  the  searchcommands.  Then  you  practice  them, step  by  step.  And  then you  get  them  down  to  the  point  where  they  work  automatically, by  themselves, bringing  you combinations that  you couldn't  possibly  have  anticipated  before.\nSo,  now  you've  seen  two  kinds  of  contrast  -  the contrast between  two.  words  of  opposite  meaning...  and  the  contrast between  two  opposite  meanings  of  the  same  word.  So  let's  go on  now  to  a  third  kind  of  contrast, which  is  more  subtle, but still  as  slashingly  effective.  And  it's  contained  in  this  example:\n'There is always  an  easy  solution to  every  human  problem  -~ neat,  plausible,  and  wrong.'  -H.  L.  Mencken\nNow,  the  contrast  here  hinges  on  the  conventional  meaning of  the word  'solution,' and the entirely different  new meaning  which  Mencken  gives  to  it  by  the last word  of  his sentence.  The  conventional  meaning, of  course, is 'right  answer  to  a  problem.'  And  Mencken's  contrasting  new  meaning  is,  quite  simply,  'wrong  answer  to  a  problem.'\nSo the basic  structure of this razor-  sharp little sentence  is this:\n(solution  =  right  answer)  -  wrong  answer",
+  "enriched_text": "Les  START  WITH  a  fundamental  definition:\nhave a  backhand  now,  but  far  too  weak and  too  undependable  a  one. So  you  go  to  a  pro,  and  then  the  pro  shows  you  the right commands  to  give  your  body  to  build  power  into that backhand.  They  consist  of  a new  way  to grip the racket, fo position  yourself  toward  the  ball, to set  your  arm, to hit the ball,  to  follow  through,  etc.  And,  at  the  beginning,  each  one of these commands  has  to  be given, and obeyed, consciously. And, if  they are so given and  obeyed, then they  provide the solution  to  that  particular  shot, coming  to  you  at  that  particular  position  on  the  court, for  individual  shot  after  shot.\nBut  after  a  while,  as  you  grow  more  familiar  with  them,  they ee\n-\n|\nfade  out  of  your  conscious  mind,  and  into  your  unconscious. And  then  they  work  faster  and  better  for  you.\nAnd  the  same  thing  happens  here.  First,  you  learn  the  searchcommands.  Then  you  practice  them, step  by  step.  And  then you  get  them  down  to  the  point  where  they  work  automatically, by  themselves, bringing  you combinations that  you couldn't  possibly  have  anticipated  before.\nSo,  now  you've  seen  two  kinds  of  contrast  -  the contrast between  two.  words  of  opposite  meaning...  and  the  contrast between  two  opposite  meanings  of  the  same  word.  So  let's  go on  now  to  a  third  kind  of  contrast, which  is  more  subtle, but still  as  slashingly  effective.  And  it's  contained  in  this  example:\n'There is always  an  easy  solution to  every  human  problem  -~ neat,  plausible,  and  wrong.'  -H.  L.  Mencken\nNow,  the  contrast  here  hinges  on  the  conventional  meaning of  the word  'solution,' and the entirely different  new meaning  which  Mencken  gives  to  it  by  the last word  of  his sentence.  The  conventional  meaning, of  course, is 'right  answer  to  a  problem.'  And  Mencken's  contrasting  new  meaning  is,  quite  simply,  'wrong  answer  to  a  problem.'\nSo the basic  structure of this razor-  sharp little sentence  is this:\n(solution  =  right  answer)  -  wrong  answer",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/3690",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 247,
+            "bbox": {
+              "l": 54.00925000000035,
+              "t": 180.12950308312554,
+              "r": 349.6375370000001,
+              "b": 39.19285958312548,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              675
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3691",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 247,
+            "bbox": {
+              "l": 66.09274100000029,
+              "t": 43.129361133125485,
+              "r": 349.9116430000003,
+              "b": 25.518264583125642,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              71
+            ]
+          },
+          {
+            "page_no": 247,
+            "bbox": {
+              "l": 384.23500000000007,
+              "t": 40.199975583125024,
+              "r": 389.24000000000007,
+              "b": 32.756075583124925,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              72,
+              74
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3694",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 248,
+            "bbox": {
+              "l": 193.59199511999998,
+              "t": 567.579816783125,
+              "r": 200.97625511999996,
+              "b": 555.459755583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3695",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 248,
+            "bbox": {
+              "l": 269.92499512,
+              "t": 568.6239505831251,
+              "r": 270.58517512000003,
+              "b": 556.604750583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3696",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 248,
+            "bbox": {
+              "l": 17.339473119999997,
+              "t": 532.3132619831251,
+              "r": 314.4832191200001,
+              "b": 507.14717898312506,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              122
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3697",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 248,
+            "bbox": {
+              "l": 16.87651311999997,
+              "t": 505.804053583125,
+              "r": 314.9743751199999,
+              "b": 438.346749583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              306
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3698",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 248,
+            "bbox": {
+              "l": 16.896351119999974,
+              "t": 437.37794496312506,
+              "r": 314.5165811200001,
+              "b": 370.18956558312516,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              350
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3699",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 248,
+            "bbox": {
+              "l": 16.44270111999993,
+              "t": 368.5832988631251,
+              "r": 313.09978511999986,
+              "b": 342.35251558312507,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              116
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3700",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 248,
+            "bbox": {
+              "l": 15.971537119999901,
+              "t": 341.569837023125,
+              "r": 312.63778111999983,
+              "b": 261.94930158312513,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              375
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3701",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 248,
+            "bbox": {
+              "l": 16.00474112000003,
+              "t": 260.6476178231251,
+              "r": 311.70445712,
+              "b": 234.8302135831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              71
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3702",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 248,
+            "bbox": {
+              "l": 26.570135120000028,
+              "t": 233.28936934312526,
+              "r": 211.63453312,
+              "b": 221.1542895831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              46
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Les  START  WITH  a  fundamental  definition:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

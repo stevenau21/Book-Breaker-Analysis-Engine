@@ -1,0 +1,177 @@
+{
+  "chunk_id": 159,
+  "text": "At  least  half of  all  purchases  made  today  cannot  he  under­ stood  in  terms  of  function  alone. It  would  be  absurd  for  a  man to  spend  $5,000  for  a  150-mile-an-hour  sports  car  for  functional reasons,  when  he  onlv  uses  it  to  drive  to  and  from  work  on  con­ gested,  35-mile-an-hour  parkways.  His  willingness  to  spend  this money onlv becomes  rational when  vou  take  one  further  fact  into consideration-that  this  150-mile-an-hour  top  speed,  this  handgear-shift, this fantastic  cornering  ability all  give  him  as  their owner  the role of  \"sportsman\"-and  very  probably  \"successful sportsman\"  at  that.\nEvery  product  can  benefit  from  this  role-giving  power.  But there  are  many products  where  this  ability of  character-reinforce-\nment-whether  built  into  that  product  by  design,  bv  society  or by  advertising-far  outweighs  in  sales  value  the  built-in  perfor­ mance of that product. In  such  products,  it  is  the  role-giving  func­ tion  that  sells, and  not  the  performance.\nOne  further  fact  distinguishing  these  character  roles. Since they  are  not  created  by  society  but  by  the  prospect  himself,  and since  they  are  almost  never  claimed  openly  but  only  hinted  at. implied  and  prompted,  therefore  they  can  never  truly  be  tested or  measured,  and  they  are  ambiguous.  They  are  subject  to  error. And,  more  important, they  are  subject  to fantasy.\nGreat  areas  of these  character  roles  literally  exist  in  the  sub­ conscious. They  are  never  given  definite  words. They  are  not stated  or  discussed,  but  subtly  expressed  in  symbols  and  images. Only  rarely  does  the  prospect  even  define  them  to  himself.  And even  more  rarely  does  he  test  them  against  the  outside  world,  to see  if  they  are  actually  true.\nTherefore,  your  prospect  is  far  more  reach  to  believe  in  the character  roles  you  assign  to  him,  than  he  is  to  believe  in  either your  product's  performance  claims,  or  the  achievement  roles  it may  offer  him.  If  the  character  role  is flattering, such  as  \"viril­ ity,\"  and  if  it  is  subtly  expressed  in  a  non-verbal  image-svmbol, such  as  a  test  pilot  smoking  a  cigarette,  than  the  prospect  can easily persuade  himself that  the  same  action,  smoking,  performed on  the  same  product,  the  cigarette,  conveys  to  him  at  least  some of the  implied  virility  of the  genuine  possessor-in  this  case,  the pilot.",
+  "enriched_text": "1.  Character  Roles\nAt  least  half of  all  purchases  made  today  cannot  he  under­ stood  in  terms  of  function  alone. It  would  be  absurd  for  a  man to  spend  $5,000  for  a  150-mile-an-hour  sports  car  for  functional reasons,  when  he  onlv  uses  it  to  drive  to  and  from  work  on  con­ gested,  35-mile-an-hour  parkways.  His  willingness  to  spend  this money onlv becomes  rational when  vou  take  one  further  fact  into consideration-that  this  150-mile-an-hour  top  speed,  this  handgear-shift, this fantastic  cornering  ability all  give  him  as  their owner  the role of  \"sportsman\"-and  very  probably  \"successful sportsman\"  at  that.\nEvery  product  can  benefit  from  this  role-giving  power.  But there  are  many products  where  this  ability of  character-reinforce-\nment-whether  built  into  that  product  by  design,  bv  society  or by  advertising-far  outweighs  in  sales  value  the  built-in  perfor­ mance of that product. In  such  products,  it  is  the  role-giving  func­ tion  that  sells, and  not  the  performance.\nOne  further  fact  distinguishing  these  character  roles. Since they  are  not  created  by  society  but  by  the  prospect  himself,  and since  they  are  almost  never  claimed  openly  but  only  hinted  at. implied  and  prompted,  therefore  they  can  never  truly  be  tested or  measured,  and  they  are  ambiguous.  They  are  subject  to  error. And,  more  important, they  are  subject  to fantasy.\nGreat  areas  of these  character  roles  literally  exist  in  the  sub­ conscious. They  are  never  given  definite  words. They  are  not stated  or  discussed,  but  subtly  expressed  in  symbols  and  images. Only  rarely  does  the  prospect  even  define  them  to  himself.  And even  more  rarely  does  he  test  them  against  the  outside  world,  to see  if  they  are  actually  true.\nTherefore,  your  prospect  is  far  more  reach  to  believe  in  the character  roles  you  assign  to  him,  than  he  is  to  believe  in  either your  product's  performance  claims,  or  the  achievement  roles  it may  offer  him.  If  the  character  role  is flattering, such  as  \"viril­ ity,\"  and  if  it  is  subtly  expressed  in  a  non-verbal  image-svmbol, such  as  a  test  pilot  smoking  a  cigarette,  than  the  prospect  can easily persuade  himself that  the  same  action,  smoking,  performed on  the  same  product,  the  cigarette,  conveys  to  him  at  least  some of the  implied  virility  of the  genuine  possessor-in  this  case,  the pilot.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1178",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 125,
+            "bbox": {
+              "l": 150.96,
+              "t": 362.95298291015627,
+              "r": 462.78171000000043,
+              "b": 227.77298291015632,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              661
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1179",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 125,
+            "bbox": {
+              "l": 151.2,
+              "t": 222.31298291015628,
+              "r": 462.30102000000016,
+              "b": 198.49298291015634,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              139
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1181",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 126,
+            "bbox": {
+              "l": 155.04,
+              "t": 686.9529829101564,
+              "r": 467.53602000000046,
+              "b": 636.0129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              266
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1182",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 126,
+            "bbox": {
+              "l": 153.6,
+              "t": 630.0729829101563,
+              "r": 466.4786100000007,
+              "b": 550.5729829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              416
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1183",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 126,
+            "bbox": {
+              "l": 152.4,
+              "t": 545.1129829101563,
+              "r": 464.46156000000025,
+              "b": 465.6129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              400
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1184",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 126,
+            "bbox": {
+              "l": 149.28,
+              "t": 460.39298291015626,
+              "r": 463.1191799999995,
+              "b": 327.3729829101562,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              677
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "1.  Character  Roles"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

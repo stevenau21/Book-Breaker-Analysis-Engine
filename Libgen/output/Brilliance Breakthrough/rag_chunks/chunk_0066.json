@@ -1,0 +1,451 @@
+{
+  "chunk_id": 66,
+  "text": "Just as is or are  tells  you that  two  words  are  equal  within  a ntence  (Sally  is  my  wife), so the  full  colon  tells  you  that  two entences  are  equal  when  it  joins  them  together.\n90 THE  BRILLIANCE  BREAKTHROUGH\nAnd,  in  the  same  way,  when  you  use  the  second  punctuation  mark  as  a  sentence  Connector  -  the  question  mark  -  you also show  identity.\nLike  this:\n'And  what  does  this  tyrant  wish  from  us?  Our  homes, our produce, our  fields  and  our  families!'\nHere, the question mark  tells  your reader  that 'What  does this tyrant  wish  from  us'  is  identical  to everything  listed  in  the second  sentence.\nThus, it is available, when  you  wish  to  use it, as  another identity  Connector  between  sentences.\nSo there  we  have the  two  punctuation  marks  that  are  used as  sentence  Connectors  -  the full  colon,  and  the  question  mark.  Notice that, until  your attention  is called to  them,  they  are  even  less noticeable  than  our  shy  little  Connecting  Words.\nAnd  now  we  come  to  our  final  sentence  Connectors,  which are  completely  invisible,  since  they  are  simply  the  sentence  structure  itself.  The  way  we  arrange  our  words  to  show  the  connection  between  one  sentence  and  the  next.\nThe  simplest  of  them  is  repetition.  Here  is  an  example  of  how it  can  be  used  to  tie  two  sentences  together:\n'And  at  the  end  of  this  sentence,  he  sees  the  same  thing  that you  do.  He  thinks the  same  thing  that  you  do.'\nHere, the  identical  phrase, the  same  thing, is  repeated  twice in  two  sentences.  By  making  this  repetition,  you  have  signaled the reader  that  your  core  thought  -  the  thought  that  you  wish to  carry  over from  one  sentence  to  the  next  -  is  contained  in  these three  words.\nAnd  yet, at  the  same  time,  you  have  elaborated  and  devel- oped  this  core  thought  as  you  moved  it  from  the  first  sentence to  the second.  You  have  done  this  with the Picture  Word  sees in  the  first  sentence.  And  then  the  Picture  Word  thinks  in  the second.\nSo  you  have  led  your  reader  from  one aspect  of  your  core thought  to  the  next.  But, at  the  same  time,  you  have  kept  that core  thought  in  his  mind  in  both  sentences  through  repetition.\nOnce-again,  this  is the-process  of  elaboration  -  the  planned\ndevelopment  of  your  thought  from  sentence  to  sentence.  And  we shall  explore  it  more  deeply  in  a  later  chapter.",
+  "enriched_text": "Or:\nJust as is or are  tells  you that  two  words  are  equal  within  a ntence  (Sally  is  my  wife), so the  full  colon  tells  you  that  two entences  are  equal  when  it  joins  them  together.\n90 THE  BRILLIANCE  BREAKTHROUGH\nAnd,  in  the  same  way,  when  you  use  the  second  punctuation  mark  as  a  sentence  Connector  -  the  question  mark  -  you also show  identity.\nLike  this:\n'And  what  does  this  tyrant  wish  from  us?  Our  homes, our produce, our  fields  and  our  families!'\nHere, the question mark  tells  your reader  that 'What  does this tyrant  wish  from  us'  is  identical  to everything  listed  in  the second  sentence.\nThus, it is available, when  you  wish  to  use it, as  another identity  Connector  between  sentences.\nSo there  we  have the  two  punctuation  marks  that  are  used as  sentence  Connectors  -  the full  colon,  and  the  question  mark.  Notice that, until  your attention  is called to  them,  they  are  even  less noticeable  than  our  shy  little  Connecting  Words.\nAnd  now  we  come  to  our  final  sentence  Connectors,  which are  completely  invisible,  since  they  are  simply  the  sentence  structure  itself.  The  way  we  arrange  our  words  to  show  the  connection  between  one  sentence  and  the  next.\nThe  simplest  of  them  is  repetition.  Here  is  an  example  of  how it  can  be  used  to  tie  two  sentences  together:\n'And  at  the  end  of  this  sentence,  he  sees  the  same  thing  that you  do.  He  thinks the  same  thing  that  you  do.'\nHere, the  identical  phrase, the  same  thing, is  repeated  twice in  two  sentences.  By  making  this  repetition,  you  have  signaled the reader  that  your  core  thought  -  the  thought  that  you  wish to  carry  over from  one  sentence  to  the  next  -  is  contained  in  these three  words.\nAnd  yet, at  the  same  time,  you  have  elaborated  and  devel- oped  this  core  thought  as  you  moved  it  from  the  first  sentence to  the second.  You  have  done  this  with the Picture  Word  sees in  the  first  sentence.  And  then  the  Picture  Word  thinks  in  the second.\nSo  you  have  led  your  reader  from  one aspect  of  your  core thought  to  the  next.  But, at  the  same  time,  you  have  kept  that core  thought  in  his  mind  in  both  sentences  through  repetition.\nOnce-again,  this  is the-process  of  elaboration  -  the  planned\ndevelopment  of  your  thought  from  sentence  to  sentence.  And  we shall  explore  it  more  deeply  in  a  later  chapter.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1322",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 90,
+            "bbox": {
+              "l": 0.42760512000019146,
+              "t": 61.69456098312526,
+              "r": 293.5466971200003,
+              "b": 21.132621383124615,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              198
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1323",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 91,
+            "bbox": {
+              "l": 54.95998800000001,
+              "t": 579.119975583125,
+              "r": 395.99987999999996,
+              "b": 540.528690783125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              32
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1324",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 91,
+            "bbox": {
+              "l": 53.99537599999999,
+              "t": 522.119975583125,
+              "r": 353.29823999999996,
+              "b": 482.488751283125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              154
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1325",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 91,
+            "bbox": {
+              "l": 65.51270699999999,
+              "t": 480.838941583125,
+              "r": 110.17049900000002,
+              "b": 468.80229582312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1326",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 91,
+            "bbox": {
+              "l": 53.028336999999944,
+              "t": 466.10076958312504,
+              "r": 353.28245300000003,
+              "b": 441.427158703125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              107
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1327",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 91,
+            "bbox": {
+              "l": 53.020814999999956,
+              "t": 438.55938658312493,
+              "r": 352.80203899999987,
+              "b": 399.947364583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              155
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1328",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 91,
+            "bbox": {
+              "l": 52.53721399999999,
+              "t": 396.797312583125,
+              "r": 352.3165560000001,
+              "b": 372.346820583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              104
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1329",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 91,
+            "bbox": {
+              "l": 51.571931999999876,
+              "t": 370.915809583125,
+              "r": 351.8329709999999,
+              "b": 317.623253583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              272
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1330",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 91,
+            "bbox": {
+              "l": 51.08128699999974,
+              "t": 316.193201583125,
+              "r": 350.8612449999997,
+              "b": 262.42116658312506,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              256
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1331",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 91,
+            "bbox": {
+              "l": 51.077408999999754,
+              "t": 260.9926345831251,
+              "r": 350.8535339999998,
+              "b": 235.54314358312513,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              126
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1332",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 91,
+            "bbox": {
+              "l": 50.114047999999734,
+              "t": 234.79485078312507,
+              "r": 350.3697599999997,
+              "b": 208.18307958312494,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              128
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1333",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 91,
+            "bbox": {
+              "l": 50.106886999999794,
+              "t": 206.7555875831249,
+              "r": 349.88545699999975,
+              "b": 140.0220185831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              305
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1334",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 91,
+            "bbox": {
+              "l": 61.1444569999998,
+              "t": 139.73772675312506,
+              "r": 349.39873199999977,
+              "b": 126.58020733312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              66
+            ]
+          },
+          {
+            "page_no": 91,
+            "bbox": {
+              "l": 49.1382089999998,
+              "t": 125.21171598312526,
+              "r": 349.39497599999993,
+              "b": 72.30795958312501,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              67,
+              291
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1335",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 91,
+            "bbox": {
+              "l": 48.65116699999977,
+              "t": 72.49062423312535,
+              "r": 348.43400399999985,
+              "b": 31.303365583125128,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              212
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1336",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 91,
+            "bbox": {
+              "l": 60.6500179999998,
+              "t": 29.498591583125062,
+              "r": 348.42366200000004,
+              "b": 17.142352583125103,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              67
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1339",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 92,
+            "bbox": {
+              "l": 14.718816119999948,
+              "t": 519.959975583125,
+              "r": 312.68091511999995,
+              "b": 492.456025103125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              127
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Or:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

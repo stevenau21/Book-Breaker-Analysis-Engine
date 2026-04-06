@@ -1,0 +1,611 @@
+{
+  "chunk_id": 182,
+  "text": "19. So  we  have  stated  a  core  idea.  And  elaborated  it  in  five paragraphs.  And  used  the  sixth  paragraph  to  make  the transition  between  it  and  the  next  core  idea.\nWe  have  used, as our  example,  the  simplest  elabora- tion-structure: In_\n20. But  we  could  just  as  easily  have  used  the  other  elabor- ation-structures: Narrative  ...  reasons-why  ... causes... effects... description  ...  contrast...  examples... explana- tion  ... definition  ...  logic...  or  the  rest.\nIn  all  these  cases,  the  same  basic  procedure  would  have\nheld:\n-\n¢ First,  choose  a  core  idea.\n- ¢ Next,  choose  the  way  you  want  to  elaborate  on  it.\n- ¢ And  finally,  choose  the  way  you  are  going  to  bridge it  in  to  your  next\nNow, in  each  one  of  these elaboration-structures, the shifts  in  focus  will  take  place  in  different  spots.  And  you will  start  new  paragraphs  to  indicate  these  shifts.\nFor  example,  in  narration,  a  standard  shift  in  focus  (and therefore  new  paragraph)  takes  place  when  a  new  character  begins  to  speak.\nLike  this:\n'But  you  can't  leave  me  like  this,' she  said.\n'But  I  can,' he  replied.\n'But  what  about  everything  you've  promised  me?'  she whined.\n'That  was  three  lifetimes  ago,'  he  snarled  back  at  her. And  so  on.  This,  incidentally,  is  one  of  the  reasons  fiction  is  so  loved  by  millions  of  people.  Not  only  for  its  content. But  because  its  dialogue allows for  constant  short shifts  of  focus.  And  thus,  short  p .  And  thus,  easy reading.\nDescription  can  be handled  the same  way.  Take the description of a person, for  example.  You can  describe her  entire  appearance  in  one  paragraph.  Or  you  can  use separate  paragraphs  for  her  face,  her  body,  her  clothes,  etc.\nThe  choice  is  up  to  you.  As  we've  seen,  you  can  make your  paragraphs  longer  or  shorter, just  as  you  have  the choice  of  making  your  sentences  longer  or  shorter.\nThe  same  freedom  of  choice  holds  for  reasons,  causes, effects,  examples,  and  documentations.  We  have  seen  excellent examples  in  this chapter of  how  they  can all be broken  down  into  small,  simple  paragraphs,  so  the  reader can  grasp  them  at  once.\nSo  let's  leave  my  examples,  and  work  on  one  of  yours.",
+  "enriched_text": "for  Chapter  10\n19. So  we  have  stated  a  core  idea.  And  elaborated  it  in  five paragraphs.  And  used  the  sixth  paragraph  to  make  the transition  between  it  and  the  next  core  idea.\nWe  have  used, as our  example,  the  simplest  elabora- tion-structure: In_\n20. But  we  could  just  as  easily  have  used  the  other  elabor- ation-structures: Narrative  ...  reasons-why  ... causes... effects... description  ...  contrast...  examples... explana- tion  ... definition  ...  logic...  or  the  rest.\nIn  all  these  cases,  the  same  basic  procedure  would  have\nheld:\n-\n¢ First,  choose  a  core  idea.\n- ¢ Next,  choose  the  way  you  want  to  elaborate  on  it.\n- ¢ And  finally,  choose  the  way  you  are  going  to  bridge it  in  to  your  next\nNow, in  each  one  of  these elaboration-structures, the shifts  in  focus  will  take  place  in  different  spots.  And  you will  start  new  paragraphs  to  indicate  these  shifts.\nFor  example,  in  narration,  a  standard  shift  in  focus  (and therefore  new  paragraph)  takes  place  when  a  new  character  begins  to  speak.\nLike  this:\n'But  you  can't  leave  me  like  this,' she  said.\n'But  I  can,' he  replied.\n'But  what  about  everything  you've  promised  me?'  she whined.\n'That  was  three  lifetimes  ago,'  he  snarled  back  at  her. And  so  on.  This,  incidentally,  is  one  of  the  reasons  fiction  is  so  loved  by  millions  of  people.  Not  only  for  its  content. But  because  its  dialogue allows for  constant  short shifts  of  focus.  And  thus,  short  p .  And  thus,  easy reading.\nDescription  can  be handled  the same  way.  Take the description of a person, for  example.  You can  describe her  entire  appearance  in  one  paragraph.  Or  you  can  use separate  paragraphs  for  her  face,  her  body,  her  clothes,  etc.\nThe  choice  is  up  to  you.  As  we've  seen,  you  can  make your  paragraphs  longer  or  shorter, just  as  you  have  the choice  of  making  your  sentences  longer  or  shorter.\nThe  same  freedom  of  choice  holds  for  reasons,  causes, effects,  examples,  and  documentations.  We  have  seen  excellent examples  in  this chapter of  how  they  can all be broken  down  into  small,  simple  paragraphs,  so  the  reader can  grasp  them  at  once.\nSo  let's  leave  my  examples,  and  work  on  one  of  yours.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/3551",
+        "parent": {
+          "cref": "#/groups/431"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 233,
+            "bbox": {
+              "l": 48.84911200000014,
+              "t": 191.65275158312494,
+              "r": 356.70700200000005,
+              "b": 147.6082661431248,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              185
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3552",
+        "parent": {
+          "cref": "#/groups/421"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 233,
+            "bbox": {
+              "l": 66.11203600000026,
+              "t": 148.92141558312477,
+              "r": 356.21169800000047,
+              "b": 120.45887958312471,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              77
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3553",
+        "parent": {
+          "cref": "#/groups/432"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 233,
+            "bbox": {
+              "l": 47.38734400000025,
+              "t": 120.84609558312474,
+              "r": 355.7252720000004,
+              "b": 63.349938463124886,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              245
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3554",
+        "parent": {
+          "cref": "#/groups/421"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 233,
+            "bbox": {
+              "l": 77.13579200000027,
+              "t": 64.43504358312464,
+              "r": 355.2340540000003,
+              "b": 47.77469338312426,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              64
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3555",
+        "parent": {
+          "cref": "#/groups/421"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 233,
+            "bbox": {
+              "l": 65.13320400000023,
+              "t": 50.27801558312444,
+              "r": 90.00912000000027,
+              "b": 36.96837846312462,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3558",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 234,
+            "bbox": {
+              "l": 77.35899511999993,
+              "t": 459.999975583125,
+              "r": 77.83895511999994,
+              "b": 446.98697558312494,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3559",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 234,
+            "bbox": {
+              "l": 98.47999512,
+              "t": 562.479975583125,
+              "r": 376.39999511999997,
+              "b": 531.706975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              32
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3560",
+        "parent": {
+          "cref": "#/groups/433"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 234,
+            "bbox": {
+              "l": 98.47999511999998,
+              "t": 531.267975583125,
+              "r": 365.35875512000007,
+              "b": 517.786975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              60
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3561",
+        "parent": {
+          "cref": "#/groups/433"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 234,
+            "bbox": {
+              "l": 85.99899512000002,
+              "t": 517.3029755831251,
+              "r": 376.39868512000004,
+              "b": 489.46897558312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              85
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3562",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 234,
+            "bbox": {
+              "l": 97.99899512000002,
+              "t": 489.01197558312504,
+              "r": 376.3981951200001,
+              "b": 475.547975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              57
+            ]
+          },
+          {
+            "page_no": 234,
+            "bbox": {
+              "l": 85.51899511999993,
+              "t": 475.27997558312495,
+              "r": 376.39923512,
+              "b": 447.0169755831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              58,
+              186
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3563",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 234,
+            "bbox": {
+              "l": 97.99999511999998,
+              "t": 446.719975583125,
+              "r": 376.8800451199999,
+              "b": 432.826975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              66
+            ]
+          },
+          {
+            "page_no": 234,
+            "bbox": {
+              "l": 85.51999511999999,
+              "t": 432.52997558312495,
+              "r": 376.40037512000015,
+              "b": 404.028975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              67,
+              152
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3564",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 234,
+            "bbox": {
+              "l": 97.99999512000002,
+              "t": 403.38297558312496,
+              "r": 144.80229511999997,
+              "b": 390.10897558312496,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3565",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 234,
+            "bbox": {
+              "l": 98.47999512000001,
+              "t": 390.11297558312503,
+              "r": 319.27917511999993,
+              "b": 376.66897558312496,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              52
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3566",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 234,
+            "bbox": {
+              "l": 98.47899512,
+              "t": 375.92597558312497,
+              "r": 214.87931511999992,
+              "b": 362.749975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              27
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3567",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 234,
+            "bbox": {
+              "l": 85.99699511999997,
+              "t": 362.24697558312505,
+              "r": 376.8768351199999,
+              "b": 333.949975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              66
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3568",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 234,
+            "bbox": {
+              "l": 85.99799511999989,
+              "t": 332.414975583125,
+              "r": 378.3220451199998,
+              "b": 249.46697558312496,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              334
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3569",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 234,
+            "bbox": {
+              "l": 98.48099511999989,
+              "t": 247.98097558312497,
+              "r": 377.84099511999983,
+              "b": 235.06797558312496,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              54
+            ]
+          },
+          {
+            "page_no": 234,
+            "bbox": {
+              "l": 86.48099511999985,
+              "t": 234.97597558312498,
+              "r": 377.84209512000007,
+              "b": 192.82597558312494,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              55,
+              247
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3570",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 234,
+            "bbox": {
+              "l": 98.0029951199999,
+              "t": 192.29797558312498,
+              "r": 377.8459951199998,
+              "b": 178.42297558312498,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              63
+            ]
+          },
+          {
+            "page_no": 234,
+            "bbox": {
+              "l": 86.0049951199999,
+              "t": 177.967975583125,
+              "r": 377.8467151199998,
+              "b": 150.10297558312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              64,
+              185
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3571",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 234,
+            "bbox": {
+              "l": 98.00499511999996,
+              "t": 148.549975583125,
+              "r": 377.3659551200001,
+              "b": 135.70297558312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              61
+            ]
+          },
+          {
+            "page_no": 234,
+            "bbox": {
+              "l": 86.00599512000005,
+              "t": 134.4599755831249,
+              "r": 378.32616512000016,
+              "b": 79.54197558312512,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              62,
+              276
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3572",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 234,
+            "bbox": {
+              "l": 98.96599511999999,
+              "t": 79.48597558312497,
+              "r": 377.8489751199999,
+              "b": 65.62097558312519,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              63
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "for  Chapter  10"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

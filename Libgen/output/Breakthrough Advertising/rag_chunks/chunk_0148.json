@@ -1,0 +1,151 @@
+{
+  "chunk_id": 148,
+  "text": "As  mentioned  at  the  beginning  of this  chapter,  we  have  used predominantly  mail  order  examples  to  illustrate  the  mechanism of  Intensification.  We  have  done  this  for  two  reasons.  First,  be­ cause  mail  order  customarilv  uses  long  copv  and  hyperbole;  and it  is  through  the  extremes  ol  this  long  copv  and  these  superla­ tives  that  we  can  see  these  techniques  working  most  clearly.\nSecondly,  we  have  used  mail  order  for  these  examples  be­ cause  mail  order  says  all  it  has  to  sav  about  a  product  in  a  single ad.  There  are  no  mail  order  \"campaigns,\"  in  the  sense  of  a  se­ ries of  different-though-related advertisements, appearing one after  the  other,  and  based  on  a  common  theme.  Mail  order  com­ presses  such  a campaign  into  a  single  ad.  It  savs  all  it  can,  every­ thing  it  can  think  of,  in  this  one  ad  (which  is  often  laboriously fitted  together  out  of  a  series  of  preliminary  ads,  each  of which contributes  some  element  to  the  finished  form).  And  then,  when it  has  proven  itself  successful,  it  is  frozen-even  to  the  point  of typography-and  run  until  it  has  exhausted  its  potential.\nThus,  mail  order  as  a  rule  contains  the  greatest  number  of these  Intensification  devices  in  a  single  ad;  and  bv  studying  these mail  order  ads  we  can  see  them  working  against  each  other,  com­ plementing  each  other,  reinforcing  each  other,  strengthening  the overall  effect  as  paragraph  is  piled  on  paragraph.\nBut  in  national  advertising,  the  rules  change.  While  mail order  is  a  series  of  introductions  of  new  products,  the  average life  of  which  is  less  than  two  years,  national  advertising  is  con­ cerned  with  products  whose  life  span  is  far  greater, often  ap­ proaching  the  entire  life  span  of advertising  itself.  And  while  the\nmail  order  advertisement  runs  once,  and  then  is  not  repeated  for three  to  six  months,  national  advertising  must  keep  its  product image  constantly  in  front  of  its  public,  and  therefore  must  run far  more  frequently.",
+  "enriched_text": "How  to  Apply  These  Principles  of Intensification  to  the  Campaign\nAs  mentioned  at  the  beginning  of this  chapter,  we  have  used predominantly  mail  order  examples  to  illustrate  the  mechanism of  Intensification.  We  have  done  this  for  two  reasons.  First,  be­ cause  mail  order  customarilv  uses  long  copv  and  hyperbole;  and it  is  through  the  extremes  ol  this  long  copv  and  these  superla­ tives  that  we  can  see  these  techniques  working  most  clearly.\nSecondly,  we  have  used  mail  order  for  these  examples  be­ cause  mail  order  says  all  it  has  to  sav  about  a  product  in  a  single ad.  There  are  no  mail  order  \"campaigns,\"  in  the  sense  of  a  se­ ries of  different-though-related advertisements, appearing one after  the  other,  and  based  on  a  common  theme.  Mail  order  com­ presses  such  a campaign  into  a  single  ad.  It  savs  all  it  can,  every­ thing  it  can  think  of,  in  this  one  ad  (which  is  often  laboriously fitted  together  out  of  a  series  of  preliminary  ads,  each  of which contributes  some  element  to  the  finished  form).  And  then,  when it  has  proven  itself  successful,  it  is  frozen-even  to  the  point  of typography-and  run  until  it  has  exhausted  its  potential.\nThus,  mail  order  as  a  rule  contains  the  greatest  number  of these  Intensification  devices  in  a  single  ad;  and  bv  studying  these mail  order  ads  we  can  see  them  working  against  each  other,  com­ plementing  each  other,  reinforcing  each  other,  strengthening  the overall  effect  as  paragraph  is  piled  on  paragraph.\nBut  in  national  advertising,  the  rules  change.  While  mail order  is  a  series  of  introductions  of  new  products,  the  average life  of  which  is  less  than  two  years,  national  advertising  is  con­ cerned  with  products  whose  life  span  is  far  greater, often  ap­ proaching  the  entire  life  span  of advertising  itself.  And  while  the\nmail  order  advertisement  runs  once,  and  then  is  not  repeated  for three  to  six  months,  national  advertising  must  keep  its  product image  constantly  in  front  of  its  public,  and  therefore  must  run far  more  frequently.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1088",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 115,
+            "bbox": {
+              "l": 150.24,
+              "t": 574.6329829101563,
+              "r": 461.8108499999993,
+              "b": 495.1329829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              430
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1089",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 115,
+            "bbox": {
+              "l": 149.52,
+              "t": 489.91298291015624,
+              "r": 461.44409999999976,
+              "b": 340.8129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              808
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1090",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 115,
+            "bbox": {
+              "l": 149.04,
+              "t": 333.91298291015624,
+              "r": 460.7181599999996,
+              "b": 268.33298291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              351
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1091",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 115,
+            "bbox": {
+              "l": 148.56,
+              "t": 263.11298291015623,
+              "r": 460.37961,
+              "b": 197.5329829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              366
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1093",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 116,
+            "bbox": {
+              "l": 155.76,
+              "t": 689.8329829101564,
+              "r": 467.5415399999999,
+              "b": 638.1729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              244
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How  to  Apply  These  Principles  of Intensification  to  the  Campaign"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

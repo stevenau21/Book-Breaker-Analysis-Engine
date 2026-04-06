@@ -1,0 +1,177 @@
+{
+  "chunk_id": 186,
+  "text": "So 'progress' all of  a  sudden  doesn't  mean  'getting  better,'  but  now  means  'getting worse.'  Nash  has  fooled  us.  He's slipped  in  a  double  meaning  on  us.  He's  caught  us  in  the  middle of  his  sentence, forced  us to come  screeching  to a stop, and think  twice  about  what  he's  really  saying, and  then  laugh  our heads  off  at  the  way  he's  saying  it.\nSo he is using  a very  simple  rule in  composing  that  sentence,  that  gives  that  sentence  its  punch.  And  that  rule  is  this:\nBut this rule is a little advanced.  And  so  it  may  be  a  little confusing  to  you  right  now. So  we'll  have to  work  up  to it in stages, till  you  can  feel  as  comfortable  with  it  as  Nash  did.\nSet up a double meaning  in the  first part  of  the  sentence, and exploit it in the  second!\nAnd  let's  start  looking  at  these  stages  now.\nLet's  Start  With  a  Single Sentence.  And  Use  It  to  See  the Basic  Rule  Underlying All  Punchy  Statements.",
+  "enriched_text": "Say  it  Well!\nSo 'progress' all of  a  sudden  doesn't  mean  'getting  better,'  but  now  means  'getting worse.'  Nash  has  fooled  us.  He's slipped  in  a  double  meaning  on  us.  He's  caught  us  in  the  middle of  his  sentence, forced  us to come  screeching  to a stop, and think  twice  about  what  he's  really  saying, and  then  laugh  our heads  off  at  the  way  he's  saying  it.\nSo he is using  a very  simple  rule in  composing  that  sentence,  that  gives  that  sentence  its  punch.  And  that  rule  is  this:\nBut this rule is a little advanced.  And  so  it  may  be  a  little confusing  to  you  right  now. So  we'll  have to  work  up  to it in stages, till  you  can  feel  as  comfortable  with  it  as  Nash  did.\nSet up a double meaning  in the  first part  of  the  sentence, and exploit it in the  second!\nAnd  let's  start  looking  at  these  stages  now.\nLet's  Start  With  a  Single Sentence.  And  Use  It  to  See  the Basic  Rule  Underlying All  Punchy  Statements.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/3623",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 242,
+            "bbox": {
+              "l": 10.66986311999996,
+              "t": 380.5101675831251,
+              "r": 308.31120312000013,
+              "b": 300.78743158312494,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              388
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3624",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 242,
+            "bbox": {
+              "l": 10.671347119999966,
+              "t": 300.107579583125,
+              "r": 306.88399911999994,
+              "b": 272.5260138231252,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              137
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3625",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 242,
+            "bbox": {
+              "l": 10.193211119999964,
+              "t": 247.10655558312527,
+              "r": 306.40711111999974,
+              "b": 204.89100758312526,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              211
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3626",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 242,
+            "bbox": {
+              "l": 10.191739119999983,
+              "t": 272.7480555831252,
+              "r": 306.8824311199999,
+              "b": 246.76207622312512,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              94
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3627",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 242,
+            "bbox": {
+              "l": 19.313875120000024,
+              "t": 205.54381958312524,
+              "r": 226.48436311999998,
+              "b": 191.95331782312525,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              51
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3629",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 244,
+            "bbox": {
+              "l": 60.994995120000006,
+              "t": 500.195004583125,
+              "r": 371.19935711999995,
+              "b": 383.1185875831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              116
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Say  it  Well!"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

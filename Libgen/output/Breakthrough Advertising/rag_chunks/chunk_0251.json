@@ -1,0 +1,255 @@
+{
+  "chunk_id": 251,
+  "text": "- ahiliitj to  combine  separate images into a new uiiiti/ that is  much more powerful than the mere logical sum of Us parts.\n- This  is  how new words  are  horn. As  well  as  new  phrases. slogans,  concepts,  ideas.  And.  ot  course,  headlines.\n- Your  job-and  it's  a  tough  one is  to  do  just  this,  image  bv image,  throughout  the  entire  !>od\\ cop\\ ol vonr  ad.\n- For  example,  in  the  ad  lor \"the  man  who  will  settle  for  noth­ ing  less  than  the  presidency  ol his firm'' that  we  quoted  in  the last  chapter,  this  sequence  occurs:\n- This  is  John Horn's  first book, lie  is  not  an  accom­ plished writer,  and  it  has  Haws.  II  \\OII  read  tor  stvle.  or  for literarv  quality  this  is  not  \\oiir  book.\n- Bui there  are  jxirajraphs in liu\\  hook -ideas in this hook -whole  chapters  i>i  this  lnuik  licit  in here  nerer seen put  down on paper  liejore' \\ud dial mai/  open doors to (/on -tomorrow -thai olhrru  i\\< might take a lifetime of waiting  for  i/ou to  walk  through!\n- Notice how  the startling frankness of  the first paragraph, which  goes  out  of  its  wav  to  call the reader's  attention  to  flaws in its  product,  serves  as  an intensifying  contrast  to  the  positive claims  of  the  second  paragraph-  -making  them  far  more  believ­ able  and  therefore far  more  powerful  to  the  reader  who  is  now convinced  that  he  is  receiving  a  fair  report  on  this  book.\n- It  is  the juxtaposition ol these  two  paragraphs-one  follow­ ing  right  on top  of  the  other--  that  makes  their  combination  so effective.\n- Copvwriting.  in  nianv  phases,  is  the  search for  such  juxta­ positions. The  last  five  chapters have been  full  of  examples  of them.  I  suggest  that  vou  go  back  and  read  these  examples  again, and  underline  the  combination  points-and  junctures-where  one claim  blends  into  another,  and  either  sharpens  it,  pours  strength into  it.  or  makes  it  more  believable.",
+  "enriched_text": "Reinforcement-How  to  Make  Two Claims  Do  the  Work  of  Four\n- ahiliitj to  combine  separate images into a new uiiiti/ that is  much more powerful than the mere logical sum of Us parts.\n- This  is  how new words  are  horn. As  well  as  new  phrases. slogans,  concepts,  ideas.  And.  ot  course,  headlines.\n- Your  job-and  it's  a  tough  one is  to  do  just  this,  image  bv image,  throughout  the  entire  !>od\\ cop\\ ol vonr  ad.\n- For  example,  in  the  ad  lor \"the  man  who  will  settle  for  noth­ ing  less  than  the  presidency  ol his firm'' that  we  quoted  in  the last  chapter,  this  sequence  occurs:\n- This  is  John Horn's  first book, lie  is  not  an  accom­ plished writer,  and  it  has  Haws.  II  \\OII  read  tor  stvle.  or  for literarv  quality  this  is  not  \\oiir  book.\n- Bui there  are  jxirajraphs in liu\\  hook -ideas in this hook -whole  chapters  i>i  this  lnuik  licit  in here  nerer seen put  down on paper  liejore' \\ud dial mai/  open doors to (/on -tomorrow -thai olhrru  i\\< might take a lifetime of waiting  for  i/ou to  walk  through!\n- Notice how  the startling frankness of  the first paragraph, which  goes  out  of  its  wav  to  call the reader's  attention  to  flaws in its  product,  serves  as  an intensifying  contrast  to  the  positive claims  of  the  second  paragraph-  -making  them  far  more  believ­ able  and  therefore far  more  powerful  to  the  reader  who  is  now convinced  that  he  is  receiving  a  fair  report  on  this  book.\n- It  is  the juxtaposition ol these  two  paragraphs-one  follow­ ing  right  on top  of  the  other--  that  makes  their  combination  so effective.\n- Copvwriting.  in  nianv  phases,  is  the  search for  such  juxta­ positions. The  last  five  chapters have been  full  of  examples  of them.  I  suggest  that  vou  go  back  and  read  these  examples  again, and  underline  the  combination  points-and  junctures-where  one claim  blends  into  another,  and  either  sharpens  it,  pours  strength into  it.  or  makes  it  more  believable.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2025",
+        "parent": {
+          "cref": "#/groups/59"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 213,
+            "bbox": {
+              "l": 168.0,
+              "t": 677.6299829101563,
+              "r": 478.5115199999999,
+              "b": 654.4699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              123
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2026",
+        "parent": {
+          "cref": "#/groups/59"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 213,
+            "bbox": {
+              "l": 168.48,
+              "t": 649.3099829101564,
+              "r": 479.3396100000002,
+              "b": 626.1499829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              122
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2027",
+        "parent": {
+          "cref": "#/groups/59"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 213,
+            "bbox": {
+              "l": 168.24,
+              "t": 620.9899829101563,
+              "r": 479.6900699999998,
+              "b": 597.8299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              126
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2028",
+        "parent": {
+          "cref": "#/groups/59"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 213,
+            "bbox": {
+              "l": 168.48,
+              "t": 592.6699829101564,
+              "r": 479.40039000000013,
+              "b": 555.3499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              186
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2029",
+        "parent": {
+          "cref": "#/groups/59"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 213,
+            "bbox": {
+              "l": 192.24,
+              "t": 537.2299829101563,
+              "r": 455.29290000000026,
+              "b": 504.22998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              181
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2030",
+        "parent": {
+          "cref": "#/groups/59"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 213,
+            "bbox": {
+              "l": 192.0,
+              "t": 500.9899829101563,
+              "r": 455.12207999999987,
+              "b": 443.9899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              278
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2031",
+        "parent": {
+          "cref": "#/groups/59"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 213,
+            "bbox": {
+              "l": 168.24,
+              "t": 422.9899829101563,
+              "r": 479.4360299999999,
+              "b": 343.1899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              423
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2032",
+        "parent": {
+          "cref": "#/groups/59"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 213,
+            "bbox": {
+              "l": 168.48,
+              "t": 338.02998291015626,
+              "r": 479.4449399999999,
+              "b": 300.7099829101562,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              149
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2033",
+        "parent": {
+          "cref": "#/groups/59"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 213,
+            "bbox": {
+              "l": 168.24,
+              "t": 295.30998291015635,
+              "r": 479.1786299999994,
+              "b": 215.50998291015628,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              399
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Reinforcement-How  to  Make  Two Claims  Do  the  Work  of  Four"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

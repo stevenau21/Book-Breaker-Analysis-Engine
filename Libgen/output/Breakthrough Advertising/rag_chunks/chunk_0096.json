@@ -1,0 +1,73 @@
+{
+  "chunk_id": 96,
+  "text": "In  this  book  I  have  tried  to  write  a  scientific  study  of  ad­ vertising,  without  troubling  the  reader  with  whatever  personal ethics  I  myself  may  observe. Every  copv  writer  who  has  ever sweated  for  days  to  create  a  new  approach  will  know  how  it feels  to  see  that  approach  copied  overnight  bv  a  competitor.  I share  every  ounce  of that  feeling.  But  such  events  happen  every day.  And  they  are  effective.  Therefore,  examples  such  as  those detailed  above  must  be  listed,  in  all  objectivitv,  as  a  business strategy  that  has  and  will  solve  competitive  problems  in  a  com­ petitive industry.  I  include  them  here-not  as  recommendations, but  as  possible  strategies  to  be  chosen  or  rejected.\n4",
+  "enriched_text": "A  Personal  Note\nIn  this  book  I  have  tried  to  write  a  scientific  study  of  ad­ vertising,  without  troubling  the  reader  with  whatever  personal ethics  I  myself  may  observe. Every  copv  writer  who  has  ever sweated  for  days  to  create  a  new  approach  will  know  how  it feels  to  see  that  approach  copied  overnight  bv  a  competitor.  I share  every  ounce  of that  feeling.  But  such  events  happen  every day.  And  they  are  effective.  Therefore,  examples  such  as  those detailed  above  must  be  listed,  in  all  objectivitv,  as  a  business strategy  that  has  and  will  solve  competitive  problems  in  a  com­ petitive industry.  I  include  them  here-not  as  recommendations, but  as  possible  strategies  to  be  chosen  or  rejected.\n4",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/663",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 66,
+            "bbox": {
+              "l": 174.96,
+              "t": 607.0329829101563,
+              "r": 488.7002999999997,
+              "b": 457.9329829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              778
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/664",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 67,
+            "bbox": {
+              "l": 303.36,
+              "t": 641.9739829101562,
+              "r": 313.92292692,
+              "b": 629.9489829101562,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "A  Personal  Note"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

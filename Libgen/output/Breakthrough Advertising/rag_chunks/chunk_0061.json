@@ -1,0 +1,151 @@
+{
+  "chunk_id": 61,
+  "text": "It's  as  simple  as  that.  You  pay  a  repairman-not  for his  work-but  for  his  knowledge.  If  you  had  that  knowl­ edge  yourself-then  you  would  not  have to  pav  him at all . . .'\nNow suppose  that  you  had  a  TV  expert  at  your  elbow 24  hours  a  day.  Suppose  that  every  time  your  set  began  to flicker,  or jump .  .  . this  expert would show you  exactly what knob  on  the  outside  of vour  set  vou  could  turn  .  .  .\nSuppose that every time you were annoyed bv ghosts  .  .  .  this expert would show you a simple nonmechanical trick . . .\nYes,  and  suppose  that  even  when  your  set  went  black, this  expert  could  show  you .  .  .\nAll  the  Information You Need  About  Your  TV  Set! This  is  exactly  what  a  new  book,  the  TELEVISION OWNER'S  GUIDE  does  for you .  .  .",
+  "enriched_text": "WHY  HAVEN'T  TV  OWNERS  BEEN  TOLD THESE  FACTS\nIt's  as  simple  as  that.  You  pay  a  repairman-not  for his  work-but  for  his  knowledge.  If  you  had  that  knowl­ edge  yourself-then  you  would  not  have to  pav  him at all . . .'\nNow suppose  that  you  had  a  TV  expert  at  your  elbow 24  hours  a  day.  Suppose  that  every  time  your  set  began  to flicker,  or jump .  .  . this  expert would show you  exactly what knob  on  the  outside  of vour  set  vou  could  turn  .  .  .\nSuppose that every time you were annoyed bv ghosts  .  .  .  this expert would show you a simple nonmechanical trick . . .\nYes,  and  suppose  that  even  when  your  set  went  black, this  expert  could  show  you .  .  .\nAll  the  Information You Need  About  Your  TV  Set! This  is  exactly  what  a  new  book,  the  TELEVISION OWNER'S  GUIDE  does  for you .  .  .",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/456",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 47,
+            "bbox": {
+              "l": 172.08,
+              "t": 436.4299829101563,
+              "r": 435.3778800000001,
+              "b": 391.4299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              194
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/457",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 47,
+            "bbox": {
+              "l": 171.84,
+              "t": 387.70998291015627,
+              "r": 435.51351000000017,
+              "b": 342.70998291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              260
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/458",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 47,
+            "bbox": {
+              "l": 171.84,
+              "t": 339.22998291015625,
+              "r": 435.53430000000026,
+              "b": 306.2299829101562,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              122
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/459",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 47,
+            "bbox": {
+              "l": 171.84,
+              "t": 302.9899829101563,
+              "r": 434.96874,
+              "b": 281.9899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              100
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/460",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 47,
+            "bbox": {
+              "l": 171.84,
+              "t": 278.2699829101563,
+              "r": 434.60343,
+              "b": 245.26998291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              147
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "WHY  HAVEN'T  TV  OWNERS  BEEN  TOLD THESE  FACTS"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

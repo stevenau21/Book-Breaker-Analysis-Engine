@@ -1,0 +1,269 @@
+{
+  "chunk_id": 7,
+  "text": "'Tins:  EXERCISES  and  Applications  are  to  be  done  after  you finish each  one  of  the  chapters.\nThey  have  a  simple  purpose: To  put into operation the  terms and  rules  you  have  learned  in  each of  these  chapters. To  give  you practice in:\nThinking  with  them.\nAnd, above  all, putting  them to  work ~-  immediately  as  tools  to  help  you  express  your  thoughts  more  effectively.\nUsing  them  to  solve  problems.\nThey  are not, however, tests. They  are not here to see whether  you.  can repeat, like a parrot, the material given  to you  in  each  chapter,\nThen  you  would  always  be  dependent  on  somebody  else. And  the  whole  purpose  of  education is to  make  you  dependent  on  no  one  except  yourself.  To  give  you  the  proper  tools  effective  enough  and  logical  enough -  to  do  the  thing  right yourself, and  know  that  you're  right,  without  asking  anyone else at all.\nThis  is  exactly  what  you  do  not  want  to  do.  You  do  not  want to  repeat  or  memorize  at  all.  Because  then  you  would  be  using my  thoughts  instead  of  your  own.  And  you  would  then  have to  come  back  to  my  answers  to  see  whether  you  were  right  or wrong. :\nSo  what  you  do  in  these  exercises  is  forget  about  repetition. And  concentrate  entirely  on  application.  On  using  these  rules so often -and  proving  that  they  work each time -  that you become  as  comfortable  with  them  as  you  are with  your own  name.",
+  "enriched_text": "Exercises  and  Applications\n'Tins:  EXERCISES  and  Applications  are  to  be  done  after  you finish each  one  of  the  chapters.\nThey  have  a  simple  purpose: To  put into operation the  terms and  rules  you  have  learned  in  each of  these  chapters. To  give  you practice in:\nThinking  with  them.\nAnd, above  all, putting  them to  work ~-  immediately  as  tools  to  help  you  express  your  thoughts  more  effectively.\nUsing  them  to  solve  problems.\nThey  are not, however, tests. They  are not here to see whether  you.  can repeat, like a parrot, the material given  to you  in  each  chapter,\nThen  you  would  always  be  dependent  on  somebody  else. And  the  whole  purpose  of  education is to  make  you  dependent  on  no  one  except  yourself.  To  give  you  the  proper  tools  effective  enough  and  logical  enough -  to  do  the  thing  right yourself, and  know  that  you're  right,  without  asking  anyone else at all.\nThis  is  exactly  what  you  do  not  want  to  do.  You  do  not  want to  repeat  or  memorize  at  all.  Because  then  you  would  be  using my  thoughts  instead  of  your  own.  And  you  would  then  have to  come  back  to  my  answers  to  see  whether  you  were  right  or wrong. :\nSo  what  you  do  in  these  exercises  is  forget  about  repetition. And  concentrate  entirely  on  application.  On  using  these  rules so often -and  proving  that  they  work each time -  that you become  as  comfortable  with  them  as  you  are with  your own  name.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/235",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 13,
+            "bbox": {
+              "l": 65.51988300000001,
+              "t": 455.447975583125,
+              "r": 370.92832,
+              "b": 439.68735370312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              67
+            ]
+          },
+          {
+            "page_no": 13,
+            "bbox": {
+              "l": 65.99572699999993,
+              "t": 441.758584583125,
+              "r": 221.87832500000005,
+              "b": 427.4527040831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              68,
+              104
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/236",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 13,
+            "bbox": {
+              "l": 65.02100199999992,
+              "t": 426.594806583125,
+              "r": 370.42993399999995,
+              "b": 386.8847049431249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              154
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/237",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 13,
+            "bbox": {
+              "l": 76.53662199999992,
+              "t": 385.313233583125,
+              "r": 179.60825799999998,
+              "b": 372.32655794312507,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              21
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/238",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 13,
+            "bbox": {
+              "l": 70.28231399999987,
+              "t": 358.713402583125,
+              "r": 369.4557829999999,
+              "b": 329.018559013125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              126
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/239",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 13,
+            "bbox": {
+              "l": 76.53134199999994,
+              "t": 372.393153583125,
+              "r": 229.05543900000004,
+              "b": 357.92848428312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              33
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/240",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 13,
+            "bbox": {
+              "l": 62.5895599999999,
+              "t": 330.392508583125,
+              "r": 368.00751099999985,
+              "b": 288.34254461312514,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              145
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/241",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 13,
+            "bbox": {
+              "l": 60.137930999999796,
+              "t": 218.02442358312499,
+              "r": 366.51071199999996,
+              "b": 136.62865098312483,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              345
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/242",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 13,
+            "bbox": {
+              "l": 56.80507000000001,
+              "t": 288.390863583125,
+              "r": 367.99497899999994,
+              "b": 217.202996123125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              293
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/243",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 13,
+            "bbox": {
+              "l": 58.67708099999978,
+              "t": 134.97757458312486,
+              "r": 365.05753699999985,
+              "b": 67.99045148312484,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              276
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Exercises  and  Applications"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

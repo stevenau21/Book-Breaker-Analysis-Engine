@@ -1,0 +1,47 @@
+{
+  "chunk_id": 81,
+  "text": "And  you  could  go  on  and  on, of  course.  The possibili- ties are enormous.  We  will  explore more  of  them  in the next  chapter,  when  we  sce how  to make  our sentences any  length  we  desire.",
+  "enriched_text": "For  example:\nAnd  you  could  go  on  and  on, of  course.  The possibili- ties are enormous.  We  will  explore more  of  them  in the next  chapter,  when  we  sce how  to make  our sentences any  length  we  desire.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1571",
+        "parent": {
+          "cref": "#/groups/237"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 110,
+            "bbox": {
+              "l": 72.93341999999997,
+              "t": 82.64746918312528,
+              "r": 347.81201999999985,
+              "b": 23.618835583124792,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              205
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "For  example:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "chunk_id": 250,
+  "text": "The  first rule of  all copy, of  course, is that  it  produce  an emotional  impact.  As  we  have  seen,  over  and  over  again,  even  in believabilitv  copy,  even  in  documentation, every  icord  must  carry image, picture, feeling.\nNow.  the  wonderful  thing  about  emotional  writing,  of which copy  is  one  form,  is  this:  That  if you  employ  it  skillfully,  then  the impact  of one  emotion,  plus  the  impact  of a  second  emotion,  will often add up-non-mathematically-to the impact of  FOUR emotions.\nIn  mathematics,  one  plus  one  alwavs  equals  two-never  more. In  emotional  writing,  one  plus  one  can  often  equal  ten.  In  other words, two emotional images,  joined together in the right waycan often have TEN TIMES the impact that either of  these im­ ages  has  hi)  itself. For  example,  in  the  classic  Avis  campaign,  the  main  theme was  \"We  try  harder.\"  Good  by  itself;  but  nowhere  near  as  pow­ erful  as  it  became  when  it  was  reinforced  by  the reason  why Avis tries  harder:  \"We're  only  second.\" These two separate ideas: (1) We're second; (2) Therefore. a  joint  impact far  greater  than  you  could  ever  logically  expect  if  vou  simply  ex­\nwe  try  harder. -when  they  are  combined,  take  on amined  each  one  of  them  by  itself.\nIn fact,  we can even define one type of  creativity  as the",
+  "enriched_text": "Reinforcement-How  to  Make  Two Claims  Do  the  Work  of  Four\nThe  first rule of  all copy, of  course, is that  it  produce  an emotional  impact.  As  we  have  seen,  over  and  over  again,  even  in believabilitv  copy,  even  in  documentation, every  icord  must  carry image, picture, feeling.\nNow.  the  wonderful  thing  about  emotional  writing,  of which copy  is  one  form,  is  this:  That  if you  employ  it  skillfully,  then  the impact  of one  emotion,  plus  the  impact  of a  second  emotion,  will often add up-non-mathematically-to the impact of  FOUR emotions.\nIn  mathematics,  one  plus  one  alwavs  equals  two-never  more. In  emotional  writing,  one  plus  one  can  often  equal  ten.  In  other words, two emotional images,  joined together in the right waycan often have TEN TIMES the impact that either of  these im­ ages  has  hi)  itself. For  example,  in  the  classic  Avis  campaign,  the  main  theme was  \"We  try  harder.\"  Good  by  itself;  but  nowhere  near  as  pow­ erful  as  it  became  when  it  was  reinforced  by  the reason  why Avis tries  harder:  \"We're  only  second.\" These two separate ideas: (1) We're second; (2) Therefore. a  joint  impact far  greater  than  you  could  ever  logically  expect  if  vou  simply  ex­\nwe  try  harder. -when  they  are  combined,  take  on amined  each  one  of  them  by  itself.\nIn fact,  we can even define one type of  creativity  as the",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2018",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 212,
+            "bbox": {
+              "l": 160.8,
+              "t": 495.9499829101563,
+              "r": 471.7247999999999,
+              "b": 445.1899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              239
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2019",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 212,
+            "bbox": {
+              "l": 160.08,
+              "t": 439.0699829101563,
+              "r": 471.48633000000007,
+              "b": 375.34998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              286
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2020",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 212,
+            "bbox": {
+              "l": 158.16,
+              "t": 367.78998291015625,
+              "r": 470.6974800000004,
+              "b": 204.46998291015632,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              698
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2021",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 212,
+            "bbox": {
+              "l": 157.92,
+              "t": 227.14998291015627,
+              "r": 396.22586999999993,
+              "b": 190.78998291015637,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              95
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2022",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 212,
+            "bbox": {
+              "l": 180.24,
+              "t": 183.94998291015634,
+              "r": 468.69233999999983,
+              "b": 174.94998291015634,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              60
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Reinforcement-How  to  Make  Two Claims  Do  the  Work  of  Four"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

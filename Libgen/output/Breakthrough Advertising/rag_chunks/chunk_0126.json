@@ -1,0 +1,151 @@
+{
+  "chunk_id": 126,
+  "text": ".  .  .  Think  of  it!  To  fuel  up  this  amazing,  live-action lure,  all  vou  do  is  this.  Simply  snap  open  the  fuel  cham­ ber-pour  in  the  absolutely  harmless  fuel-and  close  the fuel  chamber  again!  .  .  .  Simply  cast  or  lower  that  powerpacked  lure  into fresh  or  salt  water-and  get  set  for  the fishing  thrill  of  your  life!\nFor  perhaps  one  minute,  the  lure  will  float  quietly  on the  surface  of the  water.  But  then  that  water  will  reach  the fuel  charge  inside-the  lure  will  seem  to  shudder  for  a  sec­ ond-and  then  it  will  spring  dramatically  to  \"life\"!\nThe  air around  it will  be filled with  the  buzzing  sound of  a  dying  bee!  Instantly,  the  nose  of  the  lure  will  point downward,  and  it  will  begin  its  first  descent!  Slowly,  jerk­ ily, like a  maimed  minnow,  it  will  swim noisily  down­ ward-buzzing  and  humming-traveling  about  nine  feet every  fifteen  seconds!  If  no  fish  intercepts  it,  it  will  then automatically  stop  its  descent-slowly  raise  up  its  noseand  begin  its  irresistible  climb  to  the  surface  again!\n- And  again!  And  again!  Tirelessly-hour  after  hourlengthening  out  the  reach  of vour  own  casts!  Roaming  rest­ lessly  oyer  eyerv  foot  of  water  beneath  vou-even  on  a slack  line-e\\*en  when  your  boat  is  tied  up-eyen  when you're  curled  up  on  the  dock,  sound  asleep!  .  .  .\n- And  driving  the  fish around  you  into  such a  frenzy with  its  swimming  and  its  buzzing  that  they  practically  tear the  rod  out  of vour  hands-they're  so  anxious  to  get  their mouths  into  the  hook!  .  . .",
+  "enriched_text": "Put  the  Claims  in  Action\n.  .  .  Think  of  it!  To  fuel  up  this  amazing,  live-action lure,  all  vou  do  is  this.  Simply  snap  open  the  fuel  cham­ ber-pour  in  the  absolutely  harmless  fuel-and  close  the fuel  chamber  again!  .  .  .  Simply  cast  or  lower  that  powerpacked  lure  into fresh  or  salt  water-and  get  set  for  the fishing  thrill  of  your  life!\nFor  perhaps  one  minute,  the  lure  will  float  quietly  on the  surface  of the  water.  But  then  that  water  will  reach  the fuel  charge  inside-the  lure  will  seem  to  shudder  for  a  sec­ ond-and  then  it  will  spring  dramatically  to  \"life\"!\nThe  air around  it will  be filled with  the  buzzing  sound of  a  dying  bee!  Instantly,  the  nose  of  the  lure  will  point downward,  and  it  will  begin  its  first  descent!  Slowly,  jerk­ ily, like a  maimed  minnow,  it  will  swim noisily  down­ ward-buzzing  and  humming-traveling  about  nine  feet every  fifteen  seconds!  If  no  fish  intercepts  it,  it  will  then automatically  stop  its  descent-slowly  raise  up  its  noseand  begin  its  irresistible  climb  to  the  surface  again!\n- And  again!  And  again!  Tirelessly-hour  after  hourlengthening  out  the  reach  of vour  own  casts!  Roaming  rest­ lessly  oyer  eyerv  foot  of  water  beneath  vou-even  on  a slack  line-e\\*en  when  your  boat  is  tied  up-eyen  when you're  curled  up  on  the  dock,  sound  asleep!  .  .  .\n- And  driving  the  fish around  you  into  such a  frenzy with  its  swimming  and  its  buzzing  that  they  practically  tear the  rod  out  of vour  hands-they're  so  anxious  to  get  their mouths  into  the  hook!  .  . .",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/932",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 98,
+            "bbox": {
+              "l": 168.96,
+              "t": 411.22998291015625,
+              "r": 433.0650900000005,
+              "b": 342.22998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              364
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/933",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 98,
+            "bbox": {
+              "l": 168.48,
+              "t": 338.02998291015626,
+              "r": 431.8837800000002,
+              "b": 293.02998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              263
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/934",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 98,
+            "bbox": {
+              "l": 167.52,
+              "t": 289.54998291015636,
+              "r": 431.3394299999999,
+              "b": 196.54998291015636,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              514
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/937",
+        "parent": {
+          "cref": "#/groups/34"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 99,
+            "bbox": {
+              "l": 168.0,
+              "t": 684.8299829101563,
+              "r": 431.5057800000002,
+              "b": 627.8299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              304
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/938",
+        "parent": {
+          "cref": "#/groups/34"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 99,
+            "bbox": {
+              "l": 167.76,
+              "t": 623.8699829101563,
+              "r": 431.2944599999999,
+              "b": 578.8699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              227
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Put  the  Claims  in  Action"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "chunk_id": 153,
+  "text": "Notice  also  that  to  accomplish  this  noveltv-within-eontinuitv, and  to  grasp  the  attention  of  the  prospect  oxer  a  series  of  ad­ vertisements,  and  to  move  him  into  the  bodv  copy where  he  can be  sold  more  thoroughly,  each  of these  headlines  takes  the  \"Cre­ ative  Gamble.\"  The  product,  its  trademark,  or  its  performance  is not  mentioned  in  the  headline. The  copy  writer  is  taking  the  po­ sition  that  he  can  only  sell  adequately  with  the  number  of words allowed  him  by  the  body  copy. Therefore  he  is  willing  to  risk  his headline  in  grasping  the  attention  of his  prospect  and  impelling him  to  read  on,  into  the  sales  message  itself,  presented  in  con­ vincing  detail  below.  If he  fails  in  his  gamble,  he  has  wasted  his page.  If  he  succeeds,  he  has  doubled  and  tripled  the  effective­ ness  of his  ad.",
+  "enriched_text": "\"Gardol-the Invisible Shield that Protects Your Teeth.\"\nNotice  also  that  to  accomplish  this  noveltv-within-eontinuitv, and  to  grasp  the  attention  of  the  prospect  oxer  a  series  of  ad­ vertisements,  and  to  move  him  into  the  bodv  copy where  he  can be  sold  more  thoroughly,  each  of these  headlines  takes  the  \"Cre­ ative  Gamble.\"  The  product,  its  trademark,  or  its  performance  is not  mentioned  in  the  headline. The  copy  writer  is  taking  the  po­ sition  that  he  can  only  sell  adequately  with  the  number  of words allowed  him  by  the  body  copy. Therefore  he  is  willing  to  risk  his headline  in  grasping  the  attention  of his  prospect  and  impelling him  to  read  on,  into  the  sales  message  itself,  presented  in  con­ vincing  detail  below.  If he  fails  in  his  gamble,  he  has  wasted  his page.  If  he  succeeds,  he  has  doubled  and  tripled  the  effective­ ness  of his  ad.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1136",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 120,
+            "bbox": {
+              "l": 160.8,
+              "t": 373.27298291015626,
+              "r": 476.06757,
+              "b": 199.21298291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              910
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "\"Gardol-the Invisible Shield that Protects Your Teeth.\""
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

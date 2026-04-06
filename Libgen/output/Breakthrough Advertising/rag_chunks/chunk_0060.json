@@ -1,0 +1,385 @@
+{
+  "chunk_id": 60,
+  "text": "Was your set purchased  after the  spring  of 1947?  Then here  is  the  full,  uncensored  storv  of  how-  von  can  avoid those  $15-$20  repair bills-avoid  those  $30-860  a vear  ser­ vice fees-and  still  get  the perfect, movie-clear  pictures you've  dreamed  about!\nHow  many  times  this  week  have  you  had  to  get  up  to fix  a jumpy TV picture? .  .  .  How many times  have you  had to  put  up  with  ghosts? .  .  .\n90%  of  These Breakdowns  Are Unnecessary!\nAll  these  breakdowns  mav  have  seemed  tragic  to  vou at  the  moment  they  happened-but  here  is  the  real  trag­ edy!  Do  you  know  that  the  same  exact  set  that  vou  now have  in  your  front  room .  .  . has  been  playing  in  manu­ facturer's  test  rooms  for  months-and  playing  perfectly!\nThese sets have been subjected to \"Breakdown Tests\" .  .  . These  sets  have  been  tested  against  every  con­ ceivable  type  of  viewing  hazard .  .  . And,  in  almost  every­ one of these  cases,  these  sets  have produced perfect,  movie-\nclear  pictures,  without  major  breakdowns,  for  as  much  as one  full  vear!  Here  are  some  of  the  reasons  why:\nWhat  TV  Experts Have  Learned  About  Your  Set.\nIf  your set  were properly cared for, as these sets were  . . .  it  need  break  down  only  once  during  the  entire year . . .\nIf your  set  were  properly  cared  for,  it  can  actually  give you  perfect, movie-clear  reception  the  other  364  days  of the  year . . .\nAnd  most  important,  these experts have discovered that  you  do  not  have  to  be  a  handyman  or  a  mechanic  in order  to  coax  this  performance  .  .  .  Here's  why:\n5 Minutes  a Week for  Perfect  Reception.\nThese  TV  experts  have  discovered  that  your  TV  set  is a  great  deal  like  your  bod}'  in  this  respect-that  it  gives warning  signals  before  it  has  a  major  breakdown .  .  .\nNow,  if you  had  the  knowledge  to  make  a  few  minor adjustments,  on  the  outside  controls  of  that  set,  then  you could  correct  those  symptoms .  .  .\nIf  you  do  not  have  this  knowledge  .  .  .  then  your  set will  weaken,  you  will  have  a  constantly  bad  picture  .  .  .",
+  "enriched_text": "WHY  HAVEN'T  TV  OWNERS  BEEN  TOLD THESE  FACTS\nWas your set purchased  after the  spring  of 1947?  Then here  is  the  full,  uncensored  storv  of  how-  von  can  avoid those  $15-$20  repair bills-avoid  those  $30-860  a vear  ser­ vice fees-and  still  get  the perfect, movie-clear  pictures you've  dreamed  about!\nHow  many  times  this  week  have  you  had  to  get  up  to fix  a jumpy TV picture? .  .  .  How many times  have you  had to  put  up  with  ghosts? .  .  .\n90%  of  These Breakdowns  Are Unnecessary!\nAll  these  breakdowns  mav  have  seemed  tragic  to  vou at  the  moment  they  happened-but  here  is  the  real  trag­ edy!  Do  you  know  that  the  same  exact  set  that  vou  now have  in  your  front  room .  .  . has  been  playing  in  manu­ facturer's  test  rooms  for  months-and  playing  perfectly!\nThese sets have been subjected to \"Breakdown Tests\" .  .  . These  sets  have  been  tested  against  every  con­ ceivable  type  of  viewing  hazard .  .  . And,  in  almost  every­ one of these  cases,  these  sets  have produced perfect,  movie-\nclear  pictures,  without  major  breakdowns,  for  as  much  as one  full  vear!  Here  are  some  of  the  reasons  why:\nWhat  TV  Experts Have  Learned  About  Your  Set.\nIf  your set  were properly cared for, as these sets were  . . .  it  need  break  down  only  once  during  the  entire year . . .\nIf your  set  were  properly  cared  for,  it  can  actually  give you  perfect, movie-clear  reception  the  other  364  days  of the  year . . .\nAnd  most  important,  these experts have discovered that  you  do  not  have  to  be  a  handyman  or  a  mechanic  in order  to  coax  this  performance  .  .  .  Here's  why:\n5 Minutes  a Week for  Perfect  Reception.\nThese  TV  experts  have  discovered  that  your  TV  set  is a  great  deal  like  your  bod}'  in  this  respect-that  it  gives warning  signals  before  it  has  a  major  breakdown .  .  .\nNow,  if you  had  the  knowledge  to  make  a  few  minor adjustments,  on  the  outside  controls  of  that  set,  then  you could  correct  those  symptoms .  .  .\nIf  you  do  not  have  this  knowledge  .  .  .  then  your  set will  weaken,  you  will  have  a  constantly  bad  picture  .  .  .",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/441",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 46,
+            "bbox": {
+              "l": 164.88,
+              "t": 412.66998291015625,
+              "r": 428.51943000000006,
+              "b": 354.70998291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              275
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/442",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 46,
+            "bbox": {
+              "l": 164.88,
+              "t": 351.22998291015625,
+              "r": 428.32440000000025,
+              "b": 318.2299829101562,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              160
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/443",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 46,
+            "bbox": {
+              "l": 186.72,
+              "t": 315.2299829101562,
+              "r": 389.0334299999998,
+              "b": 306.2299829101562,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              43
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/444",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 46,
+            "bbox": {
+              "l": 164.4,
+              "t": 302.9899829101563,
+              "r": 428.07561,
+              "b": 245.9899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              315
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/445",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 46,
+            "bbox": {
+              "l": 163.92,
+              "t": 242.50998291015628,
+              "r": 427.08380999999974,
+              "b": 197.50998291015628,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              248
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/447",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 47,
+            "bbox": {
+              "l": 172.56,
+              "t": 691.3099829101564,
+              "r": 435.78218999999956,
+              "b": 670.3099829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              122
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/448",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 47,
+            "bbox": {
+              "l": 194.64,
+              "t": 666.8299829101563,
+              "r": 417.1514099999999,
+              "b": 657.8299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              50
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/449",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 47,
+            "bbox": {
+              "l": 172.08,
+              "t": 654.5899829101563,
+              "r": 435.7822200000002,
+              "b": 621.5899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              131
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/450",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 47,
+            "bbox": {
+              "l": 172.08,
+              "t": 618.3499829101563,
+              "r": 435.7198500000001,
+              "b": 585.3499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              146
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/451",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 47,
+            "bbox": {
+              "l": 172.32,
+              "t": 582.1099829101563,
+              "r": 435.6487199999996,
+              "b": 549.1099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              177
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/452",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 47,
+            "bbox": {
+              "l": 194.16,
+              "t": 545.3899829101563,
+              "r": 378.26831999999996,
+              "b": 536.3899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              42
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/453",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 47,
+            "bbox": {
+              "l": 171.84,
+              "t": 533.3899829101563,
+              "r": 435.8896800000004,
+              "b": 500.3899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              193
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/454",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 47,
+            "bbox": {
+              "l": 172.08,
+              "t": 497.3899829101563,
+              "r": 435.3763200000001,
+              "b": 464.3899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              166
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/455",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 47,
+            "bbox": {
+              "l": 171.84,
+              "t": 460.66998291015625,
+              "r": 435.1749300000002,
+              "b": 439.66998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              134
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "WHY  HAVEN'T  TV  OWNERS  BEEN  TOLD THESE  FACTS"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

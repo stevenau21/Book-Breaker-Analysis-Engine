@@ -1,0 +1,177 @@
+{
+  "chunk_id": 228,
+  "text": "And  for  you  mechanics  and  engineers  let  me  tell  vou why  fire  injection  must  give  vou  these  results.\nA  spark  plug jumps  a  spark  of electricity  across  an  air gap. This  is  the  most  wasteful  and  power  consuming  wav to  get  electricity  from one  place  to  another  and  it  limits the  size  of  the  spark.\nAfire  injector  fires  on  the  surface  of an electrical  con­ ductor This  is  the  most  efficient  wav  to  get  a  big  power­ ful  spark  into  your  cylinder.\nOn  ordinary  spark  plugs  the  air  gap  between  the  elec­ trode  and  the  firing  point  is  always  getting  bigger because the  electrode  is  always  burning  awav.  This  means  vou  have misfiring  which  means  loss  of  power  plus  wasted  gas  plus raw  gas  to  damage  the  cylinders  and  piston  rings. On  fire injectors  there  is  no  air  gap  and  no  electrode  to  burn  away. That means maximum gas explosion which means full\npower,  full  economy  and  no  raw  gas  to  wash  away  the  oil protection  from  cylinder  walls  and  pistons.\nA spark  plug  accumulates filth  and  carbon because  oi inefficient firing. This means  vou  need  regular  cleaning, setting  and  expensive  replacement!",
+  "enriched_text": "MECHANICS  AND  ENGINEERS READ  THIS  CAREFULLY\nAnd  for  you  mechanics  and  engineers  let  me  tell  vou why  fire  injection  must  give  vou  these  results.\nA  spark  plug jumps  a  spark  of electricity  across  an  air gap. This  is  the  most  wasteful  and  power  consuming  wav to  get  electricity  from one  place  to  another  and  it  limits the  size  of  the  spark.\nAfire  injector  fires  on  the  surface  of an electrical  con­ ductor This  is  the  most  efficient  wav  to  get  a  big  power­ ful  spark  into  your  cylinder.\nOn  ordinary  spark  plugs  the  air  gap  between  the  elec­ trode  and  the  firing  point  is  always  getting  bigger because the  electrode  is  always  burning  awav.  This  means  vou  have misfiring  which  means  loss  of  power  plus  wasted  gas  plus raw  gas  to  damage  the  cylinders  and  piston  rings. On  fire injectors  there  is  no  air  gap  and  no  electrode  to  burn  away. That means maximum gas explosion which means full\npower,  full  economy  and  no  raw  gas  to  wash  away  the  oil protection  from  cylinder  walls  and  pistons.\nA spark  plug  accumulates filth  and  carbon because  oi inefficient firing. This means  vou  need  regular  cleaning, setting  and  expensive  replacement!",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1807",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 190,
+            "bbox": {
+              "l": 179.52,
+              "t": 374.2699829101563,
+              "r": 443.1251999999999,
+              "b": 353.02998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              115
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1808",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 190,
+            "bbox": {
+              "l": 179.28,
+              "t": 349.78998291015625,
+              "r": 443.2130099999999,
+              "b": 304.78998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              221
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1809",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 190,
+            "bbox": {
+              "l": 179.04,
+              "t": 301.78998291015625,
+              "r": 440.3089200000001,
+              "b": 268.78998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              166
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1810",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 190,
+            "bbox": {
+              "l": 178.56,
+              "t": 265.30998291015635,
+              "r": 442.43897999999996,
+              "b": 184.30998291015635,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              452
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1813",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 191,
+            "bbox": {
+              "l": 190.32,
+              "t": 678.8299829101563,
+              "r": 453.6362400000001,
+              "b": 657.8299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              115
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1814",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 191,
+            "bbox": {
+              "l": 190.56,
+              "t": 654.3499829101563,
+              "r": 453.7497000000001,
+              "b": 621.3499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              157
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "MECHANICS  AND  ENGINEERS READ  THIS  CAREFULLY"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

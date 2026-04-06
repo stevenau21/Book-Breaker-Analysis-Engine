@@ -1,0 +1,307 @@
+{
+  "chunk_id": 273,
+  "text": "I  have  now  given  you  what  I've learned  about  writing  copy.  It  has  taken  many years  to  learn  itthree  more  to  set  it  down  to  my  own  satisfaction.  I  hope  it  will help  vou  in  the  onlv  way  that  really  counts:  to  do  a  better  job and  make  a  little  more  money.\nThere  are,  of  course,  manv  many  men  in  this  industry  who know far  more  about  these  techniques,  and  who  can  produce  far better  copy  than  I.  Mv  excuse  for  writing  this  book  is  that  they don't  seem  to  have  included-at  least  to  my present knowledgemanv  of  the  specific  techniques  which  I've  discussed  with  you here.\nSome  of  them'  have written books on the subject-great books-and  I'd  like  to  list  them  here  for  you.  I  think  you  should buy  and  read,  every  one  of them,  and  then  thumb  through  them again  everv year  or  so,  just  to  catch  what  you  may  have  forgotten. Here  they  are:\nIndispensable,  of  course,  is  Julian  Watkins'  great  anthology: The  100  Greatest  Advertisements, Moore  Publishing,  1949.\nClaude  Hopkins  wrote  a  great  book, My  Life  in  Advertising, Harper,  1927.  Make  them  dig  it  up  for you.  And  see  if  vou  can't get  some  of the  old  Hopkins  ads.\nJohn  E.  Kennedy  (not  F.)  wrote  a  little  pamphlet  manv years ago  called Intensive  Advertising, which  has  just  been  republished by Printer's  Ink. Get it.  It'll  be  the  most  profitable  evening's  read­ ing  you've  ever  done.\nJ.  K.  Lasker, who worked with both these great writers, never wrote  anything  himself.  But  he  did  give  a  series  of  talks  before his  staff  one  week,  and Printers  Ink has  again  captured  them. They're  called The  Lasker  Story.\nRobert  Collier's Letter  Book is  published  bv  Prentice-Hall. It's  a  gold  mine.\nDavid Ogilw wrote Confessions of an Advertising Man, which you  can  buv  as  a  paperback. Charming  and  wonderfully  prof­ itable.\nRosser  Reeves'  very  short  book, Reality in  Advertising, is published  by  Knopf,  and  must  be  read  several  times  before  vou get  everything  out  of  it  vou  should.\nMilton  Biow's  book, Butting  In, is  marvelous  in  the  first  half, repetitive  in  the  second.",
+  "enriched_text": "EPILOGUE A  COPY WRITER'S LIBRARY\nI  have  now  given  you  what  I've learned  about  writing  copy.  It  has  taken  many years  to  learn  itthree  more  to  set  it  down  to  my  own  satisfaction.  I  hope  it  will help  vou  in  the  onlv  way  that  really  counts:  to  do  a  better  job and  make  a  little  more  money.\nThere  are,  of  course,  manv  many  men  in  this  industry  who know far  more  about  these  techniques,  and  who  can  produce  far better  copy  than  I.  Mv  excuse  for  writing  this  book  is  that  they don't  seem  to  have  included-at  least  to  my present knowledgemanv  of  the  specific  techniques  which  I've  discussed  with  you here.\nSome  of  them'  have written books on the subject-great books-and  I'd  like  to  list  them  here  for  you.  I  think  you  should buy  and  read,  every  one  of them,  and  then  thumb  through  them again  everv year  or  so,  just  to  catch  what  you  may  have  forgotten. Here  they  are:\nIndispensable,  of  course,  is  Julian  Watkins'  great  anthology: The  100  Greatest  Advertisements, Moore  Publishing,  1949.\nClaude  Hopkins  wrote  a  great  book, My  Life  in  Advertising, Harper,  1927.  Make  them  dig  it  up  for you.  And  see  if  vou  can't get  some  of the  old  Hopkins  ads.\nJohn  E.  Kennedy  (not  F.)  wrote  a  little  pamphlet  manv years ago  called Intensive  Advertising, which  has  just  been  republished by Printer's  Ink. Get it.  It'll  be  the  most  profitable  evening's  read­ ing  you've  ever  done.\nJ.  K.  Lasker, who worked with both these great writers, never wrote  anything  himself.  But  he  did  give  a  series  of  talks  before his  staff  one  week,  and Printers  Ink has  again  captured  them. They're  called The  Lasker  Story.\nRobert  Collier's Letter  Book is  published  bv  Prentice-Hall. It's  a  gold  mine.\nDavid Ogilw wrote Confessions of an Advertising Man, which you  can  buv  as  a  paperback. Charming  and  wonderfully  prof­ itable.\nRosser  Reeves'  very  short  book, Reality in  Advertising, is published  by  Knopf,  and  must  be  read  several  times  before  vou get  everything  out  of  it  vou  should.\nMilton  Biow's  book, Butting  In, is  marvelous  in  the  first  half, repetitive  in  the  second.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2213",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 238,
+            "bbox": {
+              "l": 167.52,
+              "t": 436.8729829101563,
+              "r": 479.26448999999997,
+              "b": 368.4129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              299
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2214",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 238,
+            "bbox": {
+              "l": 168.0,
+              "t": 363.91298291015624,
+              "r": 479.9074200000002,
+              "b": 282.0129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              358
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2215",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 238,
+            "bbox": {
+              "l": 168.72,
+              "t": 277.99298291015634,
+              "r": 480.37185000000005,
+              "b": 212.89298291015632,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              299
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2216",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 238,
+            "bbox": {
+              "l": 169.68,
+              "t": 208.87298291015634,
+              "r": 480.74750999999975,
+              "b": 184.57298291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              130
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2220",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 239,
+            "bbox": {
+              "l": 149.52,
+              "t": 684.3129829101563,
+              "r": 461.1967799999999,
+              "b": 646.5729829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              180
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2221",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 239,
+            "bbox": {
+              "l": 149.28,
+              "t": 641.5929829101564,
+              "r": 461.0246699999995,
+              "b": 589.9329829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              244
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2222",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 239,
+            "bbox": {
+              "l": 149.04,
+              "t": 585.4329829101563,
+              "r": 461.05832999999996,
+              "b": 533.7729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              245
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2223",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 239,
+            "bbox": {
+              "l": 149.76,
+              "t": 528.7929829101563,
+              "r": 460.93683000000004,
+              "b": 504.9729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              85
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2224",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 239,
+            "bbox": {
+              "l": 149.04,
+              "t": 500.71298291015626,
+              "r": 460.46559,
+              "b": 462.9729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              133
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2225",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 239,
+            "bbox": {
+              "l": 149.28,
+              "t": 457.9929829101563,
+              "r": 460.7839500000003,
+              "b": 420.2529829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              178
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2226",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 239,
+            "bbox": {
+              "l": 149.52,
+              "t": 415.7529829101563,
+              "r": 460.7081400000002,
+              "b": 391.9329829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              100
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "EPILOGUE A  COPY WRITER'S LIBRARY"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

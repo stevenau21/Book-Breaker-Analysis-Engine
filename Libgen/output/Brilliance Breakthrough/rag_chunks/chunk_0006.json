@@ -1,0 +1,391 @@
+{
+  "chunk_id": 6,
+  "text": "As  you'll  see,  it's  'slippery'  words  like  sail  -~  that  shift  their meanings  according  to how  you place them  in  your sentences  -  that give  you the tools you need to build punch, charm,  and  humor  into  your  sentences. |\nThere  are,  then,  all  kinds  of  Picture  Words.  But  the  kinds  (or categories) of  them  are not  important. What  is important  is their  definition  -  that  every  one  of  them  carries  its  own  built-in picture.  And  that  they  help  you  transfer  that  picture  from  your mind  to  the  mind  of  someone  else.\nOnce  again,  every  time  you  say  one  of  them,  you  see  some- thing. And  the  person  you're talking to also sees that  same something.\nTherefore, they are different from our second  kind of word...  the  Connecting  Word.\nA  Connecting  word  has  no  built-in  picture  within  it.\nWhen  you  say  a  Connecting  Word  by  itself,  therefore,  you don't  see  anything.  Likea... the...in,., over...and... yet... to... when... before.\nAnd  especially  is... was.., be, And  all the rest.\nTry  them.  Unless  you  put  them  in  a  sentence,  they  give  you no  picture  at  all.\nIf  you  say  them  by  themselves,  they  automatically  seem  in- complete.\nYou automatically  say, '@ what?'... 'the what?',.. 'a 'and what?'... over  what?'.., 'fo what?'...  'is what?'\nBy  themselves,  they  are  incomplete.  They  mean  something only  when  they are  joined  to  another  word -a  Picture  Word.",
+  "enriched_text": "Here  are  their  definitions:\nAs  you'll  see,  it's  'slippery'  words  like  sail  -~  that  shift  their meanings  according  to how  you place them  in  your sentences  -  that give  you the tools you need to build punch, charm,  and  humor  into  your  sentences. |\nThere  are,  then,  all  kinds  of  Picture  Words.  But  the  kinds  (or categories) of  them  are not  important. What  is important  is their  definition  -  that  every  one  of  them  carries  its  own  built-in picture.  And  that  they  help  you  transfer  that  picture  from  your mind  to  the  mind  of  someone  else.\nOnce  again,  every  time  you  say  one  of  them,  you  see  some- thing. And  the  person  you're talking to also sees that  same something.\nTherefore, they are different from our second  kind of word...  the  Connecting  Word.\nA  Connecting  word  has  no  built-in  picture  within  it.\nWhen  you  say  a  Connecting  Word  by  itself,  therefore,  you don't  see  anything.  Likea... the...in,., over...and... yet... to... when... before.\nAnd  especially  is... was.., be, And  all the rest.\nTry  them.  Unless  you  put  them  in  a  sentence,  they  give  you no  picture  at  all.\nIf  you  say  them  by  themselves,  they  automatically  seem  in- complete.\nYou automatically  say, '@ what?'... 'the what?',.. 'a 'and what?'... over  what?'.., 'fo what?'...  'is what?'\nBy  themselves,  they  are  incomplete.  They  mean  something only  when  they are  joined  to  another  word -a  Picture  Word.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/221",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 12,
+            "bbox": {
+              "l": 57.68099511999986,
+              "t": 388.696975583125,
+              "r": 352.88135511999985,
+              "b": 375.46297558312494,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              77
+            ]
+          },
+          {
+            "page_no": 12,
+            "bbox": {
+              "l": 46.160995119999896,
+              "t": 374.777975583125,
+              "r": 352.40104511999976,
+              "b": 333.941975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              78,
+              240
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/222",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 12,
+            "bbox": {
+              "l": 45.202995119999876,
+              "t": 330.49297558312503,
+              "r": 352.40309511999993,
+              "b": 264.82197558312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              330
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/223",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 12,
+            "bbox": {
+              "l": 57.68399511999993,
+              "t": 262.914975583125,
+              "r": 351.44423512000003,
+              "b": 250.902975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              68
+            ]
+          },
+          {
+            "page_no": 12,
+            "bbox": {
+              "l": 45.68399511999993,
+              "t": 250.474975583125,
+              "r": 351.44389512000004,
+              "b": 223.54297558312498,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              69,
+              143
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/224",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 12,
+            "bbox": {
+              "l": 45.20399511999985,
+              "t": 223.114975583125,
+              "r": 352.40387511999984,
+              "b": 196.662975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              86
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/225",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 12,
+            "bbox": {
+              "l": 56.24399511999988,
+              "t": 195.75497558312497,
+              "r": 299.12403511999986,
+              "b": 182.741975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              60
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/226",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 12,
+            "bbox": {
+              "l": 56.24399511999988,
+              "t": 181.83497558312496,
+              "r": 351.44423512,
+              "b": 168.82197558312498,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              65
+            ]
+          },
+          {
+            "page_no": 12,
+            "bbox": {
+              "l": 44.72399511999993,
+              "t": 167.39497558312496,
+              "r": 350.4835151200001,
+              "b": 141.07097558312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              66,
+              152
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/227",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 12,
+            "bbox": {
+              "l": 56.24399511999992,
+              "t": 140.5559755831249,
+              "r": 312.0894551200001,
+              "b": 127.54297558312493,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              52
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/228",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 12,
+            "bbox": {
+              "l": 44.723995119999955,
+              "t": 126.63597558312489,
+              "r": 351.44523512000006,
+              "b": 99.74497558312487,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              91
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/229",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 12,
+            "bbox": {
+              "l": 56.24399511999995,
+              "t": 98.27597558312482,
+              "r": 350.48591512,
+              "b": 85.80797558312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              67
+            ]
+          },
+          {
+            "page_no": 12,
+            "bbox": {
+              "l": 44.72399511999996,
+              "t": 84.83597558312488,
+              "r": 92.96399511999994,
+              "b": 72.82397558312493,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              68,
+              77
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/230",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 12,
+            "bbox": {
+              "l": 55.76399511999996,
+              "t": 72.15597558312493,
+              "r": 350.9598751200001,
+              "b": 58.428975583125066,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              59
+            ]
+          },
+          {
+            "page_no": 12,
+            "bbox": {
+              "l": 44.24299511999994,
+              "t": 57.995975583124846,
+              "r": 307.28417512000004,
+              "b": 44.77697558312491,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              60,
+              111
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/231",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 12,
+            "bbox": {
+              "l": 55.76299511999995,
+              "t": 45.0369755831249,
+              "r": 351.44439512000014,
+              "b": 31.2399755831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              62
+            ]
+          },
+          {
+            "page_no": 12,
+            "bbox": {
+              "l": 44.72399511999996,
+              "t": 31.117975583125144,
+              "r": 350.4870151199999,
+              "b": 17.24397558312512,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              63,
+              129
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Here  are  their  definitions:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "chunk_id": 140,
+  "text": "11. Nor  do  you have  to  be  satisfied  merely with the  statement of  rate  fact. There are infinite opportunities  for the use of  imag­ ination to present those  facts in more dramatic  form, outside of the rigidly realistic  approach. Some  of the  more  famous  examples are  the  Alexander  Hamilton  ad  of  the  Twenties,  \"The Glory  of the  Upward  Path.\"  Or  the  Big  Ben  alarm  clock  series,  \"First  he whispers,  then  he  shouts.\"  Or  this  passage  from  perhaps  the  most\nlong-lived  ad  of  them  all,  the  Shenvin  Cody  English  Course,  in actual which a  manual  of  instruction is personified and given life: The  basic  principle  of  Mr.  Cody's  new  method  is habit-forming.  Anyone  can  learn  to  write  and  speak  cor­ rectly  bv  constantly  using  the correct  forms. But  how  is one  to know in  each  case which  is  correct?  Mr.  Cod}' solves this  problem  in  a  simple,  unique,  sensible  way. 100% Self-Correcting Device. Suppose he himself  were standing forever at your elbow.  Every time you mispronounced or misspelled a word, every  time  you  violated  correct  grammatical  usage,  every time  vou  used  the  wrong  word  to  express  what  you  meant, suppose  vou  could  hear  him  whisper.  \"That  is  wrong,  it should  be  thus  and  so.\"  In  a  short  time  you  would  habit­ ually  use  the  correct  form  and  the  right  words  in  speaking and  writing. If vou  continued  to  make  the  same  mistakes  over  and over  again,  each  time  patiently  he  would  tell  you  what  was right.  He  would,  as  it  were,  be  an  everlasting  mentor  be­ side  vou-a  mentor  who  would  not  laugh  at  you,  but  who would,  on  the  contrary,  support  and  help  you.  This  100% Self-Correcting  Device  does  exactly  this  thing. It is Mr. Cody's  silent  voice  behind  you,  reach'  to  speak  out  when­ ever  vou  commit  an  error.  It  finds  your  mistakes  and  con­ centrates  on  them.  You  do  not  need  to  study  anything  you\nalreadv  know.  There  are  no  rules  to  memorize.  .  .  .",
+  "enriched_text": "Use  Metaphor,  Analogy,  Imagination\n11. Nor  do  you have  to  be  satisfied  merely with the  statement of  rate  fact. There are infinite opportunities  for the use of  imag­ ination to present those  facts in more dramatic  form, outside of the rigidly realistic  approach. Some  of the  more  famous  examples are  the  Alexander  Hamilton  ad  of  the  Twenties,  \"The Glory  of the  Upward  Path.\"  Or  the  Big  Ben  alarm  clock  series,  \"First  he whispers,  then  he  shouts.\"  Or  this  passage  from  perhaps  the  most\nlong-lived  ad  of  them  all,  the  Shenvin  Cody  English  Course,  in actual which a  manual  of  instruction is personified and given life: The  basic  principle  of  Mr.  Cody's  new  method  is habit-forming.  Anyone  can  learn  to  write  and  speak  cor­ rectly  bv  constantly  using  the correct  forms. But  how  is one  to know in  each  case which  is  correct?  Mr.  Cod}' solves this  problem  in  a  simple,  unique,  sensible  way. 100% Self-Correcting Device. Suppose he himself  were standing forever at your elbow.  Every time you mispronounced or misspelled a word, every  time  you  violated  correct  grammatical  usage,  every time  vou  used  the  wrong  word  to  express  what  you  meant, suppose  vou  could  hear  him  whisper.  \"That  is  wrong,  it should  be  thus  and  so.\"  In  a  short  time  you  would  habit­ ually  use  the  correct  form  and  the  right  words  in  speaking and  writing. If vou  continued  to  make  the  same  mistakes  over  and over  again,  each  time  patiently  he  would  tell  you  what  was right.  He  would,  as  it  were,  be  an  everlasting  mentor  be­ side  vou-a  mentor  who  would  not  laugh  at  you,  but  who would,  on  the  contrary,  support  and  help  you.  This  100% Self-Correcting  Device  does  exactly  this  thing. It is Mr. Cody's  silent  voice  behind  you,  reach'  to  speak  out  when­ ever  vou  commit  an  error.  It  finds  your  mistakes  and  con­ centrates  on  them.  You  do  not  need  to  study  anything  you\nalreadv  know.  There  are  no  rules  to  memorize.  .  .  .",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1027",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 108,
+            "bbox": {
+              "l": 147.6,
+              "t": 292.90998291015626,
+              "r": 459.95574000000005,
+              "b": 200.38998291015628,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              496
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1030",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 109,
+            "bbox": {
+              "l": 149.28,
+              "t": 689.6299829101563,
+              "r": 460.59299999999996,
+              "b": 665.0299829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              79
+            ]
+          },
+          {
+            "page_no": 109,
+            "bbox": {
+              "l": 149.04,
+              "t": 674.0299829101564,
+              "r": 440.72657999999973,
+              "b": 363.8299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              80,
+              1523
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1031",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 109,
+            "bbox": {
+              "l": 178.08,
+              "t": 360.58998291015627,
+              "r": 408.2985600000004,
+              "b": 351.58998291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              61
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Use  Metaphor,  Analogy,  Imagination"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

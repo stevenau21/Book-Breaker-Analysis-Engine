@@ -1,0 +1,489 @@
+{
+  "chunk_id": 183,
+  "text": "Right  now,  why  don't  you  choose  one  of  the  elaborationstructures,  and  let's  work  out  its  development  from  core idea  to  core  idea.\n21. You  start by  choosing  your  first core idea.  Write it in your  first sentence here:\n- 22, Now  name  the  elaboration-structure  you  are  going  to use  to  develop  it  here:\n- 23, How  are  you  going  to  bridge  between  the  introduction of your  core  idea  and  its  first  elaboration?  Write  your  trans- ition  phrase  or  sentence  here:\n24. Now  Limagine  you  are  ready  for  your  first  shift  in  fo- cus.  So  write  your  second  paragraph  here:\n23. What  Connector  did  you  use  in  that  second  paragraph to tie it in with  the first? (Or in the first, to signal the development  of  the  second?)  Write  it  here: ;\n26. Now  you  shift  focus  again,  and  write  your  third  para:\n- eraph  here:\n27. Write  that  paragraph's  Connector  here:\nHow  To  Develop  Your  Flow  Of  Thought\n28. And  now  write  your  fourth  paragraph  here:\n29. And  your  fourth  paragraph's  Connector  here:\n- 30, And  now  let's limit  this  elaboration of  that first core  . idea  to  the  previous  four  paragraphs.  So  you  are ready  to switch  to  a  new  core  idea.\nWhite  that  transition  sentence  to  that  new  core  idea  here:\nAnd  so  _ forth.  As  you  can  immediately  see, we have gone beyond  mere  exercises,  and  into  actual  discourse  itself.\nnother  words,  you  are  now  professionally  communicating. You  are  telling  someone  else  -  either  by  speaking  or  by  writ- ing  --  your  thoughts.  You  are  using  the  tools  you  have  learned in  this  book  to  achieve  your  own  ends.  But  you  are  going  be- yond the power  of  the book  itself to help you control your effectiveness  in  attaining  these  ends.\n'In other  words, you are on  your own. You are the judge now.  You have the tools. You  have the ideas. You have the need  to  express  them.\nAnd  it only  remains for  you to put them together. Once again,  good  luck  -  and  good  communicatin  g.",
+  "enriched_text": "for  Chapter  10\nRight  now,  why  don't  you  choose  one  of  the  elaborationstructures,  and  let's  work  out  its  development  from  core idea  to  core  idea.\n21. You  start by  choosing  your  first core idea.  Write it in your  first sentence here:\n- 22, Now  name  the  elaboration-structure  you  are  going  to use  to  develop  it  here:\n- 23, How  are  you  going  to  bridge  between  the  introduction of your  core  idea  and  its  first  elaboration?  Write  your  trans- ition  phrase  or  sentence  here:\n24. Now  Limagine  you  are  ready  for  your  first  shift  in  fo- cus.  So  write  your  second  paragraph  here:\n23. What  Connector  did  you  use  in  that  second  paragraph to tie it in with  the first? (Or in the first, to signal the development  of  the  second?)  Write  it  here: ;\n26. Now  you  shift  focus  again,  and  write  your  third  para:\n- eraph  here:\n27. Write  that  paragraph's  Connector  here:\nHow  To  Develop  Your  Flow  Of  Thought\n28. And  now  write  your  fourth  paragraph  here:\n29. And  your  fourth  paragraph's  Connector  here:\n- 30, And  now  let's limit  this  elaboration of  that first core  . idea  to  the  previous  four  paragraphs.  So  you  are ready  to switch  to  a  new  core  idea.\nWhite  that  transition  sentence  to  that  new  core  idea  here:\nAnd  so  _ forth.  As  you  can  immediately  see, we have gone beyond  mere  exercises,  and  into  actual  discourse  itself.\nnother  words,  you  are  now  professionally  communicating. You  are  telling  someone  else  -  either  by  speaking  or  by  writ- ing  --  your  thoughts.  You  are  using  the  tools  you  have  learned in  this  book  to  achieve  your  own  ends.  But  you  are  going  be- yond the power  of  the book  itself to help you control your effectiveness  in  attaining  these  ends.\n'In other  words, you are on  your own. You are the judge now.  You have the tools. You  have the ideas. You have the need  to  express  them.\nAnd  it only  remains for  you to put them together. Once again,  good  luck  -  and  good  communicatin  g.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/3573",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 234,
+            "bbox": {
+              "l": 86.00799511999995,
+              "t": 65.171975583125,
+              "r": 378.3322951200001,
+              "b": 22.90197558312491,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              149
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3576",
+        "parent": {
+          "cref": "#/groups/435"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 235,
+            "bbox": {
+              "l": 55.718,
+              "t": 519.131424103125,
+              "r": 349.92,
+              "b": 449.3949755831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              91
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3577",
+        "parent": {
+          "cref": "#/groups/436"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 235,
+            "bbox": {
+              "l": 57.62500000000001,
+              "t": 450.7678323831251,
+              "r": 351.36,
+              "b": 381.714975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              90
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3578",
+        "parent": {
+          "cref": "#/groups/437"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 235,
+            "bbox": {
+              "l": 59.652000000000015,
+              "t": 379.133316663125,
+              "r": 352.79999999999995,
+              "b": 322.677975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              171
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3579",
+        "parent": {
+          "cref": "#/groups/438"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 235,
+            "bbox": {
+              "l": 61.95800000000002,
+              "t": 304.639975583125,
+              "r": 352.8,
+              "b": 264.35665358312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              116
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3580",
+        "parent": {
+          "cref": "#/groups/439"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 235,
+            "bbox": {
+              "l": 64.79900000000004,
+              "t": 203.3614747831249,
+              "r": 355.2,
+              "b": 153.2317435831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              176
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3581",
+        "parent": {
+          "cref": "#/groups/440"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 235,
+            "bbox": {
+              "l": 66.02654900000003,
+              "t": 161.57098858312492,
+              "r": 355.10155500000013,
+              "b": 138.83996458312492,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              66
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3582",
+        "parent": {
+          "cref": "#/groups/441"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 235,
+            "bbox": {
+              "l": 84.75800000000004,
+              "t": 139.106975583125,
+              "r": 325.68000000000006,
+              "b": 113.15597558312498,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3583",
+        "parent": {
+          "cref": "#/groups/442"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 235,
+            "bbox": {
+              "l": 68.85300000000002,
+              "t": 63.310260063124815,
+              "r": 312.24000000000007,
+              "b": 41.62698858312501,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              46
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3585",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 236,
+            "bbox": {
+              "l": 14.959865120000005,
+              "t": 587.479975583125,
+              "r": 352.87987512,
+              "b": 539.626975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              41
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3586",
+        "parent": {
+          "cref": "#/groups/444"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 236,
+            "bbox": {
+              "l": 20.239899120000008,
+              "t": 519.239975583125,
+              "r": 260.58423512,
+              "b": 505.305989663125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              51
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3587",
+        "parent": {
+          "cref": "#/groups/445"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 236,
+            "bbox": {
+              "l": 18.79983912000001,
+              "t": 439.67997558312504,
+              "r": 312.07999512,
+              "b": 414.94871102312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              52
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3588",
+        "parent": {
+          "cref": "#/groups/446"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 236,
+            "bbox": {
+              "l": 18.31986312000001,
+              "t": 399.31997558312503,
+              "r": 315.10799512,
+              "b": 350.04539394312513,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              166
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3589",
+        "parent": {
+          "cref": "#/groups/443"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 236,
+            "bbox": {
+              "l": 43.739382119999966,
+              "t": 349.54442758312496,
+              "r": 309.3250631199999,
+              "b": 334.5314287431249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              67
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3590",
+        "parent": {
+          "cref": "#/groups/443"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 236,
+            "bbox": {
+              "l": 12.072765120000048,
+              "t": 269.719975583125,
+              "r": 308.71999512,
+              "b": 232.50159558312515,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              127
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3591",
+        "parent": {
+          "cref": "#/groups/443"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 236,
+            "bbox": {
+              "l": 11.553715120000117,
+              "t": 233.11939558312497,
+              "r": 307.40124512000017,
+              "b": 152.03820358312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              386
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3592",
+        "parent": {
+          "cref": "#/groups/443"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 236,
+            "bbox": {
+              "l": 11.055295120000109,
+              "t": 152.503905583125,
+              "r": 306.4012151200002,
+              "b": 112.16905798312484,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              142
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3593",
+        "parent": {
+          "cref": "#/groups/443"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 236,
+            "bbox": {
+              "l": 11.039705120000136,
+              "t": 111.70223558312489,
+              "r": 305.4204151200001,
+              "b": 82.8985055831248,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              108
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "for  Chapter  10"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

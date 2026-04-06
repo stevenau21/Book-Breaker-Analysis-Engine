@@ -1,0 +1,125 @@
+{
+  "chunk_id": 112,
+  "text": "solution  to  its  greatest  power.  You  do  this  bv  removing  limiting factors,  and  bv adding everything you can find that will  strengthen your  idea.  If we  wrote  literature  instead  of advertising,  these  two processes would be  called conception  and execution.  In copy writ­ ing,  we  sav  that  we  get  the  main  theme  for  our  ad,  and  then  we put  it  into  a  headline.\nAnd when  vou  have  finished,  vou  have  five  or  ten  words.  If thev  are  the  right  words,  thev  will  be  immensely  valuable.  But they still will  be  onlv the  start.  Thev  are  the  end  of one  road,  and the  beginning  of another.  Thev  are  the  imitation  to  vour  ad-the hand  vou  extend  to  your  prospect  for  vour  product.  Your  job  is now  to  make  that  introduction  worth  while-for  both  parties.\nIn  the  remainder  of  the  book,  we  shall  discuss  the  tech­ niques  of writing the  bodv copy  of  vour  ad.  These  techniques  are directed  toward  one  end: building  conviction -not  onlv  instilling the  desire  for  vour  product,  but  actually  strengthening  that  de­ sire  with  the  belief that  that  product  will  DO  what  the  prospect wants.\nWe now turn to this process  of building vour ad,  so that vour ad  builds  conviction.",
+  "enriched_text": "In  Summary\nsolution  to  its  greatest  power.  You  do  this  bv  removing  limiting factors,  and  bv adding everything you can find that will  strengthen your  idea.  If we  wrote  literature  instead  of advertising,  these  two processes would be  called conception  and execution.  In copy writ­ ing,  we  sav  that  we  get  the  main  theme  for  our  ad,  and  then  we put  it  into  a  headline.\nAnd when  vou  have  finished,  vou  have  five  or  ten  words.  If thev  are  the  right  words,  thev  will  be  immensely  valuable.  But they still will  be  onlv the  start.  Thev  are  the  end  of one  road,  and the  beginning  of another.  Thev  are  the  imitation  to  vour  ad-the hand  vou  extend  to  your  prospect  for  vour  product.  Your  job  is now  to  make  that  introduction  worth  while-for  both  parties.\nIn  the  remainder  of  the  book,  we  shall  discuss  the  tech­ niques  of writing the  bodv copy  of  vour  ad.  These  techniques  are directed  toward  one  end: building  conviction -not  onlv  instilling the  desire  for  vour  product,  but  actually  strengthening  that  de­ sire  with  the  belief that  that  product  will  DO  what  the  prospect wants.\nWe now turn to this process  of building vour ad,  so that vour ad  builds  conviction.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/825",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 84,
+            "bbox": {
+              "l": 147.6,
+              "t": 689.3529829101564,
+              "r": 459.6488400000007,
+              "b": 609.8529829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              395
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/826",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 84,
+            "bbox": {
+              "l": 148.08,
+              "t": 604.3929829101563,
+              "r": 459.4082699999999,
+              "b": 524.8929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              435
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/827",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 84,
+            "bbox": {
+              "l": 147.84,
+              "t": 519.6729829101563,
+              "r": 459.6522300000004,
+              "b": 440.1729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              367
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/828",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 84,
+            "bbox": {
+              "l": 148.32,
+              "t": 434.71298291015626,
+              "r": 459.3752100000002,
+              "b": 410.89298291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              87
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "In  Summary"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

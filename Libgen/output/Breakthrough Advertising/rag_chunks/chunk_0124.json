@@ -1,0 +1,177 @@
+{
+  "chunk_id": 124,
+  "text": "Can  there  be  any  more  thrilling  experience? Suddenly every  sermon  thev  have  ever  heard .  .  .  overv  book  thev have  ever  read .  .  .  every  prayer  they  have ever  learned, takes  on  new  meaning  and  beauty  for  them.  This  is  prob­ ably  the  most  thrilling  hour  you  will  ever  spend  with  vour children.  They will  ask you  to  repeat it  time  and time  again. These  magnificent  pictures  will  continue  to  thrill  and  as­ tound  and  instruct  them  for  years  to  come  .  .  .\nOr,  as  another  example,  this  description  of  the  outward  ap­ pearance  of  a  giant  flying  plastic  model  jet:\n.  .  .  Yes!  Just imagine the  expression  on  vour children's faces,  when  they  walk  into  vour  living  room  just  one  week from  today,  and  suddenly  see  this  magnificent  model  air­ plane  standing  in  front  of  them  on  the  living  room  table!\n- Here is  a gigantic,  three-dimensional,  all plastic  model airplane-resting  securely  on  its  own  triple  landing  gearand  so  huge  that  its  tail  section  alone  stands  six  full  rnehes from  the  table!\n- This magnificent model airplane proudly bears the official  colors  of  Pan  American  Airways!  Its  wings  and  en­ gines are a dazzling silver!  Its  fuselage is a gleaming whitewith a brilliant blue  stripe  stretching back twentv-one inches along  the  entire  length  of the  bodv!  And  stamped  on  both sides of the huge rudder is the Fan American World Globeand  the  American  flag  above  it.  ready  to  identify  this  plane anywhere  she  goes!\n- Both  the  wings  and  the  tail  section  are  slanted  diag­ onally back-ready to cut through  the  air at  600  scale  miles an  hour!  And  suspended  beneath  the  wings  are  the  four huge  engines-each  as  long  and  as  thick  as  vour  child's fingers-each  with  its  own  JET  SOUND  SIMULATOR,  to give your  child  thrill after  thrill  after  thrill  WHEN  HE ACTUALLY  FLIES  THIS  BREATH-TAKING  MODEL HIMSELF! . .",
+  "enriched_text": "MORE  ROSES  THAN  YOU  EVER  SAW ON  ANY  ROSE  BUSH . . .\nCan  there  be  any  more  thrilling  experience? Suddenly every  sermon  thev  have  ever  heard .  .  .  overv  book  thev have  ever  read .  .  .  every  prayer  they  have ever  learned, takes  on  new  meaning  and  beauty  for  them.  This  is  prob­ ably  the  most  thrilling  hour  you  will  ever  spend  with  vour children.  They will  ask you  to  repeat it  time  and time  again. These  magnificent  pictures  will  continue  to  thrill  and  as­ tound  and  instruct  them  for  years  to  come  .  .  .\nOr,  as  another  example,  this  description  of  the  outward  ap­ pearance  of  a  giant  flying  plastic  model  jet:\n.  .  .  Yes!  Just imagine the  expression  on  vour children's faces,  when  they  walk  into  vour  living  room  just  one  week from  today,  and  suddenly  see  this  magnificent  model  air­ plane  standing  in  front  of  them  on  the  living  room  table!\n- Here is  a gigantic,  three-dimensional,  all plastic  model airplane-resting  securely  on  its  own  triple  landing  gearand  so  huge  that  its  tail  section  alone  stands  six  full  rnehes from  the  table!\n- This magnificent model airplane proudly bears the official  colors  of  Pan  American  Airways!  Its  wings  and  en­ gines are a dazzling silver!  Its  fuselage is a gleaming whitewith a brilliant blue  stripe  stretching back twentv-one inches along  the  entire  length  of the  bodv!  And  stamped  on  both sides of the huge rudder is the Fan American World Globeand  the  American  flag  above  it.  ready  to  identify  this  plane anywhere  she  goes!\n- Both  the  wings  and  the  tail  section  are  slanted  diag­ onally back-ready to cut through  the  air at  600  scale  miles an  hour!  And  suspended  beneath  the  wings  are  the  four huge  engines-each  as  long  and  as  thick  as  vour  child's fingers-each  with  its  own  JET  SOUND  SIMULATOR,  to give your  child  thrill after  thrill  after  thrill  WHEN  HE ACTUALLY  FLIES  THIS  BREATH-TAKING  MODEL HIMSELF! . .",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/915",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 96,
+            "bbox": {
+              "l": 166.56,
+              "t": 380.2699829101563,
+              "r": 430.97243999999984,
+              "b": 287.2699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              520
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/916",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 96,
+            "bbox": {
+              "l": 142.32,
+              "t": 272.9899829101563,
+              "r": 451.3434299999998,
+              "b": 250.06998291015634,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              121
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/917",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 96,
+            "bbox": {
+              "l": 165.84,
+              "t": 238.66998291015625,
+              "r": 430.2416699999999,
+              "b": 193.66998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              265
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/920",
+        "parent": {
+          "cref": "#/groups/32"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 97,
+            "bbox": {
+              "l": 159.36,
+              "t": 681.2299829101563,
+              "r": 423.15216000000004,
+              "b": 638.3899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              215
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/921",
+        "parent": {
+          "cref": "#/groups/32"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 97,
+            "bbox": {
+              "l": 156.96,
+              "t": 632.5099829101563,
+              "r": 421.5652200000002,
+              "b": 541.1899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              459
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/922",
+        "parent": {
+          "cref": "#/groups/32"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 97,
+            "bbox": {
+              "l": 155.04,
+              "t": 535.7899829101564,
+              "r": 419.45766,
+              "b": 444.46998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              432
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "MORE  ROSES  THAN  YOU  EVER  SAW ON  ANY  ROSE  BUSH . . ."
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

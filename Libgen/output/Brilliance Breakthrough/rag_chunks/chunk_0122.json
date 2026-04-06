@@ -1,0 +1,555 @@
+{
+  "chunk_id": 122,
+  "text": "- words, that  Image  5 should come  before  4, rather than after  it.\nTry  it  now.  Write  the  images  in  a  new  order  here.  Write them  in  order:  3-5-4:\nDoesn't  this  read  better?  Images  3  and  5  just  seem  to go  together.  They  make  good  sense  that  way.  Much  better  sense  than  they  made  the  old  way.\nSo  let's  use  this  new  order.  Once  we  do,  our  next  decision  is  where  to  stop  our  third  revised  sentence.\n50. Now, do  you think  that  Image  2  would also make  a good  sentence  by  itself,  if  you  gave  it  a  new  beginning?\nrewrite  the  sentence  now,  and  number  the  images  at  the end  of  each  one  of  them:\nNow,  here's  my  version,  to  compare  with  your  own:\n'The  girls  began  laughing,  pleased  to  have  caused  the boys  to be afraid  of  having  lost  them  on  their  walk, but slowly  they  thought  that  it  would  be  more  fun  to  be  all together  and  try  to  collect  leaves, or  stones,  or  any  of  the other  things  they  met  on  the  way  rather  than  to  lose  each other.'\nYour  version  may  differ  from  mine,  of  course.  There  is no one right  way  to  rewrite  this  sentence.  There are, in fact,  probably  several.  But  we  can  both  agree  that  we  can do  better  than  the  original  author.\nSo, where  your  points coincide  with  mine, follow  my version.  Where  they  don't,  follow  your  own.  But  be  sure that  your  new  sentences  read  simply  to  you  when  you  go over  them  again.\nSo, following  my  version for a  moment,  we  see  that Image  1  makes  a  pretty  good  sentence,  all  by  itself.  So  we end  our  first  new  sentence  there.  Write  that  sentence  here:\n156 THE  BRILLIANCE  BREAKTHROUGH\nWe've  already  experimented  with  it  like  this:\nThen  we  tacked  on  to  the  end of  it  the  remaining  two images:\n\"But  slowly  they  thought  that  it  would  be  more fun  to  be  all together...'\n'rather  than  to  lose  each  other  and  try  to  collect  leaves or  stones, or  any  of  the  other  things they  met  on  the  way.'\nBut  what  about  3  and  5 in a  single  sentence?  Do  you think  that  they  would  make  a  good sentence  together? (Yes/No).\n56,\n57. If  your  answer  is  yes,  write  that  sentence  here.  Use  the proper  punctuation mark  between  the two  images, of course.\nSo  now  we  have  the  following  three  revised  sentences:",
+  "enriched_text": "Exercises  and  Applications for  Chapter  6\n- words, that  Image  5 should come  before  4, rather than after  it.\nTry  it  now.  Write  the  images  in  a  new  order  here.  Write them  in  order:  3-5-4:\nDoesn't  this  read  better?  Images  3  and  5  just  seem  to go  together.  They  make  good  sense  that  way.  Much  better  sense  than  they  made  the  old  way.\nSo  let's  use  this  new  order.  Once  we  do,  our  next  decision  is  where  to  stop  our  third  revised  sentence.\n50. Now, do  you think  that  Image  2  would also make  a good  sentence  by  itself,  if  you  gave  it  a  new  beginning?\nrewrite  the  sentence  now,  and  number  the  images  at  the end  of  each  one  of  them:\nNow,  here's  my  version,  to  compare  with  your  own:\n'The  girls  began  laughing,  pleased  to  have  caused  the boys  to be afraid  of  having  lost  them  on  their  walk, but slowly  they  thought  that  it  would  be  more  fun  to  be  all together  and  try  to  collect  leaves, or  stones,  or  any  of  the other  things  they  met  on  the  way  rather  than  to  lose  each other.'\nYour  version  may  differ  from  mine,  of  course.  There  is no one right  way  to  rewrite  this  sentence.  There are, in fact,  probably  several.  But  we  can  both  agree  that  we  can do  better  than  the  original  author.\nSo, where  your  points coincide  with  mine, follow  my version.  Where  they  don't,  follow  your  own.  But  be  sure that  your  new  sentences  read  simply  to  you  when  you  go over  them  again.\nSo, following  my  version for a  moment,  we  see  that Image  1  makes  a  pretty  good  sentence,  all  by  itself.  So  we end  our  first  new  sentence  there.  Write  that  sentence  here:\n156 THE  BRILLIANCE  BREAKTHROUGH\nWe've  already  experimented  with  it  like  this:\nThen  we  tacked  on  to  the  end of  it  the  remaining  two images:\n\"But  slowly  they  thought  that  it  would  be  more fun  to  be  all together...'\n'rather  than  to  lose  each  other  and  try  to  collect  leaves or  stones, or  any  of  the  other  things they  met  on  the  way.'\nBut  what  about  3  and  5 in a  single  sentence?  Do  you think  that  they  would  make  a  good sentence  together? (Yes/No).\n56,\n57. If  your  answer  is  yes,  write  that  sentence  here.  Use  the proper  punctuation mark  between  the two  images, of course.\nSo  now  we  have  the  following  three  revised  sentences:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2274",
+        "parent": {
+          "cref": "#/groups/307"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 155,
+            "bbox": {
+              "l": 100.39123112000003,
+              "t": 192.47854608312485,
+              "r": 391.7785491199999,
+              "b": 164.504735583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              68
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2275",
+        "parent": {
+          "cref": "#/groups/300"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 155,
+            "bbox": {
+              "l": 100.40366712000001,
+              "t": 164.15848806312493,
+              "r": 391.75999512000004,
+              "b": 119.878975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              91
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2276",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 155,
+            "bbox": {
+              "l": 112.37399512000003,
+              "t": 93.59773546312488,
+              "r": 391.27996112000017,
+              "b": 80.02697558312502,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              63
+            ]
+          },
+          {
+            "page_no": 155,
+            "bbox": {
+              "l": 99.9025511200001,
+              "t": 79.19972718312454,
+              "r": 390.8046151200001,
+              "b": 51.2239175831246,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              64,
+              169
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2277",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 155,
+            "bbox": {
+              "l": 99.91622912000011,
+              "t": 51.314638983124496,
+              "r": 390.81628512000026,
+              "b": 23.38582958312452,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              122
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2280",
+        "parent": {
+          "cref": "#/groups/309"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 156,
+            "bbox": {
+              "l": 67.71600000000004,
+              "t": 85.11997558312498,
+              "r": 375.604099,
+              "b": 47.39283458312502,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              125
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2281",
+        "parent": {
+          "cref": "#/groups/308"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 156,
+            "bbox": {
+              "l": 86.575,
+              "t": 546.160005783125,
+              "r": 375.6,
+              "b": 501.71897558312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              93
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2282",
+        "parent": {
+          "cref": "#/groups/308"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 156,
+            "bbox": {
+              "l": 98.09500000000001,
+              "t": 373.014406333125,
+              "r": 365.046215,
+              "b": 358.666975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              57
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2283",
+        "parent": {
+          "cref": "#/groups/308"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 156,
+            "bbox": {
+              "l": 86.07426500000021,
+              "t": 359.095045783125,
+              "r": 375.12059999999985,
+              "b": 273.95175558312513,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              341
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2284",
+        "parent": {
+          "cref": "#/groups/308"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 156,
+            "bbox": {
+              "l": 86.05886000000035,
+              "t": 273.90620118312506,
+              "r": 375.1009650000002,
+              "b": 216.83125058312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              235
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2285",
+        "parent": {
+          "cref": "#/groups/308"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 156,
+            "bbox": {
+              "l": 85.57005500000034,
+              "t": 217.02550148312508,
+              "r": 376.0454450000003,
+              "b": 160.66977058312494,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              205
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2286",
+        "parent": {
+          "cref": "#/groups/308"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 156,
+            "bbox": {
+              "l": 86.0336650000003,
+              "t": 160.16559683312505,
+              "r": 375.54879500000044,
+              "b": 117.9476355831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              195
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2287",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 157,
+            "bbox": {
+              "l": 46.548,
+              "t": 579.599975583125,
+              "r": 396.48,
+              "b": 532.667975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              33
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2288",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 157,
+            "bbox": {
+              "l": 81.022,
+              "t": 518.9540762231251,
+              "r": 299.5949779999999,
+              "b": 500.26697558312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              51
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2289",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 157,
+            "bbox": {
+              "l": 70.45971799999987,
+              "t": 476.8419335031251,
+              "r": 346.39403199999987,
+              "b": 444.81240358312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              70
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2290",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 157,
+            "bbox": {
+              "l": 70.47208599999985,
+              "t": 505.991331343125,
+              "r": 346.1653619999999,
+              "b": 472.66353958312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              84
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2291",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 157,
+            "bbox": {
+              "l": 70.90115599999983,
+              "t": 449.14842830312494,
+              "r": 346.88971999999984,
+              "b": 417.442059583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              137
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2292",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 157,
+            "bbox": {
+              "l": 72.3033659999998,
+              "t": 369.11622334312506,
+              "r": 347.2981519999998,
+              "b": 322.13393958312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              130
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2293",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 157,
+            "bbox": {
+              "l": 54.54441999999978,
+              "t": 361.68150078312505,
+              "r": 68.81095799999979,
+              "b": 348.30636758312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2294",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 157,
+            "bbox": {
+              "l": 55.03311599999977,
+              "t": 326.616451503125,
+              "r": 349.2,
+              "b": 265.55597558312496,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              133
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2295",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 157,
+            "bbox": {
+              "l": 86.78200000000004,
+              "t": 246.49628820312512,
+              "r": 349.2862079999998,
+              "b": 226.666975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              61
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Exercises  and  Applications for  Chapter  6"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

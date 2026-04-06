@@ -1,0 +1,385 @@
+{
+  "chunk_id": 197,
+  "text": "Therefore,  instead  of  stating  the final  image (that he is going  to  redefine  children  as  food)  in  so  many  words,  good  old W. C.  very  shrewdly  substituted  the  next-to-final-image  as  the content  for  his  actual  wording.\nIn other  words, he let his audience discover  for themselves the final, underlying  image, by  working  out in their  heads the implications  of  the  one-step-removed  words  he  actually  used.\nSo  his  final  wording  was  this:\n'Yes. Young  ones,  Parboiled.'\nAnd,  again,  in  that  final  phraseology,  there  is  no  mention  of the  words  'food'  or  'eat.'  Because  these  are  final  images,  and they  should never  therefore be stated by  the actor (yourself, from  now  on),  but only  discovered  by  the  audience.\nThat  starting  image  then  disappears  out  of  sight. It is sent by  your  search-command  into  the  unconscious,  where  a  com trast  is  selected  to  give  you  the  raw  material  for  your  reply,\nAnd  so the full process of  constructing  the epigram  goes like this. A  starting  word or  image  (in this case, 'like') is either  given  to  you  by  your  audience  (in  this  case, the  reporter), or  chosen  by  yourself.\nThe contrast, however, is still just a thought  - actually  a bare  relationship  between  the  starting  image  you  were  given, and the final image  you  wish to end  up with. But that  final\nThe  Second  Search  Command 259\nimage  should  end  up  in  your  audience's  mind. So  you  need  an  inbetween  stage  -  your  actual  words  themselves,  which  will  be one-step-removed  from  that  final  image,  but  that  will  lead  your audience  inevitably  right  into it.\nSo Fields  was  given the  word  'like.'  And  he  sent  down  a search-command  to  come  up  with  the  basic  contrast  of  twisting  its  meaning  from  'like  people'  to  'like  food.'  And  then  he sent  out  a  search-command  something  like  this:\nWhat  word, one-step-removed from 'food', will  force that  person to realize that I've twisted his 'like-children-as-people' into 'like-children-as-food'?\nAnd  he  came  up  immediately  (and  still  subconsciously)  with this  answer:\nParboiled,  of course!  Because  that  is  a  particular  way  we  prepare ood!",
+  "enriched_text": "Les  START  WITH  a  fundamental  definition:\nTherefore,  instead  of  stating  the final  image (that he is going  to  redefine  children  as  food)  in  so  many  words,  good  old W. C.  very  shrewdly  substituted  the  next-to-final-image  as  the content  for  his  actual  wording.\nIn other  words, he let his audience discover  for themselves the final, underlying  image, by  working  out in their  heads the implications  of  the  one-step-removed  words  he  actually  used.\nSo  his  final  wording  was  this:\n'Yes. Young  ones,  Parboiled.'\nAnd,  again,  in  that  final  phraseology,  there  is  no  mention  of the  words  'food'  or  'eat.'  Because  these  are  final  images,  and they  should never  therefore be stated by  the actor (yourself, from  now  on),  but only  discovered  by  the  audience.\nThat  starting  image  then  disappears  out  of  sight. It is sent by  your  search-command  into  the  unconscious,  where  a  com trast  is  selected  to  give  you  the  raw  material  for  your  reply,\nAnd  so the full process of  constructing  the epigram  goes like this. A  starting  word or  image  (in this case, 'like') is either  given  to  you  by  your  audience  (in  this  case, the  reporter), or  chosen  by  yourself.\nThe contrast, however, is still just a thought  - actually  a bare  relationship  between  the  starting  image  you  were  given, and the final image  you  wish to end  up with. But that  final\nThe  Second  Search  Command 259\nimage  should  end  up  in  your  audience's  mind. So  you  need  an  inbetween  stage  -  your  actual  words  themselves,  which  will  be one-step-removed  from  that  final  image,  but  that  will  lead  your audience  inevitably  right  into it.\nSo Fields  was  given the  word  'like.'  And  he  sent  down  a search-command  to  come  up  with  the  basic  contrast  of  twisting  its  meaning  from  'like  people'  to  'like  food.'  And  then  he sent  out  a  search-command  something  like  this:\nWhat  word, one-step-removed from 'food', will  force that  person to realize that I've twisted his 'like-children-as-people' into 'like-children-as-food'?\nAnd  he  came  up  immediately  (and  still  subconsciously)  with this  answer:\nParboiled,  of course!  Because  that  is  a  particular  way  we  prepare ood!",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/3802",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 259,
+            "bbox": {
+              "l": 49.68200000000015,
+              "t": 332.4929755831249,
+              "r": 348.00492000000014,
+              "b": 278.98597558312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              242
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3803",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 259,
+            "bbox": {
+              "l": 50.161000000000136,
+              "t": 278.12597558312495,
+              "r": 348.4810000000001,
+              "b": 237.70697558312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              196
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3804",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 259,
+            "bbox": {
+              "l": 62.64000000000012,
+              "t": 236.866975583125,
+              "r": 206.4016800000001,
+              "b": 224.02697558312502,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              35
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3805",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 259,
+            "bbox": {
+              "l": 62.641000000000126,
+              "t": 222.89697558312497,
+              "r": 197.76152000000013,
+              "b": 210.587975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              31
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3806",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 259,
+            "bbox": {
+              "l": 49.680000000000035,
+              "t": 208.55497558312493,
+              "r": 348.96200000000016,
+              "b": 156.34797558312488,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              267
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3807",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 259,
+            "bbox": {
+              "l": 49.201000000000114,
+              "t": 102.1949755831248,
+              "r": 348.00180000000023,
+              "b": 60.349975583124774,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              206
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3808",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 259,
+            "bbox": {
+              "l": 49.680000000000035,
+              "t": 156.44897558312493,
+              "r": 348.0040000000002,
+              "b": 101.14997558312484,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              229
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3809",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 259,
+            "bbox": {
+              "l": 49.20000000000008,
+              "t": 61.52097558312471,
+              "r": 348.0030000000002,
+              "b": 19.069975583124688,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              194
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3810",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 260,
+            "bbox": {
+              "l": 15.439935120000005,
+              "t": 588.479975583125,
+              "r": 351.43999512,
+              "b": 541.921455983125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              32
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3811",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 260,
+            "bbox": {
+              "l": 14.479723119999935,
+              "t": 523.559975583125,
+              "r": 313.62431512,
+              "b": 469.888150383125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              252
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3812",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 260,
+            "bbox": {
+              "l": 13.521907119999867,
+              "t": 468.841831583125,
+              "r": 312.18613111999986,
+              "b": 414.724170143125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              258
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3813",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 260,
+            "bbox": {
+              "l": 12.564811119999833,
+              "t": 414.837031583125,
+              "r": 311.2310031199999,
+              "b": 373.89196758312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              155
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3814",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 260,
+            "bbox": {
+              "l": 12.0883071199998,
+              "t": 373.794895583125,
+              "r": 310.2731391199999,
+              "b": 347.8173439031251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              80
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3815",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 260,
+            "bbox": {
+              "l": 14.49157111999976,
+              "t": 346.433967583125,
+              "r": 310.27568311999977,
+              "b": 320.356296383125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              79
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Les  START  WITH  a  fundamental  definition:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,297 @@
+{
+  "chunk_id": 224,
+  "text": "Notice  that  because  allows  you  to  link  the  two  sentences together  like the two  passenger  cars of a train. The  first sentence, In our  everyday  language, synonyms  are  invaluable, is  complete  and  uninterrupted. Nothing  blocks  the translation  of  its  two  images.  Your  reader  has  them  vividly  in  her  mind  before she goes  on to the because sentence  that  follows.\nThe  key  to  success  here  is  uninterruptedness.  Yes,  you can  have  immediately  understandable  sentences  with  several clauses, but they  must  be  uninterrupted  sentences. Each  of  the  clauses  must  respect  the  integrity  -  the  image-wholeness  -  of  every  other.\nThe  sentence  can  be  complex  and  interrelated,  as  long as each of the phrases  within  it can be converted  into images  as soon  as  they  are  encountered. But  when  image-conversion  is  blocked,  the  sentence  must  be  rewritten.\nTacking-on  with  immediate understanding  can  be  done ecree\nat the sentence  beginning, as well as its end. Can  it be done  in the  middle?  Yes, if  the  old  sentence  -  which  is going  to  be  used  as  a  part  of  the  new  sentence  -  is  completed before  you  add on the new  part. Or  if  you set off that  new  mid-sentence  by  vivid  punctuation  marks,  such as  dashes,  and  if  you  limit  that  mid-sentence  to  less  than two  lines,  so  that  your  reader  can  see  both  the  start  of  the first  sentence~part  and  its  continuation  over  the  mid-sentence.\nI've written Section 12 in  a  more complex  style than I've  used  in  the  rest  of  the  book.  Both  the  sentences  and the paragraphs  are  longer. Yet I  hope I've retained the immediate  understanding  throughout.\nShort  or  long  -  one-part,  two-part  or  multi-part  -  all are  a  matter  of  style  and  personal  preference.  Within  these few  rules,  there  are  worlds of  opportunity.\n13. Hooks. That  keep  your  reader  reading. A  hook  is  a  verbal device  that  you  put  into  your  discourse  to  draw  your  reader into  it, and  keep  him  from  escaping  from  it.\nLet's  go  back  to  our  man  on  the airplane  in  Section  7, He  had  a  simple  goal:  To  hook  the  lovely  woman  next  to him into a  romantic conversation. Since she  was quite beautiful,  she  had  probably  swum  past  a  thousand  similar  hooks.  How  could  he  bait  this  one  so  she  couldn't  get away? .",
+  "enriched_text": "9. First  get  the  idea  down. Then  sharpen  it.\nNotice  that  because  allows  you  to  link  the  two  sentences together  like the two  passenger  cars of a train. The  first sentence, In our  everyday  language, synonyms  are  invaluable, is  complete  and  uninterrupted. Nothing  blocks  the translation  of  its  two  images.  Your  reader  has  them  vividly  in  her  mind  before she goes  on to the because sentence  that  follows.\nThe  key  to  success  here  is  uninterruptedness.  Yes,  you can  have  immediately  understandable  sentences  with  several clauses, but they  must  be  uninterrupted  sentences. Each  of  the  clauses  must  respect  the  integrity  -  the  image-wholeness  -  of  every  other.\nThe  sentence  can  be  complex  and  interrelated,  as  long as each of the phrases  within  it can be converted  into images  as soon  as  they  are  encountered. But  when  image-conversion  is  blocked,  the  sentence  must  be  rewritten.\nTacking-on  with  immediate understanding  can  be  done ecree\nat the sentence  beginning, as well as its end. Can  it be done  in the  middle?  Yes, if  the  old  sentence  -  which  is going  to  be  used  as  a  part  of  the  new  sentence  -  is  completed before  you  add on the new  part. Or  if  you set off that  new  mid-sentence  by  vivid  punctuation  marks,  such as  dashes,  and  if  you  limit  that  mid-sentence  to  less  than two  lines,  so  that  your  reader  can  see  both  the  start  of  the first  sentence~part  and  its  continuation  over  the  mid-sentence.\nI've written Section 12 in  a  more complex  style than I've  used  in  the  rest  of  the  book.  Both  the  sentences  and the paragraphs  are  longer. Yet I  hope I've retained the immediate  understanding  throughout.\nShort  or  long  -  one-part,  two-part  or  multi-part  -  all are  a  matter  of  style  and  personal  preference.  Within  these few  rules,  there  are  worlds of  opportunity.\n13. Hooks. That  keep  your  reader  reading. A  hook  is  a  verbal device  that  you  put  into  your  discourse  to  draw  your  reader into  it, and  keep  him  from  escaping  from  it.\nLet's  go  back  to  our  man  on  the airplane  in  Section  7, He  had  a  simple  goal:  To  hook  the  lovely  woman  next  to him into a  romantic conversation. Since she  was quite beautiful,  she  had  probably  swum  past  a  thousand  similar  hooks.  How  could  he  bait  this  one  so  she  couldn't  get away? .",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/4259",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 291,
+            "bbox": {
+              "l": 68.00549199999996,
+              "t": 252.8242085831253,
+              "r": 333.29855500000014,
+              "b": 239.75278478312543,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              65
+            ]
+          },
+          {
+            "page_no": 291,
+            "bbox": {
+              "l": 55.07102200000007,
+              "t": 239.38250858312534,
+              "r": 333.30254199999996,
+              "b": 159.159399383125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              66,
+              393
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4260",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 291,
+            "bbox": {
+              "l": 66.59516300000007,
+              "t": 158.78342358312506,
+              "r": 332.1334970000001,
+              "b": 145.26135898312515,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              62
+            ]
+          },
+          {
+            "page_no": 291,
+            "bbox": {
+              "l": 54.60597500000013,
+              "t": 145.34037058312515,
+              "r": 331.65902400000004,
+              "b": 90.97101242312499,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              63,
+              283
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4261",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 291,
+            "bbox": {
+              "l": 54.140347000000126,
+              "t": 90.10168558312512,
+              "r": 331.9085370000002,
+              "b": 36.753944743126,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              243
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4262",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 291,
+            "bbox": {
+              "l": 65.19194,
+              "t": 36.231091383125545,
+              "r": 330.74596800000006,
+              "b": 22.885224583125364,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              56
+            ]
+          },
+          {
+            "page_no": 291,
+            "bbox": {
+              "l": 377.755,
+              "t": 234.11997558312498,
+              "r": 382.76,
+              "b": 221.637575583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              57,
+              62
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4265",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 292,
+            "bbox": {
+              "l": 37.06744312000006,
+              "t": 525.759975583125,
+              "r": 316.57410812000006,
+              "b": 403.2293353731252,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              528
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4266",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 292,
+            "bbox": {
+              "l": 36.11710812000009,
+              "t": 402.6357005831251,
+              "r": 314.19117512,
+              "b": 347.6282955831252,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              221
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4267",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 292,
+            "bbox": {
+              "l": 35.168558120000085,
+              "t": 347.6346165831251,
+              "r": 312.7544901200002,
+              "b": 306.371390813125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              181
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4268",
+        "parent": {
+          "cref": "#/groups/463"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 292,
+            "bbox": {
+              "l": 17.839911120000018,
+              "t": 303.239975583125,
+              "r": 312.65789212000016,
+              "b": 262.98944858312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              190
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4269",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 292,
+            "bbox": {
+              "l": 33.70297012000007,
+              "t": 263.68902358312505,
+              "r": 311.7226531200001,
+              "b": 182.16073758312484,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              324
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "9. First  get  the  idea  down. Then  sharpen  it."
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "chunk_id": 0,
+  "text": "How  To  Talk  And  Write So  That  People  Will Never  Forget  You\nEugene  M.  Schwartz\nInstant  Learning, Inc.",
+  "enriched_text": "Brilliance Breakthrough\nHow  To  Talk  And  Write So  That  People  Will Never  Forget  You\nEugene  M.  Schwartz\nInstant  Learning, Inc.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 2,
+            "bbox": {
+              "l": 78.40099512000002,
+              "t": 308.59285436312484,
+              "r": 265.79401411999993,
+              "b": 232.643028583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              67
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 2,
+            "bbox": {
+              "l": 110.15999512000003,
+              "t": 100.11569558312488,
+              "r": 242.26631511999997,
+              "b": 81.46397558312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 2,
+            "bbox": {
+              "l": 87.47999512000003,
+              "t": 60.76391318312483,
+              "r": 266.2812351200001,
+              "b": 36.81997558312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              23
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Brilliance Breakthrough"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

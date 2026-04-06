@@ -1,0 +1,99 @@
+{
+  "chunk_id": 8,
+  "text": "Therefore  I've  written  this  book-not  from  the  mail order perspective  alone-but from the  universal problem  of all eopv writ­ ing: How to  write  a  headline -and an  ad  that follows  it -that  will open  up  an  entirely  new  market  for  its  product. An  ad  that  will give  a  new  product  immediate  profit:  that  will  give  an  old  prod­ uct  a brand-new slant;  that will  give  a  competitively-battered prod­ uct  a  new  weapon-not  onlv  to  protect  itself  against  its  imitators but  to  actually  damage  or  destrov  the  loyalty  of their  following.\nThese  objectives  cannot  be  achieved  by  following  somebody else's  formula-no  matter  how  successful  it  was  for  them.  Thev demand  creativity  Thev  demand  a  brand-new  headline;  a  brandnew  approach  to  the  market:  a  literal  advertising  \"breakthrough.\" Hence  the  title  of  this  book.\nThis,  then,  is  a  practical  book,  of  practical  rules  that  pro­ duce,  and  exploit,  creativity,  and  that  are  meant  to  pay  off on  the very  first  ad.  To  put  them  to  work,  vou  start  with  these  basic facts.",
+  "enriched_text": "Creativity  Can  Be  Made  to  Order If  You  Follow  This  Simple  Rule\nTherefore  I've  written  this  book-not  from  the  mail order perspective  alone-but from the  universal problem  of all eopv writ­ ing: How to  write  a  headline -and an  ad  that follows  it -that  will open  up  an  entirely  new  market  for  its  product. An  ad  that  will give  a  new  product  immediate  profit:  that  will  give  an  old  prod­ uct  a brand-new slant;  that will  give  a  competitively-battered prod­ uct  a  new  weapon-not  onlv  to  protect  itself  against  its  imitators but  to  actually  damage  or  destrov  the  loyalty  of their  following.\nThese  objectives  cannot  be  achieved  by  following  somebody else's  formula-no  matter  how  successful  it  was  for  them.  Thev demand  creativity  Thev  demand  a  brand-new  headline;  a  brandnew  approach  to  the  market:  a  literal  advertising  \"breakthrough.\" Hence  the  title  of  this  book.\nThis,  then,  is  a  practical  book,  of  practical  rules  that  pro­ duce,  and  exploit,  creativity,  and  that  are  meant  to  pay  off on  the very  first  ad.  To  put  them  to  work,  vou  start  with  these  basic facts.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/59",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 10,
+            "bbox": {
+              "l": 123.36,
+              "t": 474.07298291015627,
+              "r": 435.65648999999996,
+              "b": 365.0529829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              583
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/60",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 10,
+            "bbox": {
+              "l": 123.36,
+              "t": 360.5529829101563,
+              "r": 435.6614399999997,
+              "b": 294.0129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              311
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/61",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 10,
+            "bbox": {
+              "l": 122.88,
+              "t": 289.75298291015633,
+              "r": 435.0685800000003,
+              "b": 237.37298291015622,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              232
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Creativity  Can  Be  Made  to  Order If  You  Follow  This  Simple  Rule"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

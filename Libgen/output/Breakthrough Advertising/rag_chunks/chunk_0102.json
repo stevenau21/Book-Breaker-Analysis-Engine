@@ -1,0 +1,489 @@
+{
+  "chunk_id": 102,
+  "text": "\"IF  YOU'VE  ALREADY  TAKEN  YOUR  VACA­ TION,  DON'T  READ  THIS.  IT'LL  BREAK  YOUR HEART.\"\n34.  Address  your  prospect  directly:\n\"TO THE MAN  WHO  WILL  SETTLE FOR NOTHING LESS  THAN THE  PRESIDENCY OF  HIS FIRM.\"\n35.  Dramatize  how  hard  it  was  to  produce  the  claim:\n\"WHEN  JENS  FINISHED  DESIGNING  THIS CANDLEHOLDER WE HAD TO INVENT A WHOLE NEW  KIND  OF  CANDLE.\"\n36.  Accuse  the  claim  of being  too  good:\n\"IS  IT  IMMORAL  TO  MAKE  MONEY  THIS EASILY?\"\n37.  Challenge  the  prospects  present  limiting  beliefs:\n\"YOU ARE TWICE AS SMART AS YOU THINK.\"\n38.  Turn  the  claim  into  a  question  and  answer:\n2. \"YOU  DON'T  KNOW  WHAT'S  UNDER  THE HOOD AND YOU COULDN'T CARE LESS AS LONG AS  YOUR  CAR  RUNS  SMOOTHLY.  WHO  SHOULD YOU  SEE IF  IT  DOESN'T?...  SOMEONE  WHO CARES-UNITED  DELCO.\"\nAnd  so  on:  an  infinite  number  of  variations.  Trv  to  create your  own-tomorrow.\nSUMMARY:  THE  ART  OF CREATIVE  PLANNINGHOW TO  MAKE  AN  IDEA GROW\nNow,  let's look  at  a  few  special headline  problems,  and  then  sum  up:\nThe  Three  Levels  of  Creativity\nSomething  should be  said here  about  the  various  approaches copy writers  use  to  dig  up  a  new  headline.  As  far  as  I  can  tell, there  are  three  of  them:\nThe  first,  the  shallowest,  and  the  most  widespread  and  in­ effective,  is  the  Word-Substitute  Technique.  Here  the  copy writer consults  a  list  of  proven  and  successful  headlines.  He  then  pulls out the  original product  name  and  substitutes  his  own;  or his  own product's  performance,  etc.  He  usually  comes  up  with  something like  this:\n\"I'D  WALK  A  MILE  FOR  A  CUP  OF  BLANK COFFEE!\"",
+  "enriched_text": "38  WAYS  TO  STRENGTHEN  YOUR  HEADLINE\n\"IF  YOU'VE  ALREADY  TAKEN  YOUR  VACA­ TION,  DON'T  READ  THIS.  IT'LL  BREAK  YOUR HEART.\"\n34.  Address  your  prospect  directly:\n\"TO THE MAN  WHO  WILL  SETTLE FOR NOTHING LESS  THAN THE  PRESIDENCY OF  HIS FIRM.\"\n35.  Dramatize  how  hard  it  was  to  produce  the  claim:\n\"WHEN  JENS  FINISHED  DESIGNING  THIS CANDLEHOLDER WE HAD TO INVENT A WHOLE NEW  KIND  OF  CANDLE.\"\n36.  Accuse  the  claim  of being  too  good:\n\"IS  IT  IMMORAL  TO  MAKE  MONEY  THIS EASILY?\"\n37.  Challenge  the  prospects  present  limiting  beliefs:\n\"YOU ARE TWICE AS SMART AS YOU THINK.\"\n38.  Turn  the  claim  into  a  question  and  answer:\n2. \"YOU  DON'T  KNOW  WHAT'S  UNDER  THE HOOD AND YOU COULDN'T CARE LESS AS LONG AS  YOUR  CAR  RUNS  SMOOTHLY.  WHO  SHOULD YOU  SEE IF  IT  DOESN'T?...  SOMEONE  WHO CARES-UNITED  DELCO.\"\nAnd  so  on:  an  infinite  number  of  variations.  Trv  to  create your  own-tomorrow.\nSUMMARY:  THE  ART  OF CREATIVE  PLANNINGHOW TO  MAKE  AN  IDEA GROW\nNow,  let's look  at  a  few  special headline  problems,  and  then  sum  up:\nThe  Three  Levels  of  Creativity\nSomething  should be  said here  about  the  various  approaches copy writers  use  to  dig  up  a  new  headline.  As  far  as  I  can  tell, there  are  three  of  them:\nThe  first,  the  shallowest,  and  the  most  widespread  and  in­ effective,  is  the  Word-Substitute  Technique.  Here  the  copy writer consults  a  list  of  proven  and  successful  headlines.  He  then  pulls out the  original product  name  and  substitutes  his  own;  or his  own product's  performance,  etc.  He  usually  comes  up  with  something like  this:\n\"I'D  WALK  A  MILE  FOR  A  CUP  OF  BLANK COFFEE!\"",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/732",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 73,
+            "bbox": {
+              "l": 180.0,
+              "t": 230.30128291015626,
+              "r": 447.10262600000004,
+              "b": 192.47128291015633,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              94
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/735",
+        "parent": {
+          "cref": "#/groups/27"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 74,
+            "bbox": {
+              "l": 179.28,
+              "t": 689.3529829101564,
+              "r": 350.66681999999986,
+              "b": 679.4529829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              39
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/736",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 74,
+            "bbox": {
+              "l": 179.04,
+              "t": 667.5129829101563,
+              "r": 446.34042000000045,
+              "b": 630.2529829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              84
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/737",
+        "parent": {
+          "cref": "#/groups/28"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 74,
+            "bbox": {
+              "l": 178.56,
+              "t": 618.3129829101563,
+              "r": 440.42391000000003,
+              "b": 608.4129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              60
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/738",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 74,
+            "bbox": {
+              "l": 178.32,
+              "t": 596.9529829101564,
+              "r": 445.85904000000005,
+              "b": 559.2129829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              100
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/739",
+        "parent": {
+          "cref": "#/groups/29"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 74,
+            "bbox": {
+              "l": 177.84,
+              "t": 547.5129829101563,
+              "r": 375.38559000000015,
+              "b": 537.6129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              45
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/740",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 74,
+            "bbox": {
+              "l": 177.84,
+              "t": 526.1529829101563,
+              "r": 445.1410200000001,
+              "b": 503.2929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              48
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/741",
+        "parent": {
+          "cref": "#/groups/30"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 74,
+            "bbox": {
+              "l": 177.36,
+              "t": 491.1129829101563,
+              "r": 433.46310000000005,
+              "b": 481.2129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              59
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/742",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 74,
+            "bbox": {
+              "l": 199.2,
+              "t": 469.7529829101563,
+              "r": 445.0199700000001,
+              "b": 459.8529829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              38
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/743",
+        "parent": {
+          "cref": "#/groups/31"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 74,
+            "bbox": {
+              "l": 176.88,
+              "t": 448.39298291015626,
+              "r": 408.5063399999999,
+              "b": 438.4929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              54
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/744",
+        "parent": {
+          "cref": "#/groups/31"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 74,
+            "bbox": {
+              "l": 176.16,
+              "t": 427.27298291015626,
+              "r": 444.0087300000002,
+              "b": 360.7329829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              186
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/745",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 74,
+            "bbox": {
+              "l": 153.6,
+              "t": 342.07298291015627,
+              "r": 465.03521999999964,
+              "b": 319.45298291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              88
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/746",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 75,
+            "bbox": {
+              "l": 148.32,
+              "t": 625.0329829101563,
+              "r": 300.20184,
+              "b": 578.4129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              68
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/747",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 75,
+            "bbox": {
+              "l": 150.0,
+              "t": 419.1129829101563,
+              "r": 461.5807199999999,
+              "b": 393.3729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              78
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/748",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 75,
+            "bbox": {
+              "l": 296.64,
+              "t": 362.71298291015626,
+              "r": 461.90862000000004,
+              "b": 352.8129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              34
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/749",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 75,
+            "bbox": {
+              "l": 150.72,
+              "t": 340.15298291015625,
+              "r": 461.9843699999997,
+              "b": 300.97298291015636,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              171
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/750",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 75,
+            "bbox": {
+              "l": 150.96,
+              "t": 296.71298291015626,
+              "r": 462.7694099999999,
+              "b": 216.01298291015632,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              373
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/751",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 75,
+            "bbox": {
+              "l": 173.52,
+              "t": 205.99298291015634,
+              "r": 440.62557,
+              "b": 180.73298291015635,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              52
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "38  WAYS  TO  STRENGTHEN  YOUR  HEADLINE"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

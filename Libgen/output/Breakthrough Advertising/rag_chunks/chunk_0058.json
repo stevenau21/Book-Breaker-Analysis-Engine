@@ -1,0 +1,99 @@
+{
+  "chunk_id": 58,
+  "text": "Problem:  To  capitalize  on  research  findings  that  smoking  cig­ arettes  gives  men  a  feeling  of virilitv,  importance,  sexual  strength. Any  verbal  expression of  these themes, however,  would  be in­ stantly  rejected  as  absurd  and  offensive.  The  solution:\nThe  MARLBORO  TATTOO  AD:  With  its  virile  men  (cow­ boys,  racing  car  drivers,  sky  divers,  etc.)  whose  appearance  alone\nprojected  more  of  an  image  of  raw  virility  than  any  number  of words  could  ever  convev.",
+  "enriched_text": "To  Project  a  Hidden  Desire  Which Cannot  Be  Put  Bluntly  Into  Words\nProblem:  To  capitalize  on  research  findings  that  smoking  cig­ arettes  gives  men  a  feeling  of virilitv,  importance,  sexual  strength. Any  verbal  expression of  these themes, however,  would  be in­ stantly  rejected  as  absurd  and  offensive.  The  solution:\nThe  MARLBORO  TATTOO  AD:  With  its  virile  men  (cow­ boys,  racing  car  drivers,  sky  divers,  etc.)  whose  appearance  alone\nprojected  more  of  an  image  of  raw  virility  than  any  number  of words  could  ever  convev.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/433",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 45,
+            "bbox": {
+              "l": 149.76,
+              "t": 277.06998291015634,
+              "r": 461.0940599999996,
+              "b": 226.30998291015635,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              276
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/434",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 45,
+            "bbox": {
+              "l": 149.76,
+              "t": 220.90998291015626,
+              "r": 461.1625199999995,
+              "b": 197.50998291015628,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              133
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/437",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 46,
+            "bbox": {
+              "l": 142.8,
+              "t": 687.2299829101563,
+              "r": 454.1025299999997,
+              "b": 664.5499829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              100
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "To  Project  a  Hidden  Desire  Which Cannot  Be  Put  Bluntly  Into  Words"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

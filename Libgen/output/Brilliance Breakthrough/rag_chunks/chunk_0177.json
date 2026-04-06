@@ -1,0 +1,593 @@
+{
+  "chunk_id": 177,
+  "text": "- detail  here.\n11. Definition.  This  is  the  process  of  introducing  the  new  in terms  of  the familiar. It  is  one  of  the  most  important  of the  elaboration  structures.  It  has  great  bearing  upon the simplicity  and  clarity  of  your  thought-flow.  You  will  use  it over  and  over  again. So  let  us  examine  it  again  in  some\nDefinition  is  required  in  two  circumstances.  First,  when you  are  using  a  word  that  your  reader  has  never  encountered  before.  And  second,  when  you  are  using  a  common word  in  a  new  way.\nIn  either  case,  your  reader  must  know  the  meaning  of that  word, or she cannot  understand  what  you  have  to say.  And  you  must  state  that  meaning  in  words  and  images  that  she  already  understands.\nof the  old. This  is  the  process  of  definition.\nSo  you  must  take  the  new,  and  rephrase  it for  her  in  terms\nIts  structure  is  simple.  It  revolves  around  the  identityConnector  is.\nTo define a new  word, you  set  it in front of is.  And\nThus,  the  definition-structure  looks  like  this:\nthen,  on  the  other  side  of  is,  you  put  a  series  of  old  words. Words  the  reader  is  already  familiar  with.\nA  is  B  plus  C  plus  D  plus  E.\nFor  example:\n'A  lens is a piece of  specially  constructed  glass that  lets  light  in  from  the  outside  world  to  the  inside  of  the  camera.'\nThe  term  lens  is  new.  It  is  a  technical  term.  The  reader has  not  encountered  it  before.  Therefore,  it  must  be  related  for  her  to  something  familiar.\nShe  already  knows  glass.  Therefore,  you  tell  her  that  it is  a  special  kind  of  glass.  This  gives  her  a  familiar  image that  she  can  visualize, that  her  mind  can  start  with.\nAnd  then  you  tell  her  how  this  piece  of  glass  is  special.\nBecause  it  lets  light  in  from  the  outside  world  to  the  inside  of the  camera.\nAll  these  words  she  is  familiar  with  too.  Now  she  knows that  it  is  a  piece  of  glass.  And  she  knows  why  it  is  differ~ ent  from  other  pieces  of  glass.\nThus,  you  have  taken her  from the unfamiliar  to the familiar.  From  the  new  to  the  old.  From  the  threatening to  the  comfortable.\nSometimes,  however,  just  one  word  will  do  this  complete  job.  For  example:\n'Sleazy  is  grimy. Or  dirty. Or  filthy.'\nHere,  you  are  defining  by  using  synonyms  --  old  words that  mean  the  same  thing  as  the  new  word.",
+  "enriched_text": "How  to  Develop Your  Flow  of  Thought From  Sentence  to  Sentence\n- detail  here.\n11. Definition.  This  is  the  process  of  introducing  the  new  in terms  of  the familiar. It  is  one  of  the  most  important  of the  elaboration  structures.  It  has  great  bearing  upon the simplicity  and  clarity  of  your  thought-flow.  You  will  use  it over  and  over  again. So  let  us  examine  it  again  in  some\nDefinition  is  required  in  two  circumstances.  First,  when you  are  using  a  word  that  your  reader  has  never  encountered  before.  And  second,  when  you  are  using  a  common word  in  a  new  way.\nIn  either  case,  your  reader  must  know  the  meaning  of that  word, or she cannot  understand  what  you  have  to say.  And  you  must  state  that  meaning  in  words  and  images  that  she  already  understands.\nof the  old. This  is  the  process  of  definition.\nSo  you  must  take  the  new,  and  rephrase  it for  her  in  terms\nIts  structure  is  simple.  It  revolves  around  the  identityConnector  is.\nTo define a new  word, you  set  it in front of is.  And\nThus,  the  definition-structure  looks  like  this:\nthen,  on  the  other  side  of  is,  you  put  a  series  of  old  words. Words  the  reader  is  already  familiar  with.\nA  is  B  plus  C  plus  D  plus  E.\nFor  example:\n'A  lens is a piece of  specially  constructed  glass that  lets  light  in  from  the  outside  world  to  the  inside  of  the  camera.'\nThe  term  lens  is  new.  It  is  a  technical  term.  The  reader has  not  encountered  it  before.  Therefore,  it  must  be  related  for  her  to  something  familiar.\nShe  already  knows  glass.  Therefore,  you  tell  her  that  it is  a  special  kind  of  glass.  This  gives  her  a  familiar  image that  she  can  visualize, that  her  mind  can  start  with.\nAnd  then  you  tell  her  how  this  piece  of  glass  is  special.\nBecause  it  lets  light  in  from  the  outside  world  to  the  inside  of the  camera.\nAll  these  words  she  is  familiar  with  too.  Now  she  knows that  it  is  a  piece  of  glass.  And  she  knows  why  it  is  differ~ ent  from  other  pieces  of  glass.\nThus,  you  have  taken her  from the unfamiliar  to the familiar.  From  the  new  to  the  old.  From  the  threatening to  the  comfortable.\nSometimes,  however,  just  one  word  will  do  this  complete  job.  For  example:\n'Sleazy  is  grimy. Or  dirty. Or  filthy.'\nHere,  you  are  defining  by  using  synonyms  --  old  words that  mean  the  same  thing  as  the  new  word.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/3424",
+        "parent": {
+          "cref": "#/groups/415"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 227,
+            "bbox": {
+              "l": 72.04813000000023,
+              "t": 274.4569255831251,
+              "r": 129.05952000000022,
+              "b": 261.201145583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3425",
+        "parent": {
+          "cref": "#/groups/415"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 227,
+            "bbox": {
+              "l": 54.75394000000023,
+              "t": 346.218025583125,
+              "r": 363.0634400000002,
+              "b": 272.99405458312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              338
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3426",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 227,
+            "bbox": {
+              "l": 70.6204300000003,
+              "t": 259.7785355831251,
+              "r": 361.64314000000013,
+              "b": 204.32613358312517,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              213
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3427",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 227,
+            "bbox": {
+              "l": 70.62824000000028,
+              "t": 204.13693558312514,
+              "r": 362.13098000000025,
+              "b": 147.00932948312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              221
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3428",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 227,
+            "bbox": {
+              "l": 69.67736000000023,
+              "t": 133.0894955831253,
+              "r": 278.61749000000026,
+              "b": 118.33643038312567,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              52
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3429",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 227,
+            "bbox": {
+              "l": 82.63786000000032,
+              "t": 147.01129558312522,
+              "r": 360.6997400000002,
+              "b": 131.39799598312544,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              69
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3430",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 227,
+            "bbox": {
+              "l": 69.68358000000028,
+              "t": 118.93225558312542,
+              "r": 359.7454100000005,
+              "b": 91.49939718312555,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              78
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3431",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 227,
+            "bbox": {
+              "l": 81.20696000000028,
+              "t": 91.33003558312544,
+              "r": 359.75218000000024,
+              "b": 75.71790318312537,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              56
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3432",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 227,
+            "bbox": {
+              "l": 80.73576000000016,
+              "t": 48.61047558312566,
+              "r": 309.3572400000001,
+              "b": 33.68559938312558,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              52
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3433",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 227,
+            "bbox": {
+              "l": 68.73312000000017,
+              "t": 76.16757558312543,
+              "r": 358.78465000000034,
+              "b": 47.84842058312563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              123
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3434",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 227,
+            "bbox": {
+              "l": 80.73816000000019,
+              "t": 34.44903558312569,
+              "r": 220.5551500000002,
+              "b": 20.02516558312584,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              36
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3437",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 228,
+            "bbox": {
+              "l": 99.43999511999999,
+              "t": 559.119975583125,
+              "r": 378.79999511999995,
+              "b": 527.386975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3438",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 228,
+            "bbox": {
+              "l": 98.95899511999994,
+              "t": 526.429975583125,
+              "r": 359.59923511999995,
+              "b": 485.14597558312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              138
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3439",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 228,
+            "bbox": {
+              "l": 86.9589951199999,
+              "t": 484.8699755831251,
+              "r": 378.80180512,
+              "b": 442.902975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              173
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3440",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 228,
+            "bbox": {
+              "l": 86.96199511999988,
+              "t": 441.9709755831251,
+              "r": 378.80217511999984,
+              "b": 399.70197558312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              198
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3441",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 228,
+            "bbox": {
+              "l": 98.96299511999986,
+              "t": 399.35397558312513,
+              "r": 378.33086511999994,
+              "b": 385.3029755831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              68
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3442",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 228,
+            "bbox": {
+              "l": 86.9659951199999,
+              "t": 384.8589755831251,
+              "r": 381.20611511999994,
+              "b": 357.46397558312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              89
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3443",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 228,
+            "bbox": {
+              "l": 86.96599511999985,
+              "t": 356.97797558312504,
+              "r": 378.80699512,
+              "b": 315.705975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              176
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3444",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 228,
+            "bbox": {
+              "l": 87.44499511999989,
+              "t": 314.76797558312495,
+              "r": 379.7653551199999,
+              "b": 272.504975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              143
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3445",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 228,
+            "bbox": {
+              "l": 87.44599511999988,
+              "t": 272.0319755831249,
+              "r": 378.8059451199999,
+              "b": 244.66597558312492,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              84
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3446",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 228,
+            "bbox": {
+              "l": 112.40599511999986,
+              "t": 243.58197558312492,
+              "r": 300.5678151199999,
+              "b": 229.78597558312492,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              43
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3447",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 228,
+            "bbox": {
+              "l": 87.4469951199998,
+              "t": 229.72997558312488,
+              "r": 379.2898351199999,
+              "b": 202.18697558312493,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              112
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How  to  Develop Your  Flow  of  Thought From  Sentence  to  Sentence"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

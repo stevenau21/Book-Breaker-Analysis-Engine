@@ -1,0 +1,47 @@
+{
+  "chunk_id": 73,
+  "text": "As  he  started  to  clean  up,  others  inevitably  followed.  But,  by this  time,  the  reducing  field  had  already  been  tapped.  Advertise­ ments  had  been  run.  The  direct  claim  had  been  made.  Mere  rep­ etition  would  no  longer  be  enough.  In  other  words,  the  reducing market  was  now  in  its  Second  Stage  of Sophistication.  A  new  ap­ proach  was  necessary.  The  strategy  had  to  be  changed-to  this:",
+  "enriched_text": "\"NOW!  LOSE  UGLY FAT!\"\nAs  he  started  to  clean  up,  others  inevitably  followed.  But,  by this  time,  the  reducing  field  had  already  been  tapped.  Advertise­ ments  had  been  run.  The  direct  claim  had  been  made.  Mere  rep­ etition  would  no  longer  be  enough.  In  other  words,  the  reducing market  was  now  in  its  Second  Stage  of Sophistication.  A  new  ap­ proach  was  necessary.  The  strategy  had  to  be  changed-to  this:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/540",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 55,
+            "bbox": {
+              "l": 154.56,
+              "t": 472.39298291015626,
+              "r": 466.60842000000014,
+              "b": 391.6929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              439
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "\"NOW!  LOSE  UGLY FAT!\""
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

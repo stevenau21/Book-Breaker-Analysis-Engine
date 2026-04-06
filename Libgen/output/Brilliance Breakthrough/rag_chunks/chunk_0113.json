@@ -1,0 +1,151 @@
+{
+  "chunk_id": 113,
+  "text": "This  is  another  ready-made  simplifyin ng device, corresponding  to  the  way  things are  in  reality. But  it  is  fo ar  less effective than time order, since it has far  fewer applica tions.\nIt  consists  simply in describing thin ngs in the  same  order that  you  would see t  them, What  it does is organize visual order  for  your  reader,  just  as  time order  organized tempo  oral  order  for  him, Like  this:\nAnd  so  on. Again, it  helps  to t  think  o of  yo ur  words a\n'The raid  picked up five  men,  who were  now lined  up side  by  side  in the station. The  first  was  a  Mexic xican,  about forty, medium height,  a  scar  on his left cheek. Next  to him was  a Caucasian  who  might  have been sixty, but looked  a  hundred. And d to  his  right w J'\nmovie  camera for  you r  reader.  You  are  panning from mn left to right.  As  long  as keep this sequenc &  he follows you  easily. You  are  p redic table,  and  therefore simple",
+  "enriched_text": "7. Space  Orde\nThis  is  another  ready-made  simplifyin ng device, corresponding  to  the  way  things are  in  reality. But  it  is  fo ar  less effective than time order, since it has far  fewer applica tions.\nIt  consists  simply in describing thin ngs in the  same  order that  you  would see t  them, What  it does is organize visual order  for  your  reader,  just  as  time order  organized tempo  oral  order  for  him, Like  this:\nAnd  so  on. Again, it  helps  to t  think  o of  yo ur  words a\n'The raid  picked up five  men,  who were  now lined  up side  by  side  in the station. The  first  was  a  Mexic xican,  about forty, medium height,  a  scar  on his left cheek. Next  to him was  a Caucasian  who  might  have been sixty, but looked  a  hundred. And d to  his  right w J'\nmovie  camera for  you r  reader.  You  are  panning from mn left to right.  As  long  as keep this sequenc &  he follows you  easily. You  are  p redic table,  and  therefore simple",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2092",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 144,
+            "bbox": {
+              "l": 38.52008311999991,
+              "t": 417.705703583125,
+              "r": 316.18091512,
+              "b": 363.99062806312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              197
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2093",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 144,
+            "bbox": {
+              "l": 32.05657111999994,
+              "t": 363.97824758312504,
+              "r": 314.76973511999995,
+              "b": 308.5319163831253,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              227
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2094",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 144,
+            "bbox": {
+              "l": 47.201803119999944,
+              "t": 242.03983958312512,
+              "r": 298.00428711999996,
+              "b": 225.77852598312506,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              64
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2095",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 144,
+            "bbox": {
+              "l": 36.15694711999998,
+              "t": 309.7997675831252,
+              "r": 313.79669512,
+              "b": 240.08864022312508,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              289
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2096",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 144,
+            "bbox": {
+              "l": 34.730659119999984,
+              "t": 228.35389558312505,
+              "r": 311.68769512,
+              "b": 185.07749206312513,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              182
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "7. Space  Orde"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,373 @@
+{
+  "chunk_id": 63,
+  "text": "Arthur  had  just  played  \"The  Rosarv.\"  The  room  rang with  applause.  I  decided  that  this  would  he  a  dramatic  mo­ ment  for  me  to  make  my  debut.  To  the  amazement  of  all my  friends,  I  strode  confidently  over  to  the  piano  and  sat down.\n\"Jack  is  up  to  his  old  tricks,\"  somebody  chuckled.  The crowd  laughed . . .\n\"Can  he  really play?\"  I  heard  a  girl  whisper  to  Arthur. \"Heavens,  no!\"  Arthur  exclaimed.  \"He  never  plaved  a note  in  his  life.  But  you  just  watch  him.  This  is  going  to be  good.\" . . .\nThen  I  Started  to  Play.\nInstantly  a  tense  silence  fell  on  the  guests.  The  laugh­ ter  died  on  their  lips  as  if  by  magic  . . .  I  heard  gasps  of amazement.  My  friends  sat  breathless-spellbound.\nI  played  on  and  on  and  as  I  plaved  I  forgot  the  people around  me.  I  forgot  the  hour,  the  place,  the  breathless  lis­ teners.  The  little  world  I  lived  in  seemed  to  fade-seemed to  grow dim-unreal.  Only the  music was real  . . .  It  seemed as  if the  master  musician  himself were  speaking  to  me  .  .  . not  in  words  but  in  chords. Not  in  sentences  but  in  ex­ quisite  melodies!\nA Complete Triumph!\nAs  the  last  notes  of  the  Moonlight  Sonata  died  awav, the  room  resounded with  a sudden  roar of applause.  I  found myself surrounded by excited faces. How mv friends carried  on!  Men  shook  me  by  the  hand-wildly  congratu­ lated  me-pounded  me  on  the  back with  their  enthusiasm! Everybody  was  exclaiming  with  delight-plving  me  with\nrapid  questions  .  .  . \"Jack!  Why  didn't  you  tell  us  you  could play  like  that?\" .  .  . \"Where  did  you  learn?\" .  .  . \"How  long have  you  studied?\" .  .  . \"Who  was  your  teacher?\"\n\"I  have  never  even seen my  teacher,\"  I  replied.  \"And just  a  short  while  ago  I  couldn't  even  play  a  note.\"\n\"Quit  vour  kidding,\"  laughed  Arthur,  himself an  accom­ plished  pianist.  \"You've  been  studying  for  years.  I  can  tell.\"\n\"I  have  been  studying  only  a  short  while,\"  I  insisted. \"I  decided  to  keep  it  a  secret 'so  I  could  surprise  all  you folks.\"\nThen  I  told  them  the  whole  story",
+  "enriched_text": "THEY  LAUGHED  WHEN  I SAT  DOWN  AT  THE  PIANO. BUT  WHEN  I  STARTED  TO  PLAY!-\nArthur  had  just  played  \"The  Rosarv.\"  The  room  rang with  applause.  I  decided  that  this  would  he  a  dramatic  mo­ ment  for  me  to  make  my  debut.  To  the  amazement  of  all my  friends,  I  strode  confidently  over  to  the  piano  and  sat down.\n\"Jack  is  up  to  his  old  tricks,\"  somebody  chuckled.  The crowd  laughed . . .\n\"Can  he  really play?\"  I  heard  a  girl  whisper  to  Arthur. \"Heavens,  no!\"  Arthur  exclaimed.  \"He  never  plaved  a note  in  his  life.  But  you  just  watch  him.  This  is  going  to be  good.\" . . .\nThen  I  Started  to  Play.\nInstantly  a  tense  silence  fell  on  the  guests.  The  laugh­ ter  died  on  their  lips  as  if  by  magic  . . .  I  heard  gasps  of amazement.  My  friends  sat  breathless-spellbound.\nI  played  on  and  on  and  as  I  plaved  I  forgot  the  people around  me.  I  forgot  the  hour,  the  place,  the  breathless  lis­ teners.  The  little  world  I  lived  in  seemed  to  fade-seemed to  grow dim-unreal.  Only the  music was real  . . .  It  seemed as  if the  master  musician  himself were  speaking  to  me  .  .  . not  in  words  but  in  chords. Not  in  sentences  but  in  ex­ quisite  melodies!\nA Complete Triumph!\nAs  the  last  notes  of  the  Moonlight  Sonata  died  awav, the  room  resounded with  a sudden  roar of applause.  I  found myself surrounded by excited faces. How mv friends carried  on!  Men  shook  me  by  the  hand-wildly  congratu­ lated  me-pounded  me  on  the  back with  their  enthusiasm! Everybody  was  exclaiming  with  delight-plving  me  with\nrapid  questions  .  .  . \"Jack!  Why  didn't  you  tell  us  you  could play  like  that?\" .  .  . \"Where  did  you  learn?\" .  .  . \"How  long have  you  studied?\" .  .  . \"Who  was  your  teacher?\"\n\"I  have  never  even seen my  teacher,\"  I  replied.  \"And just  a  short  while  ago  I  couldn't  even  play  a  note.\"\n\"Quit  vour  kidding,\"  laughed  Arthur,  himself an  accom­ plished  pianist.  \"You've  been  studying  for  years.  I  can  tell.\"\n\"I  have  been  studying  only  a  short  while,\"  I  insisted. \"I  decided  to  keep  it  a  secret 'so  I  could  surprise  all  you folks.\"\nThen  I  told  them  the  whole  story",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/466",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 48,
+            "bbox": {
+              "l": 175.92,
+              "t": 548.2699829101564,
+              "r": 439.9390199999997,
+              "b": 491.2699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              267
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/467",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 48,
+            "bbox": {
+              "l": 176.16,
+              "t": 487.78998291015625,
+              "r": 439.31886000000054,
+              "b": 466.78998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              84
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/468",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 48,
+            "bbox": {
+              "l": 175.92,
+              "t": 463.3099829101563,
+              "r": 439.3609800000002,
+              "b": 418.3099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              211
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/469",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 48,
+            "bbox": {
+              "l": 198.24,
+              "t": 415.3099829101563,
+              "r": 304.11357000000004,
+              "b": 406.3099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              27
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/470",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 48,
+            "bbox": {
+              "l": 175.68,
+              "t": 403.0699829101563,
+              "r": 438.98634000000015,
+              "b": 370.0699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              192
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/471",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 48,
+            "bbox": {
+              "l": 175.44,
+              "t": 365.8699829101563,
+              "r": 439.0877700000004,
+              "b": 284.8699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              425
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/472",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 48,
+            "bbox": {
+              "l": 196.8,
+              "t": 281.3899829101563,
+              "r": 296.6296199999999,
+              "b": 272.3899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              19
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/473",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 48,
+            "bbox": {
+              "l": 174.96,
+              "t": 269.14998291015627,
+              "r": 438.69401999999985,
+              "b": 200.14998291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              360
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/476",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 49,
+            "bbox": {
+              "l": 169.2,
+              "t": 686.7499829101563,
+              "r": 432.9855000000001,
+              "b": 653.7499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              200
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/477",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 49,
+            "bbox": {
+              "l": 169.2,
+              "t": 650.2699829101564,
+              "r": 433.00518,
+              "b": 629.2699829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              122
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/478",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 49,
+            "bbox": {
+              "l": 170.16,
+              "t": 626.0299829101564,
+              "r": 431.02796999999947,
+              "b": 605.0299829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              132
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/479",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 49,
+            "bbox": {
+              "l": 170.64,
+              "t": 602.0299829101564,
+              "r": 434.0037599999999,
+              "b": 581.0299829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              134
+            ]
+          },
+          {
+            "page_no": 49,
+            "bbox": {
+              "l": 171.12,
+              "t": 574.6699829101564,
+              "r": 199.71317999999997,
+              "b": 565.6699829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              135,
+              142
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/480",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 49,
+            "bbox": {
+              "l": 192.96,
+              "t": 563.6299829101563,
+              "r": 349.81263000000007,
+              "b": 554.6299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              38
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "THEY  LAUGHED  WHEN  I SAT  DOWN  AT  THE  PIANO. BUT  WHEN  I  STARTED  TO  PLAY!-"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

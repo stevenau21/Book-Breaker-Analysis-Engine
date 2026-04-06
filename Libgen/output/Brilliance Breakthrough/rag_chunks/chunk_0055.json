@@ -1,0 +1,99 @@
+{
+  "chunk_id": 55,
+  "text": "So any  sentence  that  begins  with one of  these introductory  Connectors  is  sure  to  have or  more  images  in it.\nAnd  now  we  meet  them  again  -  but  this  time  as  in-\nChapter  4",
+  "enriched_text": "Exercises  and  Applications for  Chapter  3\nSo any  sentence  that  begins  with one of  these introductory  Connectors  is  sure  to  have or  more  images  in it.\nAnd  now  we  meet  them  again  -  but  this  time  as  in-\nChapter  4",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1171",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 78,
+            "bbox": {
+              "l": 52.15423799999972,
+              "t": 113.25836958312522,
+              "r": 328.79706399999975,
+              "b": 74.07311558312517,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              120
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1172",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 78,
+            "bbox": {
+              "l": 61.28719999999977,
+              "t": 32.34768758312521,
+              "r": 326.4118019999998,
+              "b": 13.19539566312551,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              60
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1173",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 79,
+            "bbox": {
+              "l": 11.305995120000008,
+              "t": 593.719975583125,
+              "r": 236.47999512,
+              "b": 511.301993583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              10
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Exercises  and  Applications for  Chapter  3"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

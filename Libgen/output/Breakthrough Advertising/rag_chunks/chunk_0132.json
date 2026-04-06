@@ -1,0 +1,203 @@
+{
+  "chunk_id": 132,
+  "text": "6. At  the end  of  this  passage, other  actors besides the reader are brought into the scene. Each one of  them -each group of them -provides a fresh new perspective through which your reader can view the product. Seen through their eyes -experi­ enced through their actions and reactions -the product perfor­ mances become new, vivid and completely different again.\nThese  new  participants  mav  be  celebrities,  who  relate  their experiences  through  the  testimonial.  This  technique  is  too  famil­ iar  to  warrant  an  example  here. Or  they  may  be  average  men and  women,  whom  the  reader  easily  identifies  with,  whose ex­ periences  are  related  through  narration  or  the  case  history.  Prob­ ably the  most  famous  example  of a  narration  is  the  \"They  Laughed When  I  Sat  Down  at  the  Piano\"  ad  quoted  in  the  first  section  of this  book.  Here,  as  an  example  of  the  case-history  approach,  we use  a  passage  from  a  reducing  ad:\n.  .  .  And  then,  if  vou  were  like  the  men  and  women whose fantastic case histories were  reported by leading med­ ical  journals,  perhaps  vou  went  to  vour  doctor  and  asked him  for  AN  EASY  WAY  OUT-WITHOUT  TORTUREAND WITHOUT  SLIDING  BACK! . . .\nThese  doctors  had  the  answer  in  a  tinv  grev  pill-and a  common-sense  plan . .  .\nThev  instructed  dozens  of  patients  to  test  this  mir­ acle  plan  in  their  own  homes,  under  these  doctors'  su­ pervision.  These  men  and  women  did  NOT  give  up  the foods  they  loved-thev  simply  and  naturally  cut  down  on them!\nThev  were  not  given  anv  starvation  diets  .  .  .  thev  re­ ported,  in  case  after  case,  that  thev  felt  more  pep.  more energy,  more  youth  and  vitality  than  thev  had  known  for years!\nAnd  then,  dav  bv  day,  faster  and  easier  and  safer  than they  had  ever  known  before,  the uglv  excess fat  around their  bodies melted  away!  While  thev  were  eating  three delicious  meals  a  dav,  thev  were  shedding  as  much  as  five pounds  a  week!  While  thev were  feasting  on  mouth-water-",
+  "enriched_text": "Bring  In  an  Audience\n6. At  the end  of  this  passage, other  actors besides the reader are brought into the scene. Each one of  them -each group of them -provides a fresh new perspective through which your reader can view the product. Seen through their eyes -experi­ enced through their actions and reactions -the product perfor­ mances become new, vivid and completely different again.\nThese  new  participants  mav  be  celebrities,  who  relate  their experiences  through  the  testimonial.  This  technique  is  too  famil­ iar  to  warrant  an  example  here. Or  they  may  be  average  men and  women,  whom  the  reader  easily  identifies  with,  whose ex­ periences  are  related  through  narration  or  the  case  history.  Prob­ ably the  most  famous  example  of a  narration  is  the  \"They  Laughed When  I  Sat  Down  at  the  Piano\"  ad  quoted  in  the  first  section  of this  book.  Here,  as  an  example  of  the  case-history  approach,  we use  a  passage  from  a  reducing  ad:\n.  .  .  And  then,  if  vou  were  like  the  men  and  women whose fantastic case histories were  reported by leading med­ ical  journals,  perhaps  vou  went  to  vour  doctor  and  asked him  for  AN  EASY  WAY  OUT-WITHOUT  TORTUREAND WITHOUT  SLIDING  BACK! . . .\nThese  doctors  had  the  answer  in  a  tinv  grev  pill-and a  common-sense  plan . .  .\nThev  instructed  dozens  of  patients  to  test  this  mir­ acle  plan  in  their  own  homes,  under  these  doctors'  su­ pervision.  These  men  and  women  did  NOT  give  up  the foods  they  loved-thev  simply  and  naturally  cut  down  on them!\nThev  were  not  given  anv  starvation  diets  .  .  .  thev  re­ ported,  in  case  after  case,  that  thev  felt  more  pep.  more energy,  more  youth  and  vitality  than  thev  had  known  for years!\nAnd  then,  dav  bv  day,  faster  and  easier  and  safer  than they  had  ever  known  before,  the uglv  excess fat  around their  bodies melted  away!  While  thev  were  eating  three delicious  meals  a  dav,  thev  were  shedding  as  much  as  five pounds  a  week!  While  thev were  feasting  on  mouth-water-",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/974",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 103,
+            "bbox": {
+              "l": 139.44,
+              "t": 666.5899829101563,
+              "r": 450.87716999999975,
+              "b": 587.9899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              368
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/975",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 103,
+            "bbox": {
+              "l": 139.2,
+              "t": 581.8699829101563,
+              "r": 450.73464000000007,
+              "b": 461.5099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              620
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/976",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 103,
+            "bbox": {
+              "l": 163.2,
+              "t": 449.3899829101563,
+              "r": 426.82805999999977,
+              "b": 392.3899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              269
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/977",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 103,
+            "bbox": {
+              "l": 163.44,
+              "t": 388.66998291015625,
+              "r": 426.5232000000002,
+              "b": 367.66998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              90
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/978",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 103,
+            "bbox": {
+              "l": 162.96,
+              "t": 364.1899829101563,
+              "r": 426.36336000000017,
+              "b": 307.18998291015623,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              253
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/979",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 103,
+            "bbox": {
+              "l": 162.72,
+              "t": 303.7099829101562,
+              "r": 426.2538899999998,
+              "b": 258.7099829101562,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              206
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/980",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 103,
+            "bbox": {
+              "l": 162.72,
+              "t": 255.46998291015632,
+              "r": 426.12279,
+              "b": 198.46998291015632,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              319
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Bring  In  an  Audience"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

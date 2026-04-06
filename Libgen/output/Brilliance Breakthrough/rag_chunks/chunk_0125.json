@@ -1,0 +1,73 @@
+{
+  "chunk_id": 125,
+  "text": "64. [believe  that  there  are  three main  images  in  the  original  sentence.  Write  the  original  sentence  here,  and  number  the  images:\nHow  To  Write  Simply",
+  "enriched_text": "Exercises  and  Applications for  Chapter  6\n64. [believe  that  there  are  three main  images  in  the  original  sentence.  Write  the  original  sentence  here,  and  number  the  images:\nHow  To  Write  Simply",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2339",
+        "parent": {
+          "cref": "#/groups/311"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 159,
+            "bbox": {
+              "l": 55.07160400000007,
+              "t": 87.66773026312501,
+              "r": 346.660479,
+              "b": 40.42797558312509,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              146
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2341",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 160,
+            "bbox": {
+              "l": 16.399863120000003,
+              "t": 588.439975583125,
+              "r": 355.75995512,
+              "b": 543.708975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              22
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Exercises  and  Applications for  Chapter  6"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

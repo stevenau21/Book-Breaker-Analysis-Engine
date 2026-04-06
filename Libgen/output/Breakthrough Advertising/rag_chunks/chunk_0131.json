@@ -1,0 +1,47 @@
+{
+  "chunk_id": 131,
+  "text": "And  when  that  third  precious  ingredient  reaches  those buds-then  that  verv  morning  vou  will  open  the  door  to vour  house-AND  YOU  WILL  BE  BLINDED  BY  THE EXPLOSION OF COLOR THAT GREETS YOU IN YOUR  GARDEN! . . . You  will  see  rose  bushes  weighted down  with  masses  of  blossoms,  of  a  richness  and  perfume and  color  you  have  never  imagined  before! You  will  see dahlias  and  asters  and  gladiolas  so  massive,  so  exquisite,  so breath-takingly  beautiful  that  you  can  hardlv  believe  that they  are  the  same  plants  that  you  put  in  the  ground!  And when  your  neighbors  begin  to  pour  into  your  vard-when you  watch  them  bend  and  touch  these  flowers  to  see  if they  are  real-THEN  YOU  WILL  KNOW  A  FEELING OF  GARDEN  ACCOMPLISHMENT AND  PRIDE  THAT YOU  NEVER  DREAMED  OF  BEFORE!.  .  .  .",
+  "enriched_text": "Stretch  Out  Your  Benefits  in  Time\nAnd  when  that  third  precious  ingredient  reaches  those buds-then  that  verv  morning  vou  will  open  the  door  to vour  house-AND  YOU  WILL  BE  BLINDED  BY  THE EXPLOSION OF COLOR THAT GREETS YOU IN YOUR  GARDEN! . . . You  will  see  rose  bushes  weighted down  with  masses  of  blossoms,  of  a  richness  and  perfume and  color  you  have  never  imagined  before! You  will  see dahlias  and  asters  and  gladiolas  so  massive,  so  exquisite,  so breath-takingly  beautiful  that  you  can  hardlv  believe  that they  are  the  same  plants  that  you  put  in  the  ground!  And when  your  neighbors  begin  to  pour  into  your  vard-when you  watch  them  bend  and  touch  these  flowers  to  see  if they  are  real-THEN  YOU  WILL  KNOW  A  FEELING OF  GARDEN  ACCOMPLISHMENT AND  PRIDE  THAT YOU  NEVER  DREAMED  OF  BEFORE!.  .  .  .",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/970",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 102,
+            "bbox": {
+              "l": 180.48,
+              "t": 374.5099829101563,
+              "r": 445.36395,
+              "b": 197.50998291015628,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              865
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Stretch  Out  Your  Benefits  in  Time"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

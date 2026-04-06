@@ -1,0 +1,463 @@
+{
+  "chunk_id": 80,
+  "text": "52. So  there  we  have  our  three  types  of  Connectors.  The first are the linking  Connectors, which  tell  your reader how  your  thought-flow  is  (interrupted/linked)  together  from one  sentence  to  the  next.\n2. 53, The second are the condensing  Connectors, which a  thought  from  one sentence down  to one  word,  and  then  carry  it  forward  in  the  next  sentence.\n54. And  the  last  are  the  non-word  Connectors. First, the two  punctuation  marks:  the full colon, and  the (comma/ question  mark).\n55. And then the  sentence-structure Connectors, which show  how  two  sentences  are  connected  by  the  use  of  the (word-content/sentence-structure) itself.\n56. Three types of  Connectors. Hundreds  of  individual words  and  symbols  in  all.  But  they  all  follow  one  simple tule:\nEvery  sentence  after  the first must  have  a in  it  that  links  it  up  to  the  sentence  before.\n- 57, And  that  Connector  should  be  as  close  to  the of that  second  sentence  as  possible.\nThat's  all  you  need,  It  is  our  basic  operating  rule.  The  rest  is application.\nAnd  it  is  to  that  application  that  we  turn  now.\n108 THE  BRILLIANCE  BREAKTHROUGH\n48. Next,  we  can  take  the  last  connecting  phrase  in  the  first sentence, and  vary  it  in  the sentences  that  follow, as  we did  with in  on  page  97.\nWrite  your  version  here:\n- 49, Or,  we  can  interrupt  the  normal  sentence-structure  ex- pectation, and give it to our  reader  in  two sentences  in- stead  of  one.  We  saw  an  example  of  this  on  page  97.\nNow  write  your  own  version  here:\nNow,  in  your  two  examples,  did  you  use  the  same  two Connecting  Words  that  I  did  in  mine  -  in  and for?  There was  no need to do so, of  course. You  could have used other  Connecting  Words: Of...  from... to... on... and.,. and  dozens  more.\n50. Let's  run  quickly  through  some  of  them  now.  Write  a sentence  whose  last  connecting  phrase  begins  with  fo.  And then  write  a  series  of  sentences  connected  to  the  first  by  a series  of  variations  on  that fo  phrase:\n- 51, Now  write an  interrupted sentence (changing  it into two  smaller  sentences  for  the  purpose of  simplicity and emphasis),  revolving  around  the  Connecting  Word  on:",
+  "enriched_text": "For  example:\n52. So  there  we  have  our  three  types  of  Connectors.  The first are the linking  Connectors, which  tell  your reader how  your  thought-flow  is  (interrupted/linked)  together  from one  sentence  to  the  next.\n2. 53, The second are the condensing  Connectors, which a  thought  from  one sentence down  to one  word,  and  then  carry  it  forward  in  the  next  sentence.\n54. And  the  last  are  the  non-word  Connectors. First, the two  punctuation  marks:  the full colon, and  the (comma/ question  mark).\n55. And then the  sentence-structure Connectors, which show  how  two  sentences  are  connected  by  the  use  of  the (word-content/sentence-structure) itself.\n56. Three types of  Connectors. Hundreds  of  individual words  and  symbols  in  all.  But  they  all  follow  one  simple tule:\nEvery  sentence  after  the first must  have  a in  it  that  links  it  up  to  the  sentence  before.\n- 57, And  that  Connector  should  be  as  close  to  the of that  second  sentence  as  possible.\nThat's  all  you  need,  It  is  our  basic  operating  rule.  The  rest  is application.\nAnd  it  is  to  that  application  that  we  turn  now.\n108 THE  BRILLIANCE  BREAKTHROUGH\n48. Next,  we  can  take  the  last  connecting  phrase  in  the  first sentence, and  vary  it  in  the sentences  that  follow, as  we did  with in  on  page  97.\nWrite  your  version  here:\n- 49, Or,  we  can  interrupt  the  normal  sentence-structure  ex- pectation, and give it to our  reader  in  two sentences  in- stead  of  one.  We  saw  an  example  of  this  on  page  97.\nNow  write  your  own  version  here:\nNow,  in  your  two  examples,  did  you  use  the  same  two Connecting  Words  that  I  did  in  mine  -  in  and for?  There was  no need to do so, of  course. You  could have used other  Connecting  Words: Of...  from... to... on... and.,. and  dozens  more.\n50. Let's  run  quickly  through  some  of  them  now.  Write  a sentence  whose  last  connecting  phrase  begins  with  fo.  And then  write  a  series  of  sentences  connected  to  the  first  by  a series  of  variations  on  that fo  phrase:\n- 51, Now  write an  interrupted sentence (changing  it into two  smaller  sentences  for  the  purpose of  simplicity and emphasis),  revolving  around  the  Connecting  Word  on:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1554",
+        "parent": {
+          "cref": "#/groups/235"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 109,
+            "bbox": {
+              "l": 17.359911120000003,
+              "t": 514.199975583125,
+              "r": 309.2861911199999,
+              "b": 460.65710762312506,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              220
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1555",
+        "parent": {
+          "cref": "#/groups/235"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 109,
+            "bbox": {
+              "l": 16.38021712000004,
+              "t": 458.96117558312505,
+              "r": 307.82684412000015,
+              "b": 418.931056783125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              160
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1556",
+        "parent": {
+          "cref": "#/groups/235"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 109,
+            "bbox": {
+              "l": 15.887577120000136,
+              "t": 417.442589583125,
+              "r": 307.8155771200002,
+              "b": 379.54381658312496,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              138
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1557",
+        "parent": {
+          "cref": "#/groups/235"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 109,
+            "bbox": {
+              "l": 14.913255120000107,
+              "t": 377.402398583125,
+              "r": 305.88455112,
+              "b": 337.69867472312467,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              161
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1558",
+        "parent": {
+          "cref": "#/groups/235"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 109,
+            "bbox": {
+              "l": 14.416721120000041,
+              "t": 338.041945583125,
+              "r": 305.3873631199998,
+              "b": 298.2776206231249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              129
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1559",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 109,
+            "bbox": {
+              "l": 29.75706812000005,
+              "t": 296.989241583125,
+              "r": 242.73156012000004,
+              "b": 270.83850558312486,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              103
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1560",
+        "parent": {
+          "cref": "#/groups/236"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 109,
+            "bbox": {
+              "l": 13.910900120000075,
+              "t": 269.6391345831251,
+              "r": 305.36410612000003,
+              "b": 243.96617258312534,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              97
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1561",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 109,
+            "bbox": {
+              "l": 8.617782120000058,
+              "t": 244.47632358312512,
+              "r": 303.92074512,
+              "b": 217.4186342631251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              89
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1562",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 109,
+            "bbox": {
+              "l": 18.212470120000052,
+              "t": 216.11640258312525,
+              "r": 239.8221781200001,
+              "b": 202.78573458312513,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              56
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1563",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 110,
+            "bbox": {
+              "l": 47.592000000000006,
+              "t": 582.239975583125,
+              "r": 396.23987999999997,
+              "b": 532.907975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              33
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1564",
+        "parent": {
+          "cref": "#/groups/238"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 110,
+            "bbox": {
+              "l": 52.87200000000001,
+              "t": 517.329704303125,
+              "r": 345.38818799999996,
+              "b": 474.34558958312493,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              164
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1565",
+        "parent": {
+          "cref": "#/groups/237"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 110,
+            "bbox": {
+              "l": 81.67406599999995,
+              "t": 472.9162235831249,
+              "r": 345.6,
+              "b": 444.8369755831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              27
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1566",
+        "parent": {
+          "cref": "#/groups/239"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 110,
+            "bbox": {
+              "l": 52.860000000000014,
+              "t": 430.55997558312504,
+              "r": 346.08,
+              "b": 378.349300583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              190
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1567",
+        "parent": {
+          "cref": "#/groups/237"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 110,
+            "bbox": {
+              "l": 82.15323500000007,
+              "t": 379.84985998312493,
+              "r": 250.11139500000016,
+              "b": 365.389205583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              37
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1568",
+        "parent": {
+          "cref": "#/groups/237"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 110,
+            "bbox": {
+              "l": 70.60467000000001,
+              "t": 325.636838183125,
+              "r": 346.11100500000003,
+              "b": 256.1877605831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              262
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1569",
+        "parent": {
+          "cref": "#/groups/240"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 110,
+            "bbox": {
+              "l": 53.771294999999924,
+              "t": 259.70831908312516,
+              "r": 346.5618949999999,
+              "b": 201.6995155831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              247
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1570",
+        "parent": {
+          "cref": "#/groups/241"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 110,
+            "bbox": {
+              "l": 48.504000000000026,
+              "t": 171.839975583125,
+              "r": 347.52,
+              "b": 119.63033558312492,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              178
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "For  example:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,359 @@
+{
+  "chunk_id": 62,
+  "text": "'The  corporal  chose  O'Hara, and  Bernstein,  and  Marcello, and  Washington.  Each  of  them  selected  a rifle,  a  revolver,  and twenty  rounds  of  ammunition.  And  then they  mounted  their horses  and  slowly  rode  off  toward  the  mountain.'\nI suggest  that  you study  the  four  condensing  Connectors used  to  tie  these  three  sentences  together.  First, five  men  are pointed  out  to the listener  in  the first  sentence.  Then,  in  the second  sentence,  they  are  evoked  again  - first  separately,  by each,  and  then  collectively, by  them. .\nThis  is  far  more  efficient  than  trying  to  carry  the  image  from sentence  to  sentence  by  mechanically  repeating  it.  For  example, like this:\nAnd  then, in  the  third  sentence,  the  listener  is  made  to  see all  five  of  them  mounting  their  horses and  riding  off  by the condensing  Connectors  they  and  their.\n'The  corporal  chose  O'Hara,  and  Bernstein, and  Marcello, and  Washington.  The  corporal  and  O'Hara  and  Bernstein  and Marcello  and  'Washington  each  selected a  rifle,.a revolver,  and\n86 THE  BRILLIANCE  BREAKTHROUGH\ntwenty  rounds of  ammunition. And then the corporal and CYHara  and  Bernstein  and  Marcello  and  Washington  mounted the  corporal's  horse  and  O'Hara's  horse  and  Bernstein's  horse and  Marcello's  horse  and  Washington's  horse  and  slowly  rode off  toward  the  mountain.'\nSo,  what you  do  when  you  write  a  stream  of  sentences  is  this:\nNo  listener  wants  this  kind  of  repetition.  No  listener's  mind needs  this  kind  of  repetition. In fact, what  it  does  is  block  the new  Images  you  are  trying  to  give  him.\n1. The first image, in its  own sentence, must  be developed  as  vividly  as  possible. 'Yesterday,  I  hit  that  miserable son-of-a-gun,  Harry.' .\n3. And  then  you  make  that  condensing  Connector  a  part of  the  image  that  you  are  developing  in  the  next  sentence. 'And  then  I  hit  him  again.'\n2. Then  you  condense  at  least  part  of  that  image  -  that miserable  son-of-a-gun,  Harry  -  into  a  condensing  Connector  ~-  him.\n4. 4, Andsoon.  'Until  he  fell  to  the  ground,  with  his  mouth bleeding.'  Sentence  after  sentence.  'And  then  he  looked up at me, and  begged  me not  to hit him again.' Until your  listener  has  your  full  story.",
+  "enriched_text": "Or:\n'The  corporal  chose  O'Hara, and  Bernstein,  and  Marcello, and  Washington.  Each  of  them  selected  a rifle,  a  revolver,  and twenty  rounds  of  ammunition.  And  then they  mounted  their horses  and  slowly  rode  off  toward  the  mountain.'\nI suggest  that  you study  the  four  condensing  Connectors used  to  tie  these  three  sentences  together.  First, five  men  are pointed  out  to the listener  in  the first  sentence.  Then,  in  the second  sentence,  they  are  evoked  again  - first  separately,  by each,  and  then  collectively, by  them. .\nThis  is  far  more  efficient  than  trying  to  carry  the  image  from sentence  to  sentence  by  mechanically  repeating  it.  For  example, like this:\nAnd  then, in  the  third  sentence,  the  listener  is  made  to  see all  five  of  them  mounting  their  horses and  riding  off  by the condensing  Connectors  they  and  their.\n'The  corporal  chose  O'Hara,  and  Bernstein, and  Marcello, and  Washington.  The  corporal  and  O'Hara  and  Bernstein  and Marcello  and  'Washington  each  selected a  rifle,.a revolver,  and\n86 THE  BRILLIANCE  BREAKTHROUGH\ntwenty  rounds of  ammunition. And then the corporal and CYHara  and  Bernstein  and  Marcello  and  Washington  mounted the  corporal's  horse  and  O'Hara's  horse  and  Bernstein's  horse and  Marcello's  horse  and  Washington's  horse  and  slowly  rode off  toward  the  mountain.'\nSo,  what you  do  when  you  write  a  stream  of  sentences  is  this:\nNo  listener  wants  this  kind  of  repetition.  No  listener's  mind needs  this  kind  of  repetition. In fact, what  it  does  is  block  the new  Images  you  are  trying  to  give  him.\n1. The first image, in its  own sentence, must  be developed  as  vividly  as  possible. 'Yesterday,  I  hit  that  miserable son-of-a-gun,  Harry.' .\n3. And  then  you  make  that  condensing  Connector  a  part of  the  image  that  you  are  developing  in  the  next  sentence. 'And  then  I  hit  him  again.'\n2. Then  you  condense  at  least  part  of  that  image  -  that miserable  son-of-a-gun,  Harry  -  into  a  condensing  Connector  ~-  him.\n4. 4, Andsoon.  'Until  he  fell  to  the  ground,  with  his  mouth bleeding.'  Sentence  after  sentence.  'And  then  he  looked up at me, and  begged  me not  to hit him again.' Until your  listener  has  your  full  story.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1262",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 86,
+            "bbox": {
+              "l": 6.56299511999995,
+              "t": 261.6689755831253,
+              "r": 305.84355512,
+              "b": 209.41297558312533,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              254
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1263",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 86,
+            "bbox": {
+              "l": 6.083995119999912,
+              "t": 209.14897558312532,
+              "r": 304.88543512,
+              "b": 140.74897558312523,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              320
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1264",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 86,
+            "bbox": {
+              "l": 5.125995119999777,
+              "t": 103.11697558312517,
+              "r": 303.20724511999987,
+              "b": 63.57997558312502,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              156
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1265",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 86,
+            "bbox": {
+              "l": 6.082995119999881,
+              "t": 143.19597558312523,
+              "r": 303.9310351199999,
+              "b": 101.92997558312516,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              182
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1266",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 86,
+            "bbox": {
+              "l": 2.244995119999808,
+              "t": 60.796975583125004,
+              "r": 303.44643511999993,
+              "b": 19.60797558312538,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              198
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1267",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 87,
+            "bbox": {
+              "l": 41.604000000000006,
+              "t": 588.6399755831251,
+              "r": 396.00006,
+              "b": 541.307975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              32
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1268",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 87,
+            "bbox": {
+              "l": 41.098000000000006,
+              "t": 526.613885983125,
+              "r": 342.27405399999986,
+              "b": 454.66326558312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              287
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1269",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 87,
+            "bbox": {
+              "l": 53.626025999999996,
+              "t": 417.381139343125,
+              "r": 333.676296,
+              "b": 400.18193358312493,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              72
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1270",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 87,
+            "bbox": {
+              "l": 41.61210599999995,
+              "t": 457.67216838312515,
+              "r": 341.820834,
+              "b": 413.37842558312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              191
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1271",
+        "parent": {
+          "cref": "#/groups/184"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 87,
+            "bbox": {
+              "l": 53.646532,
+              "t": 402.488703663125,
+              "r": 342.326304,
+              "b": 359.3847375831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              150
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1272",
+        "parent": {
+          "cref": "#/groups/184"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 87,
+            "bbox": {
+              "l": 53.68215199999995,
+              "t": 321.3150387831248,
+              "r": 342.35860799999983,
+              "b": 277.5386795831247,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              163
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1273",
+        "parent": {
+          "cref": "#/groups/184"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 87,
+            "bbox": {
+              "l": 53.65002200000001,
+              "t": 362.21965128312473,
+              "r": 342.3438139999999,
+              "b": 318.58271558312475,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              142
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1274",
+        "parent": {
+          "cref": "#/groups/184"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 87,
+            "bbox": {
+              "l": 53.68900200000002,
+              "t": 280.3611315831246,
+              "r": 342.39237,
+              "b": 223.05165558312484,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              224
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Or:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

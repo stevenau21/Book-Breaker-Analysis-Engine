@@ -1,0 +1,387 @@
+{
+  "chunk_id": 133,
+  "text": "Unusual.  Startling. And  therefore, powerful.  Emphasis  by sentence  shortening.  Even  beyond  the  demands  of  simplicity. (Though  it  can  still  be  understood immediately.)\n'Tf you  want  to  master  mathematics, you  must  learn  one  th  ing. To  take  each  problem  step  by  step. Step  by  step. Step, By.  Step.'\nThese,  then,  are  the  two  devices  for  avoiding  monotony  in your  sentences:  variation  and  emphasis.\nthey  operate  in  different  directions:\nThey both  operate  within  the  limits  of  simplicity  --  although\nVariation  allows  you  to  'add  exotic  flavors'  to  certain  sen- tences.  To  change  both  their  structure  and  the  number  of  images  they  contain.\nEmphasis  allows  you  to  shorten  them,  and  build  repetition\nAnd  when  you  combine  the  two  devices  together,  you  have into them, until both  the repetition and  the  shortening  become  apparent,  and  they  stand  out.\nan  almost  infinite  number  of  different  sentence-types  to  choose from.\nAll  of  them  are  simple.  All  are  immediately  understood.  And yet  they  protect  you  from  having  monotony  creep  into  your communication,\nSo  we  have  now  built  simplicity,  and  variation,  into  our  sentences,  without  sacrificing  enjoyment  to  do  it.\nand  see  how  we also build  clarity  into  them.  And  how  the  same  insight  that  produces  this  clarity  can  also  lead  us  to  wit,  symbolism,  and  suspense.\nNow  let  us  go on  to our  next step,",
+  "enriched_text": "65. Here  is  my  version:\nUnusual.  Startling. And  therefore, powerful.  Emphasis  by sentence  shortening.  Even  beyond  the  demands  of  simplicity. (Though  it  can  still  be  understood immediately.)\n'Tf you  want  to  master  mathematics, you  must  learn  one  th  ing. To  take  each  problem  step  by  step. Step  by  step. Step, By.  Step.'\nThese,  then,  are  the  two  devices  for  avoiding  monotony  in your  sentences:  variation  and  emphasis.\nthey  operate  in  different  directions:\nThey both  operate  within  the  limits  of  simplicity  --  although\nVariation  allows  you  to  'add  exotic  flavors'  to  certain  sen- tences.  To  change  both  their  structure  and  the  number  of  images  they  contain.\nEmphasis  allows  you  to  shorten  them,  and  build  repetition\nAnd  when  you  combine  the  two  devices  together,  you  have into them, until both  the repetition and  the  shortening  become  apparent,  and  they  stand  out.\nan  almost  infinite  number  of  different  sentence-types  to  choose from.\nAll  of  them  are  simple.  All  are  immediately  understood.  And yet  they  protect  you  from  having  monotony  creep  into  your communication,\nSo  we  have  now  built  simplicity,  and  variation,  into  our  sentences,  without  sacrificing  enjoyment  to  do  it.\nand  see  how  we also build  clarity  into  them.  And  how  the  same  insight  that  produces  this  clarity  can  also  lead  us  to  wit,  symbolism,  and  suspense.\nNow  let  us  go on  to our  next step,",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2493",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 170,
+            "bbox": {
+              "l": 68.63544911999985,
+              "t": 384.14247758312496,
+              "r": 383.32479511999986,
+              "b": 338.20544406312507,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              181
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2494",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 170,
+            "bbox": {
+              "l": 70.08921311999988,
+              "t": 411.98332358312496,
+              "r": 380.93993712,
+              "b": 379.632084863125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              146
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2495",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 170,
+            "bbox": {
+              "l": 67.65457511999988,
+              "t": 342.1762215831249,
+              "r": 381.8832471199998,
+              "b": 310.8199439831248,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              110
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2496",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 170,
+            "bbox": {
+              "l": 67.15838311999981,
+              "t": 299.65443358312484,
+              "r": 247.1813171199999,
+              "b": 283.2551883831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              41
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2497",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 170,
+            "bbox": {
+              "l": 79.1683671199999,
+              "t": 313.3307535831249,
+              "r": 381.36803312,
+              "b": 294.6863123031249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              69
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2498",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 170,
+            "bbox": {
+              "l": 78.67185511999982,
+              "t": 285.2465915831249,
+              "r": 380.39312911999986,
+              "b": 266.3616806831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              69
+            ]
+          },
+          {
+            "page_no": 170,
+            "bbox": {
+              "l": 66.65572511999994,
+              "t": 271.57023558312494,
+              "r": 380.3860251199999,
+              "b": 242.46088362312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              70,
+              159
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2499",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 170,
+            "bbox": {
+              "l": 78.17021511999995,
+              "t": 240.75985758312493,
+              "r": 380.3363771199997,
+              "b": 223.9213072231248,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              65
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2500",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 170,
+            "bbox": {
+              "l": 77.18905711999994,
+              "t": 199.03367358312505,
+              "r": 379.3712391199998,
+              "b": 181.37321718312506,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              64
+            ]
+          },
+          {
+            "page_no": 170,
+            "bbox": {
+              "l": 65.67390511999997,
+              "t": 228.60435758312497,
+              "r": 379.88289712,
+              "b": 198.23881388312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              65,
+              166
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2501",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 170,
+            "bbox": {
+              "l": 64.69238711999992,
+              "t": 185.877191583125,
+              "r": 379.38348712,
+              "b": 158.9256277031251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              77
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2502",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 170,
+            "bbox": {
+              "l": 63.71090511999994,
+              "t": 157.78765158312507,
+              "r": 378.88044912000004,
+              "b": 115.67813998312516,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              150
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2503",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 170,
+            "bbox": {
+              "l": 63.21773512,
+              "t": 115.54098958312517,
+              "r": 377.42778912,
+              "b": 83.95734942312549,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              123
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2504",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 170,
+            "bbox": {
+              "l": 62.48167612000002,
+              "t": 83.66323158312525,
+              "r": 376.93325311999996,
+              "b": 31.63812398312541,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              170
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2505",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 170,
+            "bbox": {
+              "l": 74.73320711999995,
+              "t": 87.21732358312534,
+              "r": 259.07560911999997,
+              "b": 70.76633638312524,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              39
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "65. Here  is  my  version:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

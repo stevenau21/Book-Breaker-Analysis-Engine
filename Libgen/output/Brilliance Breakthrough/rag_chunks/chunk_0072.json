@@ -1,0 +1,593 @@
+{
+  "chunk_id": 72,
+  "text": "What  is  the  condensing  Connector  used  in  the  second sentence?\nI  met  my  first  German  today. He  tells  me  many  interesting secrets.'\n4. What  part  of  the  first  sentence  does  it  condense?\n5. Your  answer  might  be my  first  German (which  is the answer  I've  left  the  blanks  for). Or  it  may  simply  be German.  like  the  first  answer.  But  the  second  answet  is  not wrong,  just (to  my  way  of  thinking) a  little  incomplete.\nSo  we  now  have  an  example  of  a  condensing  Connector that carries along  part  of  the sentence  in  front of it. Here's  another  one:\nBut  the  first  part  of  the  question, What  is  the  condensing Connector  has  only  one  answer.  It  has  to  be  he.\n'Grant  and  McNeill  had  long  since  learned  to  regulate  their lives. They  moved  and  thought  now  with  grace  and  beauty.'\n6. What  part  of  the  first  sentence  does  it  condense?\nWhat  is  the  condensing  Connector  in  the  second  sentence?\nHere,  the  two  main  actors  in  a  story  are  introduced  in its first sentence.  And  then  are  carried  along  in the next sentence  (and  in  many  more  sentences).  by  the  condensing  Connector  they.\nNow  take  this  example:\nWhat  is  the  condensing  Connector  in  the  second  sentence?\n7.\nHe  had  planned  to  wait  a  hundred  years.  More  than that he  dared  not  delay.'\n- 8, What  part of the first sentence does it  condense?\n|\nHow  To  Link  Your  Sentences  Together 97\n(Notice that any  part of a sentence, beginning, or middle, or  end, can be carried  along  into the next sentence  by  the  condensing  Connector.)\nNotice,  also,  that  two  condensing  Connectors  are  used here. He, in  the  second  sentence,  which  carries  forth  the condensing  Connector He,  of  the  first  sentence.  And  more than  that,  which  condenses  a  hundred  years,\nNow,  as  we  have  seen,  the  same  condensing  Connector can be used  to carry the original  image along, not through  just  one  more  sentence,  but  through  several.\n'T  met  my first  German  today.  He  tells  me  many  interesting secrets, He  was  in  Hitler's  army. Then  he  escaped  to  Argentina, then to the LLS.A.  He  has  volunteered  in  the  American Army  because  in this  way  he  can  kill  more  Communists  and become  an  American  citizen.'\nHere's  how  this  was  done  in  the continuation of  our first  example:",
+  "enriched_text": "For  example:\nWhat  is  the  condensing  Connector  used  in  the  second sentence?\nI  met  my  first  German  today. He  tells  me  many  interesting secrets.'\n4. What  part  of  the  first  sentence  does  it  condense?\n5. Your  answer  might  be my  first  German (which  is the answer  I've  left  the  blanks  for). Or  it  may  simply  be German.  like  the  first  answer.  But  the  second  answet  is  not wrong,  just (to  my  way  of  thinking) a  little  incomplete.\nSo  we  now  have  an  example  of  a  condensing  Connector that carries along  part  of  the sentence  in  front of it. Here's  another  one:\nBut  the  first  part  of  the  question, What  is  the  condensing Connector  has  only  one  answer.  It  has  to  be  he.\n'Grant  and  McNeill  had  long  since  learned  to  regulate  their lives. They  moved  and  thought  now  with  grace  and  beauty.'\n6. What  part  of  the  first  sentence  does  it  condense?\nWhat  is  the  condensing  Connector  in  the  second  sentence?\nHere,  the  two  main  actors  in  a  story  are  introduced  in its first sentence.  And  then  are  carried  along  in the next sentence  (and  in  many  more  sentences).  by  the  condensing  Connector  they.\nNow  take  this  example:\nWhat  is  the  condensing  Connector  in  the  second  sentence?\n7.\nHe  had  planned  to  wait  a  hundred  years.  More  than that he  dared  not  delay.'\n- 8, What  part of the first sentence does it  condense?\n|\nHow  To  Link  Your  Sentences  Together 97\n(Notice that any  part of a sentence, beginning, or middle, or  end, can be carried  along  into the next sentence  by  the  condensing  Connector.)\nNotice,  also,  that  two  condensing  Connectors  are  used here. He, in  the  second  sentence,  which  carries  forth  the condensing  Connector He,  of  the  first  sentence.  And  more than  that,  which  condenses  a  hundred  years,\nNow,  as  we  have  seen,  the  same  condensing  Connector can be used  to carry the original  image along, not through  just  one  more  sentence,  but  through  several.\n'T  met  my first  German  today.  He  tells  me  many  interesting secrets, He  was  in  Hitler's  army. Then  he  escaped  to  Argentina, then to the LLS.A.  He  has  volunteered  in  the  American Army  because  in this  way  he  can  kill  more  Communists  and become  an  American  citizen.'\nHere's  how  this  was  done  in  the continuation of  our first  example:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1400",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 97,
+            "bbox": {
+              "l": 72.51821000000002,
+              "t": 485.02504138312503,
+              "r": 348.0223300000001,
+              "b": 456.828470583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              69
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1401",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 97,
+            "bbox": {
+              "l": 72.52885500000004,
+              "t": 513.351887783125,
+              "r": 348.9874999999997,
+              "b": 484.191785583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              76
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1402",
+        "parent": {
+          "cref": "#/groups/190"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 97,
+            "bbox": {
+              "l": 60.51202000000002,
+              "t": 458.79127758312507,
+              "r": 322.5591,
+              "b": 443.391395583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              60
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1403",
+        "parent": {
+          "cref": "#/groups/190"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 97,
+            "bbox": {
+              "l": 60.603000000000016,
+              "t": 411.79997558312505,
+              "r": 348.5092229999999,
+              "b": 347.62626258312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              256
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1404",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 97,
+            "bbox": {
+              "l": 72.59044299999995,
+              "t": 322.0335685031248,
+              "r": 347.51481700000005,
+              "b": 279.699966583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              143
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1405",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 97,
+            "bbox": {
+              "l": 73.07726999999993,
+              "t": 349.89675483312476,
+              "r": 348.96056400000003,
+              "b": 320.50465258312494,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              124
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1406",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 97,
+            "bbox": {
+              "l": 73.54458599999992,
+              "t": 280.843122543125,
+              "r": 348.9471769999998,
+              "b": 252.579356583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              134
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1407",
+        "parent": {
+          "cref": "#/groups/191"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 97,
+            "bbox": {
+              "l": 61.527106999999944,
+              "t": 227.04964058312527,
+              "r": 323.49578600000024,
+              "b": 211.29794558312506,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              60
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1408",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 97,
+            "bbox": {
+              "l": 73.05894099999995,
+              "t": 254.16543538312493,
+              "r": 348.2219579999999,
+              "b": 224.97775058312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              64
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1409",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 97,
+            "bbox": {
+              "l": 73.53638399999997,
+              "t": 172.71669078312505,
+              "r": 348.979648,
+              "b": 116.98497558312499,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              212
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1410",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 97,
+            "bbox": {
+              "l": 85.06343200000002,
+              "t": 116.67060438312478,
+              "r": 200.6537479999999,
+              "b": 103.50428358312502,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              25
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1411",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 97,
+            "bbox": {
+              "l": 73.68000000000004,
+              "t": 79.11808338312494,
+              "r": 348.510862,
+              "b": 48.82797558312507,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              64
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1412",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 97,
+            "bbox": {
+              "l": 62.02154400000003,
+              "t": 115.40595014312498,
+              "r": 69.84556800000003,
+              "b": 103.30179158312501,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1413",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 97,
+            "bbox": {
+              "l": 73.54545999999996,
+              "t": 105.2627091831252,
+              "r": 348.98738000000003,
+              "b": 75.94311958312517,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              87
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1414",
+        "parent": {
+          "cref": "#/groups/192"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 97,
+            "bbox": {
+              "l": 62.15900000000004,
+              "t": 50.75697558312504,
+              "r": 348.4905199999998,
+              "b": 35.474975583125115,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              54
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1415",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 97,
+            "bbox": {
+              "l": 352.7002499999999,
+              "t": 389.82417658312505,
+              "r": 353.52835799999997,
+              "b": 377.80569658312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1416",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 98,
+            "bbox": {
+              "l": 10.639971120000004,
+              "t": 595.879975583125,
+              "r": 357.67991512,
+              "b": 547.671811583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              43
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1417",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 98,
+            "bbox": {
+              "l": 31.75777111999996,
+              "t": 530.519975583125,
+              "r": 308.88251512,
+              "b": 488.692817343125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              148
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1418",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 98,
+            "bbox": {
+              "l": 31.276019120000043,
+              "t": 488.515819583125,
+              "r": 307.9220911199999,
+              "b": 434.25957994312506,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              239
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1419",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 98,
+            "bbox": {
+              "l": 29.837503119999944,
+              "t": 433.54943158312506,
+              "r": 306.4804351199999,
+              "b": 392.7076695031251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              172
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1420",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 98,
+            "bbox": {
+              "l": 27.433763120000116,
+              "t": 366.62419558312513,
+              "r": 306.00887112000004,
+              "b": 298.1041951831253,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              297
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1421",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 98,
+            "bbox": {
+              "l": 29.35412311999999,
+              "t": 393.5070475831251,
+              "r": 306.00990311999993,
+              "b": 366.37356070312524,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              74
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "For  example:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

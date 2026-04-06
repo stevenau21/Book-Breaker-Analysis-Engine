@@ -1,0 +1,125 @@
+{
+  "chunk_id": 188,
+  "text": "The  ad  is  now  laving  the 1 basis  for  the first of  its  two  goal conclusions-that  TV  sets  are  not  fragile-that  they  have  amaz­ ing  endurance if they are properlv cared for. Only  when  the reader  accepts  this  fact, can  the  ad  go  on to its second conclu­ sion-that  whatever  minor  breakdowns do occur  can be easily handled  bv  the owner  himself. But  the  ad  is  still  five  paragraphs  awav  from  any  mention  of the  owner  touching  his  set. First  it  must  establish  the  depend­ ability  of  the  set;  and  it  does  this  bv  two  methods.  At  the  start, in  the  following  two  paragraphs,  it  gives  graphic  descriptions  of the  manufacturer's  own  tests  used  to  establish  this  dependability: \"These  sets  have  been  subjected  to 'Breakdown Tests' that  would  seem  incredible  to  the  average  owner.  They  have\nbeen tamed  on  for  24 hours a day-7  days a week 4 iceeks  a  month. Some  of these  sets  have  been  naming  with­ out  a moment's  pause for  as  much  as  17  months. \"These  sets  have  been  tested  against  almost  every  con­ ceivable  type  of  viewing  hazard.  .  .  up  to  120  miles  away from the station  .  .  .  against the interference of  an entire warehouse  of  electrical  appliances  .  .  .  in  special,  steel-ribbed buildings, which ordinarily would  produce several distinct ghosts. sets major breakdowns-for  as  much  as  one full  year!  Here  are  some\n- \"And  in almost every one of  these cases, these have  produced  perfect, movie-clear  pictures-without of the reasons  why:\"\nThen, when  the reader  has fully  visualized the impact  of these  test  reports,  the  ad  now  turns  to  expert  authority  and log­ ical  construction to reinforce this belief. Notice in the next  fewparagraphs  how  the  ad  picks  up  the  already-accepted  condition. \"If  your  set  were  properly cared for, as these sets were  . . .\", and uses  that  now-established  condition  to  prove  the  series  of  state­ ments  that  follow  it:",
+  "enriched_text": "Goal Conclusions\nThe  ad  is  now  laving  the 1 basis  for  the first of  its  two  goal conclusions-that  TV  sets  are  not  fragile-that  they  have  amaz­ ing  endurance if they are properlv cared for. Only  when  the reader  accepts  this  fact, can  the  ad  go  on to its second conclu­ sion-that  whatever  minor  breakdowns do occur  can be easily handled  bv  the owner  himself. But  the  ad  is  still  five  paragraphs  awav  from  any  mention  of the  owner  touching  his  set. First  it  must  establish  the  depend­ ability  of  the  set;  and  it  does  this  bv  two  methods.  At  the  start, in  the  following  two  paragraphs,  it  gives  graphic  descriptions  of the  manufacturer's  own  tests  used  to  establish  this  dependability: \"These  sets  have  been  subjected  to 'Breakdown Tests' that  would  seem  incredible  to  the  average  owner.  They  have\nbeen tamed  on  for  24 hours a day-7  days a week 4 iceeks  a  month. Some  of these  sets  have  been  naming  with­ out  a moment's  pause for  as  much  as  17  months. \"These  sets  have  been  tested  against  almost  every  con­ ceivable  type  of  viewing  hazard.  .  .  up  to  120  miles  away from the station  .  .  .  against the interference of  an entire warehouse  of  electrical  appliances  .  .  .  in  special,  steel-ribbed buildings, which ordinarily would  produce several distinct ghosts. sets major breakdowns-for  as  much  as  one full  year!  Here  are  some\n- \"And  in almost every one of  these cases, these have  produced  perfect, movie-clear  pictures-without of the reasons  why:\"\nThen, when  the reader  has fully  visualized the impact  of these  test  reports,  the  ad  now  turns  to  expert  authority  and log­ ical  construction to reinforce this belief. Notice in the next  fewparagraphs  how  the  ad  picks  up  the  already-accepted  condition. \"If  your  set  were  properly cared for, as these sets were  . . .\", and uses  that  now-established  condition  to  prove  the  series  of  state­ ments  that  follow  it:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1417",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 153,
+            "bbox": {
+              "l": 153.6,
+              "t": 385.04948291015626,
+              "r": 465.39642,
+              "b": 205.66998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              874
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1420",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 154,
+            "bbox": {
+              "l": 175.44,
+              "t": 683.1499829101564,
+              "r": 441.56396999999987,
+              "b": 541.4299829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              587
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1421",
+        "parent": {
+          "cref": "#/groups/44"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 154,
+            "bbox": {
+              "l": 176.16,
+              "t": 573.4699829101563,
+              "r": 418.31258999999994,
+              "b": 529.9099829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              125
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1422",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 154,
+            "bbox": {
+              "l": 150.96,
+              "t": 516.1099829101563,
+              "r": 463.22553000000033,
+              "b": 425.02998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              449
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Goal Conclusions"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

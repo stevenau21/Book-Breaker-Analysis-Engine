@@ -1,0 +1,151 @@
+{
+  "chunk_id": 141,
+  "text": "In  this  sentence,  to  is  used  two  ways.  In  the  phrase  fo  the American  people,  it  is  used  as  an  ordinary  space  Connector.\nBut,  earlier  in  the  sentence,  to  is  used  as  the  link  between Thave  accepted  this  office  and  bring  true  democracy  back  to  the American  people.\nThus,  like  many  Connectors,  it  serves  us  in  more  than one  way.  Both  as  a  space  Connector,  and  as  a link  between two  images,\nAnd  it relates  these  two  images  understandably.  The reader  has  no  trouble  following  the  connection  between them.\nNow  you  write  a fo  sentence  that uses it to link  two images  together:",
+  "enriched_text": "Like  this:\nIn  this  sentence,  to  is  used  two  ways.  In  the  phrase  fo  the American  people,  it  is  used  as  an  ordinary  space  Connector.\nBut,  earlier  in  the  sentence,  to  is  used  as  the  link  between Thave  accepted  this  office  and  bring  true  democracy  back  to  the American  people.\nThus,  like  many  Connectors,  it  serves  us  in  more  than one  way.  Both  as  a  space  Connector,  and  as  a link  between two  images,\nAnd  it relates  these  two  images  understandably.  The reader  has  no  trouble  following  the  connection  between them.\nNow  you  write  a fo  sentence  that uses it to link  two images  together:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2642",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 179,
+            "bbox": {
+              "l": 78.06213599999971,
+              "t": 399.99619758312497,
+              "r": 369.02094799999963,
+              "b": 370.8347172231249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              140
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2643",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 179,
+            "bbox": {
+              "l": 77.59770799999973,
+              "t": 371.437973583125,
+              "r": 369.0371399999996,
+              "b": 330.2986378231252,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              163
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2644",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 179,
+            "bbox": {
+              "l": 78.09530399999974,
+              "t": 328.9202815831251,
+              "r": 368.5739219999997,
+              "b": 287.94240630312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              143
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2645",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 179,
+            "bbox": {
+              "l": 77.62735999999978,
+              "t": 286.96050558312504,
+              "r": 368.59116599999965,
+              "b": 245.44373286312515,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              125
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2646",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 179,
+            "bbox": {
+              "l": 77.64359999999971,
+              "t": 244.23986158312516,
+              "r": 368.16,
+              "b": 198.837975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              76
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Like  this:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

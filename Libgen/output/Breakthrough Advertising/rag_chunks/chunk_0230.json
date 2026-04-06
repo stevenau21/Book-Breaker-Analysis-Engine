@@ -1,0 +1,437 @@
+{
+  "chunk_id": 230,
+  "text": "I hope  that  by  now  you  have  spotted  many  of the  techniques he  uses  to  gain  his effects  . . .  to  build  the  overall power  of  this sequence. Let's  just  check  off  a  few  of  them  right  now:\nFirst,  of  course,  is  the  interweaving  contrast.  A  weakness  in the  operation  of  the  spark  plug  is  pointed  out,  and  then  immedi-\nately  counteracted  by  the  benefit  the  injector  gives  you.  Badgood;  bad-good;  bad-good:  this  is  the  underlying  structure  of this  sequence.\nBut  this  is  only  one  use  he  makes  of parallelism.  He  repeats words  to  contrast  the  inherent  weakness  of the  plug  with  the  in­ herent  strength  of the  injector. \"A spark plug jumps  a spar*.\n\"Afire injector fires  on. . . . \" Spark is  a  weak word;  fire is  much stronger  visually  And  he  later  intensifies  this  contrast  of  image by  saying: \"A  spark  plug  gives  you a  thin  skimpy  spark. against  \"A  fire  injector  gives  you a  heavy,  powerful flame \" You  can  picture  the  difference.\nThroughout  the  copy,  definition  and  re-definition  take  place. Spark  firing  is  the  \"most  wasteful  and  power  consuming  way\"  as opposed  to  \"the  most  efficient  way  to  get  a  big  powerful  spark.\" Misfiring means \"loss of power plus . .  .  ,\" while  maximum gas ex­ plosion  means  full  power,  full  economy.  .  .  .\"  (Notice  the  parallel sentence  structure  here  sharpening  the  contrast.)\nAnd,  in  a  beautiful  image,  the  fire  injector  actuallv  \"breaks in\"-a  masterpiece  of  redefinition  by  analogy.\nOf course,  almost  every  benefit  has  its  documentary-  mech­ anism.  The  air  gap  in  ordinary  plugs  gets  bigger  \"because  the electrode  is  burning  away.\"  The  spark plug gets  dirtv \"because  of inefficient  firing.\"  And  so  on.\nLet me point out again the  general structure of this  sequence It  is: *\nBad.\nGood.\nBad.\nGood.\nBad.\nGood.\nAnd  so  on.  It  thus  offers  repeated,  direct,  one-for-one  con­ trast.  It  explores  a  number  of performance  factors  of vital  inter­ est  in  the  prospect-showing  the  bad  and  then  the  good  side  of each  of  them.",
+  "enriched_text": "Let's  See  How  He  Does  It\nI hope  that  by  now  you  have  spotted  many  of the  techniques he  uses  to  gain  his effects  . . .  to  build  the  overall power  of  this sequence. Let's  just  check  off  a  few  of  them  right  now:\nFirst,  of  course,  is  the  interweaving  contrast.  A  weakness  in the  operation  of  the  spark  plug  is  pointed  out,  and  then  immedi-\nately  counteracted  by  the  benefit  the  injector  gives  you.  Badgood;  bad-good;  bad-good:  this  is  the  underlying  structure  of this  sequence.\nBut  this  is  only  one  use  he  makes  of parallelism.  He  repeats words  to  contrast  the  inherent  weakness  of the  plug  with  the  in­ herent  strength  of the  injector. \"A spark plug jumps  a spar*.\n\"Afire injector fires  on. . . . \" Spark is  a  weak word;  fire is  much stronger  visually  And  he  later  intensifies  this  contrast  of  image by  saying: \"A  spark  plug  gives  you a  thin  skimpy  spark. against  \"A  fire  injector  gives  you a  heavy,  powerful flame \" You  can  picture  the  difference.\nThroughout  the  copy,  definition  and  re-definition  take  place. Spark  firing  is  the  \"most  wasteful  and  power  consuming  way\"  as opposed  to  \"the  most  efficient  way  to  get  a  big  powerful  spark.\" Misfiring means \"loss of power plus . .  .  ,\" while  maximum gas ex­ plosion  means  full  power,  full  economy.  .  .  .\"  (Notice  the  parallel sentence  structure  here  sharpening  the  contrast.)\nAnd,  in  a  beautiful  image,  the  fire  injector  actuallv  \"breaks in\"-a  masterpiece  of  redefinition  by  analogy.\nOf course,  almost  every  benefit  has  its  documentary-  mech­ anism.  The  air  gap  in  ordinary  plugs  gets  bigger  \"because  the electrode  is  burning  away.\"  The  spark plug gets  dirtv \"because  of inefficient  firing.\"  And  so  on.\nLet me point out again the  general structure of this  sequence It  is: *\nBad.\nGood.\nBad.\nGood.\nBad.\nGood.\nAnd  so  on.  It  thus  offers  repeated,  direct,  one-for-one  con­ trast.  It  explores  a  number  of performance  factors  of vital  inter­ est  in  the  prospect-showing  the  bad  and  then  the  good  side  of each  of  them.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1824",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 191,
+            "bbox": {
+              "l": 168.24,
+              "t": 240.3499829101563,
+              "r": 479.46431999999993,
+              "b": 203.02998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              212
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1825",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 191,
+            "bbox": {
+              "l": 168.48,
+              "t": 197.8699829101563,
+              "r": 479.4057900000001,
+              "b": 174.70998291015633,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              146
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1828",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 192,
+            "bbox": {
+              "l": 167.28,
+              "t": 682.3929829101563,
+              "r": 479.0243400000005,
+              "b": 646.0929829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              155
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1829",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 192,
+            "bbox": {
+              "l": 166.32,
+              "t": 639.1929829101563,
+              "r": 478.0628099999996,
+              "b": 601.4529829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              211
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1830",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 192,
+            "bbox": {
+              "l": 164.88,
+              "t": 597.4329829101563,
+              "r": 477.0380099999994,
+              "b": 532.0929829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              316
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1831",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 192,
+            "bbox": {
+              "l": 163.2,
+              "t": 526.1529829101563,
+              "r": 475.8183899999998,
+              "b": 446.6529829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              421
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1832",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 192,
+            "bbox": {
+              "l": 162.48,
+              "t": 441.1929829101563,
+              "r": 473.9835299999999,
+              "b": 418.3329829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              121
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1833",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 192,
+            "bbox": {
+              "l": 161.04,
+              "t": 413.1129829101563,
+              "r": 473.19659999999936,
+              "b": 362.89298291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              246
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1834",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 192,
+            "bbox": {
+              "l": 160.8,
+              "t": 355.9929829101563,
+              "r": 469.3616699999995,
+              "b": 335.5329829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              73
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1835",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 192,
+            "bbox": {
+              "l": 182.64,
+              "t": 330.79298291015624,
+              "r": 205.77134999999996,
+              "b": 320.8929829101562,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1836",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 192,
+            "bbox": {
+              "l": 182.4,
+              "t": 316.6329829101562,
+              "r": 212.57321999999994,
+              "b": 306.73298291015635,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1837",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 192,
+            "bbox": {
+              "l": 181.92,
+              "t": 302.47298291015625,
+              "r": 205.05134999999996,
+              "b": 292.57298291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1838",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 192,
+            "bbox": {
+              "l": 181.68,
+              "t": 288.07298291015627,
+              "r": 211.85321999999994,
+              "b": 278.1729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1839",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 192,
+            "bbox": {
+              "l": 181.44,
+              "t": 273.9129829101562,
+              "r": 204.39315000000002,
+              "b": 264.0129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1840",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 192,
+            "bbox": {
+              "l": 181.2,
+              "t": 259.75298291015633,
+              "r": 211.18709999999996,
+              "b": 249.85298291015624,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1841",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 192,
+            "bbox": {
+              "l": 157.68,
+              "t": 242.95298291015627,
+              "r": 469.1284799999995,
+              "b": 194.1729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              233
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Let's  See  How  He  Does  It"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

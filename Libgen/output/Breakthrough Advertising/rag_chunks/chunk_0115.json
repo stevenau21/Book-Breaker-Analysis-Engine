@@ -1,0 +1,125 @@
+{
+  "chunk_id": 115,
+  "text": "These  are  the  wants,  needs,  cravings,  thirsts,  hungers,  lusts, etc.  that  drive  your prospect  through  life.  They are physical -such as  the  desire  to  be  thin,  or  strong,  or  healthy,  or  free  from  acne, corns,  bad  breath  or  what  have  vou.  Thev  are material -such  as\nthe  desire  to  possess  monev,  or  a  big  car,  or  a  beautiful  dress. Thev  are sensual -such  as  the  thirst  for  a  cold  glass  of  beer,  or the  need  for  a  tired  bodv  to  stretch  out  on  a  soft  bed.\nThey  have,  of  course,  tremendous  driving  power.  And  thev already  exist.  You  cannot  create  them,  diminish  them,  or  battle them. But  you can  expand  them,  sliarpen them, channel  them, and  give  them  a  goal. And  this  is  vour  primary  task  as  a  copy writer.\nYour  first  task-and  in  some  ads  vour  only  task-is  to  make vour  prospect want. To  sharpen  his  desire.  To  picture  every  mo­ ment  of its  fulfillment.  To  let  him  see  it,  feel  it,  touch  it,  sit  in it,  listen  to  his  friends  rave  about  it.  To  make  him  visualize  the wonderful  new world  your  product  offers  him  so  strongly  that  he practically  lives  in  it-and  then  to  offer  him  that  product.  The method  of  doing  this-Intensification-will  be  discussed  in  the next  chapter.",
+  "enriched_text": "1.  Desires\nThese  are  the  wants,  needs,  cravings,  thirsts,  hungers,  lusts, etc.  that  drive  your prospect  through  life.  They are physical -such as  the  desire  to  be  thin,  or  strong,  or  healthy,  or  free  from  acne, corns,  bad  breath  or  what  have  vou.  Thev  are material -such  as\nthe  desire  to  possess  monev,  or  a  big  car,  or  a  beautiful  dress. Thev  are sensual -such  as  the  thirst  for  a  cold  glass  of  beer,  or the  need  for  a  tired  bodv  to  stretch  out  on  a  soft  bed.\nThey  have,  of  course,  tremendous  driving  power.  And  thev already  exist.  You  cannot  create  them,  diminish  them,  or  battle them. But  you can  expand  them,  sliarpen them, channel  them, and  give  them  a  goal. And  this  is  vour  primary  task  as  a  copy writer.\nYour  first  task-and  in  some  ads  vour  only  task-is  to  make vour  prospect want. To  sharpen  his  desire.  To  picture  every  mo­ ment  of its  fulfillment.  To  let  him  see  it,  feel  it,  touch  it,  sit  in it,  listen  to  his  friends  rave  about  it.  To  make  him  visualize  the wonderful  new world  your  product  offers  him  so  strongly  that  he practically  lives  in  it-and  then  to  offer  him  that  product.  The method  of  doing  this-Intensification-will  be  discussed  in  the next  chapter.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/847",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 87,
+            "bbox": {
+              "l": 171.36,
+              "t": 246.31298291015628,
+              "r": 483.2643300000002,
+              "b": 194.6529829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              297
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/850",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 88,
+            "bbox": {
+              "l": 150.72,
+              "t": 688.3929829101563,
+              "r": 462.1363800000003,
+              "b": 650.1729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              221
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/851",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 88,
+            "bbox": {
+              "l": 150.48,
+              "t": 645.6729829101563,
+              "r": 462.4320000000001,
+              "b": 579.1329829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              284
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/852",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 88,
+            "bbox": {
+              "l": 150.72,
+              "t": 574.8729829101563,
+              "r": 462.1615500000002,
+              "b": 465.8529829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              532
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "1.  Desires"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

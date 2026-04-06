@@ -1,0 +1,609 @@
+{
+  "chunk_id": 100,
+  "text": "'Atter  the 1929  crash, Hoover,  and  state  and  local  governments  failed  to distinguish between  the  money  panic  caused  by  the stock  market  gambling  and  the strains  created  by  the  structural  weaknesses  in the real basic economy;  and  most  particularly,  they  failed  to comprehend  how  deeply  depressed  wages  and  salaries  were in relation to output  potential  and  the  inadequacies of  consumer  credit.'\nAnd,  equally  bad,  he  jumbled  up  the  order  of  these  images so  badly  that  you  can't  tell  which  of  them  is  the  most  important,  which  causes  which,  or  even  what  he  wants  you  to  think about  them.\nSo,  ifyou  had  written  this  sentence,  your  first  task  now  would be  to  go  over  these  images, and  put  them  in  the  right  order. And  you  would  do  it  something  like this:\n- ¢ That the 1929 crash  produced  two economic  problems.\nFirst,  you  would  identify  what  the  sentence  is  really  talking about.  As  far  as  I  can  tell, it  seems  to  be  this:\n- ¢ That  none of the national leaders recognized  these problems.\n* And,  specifically,  that  they  didn't  recognize  how  serious  these  problems  were. .\nHere's  how  one  final  version  would  look.  Read  it  through,\nThis  is  the  logical order of  the  thoughts  in  the  original  sentence.  Once  you  rephrase  it  this  way,  it  makes  sense.  One  part follows another. And  you  are now  ready  to 'flesh out' this logical  skeleton  with  the  details  themselves.\ncompare  it to the original, and  then  we'll  see  why  we  made the  simplifications that  we did. (I've italicized the new  elements  for  you.)\n'After  the  1929 crash, there  were  two  basic  problems  facing  the country:\nFirst, the money  panic, which  had  been caused  by  the stock market  gambling.\nAnd  second,  the  downturn  in  production,  which  had  been  caused by  the  structural  weaknesses  in  the  real  basic  economy.\ninguish  between  them.  Nor  did  President  Hoover.  Nor  did  the state  and  local  governments.\nBoth  were  critical,  But  the  business  community  did  not  dist-\nBecause  of this failure  in  vision,  none  of these  three  powercenters\nThat  wages  and  salaries  were  now  too  far  depressed  to  allow full  industrial  output.\ncomprehended  the seriousness of  the two main structural  weaknesses in the  real  basic  economy. They  were:\nAnd,  equally  serious,  that  consumer  credit  was  no  longer  ade- quate  to  finance  this  full  output.'\ntwenty  connecting  phrases  have  been  added.  And  the  thoughtflow  has  been  made  far  more  understandable.\nSo one sentence  has  been  simplified into eleven. At least",
+  "enriched_text": "And\n'Atter  the 1929  crash, Hoover,  and  state  and  local  governments  failed  to distinguish between  the  money  panic  caused  by  the stock  market  gambling  and  the strains  created  by  the  structural  weaknesses  in the real basic economy;  and  most  particularly,  they  failed  to comprehend  how  deeply  depressed  wages  and  salaries  were in relation to output  potential  and  the  inadequacies of  consumer  credit.'\nAnd,  equally  bad,  he  jumbled  up  the  order  of  these  images so  badly  that  you  can't  tell  which  of  them  is  the  most  important,  which  causes  which,  or  even  what  he  wants  you  to  think about  them.\nSo,  ifyou  had  written  this  sentence,  your  first  task  now  would be  to  go  over  these  images, and  put  them  in  the  right  order. And  you  would  do  it  something  like this:\n- ¢ That the 1929 crash  produced  two economic  problems.\nFirst,  you  would  identify  what  the  sentence  is  really  talking about.  As  far  as  I  can  tell, it  seems  to  be  this:\n- ¢ That  none of the national leaders recognized  these problems.\n* And,  specifically,  that  they  didn't  recognize  how  serious  these  problems  were. .\nHere's  how  one  final  version  would  look.  Read  it  through,\nThis  is  the  logical order of  the  thoughts  in  the  original  sentence.  Once  you  rephrase  it  this  way,  it  makes  sense.  One  part follows another. And  you  are now  ready  to 'flesh out' this logical  skeleton  with  the  details  themselves.\ncompare  it to the original, and  then  we'll  see  why  we  made the  simplifications that  we did. (I've italicized the new  elements  for  you.)\n'After  the  1929 crash, there  were  two  basic  problems  facing  the country:\nFirst, the money  panic, which  had  been caused  by  the stock market  gambling.\nAnd  second,  the  downturn  in  production,  which  had  been  caused by  the  structural  weaknesses  in  the  real  basic  economy.\ninguish  between  them.  Nor  did  President  Hoover.  Nor  did  the state  and  local  governments.\nBoth  were  critical,  But  the  business  community  did  not  dist-\nBecause  of this failure  in  vision,  none  of these  three  powercenters\nThat  wages  and  salaries  were  now  too  far  depressed  to  allow full  industrial  output.\ncomprehended  the seriousness of  the two main structural  weaknesses in the  real  basic  economy. They  were:\nAnd,  equally  serious,  that  consumer  credit  was  no  longer  ade- quate  to  finance  this  full  output.'\ntwenty  connecting  phrases  have  been  added.  And  the  thoughtflow  has  been  made  far  more  understandable.\nSo one sentence  has  been  simplified into eleven. At least",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1879",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 131,
+            "bbox": {
+              "l": 62.34069099999997,
+              "t": 202.07066442312504,
+              "r": 361.26714599999985,
+              "b": 92.71575458312498,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              436
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1881",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 132,
+            "bbox": {
+              "l": 32.23977412,
+              "t": 533.439975583125,
+              "r": 323.86544512000006,
+              "b": 515.473099933125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              67
+            ]
+          },
+          {
+            "page_no": 132,
+            "bbox": {
+              "l": 24.568712120000033,
+              "t": 519.0359655831251,
+              "r": 324.79534312,
+              "b": 478.313940243125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              68,
+              224
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1882",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 132,
+            "bbox": {
+              "l": 24.09534712000005,
+              "t": 477.950892583125,
+              "r": 323.8612011199999,
+              "b": 435.113371163125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              191
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1883",
+        "parent": {
+          "cref": "#/groups/264"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 132,
+            "bbox": {
+              "l": 34.19029311999999,
+              "t": 408.57704058312504,
+              "r": 309.95539612,
+              "b": 381.96924760312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              56
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1884",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 132,
+            "bbox": {
+              "l": 23.146240120000012,
+              "t": 435.742690583125,
+              "r": 323.40720212000014,
+              "b": 407.23562612312514,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              130
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1885",
+        "parent": {
+          "cref": "#/groups/265"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 132,
+            "bbox": {
+              "l": 33.71694511999995,
+              "t": 380.73304058312505,
+              "r": 309.00080711999993,
+              "b": 354.2228115831252,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              64
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1886",
+        "parent": {
+          "cref": "#/groups/265"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 132,
+            "bbox": {
+              "l": 33.24401411999992,
+              "t": 354.09038058312507,
+              "r": 308.04963511999983,
+              "b": 326.51444958312527,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              92
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1887",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 132,
+            "bbox": {
+              "l": 30.858384119999858,
+              "t": 272.7174145831252,
+              "r": 318.14328811999997,
+              "b": 256.56525654312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              66
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1888",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 132,
+            "bbox": {
+              "l": 20.7694731199999,
+              "t": 328.2039725831252,
+              "r": 320.07360212,
+              "b": 271.09592102312536,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              257
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1889",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 132,
+            "bbox": {
+              "l": 19.824685119999877,
+              "t": 259.27297358312524,
+              "r": 318.14612111999986,
+              "b": 219.25725826312515,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              147
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1890",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 132,
+            "bbox": {
+              "l": 30.389350119999875,
+              "t": 218.70778158312532,
+              "r": 317.67355011999985,
+              "b": 202.64366094312544,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              71
+            ]
+          },
+          {
+            "page_no": 132,
+            "bbox": {
+              "l": 19.348851119999843,
+              "t": 204.74367058312532,
+              "r": 54.09891811999984,
+              "b": 193.14510162312513,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              72,
+              80
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1891",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 132,
+            "bbox": {
+              "l": 18.8747721199998,
+              "t": 192.06449258312534,
+              "r": 316.7187911199997,
+              "b": 165.45091228312538,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              81
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1892",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 132,
+            "bbox": {
+              "l": 18.40274411999982,
+              "t": 164.6987885831253,
+              "r": 316.2468481199999,
+              "b": 135.6544338631253,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              134
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1893",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 132,
+            "bbox": {
+              "l": 17.927813119999854,
+              "t": 125.33158858312538,
+              "r": 314.81528511999994,
+              "b": 97.39864878312528,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              100
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1894",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 132,
+            "bbox": {
+              "l": 28.48633611999983,
+              "t": 138.7750295831254,
+              "r": 314.8133941199998,
+              "b": 121.80091274312542,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              69
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1895",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 132,
+            "bbox": {
+              "l": 27.53382311999981,
+              "t": 98.69063658312541,
+              "r": 314.3444941199999,
+              "b": 81.53724890312526,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              74
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1896",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 132,
+            "bbox": {
+              "l": 14.583197119999829,
+              "t": 57.16083558312516,
+              "r": 313.3884621199998,
+              "b": 29.98602722312512,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              95
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1897",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 132,
+            "bbox": {
+              "l": 16.97426611999984,
+              "t": 85.2452125831253,
+              "r": 313.86310311999966,
+              "b": 55.44692408312528,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              111
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1900",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 133,
+            "bbox": {
+              "l": 69.055,
+              "t": 545.262405083125,
+              "r": 369.60596499999997,
+              "b": 530.746975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              70
+            ]
+          },
+          {
+            "page_no": 133,
+            "bbox": {
+              "l": 58.019734999999976,
+              "t": 529.9402426831249,
+              "r": 218.64632000000003,
+              "b": 516.344440583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              71,
+              111
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1901",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 133,
+            "bbox": {
+              "l": 57.547120000000014,
+              "t": 502.58539423312504,
+              "r": 369.61717499999986,
+              "b": 474.10404558312496,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              115
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1902",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 133,
+            "bbox": {
+              "l": 70.02262499999995,
+              "t": 517.163135083125,
+              "r": 370.0924699999999,
+              "b": 502.426105583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              60
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "And"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

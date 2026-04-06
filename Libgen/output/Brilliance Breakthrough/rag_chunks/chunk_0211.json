@@ -1,0 +1,463 @@
+{
+  "chunk_id": 211,
+  "text": "For  example:\n'Take  care  of  the  means, and  the  end  will take  care  of  itself.'\n-  M.  Gandhi\nHere, take  care  is  repeated  twice.  The  punch  is  derived from  the  shift  from  means  to  end.\nNow  go  out  and  use  it  as  well  as  these  people:\nThis  is  what  you  have  been  working  on  all  through  this book. .\n'Those  who  make  peaceful  revolution  impossible  will make  violent  revolution  inevitable.'\n-  J.  F.  Kennedy\nSee  the  power  of  the  combination  of  peaceful  revolution impossible,  with  violent  revolution  inevitable.  Here  is  a  team of  repetition and  slight  variation that simply  cannot  be beaten  in  making  a  striking  and  unforgettable  statement.\n'Half our  mistakes  in  life  arise from  feeling  where  we ought  to  think,  and  thinking  where  we  ought  to  feel.' -J. Collins\n'All  the  beautiful  sentiments  in the  world weigh  less  than  a  single  lovely  action,'\n-  J.  Lowell\n'Strengthen  me  by  sympathizing  with  my  strengths, not  my  weaknesses,'\n-  B.  Alcott\nAgain,  surprise.  Again,  contrast.  Again,  implication.  These  are the  three  fundamental  rules  of  power-packed  epigrams.  They shock  your  listener. They  grab and  hold her  attention.  They keep  your  words  echoing  in  her  mind. She  is  almost  impelled to  repeat  them  when  she  wants  to  be  as  clever  as  you.\nPER e ee  reer  a,    sem pera aoe\nChapter  16",
+  "enriched_text": "12. Outright  word  contrast.\nFor  example:\n'Take  care  of  the  means, and  the  end  will take  care  of  itself.'\n-  M.  Gandhi\nHere, take  care  is  repeated  twice.  The  punch  is  derived from  the  shift  from  means  to  end.\nNow  go  out  and  use  it  as  well  as  these  people:\nThis  is  what  you  have  been  working  on  all  through  this book. .\n'Those  who  make  peaceful  revolution  impossible  will make  violent  revolution  inevitable.'\n-  J.  F.  Kennedy\nSee  the  power  of  the  combination  of  peaceful  revolution impossible,  with  violent  revolution  inevitable.  Here  is  a  team of  repetition and  slight  variation that simply  cannot  be beaten  in  making  a  striking  and  unforgettable  statement.\n'Half our  mistakes  in  life  arise from  feeling  where  we ought  to  think,  and  thinking  where  we  ought  to  feel.' -J. Collins\n'All  the  beautiful  sentiments  in the  world weigh  less  than  a  single  lovely  action,'\n-  J.  Lowell\n'Strengthen  me  by  sympathizing  with  my  strengths, not  my  weaknesses,'\n-  B.  Alcott\nAgain,  surprise.  Again,  contrast.  Again,  implication.  These  are the  three  fundamental  rules  of  power-packed  epigrams.  They shock  your  listener. They  grab and  hold her  attention.  They keep  your  words  echoing  in  her  mind. She  is  almost  impelled to  repeat  them  when  she  wants  to  be  as  clever  as  you.\nPER e ee  reer  a,    sem pera aoe\nChapter  16",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/4072",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 278,
+            "bbox": {
+              "l": 42.31885512,
+              "t": 488.27953558312504,
+              "r": 104.83612412000002,
+              "b": 475.5148376631249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4073",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 278,
+            "bbox": {
+              "l": 129.66938812000004,
+              "t": 471.039975583125,
+              "r": 290.8908401200001,
+              "b": 442.07255039312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              73
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4074",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 278,
+            "bbox": {
+              "l": 221.11125812000003,
+              "t": 442.697239583125,
+              "r": 289.9263551199999,
+              "b": 428.747835083125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4075",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 278,
+            "bbox": {
+              "l": 29.837925120000023,
+              "t": 426.839975583125,
+              "r": 307.4128751199998,
+              "b": 399.89176808312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              103
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4076",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 278,
+            "bbox": {
+              "l": 39.91536512000004,
+              "t": 372.597995583125,
+              "r": 267.32628512,
+              "b": 358.5971159831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              56
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4077",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 278,
+            "bbox": {
+              "l": 29.35549512000003,
+              "t": 400.238035583125,
+              "r": 306.94342512,
+              "b": 372.332835983125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              72
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4078",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 278,
+            "bbox": {
+              "l": 49.99476512000004,
+              "t": 357.036555583125,
+              "r": 288.9370151199999,
+              "b": 327.95708158312476,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              97
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4079",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 278,
+            "bbox": {
+              "l": 207.20058511999994,
+              "t": 328.343785583125,
+              "r": 288.93618511999983,
+              "b": 314.50172958312515,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              18
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4080",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 278,
+            "bbox": {
+              "l": 27.925651119999984,
+              "t": 311.879975583125,
+              "r": 305.2288751199999,
+              "b": 257.56143446312535,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              260
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4081",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 278,
+            "bbox": {
+              "l": 46.15989112000002,
+              "t": 255.75997558312503,
+              "r": 287.95208512,
+              "b": 213.73338294312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              136
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4082",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 278,
+            "bbox": {
+              "l": 99.91992312000002,
+              "t": 207.719975583125,
+              "r": 287.92947512,
+              "b": 180.54977722312486,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              94
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4083",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 278,
+            "bbox": {
+              "l": 228.80039112000006,
+              "t": 179.61443758312498,
+              "r": 286.4862831199999,
+              "b": 167.26322806312498,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4084",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 278,
+            "bbox": {
+              "l": 50.479911120000025,
+              "t": 161.399975583125,
+              "r": 285.53011511999983,
+              "b": 134.13614298312473,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              77
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4085",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 278,
+            "bbox": {
+              "l": 228.80891612,
+              "t": 132.86533558312505,
+              "r": 286.49436511999994,
+              "b": 120.64513558312512,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4086",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 278,
+            "bbox": {
+              "l": 2.9817981200000006,
+              "t": 118.19997558312502,
+              "r": 304.0214481200001,
+              "b": 50.619931583125094,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              336
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4087",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 279,
+            "bbox": {
+              "l": 370.7950000000001,
+              "t": 293.159975583125,
+              "r": 381.08,
+              "b": 32.03397558312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              34
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4088",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 280,
+            "bbox": {
+              "l": 17.119653120000006,
+              "t": 588.319975583125,
+              "r": 355.27993512,
+              "b": 511.781975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              11
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "12. Outright  word  contrast."
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

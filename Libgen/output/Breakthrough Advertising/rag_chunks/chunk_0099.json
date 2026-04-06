@@ -1,0 +1,645 @@
+{
+  "chunk_id": 99,
+  "text": "\"20,000  FILTER  TRAPS IN  VICEROY!\"\n\"I  AM 61  POUNDS LIGHTER . . .\"\n' WHO EVER HEARD OF 17,000 BLOOMS FROM  A  SINGLE  PLANT?\"\n2. Measure  the  speed  of the  claim:\n\"FEEL  BETTER FAST!\"\n\"7A 7 TWO  SECONDS, BAYER  ASPIRIN  BEGINS TO  DISSOLVE  IN  YOUR  GLASS!'\"\n3.  Compare  the  claim:\n\"SIX  TIMES  WHITER WASHES!\"\n\"COSTS  UP  TO  $300  LESS THAN  MANY  MOD­\nELS  OF  THE  LOW-PRICED  THREE!\"\n4.  Metaphorize  the  claim:\n\"BANISHES CORNS!\"\n\"MELTS  AWAY UGLY  FAT!\"\n5.  Sensitize  the  claim  bv  making  the  prospect  feel,  smell, touch,  see  or  hear  it:\n\"TASTES LIKE  YOU  JUST  PICKED  IT!\" \"THE  SKIN  YOU  LOVE  TO TOUCH!\"\n6.  Demonstrate  the  claim  bv  showing  a  prime  example:\n\"JAKE LAMOTTA, 160 POUND FIGHTER, FAILS TO  FLATTEN  MONO  PAPER  CUP!\"\n\"AT 60 MILES AN HOUR, THE LOUDEST NOISE IN THIS ROLLS ROYCE IS THE ELECTRIC CLOCK!\"\n7.  Dramatize  the  claim,  or  its  result:\n\"HERE'S  AN  EXTRA  850,  GRACE-I'M  MAK­ ING  BIG  MONEY  NOW!\"\n\"THEY  LAUGHED  WHEN  I  SAT  DOWN  AT THE PIANO-BUT WHEN I STARTED TO PLAY . . .\"\n8.  State  the  claim  as  a  paradox:\n\"HOW  A  BALD-HEADED  BARBER SAVED  MY HAIR!\"\n\"BEAT  THE  RACES BY  PICKING  LOSERS!\"",
+  "enriched_text": "1. Measure  the  size  of the  claim:\n\"20,000  FILTER  TRAPS IN  VICEROY!\"\n\"I  AM 61  POUNDS LIGHTER . . .\"\n' WHO EVER HEARD OF 17,000 BLOOMS FROM  A  SINGLE  PLANT?\"\n2. Measure  the  speed  of the  claim:\n\"FEEL  BETTER FAST!\"\n\"7A 7 TWO  SECONDS, BAYER  ASPIRIN  BEGINS TO  DISSOLVE  IN  YOUR  GLASS!'\"\n3.  Compare  the  claim:\n\"SIX  TIMES  WHITER WASHES!\"\n\"COSTS  UP  TO  $300  LESS THAN  MANY  MOD­\nELS  OF  THE  LOW-PRICED  THREE!\"\n4.  Metaphorize  the  claim:\n\"BANISHES CORNS!\"\n\"MELTS  AWAY UGLY  FAT!\"\n5.  Sensitize  the  claim  bv  making  the  prospect  feel,  smell, touch,  see  or  hear  it:\n\"TASTES LIKE  YOU  JUST  PICKED  IT!\" \"THE  SKIN  YOU  LOVE  TO TOUCH!\"\n6.  Demonstrate  the  claim  bv  showing  a  prime  example:\n\"JAKE LAMOTTA, 160 POUND FIGHTER, FAILS TO  FLATTEN  MONO  PAPER  CUP!\"\n\"AT 60 MILES AN HOUR, THE LOUDEST NOISE IN THIS ROLLS ROYCE IS THE ELECTRIC CLOCK!\"\n7.  Dramatize  the  claim,  or  its  result:\n\"HERE'S  AN  EXTRA  850,  GRACE-I'M  MAK­ ING  BIG  MONEY  NOW!\"\n\"THEY  LAUGHED  WHEN  I  SAT  DOWN  AT THE PIANO-BUT WHEN I STARTED TO PLAY . . .\"\n8.  State  the  claim  as  a  paradox:\n\"HOW  A  BALD-HEADED  BARBER SAVED  MY HAIR!\"\n\"BEAT  THE  RACES BY  PICKING  LOSERS!\"",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/681",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 68,
+            "bbox": {
+              "l": 196.32,
+              "t": 296.23298291015635,
+              "r": 395.8218300000001,
+              "b": 286.33298291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              36
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/682",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 68,
+            "bbox": {
+              "l": 196.32,
+              "t": 274.6329829101562,
+              "r": 373.25973000000005,
+              "b": 264.73298291015635,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              32
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/683",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 68,
+            "bbox": {
+              "l": 174.24,
+              "t": 253.75298291015633,
+              "r": 440.2654800000001,
+              "b": 230.1729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              58
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/684",
+        "parent": {
+          "cref": "#/groups/19"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 68,
+            "bbox": {
+              "l": 179.28,
+              "t": 205.51298291015632,
+              "r": 353.0675699999998,
+              "b": 195.61298291015623,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              38
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/685",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 68,
+            "bbox": {
+              "l": 195.6,
+              "t": 184.39298291015632,
+              "r": 320.13408,
+              "b": 174.49298291015634,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/688",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 184.32,
+              "t": 682.3464329101563,
+              "r": 451.85904,
+              "b": 655.9329829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              75
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/689",
+        "parent": {
+          "cref": "#/groups/20"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 190.08,
+              "t": 639.9129829101563,
+              "r": 301.94504999999987,
+              "b": 630.0129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              24
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/690",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 206.4,
+              "t": 620.7129829101564,
+              "r": 376.61961000000014,
+              "b": 610.8129829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              28
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/691",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 206.4,
+              "t": 601.9929829101563,
+              "r": 448.9846500000001,
+              "b": 592.0929829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              43
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/692",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 184.8,
+              "t": 588.0729829101563,
+              "r": 386.93919000000005,
+              "b": 578.1729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              33
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/693",
+        "parent": {
+          "cref": "#/groups/21"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 189.6,
+              "t": 562.1529829101563,
+              "r": 318.0267599999999,
+              "b": 552.2529829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              28
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/694",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 206.4,
+              "t": 543.1929829101563,
+              "r": 318.05913,
+              "b": 533.2929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              17
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/695",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 206.16,
+              "t": 524.2329829101564,
+              "r": 349.49814000000026,
+              "b": 514.3329829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              24
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/696",
+        "parent": {
+          "cref": "#/groups/22"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 162.24,
+              "t": 498.3129829101563,
+              "r": 473.4270599999998,
+              "b": 474.7329829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              94
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/697",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 205.92,
+              "t": 464.95298291015627,
+              "r": 414.77973000000003,
+              "b": 436.0929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              71
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/698",
+        "parent": {
+          "cref": "#/groups/23"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 189.6,
+              "t": 420.3129829101563,
+              "r": 462.50438999999994,
+              "b": 410.4129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              60
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/699",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 183.6,
+              "t": 401.35298291015624,
+              "r": 451.1390400000002,
+              "b": 377.2929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              71
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/700",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 184.08,
+              "t": 367.7529829101563,
+              "r": 451.2611999999999,
+              "b": 343.9329829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              83
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/701",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 189.6,
+              "t": 328.6329829101562,
+              "r": 369.6255600000003,
+              "b": 318.73298291015635,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              44
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/702",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 183.84,
+              "t": 309.1929829101563,
+              "r": 448.0240799999995,
+              "b": 285.61298291015623,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              64
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/703",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 183.12,
+              "t": 276.07298291015627,
+              "r": 451.01994000000053,
+              "b": 252.25298291015633,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              82
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/704",
+        "parent": {
+          "cref": "#/groups/24"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 189.12,
+              "t": 236.95298291015627,
+              "r": 344.9054099999998,
+              "b": 227.0529829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              38
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/705",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 183.36,
+              "t": 217.75298291015633,
+              "r": 450.4635900000002,
+              "b": 194.1729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              45
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/706",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 205.2,
+              "t": 184.39298291015632,
+              "r": 434.61369,
+              "b": 174.49298291015634,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              39
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "1. Measure  the  size  of the  claim:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

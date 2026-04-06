@@ -1,0 +1,151 @@
+{
+  "chunk_id": 129,
+  "text": "What  vou  are  going  to  do,  in  that  very  first  evening, is  this.  Without  referring  to  the  book,  you  are  going  to  sit down,  and  you  are  going  to  write-not  five,  not  ten,  but TWENTY  important  facts  that  vou  have  never  been  able to  memorize  before!  If vou  are  a  business  man,  they  may be  customers'  orders  that  you  have  received  . . .  if  you  are a  salesman,  they  may  be  twenty  different  products  in  your line  . . .  if  vou  are  a  housewife,  they.  .  .  .\nIn  any  case,  vou  are  simplv  going  to  glance  over  that list  again  for  a  few  moments.  You  are  going  to  perform  a simple  mental  trick  on  each  one  of  these  facts-that  will burn  that  fact  into  vour  mind,  permanently  and  automati­ cally!  And  then  vou  are  going  to  put  that  list  away .  .  .\nAnd  the  next  morning,  vou  are  going  to  amaze  your friends  and  family!  When  vou  go  down  to  business,  you will  attend  to  everyone  of  those  orders-automaticallywithout  referring  to  vour  memo  pad!.  .  .  .\nYes!  And  you'll  amaze  vour  friends  by  remembering every  product  in  vour  line-backwards  and  forwards-in the  exact order that vou  memorized them!  You'll  keep  every 7 single  appointment  on  time-because  one  appointment will automatically  flash into vour  mind  after  another-at  the precise moment  vou  need  them-exactly  as  though  you pushed  a  mental  button!\nAll  this-in  a  single  evening!. . .  .",
+  "enriched_text": "Show  Him  How  to  Test  Your  Claims\nWhat  vou  are  going  to  do,  in  that  very  first  evening, is  this.  Without  referring  to  the  book,  you  are  going  to  sit down,  and  you  are  going  to  write-not  five,  not  ten,  but TWENTY  important  facts  that  vou  have  never  been  able to  memorize  before!  If vou  are  a  business  man,  they  may be  customers'  orders  that  you  have  received  . . .  if  you  are a  salesman,  they  may  be  twenty  different  products  in  your line  . . .  if  vou  are  a  housewife,  they.  .  .  .\nIn  any  case,  vou  are  simplv  going  to  glance  over  that list  again  for  a  few  moments.  You  are  going  to  perform  a simple  mental  trick  on  each  one  of  these  facts-that  will burn  that  fact  into  vour  mind,  permanently  and  automati­ cally!  And  then  vou  are  going  to  put  that  list  away .  .  .\nAnd  the  next  morning,  vou  are  going  to  amaze  your friends  and  family!  When  vou  go  down  to  business,  you will  attend  to  everyone  of  those  orders-automaticallywithout  referring  to  vour  memo  pad!.  .  .  .\nYes!  And  you'll  amaze  vour  friends  by  remembering every  product  in  vour  line-backwards  and  forwards-in the  exact order that vou  memorized them!  You'll  keep  every 7 single  appointment  on  time-because  one  appointment will automatically  flash into vour  mind  after  another-at  the precise moment  vou  need  them-exactly  as  though  you pushed  a  mental  button!\nAll  this-in  a  single  evening!. . .  .",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/958",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 101,
+            "bbox": {
+              "l": 162.48,
+              "t": 583.0699829101563,
+              "r": 426.3633599999997,
+              "b": 490.0699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              522
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/959",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 101,
+            "bbox": {
+              "l": 162.96,
+              "t": 486.10998291015625,
+              "r": 426.0911099999999,
+              "b": 429.10998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              332
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/960",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 101,
+            "bbox": {
+              "l": 162.72,
+              "t": 425.3899829101563,
+              "r": 426.25209,
+              "b": 380.3899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              231
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/961",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 101,
+            "bbox": {
+              "l": 163.2,
+              "t": 376.4299829101563,
+              "r": 426.50874000000005,
+              "b": 295.42998291015624,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              387
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/962",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 101,
+            "bbox": {
+              "l": 185.04,
+              "t": 291.2299829101562,
+              "r": 335.5754400000001,
+              "b": 282.2299829101562,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              41
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Show  Him  How  to  Test  Your  Claims"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

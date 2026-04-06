@@ -1,0 +1,47 @@
+{
+  "chunk_id": 145,
+  "text": "13. And finally, as  you  close  the  sale,  as  you  ask  the  prospect for  action,  as  you  state  the  terms  of your  guarantee, you  can  turn that guarantee into the climax of your ad-the last brief  sum­ mary of your product's performances-reinforced at every step by the positive reassertion of  that guarantee. Here  is an  example from  the  spark  plug  ad  quoted  above:",
+  "enriched_text": "Put  Your  Guarantee  to  Work\n13. And finally, as  you  close  the  sale,  as  you  ask  the  prospect for  action,  as  you  state  the  terms  of your  guarantee, you  can  turn that guarantee into the climax of your ad-the last brief  sum­ mary of your product's performances-reinforced at every step by the positive reassertion of  that guarantee. Here  is an  example from  the  spark  plug  ad  quoted  above:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1070",
+        "parent": {
+          "cref": "#/groups/39"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 113,
+            "bbox": {
+              "l": 146.4,
+              "t": 376.66998291015625,
+              "r": 458.04351,
+              "b": 296.8699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              385
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Put  Your  Guarantee  to  Work"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

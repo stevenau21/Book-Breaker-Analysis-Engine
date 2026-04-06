@@ -1,0 +1,73 @@
+{
+  "chunk_id": 74,
+  "text": "If you're  second,  and  the  direct  claim  is  still  workingthen copy  that  successful  claim -but  enlarge  on  it.  Drive  it  to  the  ab­ solute limit. Outbid  your  competition.\nFor  example,  here  are  two  successful  headlines  in  the  now fiercelv-competitive  reducing  field  that  did  just  that.  They  have both  been  pushed  to  the  outer  limits  of  both  legality  and  believabilitv.  But  thev  both  worked.",
+  "enriched_text": "If  You're  Second,  Do  This\nIf you're  second,  and  the  direct  claim  is  still  workingthen copy  that  successful  claim -but  enlarge  on  it.  Drive  it  to  the  ab­ solute limit. Outbid  your  competition.\nFor  example,  here  are  two  successful  headlines  in  the  now fiercelv-competitive  reducing  field  that  did  just  that.  They  have both  been  pushed  to  the  outer  limits  of  both  legality  and  believabilitv.  But  thev  both  worked.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/542",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 55,
+            "bbox": {
+              "l": 154.8,
+              "t": 337.7529829101563,
+              "r": 466.0548900000001,
+              "b": 299.5329829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              186
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/543",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 55,
+            "bbox": {
+              "l": 155.52,
+              "t": 295.2729829101563,
+              "r": 467.2096499999999,
+              "b": 242.89298291015632,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              250
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "If  You're  Second,  Do  This"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

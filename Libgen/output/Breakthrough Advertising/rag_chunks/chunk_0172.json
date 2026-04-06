@@ -1,0 +1,47 @@
+{
+  "chunk_id": 172,
+  "text": "It  is  a  picture,  a  situation  and  a  mood  that  invites  partici­ pation.  The  reader  may  not  notice  every  emotional  detail  that you  have  developed;  but  he  will  sense  the  excitement  and  plea­ sure  that  you  have  built  up.  He  will  wish  to  share  in  this  world. And  he  will  buy  the  product  that  gives  him  this  world-that  of­ fers  it  as  a  bonus  to  all  its  functional  and  physical  satisfactions.",
+  "enriched_text": "How  to  Build  New  Images  Into  Your  Product\nIt  is  a  picture,  a  situation  and  a  mood  that  invites  partici­ pation.  The  reader  may  not  notice  every  emotional  detail  that you  have  developed;  but  he  will  sense  the  excitement  and  plea­ sure  that  you  have  built  up.  He  will  wish  to  share  in  this  world. And  he  will  buy  the  product  that  gives  him  this  world-that  of­ fers  it  as  a  bonus  to  all  its  functional  and  physical  satisfactions.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1284",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 138,
+            "bbox": {
+              "l": 165.36,
+              "t": 686.7129829101564,
+              "r": 477.18056999999965,
+              "b": 606.0129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              449
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How  to  Build  New  Images  Into  Your  Product"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

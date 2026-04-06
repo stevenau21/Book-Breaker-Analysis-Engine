@@ -1,0 +1,177 @@
+{
+  "chunk_id": 123,
+  "text": "And  this  is  the  rose  you  can  have  blooming  in  vour garden  now  and  for  years  to  come,  that  will  make  vour grounds the garden showplaee of  the neighborhood, if vou  accept  this  extraordinary  flower  offer  now!  .  .  .\nOr, as another  example,  this  description  of  the  results  of  a Christmas flashlight projector that shows colored slides of  the Bible:\n.  .  .  You  take  out  the  amazing  invention  we  send  vou. You  simplv  switch  it  on. And  suddenly  even/  person  in  the room  draws  in  his  breath in excitement  and  admiration!\nFor  there  before  vou  on  that  living  room  wall-pro­ jected  four  feet  wide  bv  three  feet  tall-is  one  of the  most beautiful  pictures  you  have  ever  seen!  Before  vour  evesso  real  that  you  can  praeticallv  reach  out  and  touch  heris  the  Virgin  Mary  holding  the  Infant  Jesus  in  her  arms. The picture  actually glows  with  exquisite  color.  You  can  see every magnificent detail .  .  .  the animals huddled around the manger .  .  . the  tenderness  in  the Virgins  eves  .  .  . the  smile on  the  Infant's  face.\nIt's  almost  as  though  you  were  actuallv  there!  Sud­ denly all  the  wonderful  tales  your  children  have  heard  .  .  . all  the  meaning  and  glorv of Christmas  .  .  .  come  alive  be­ fore  your  children's  eves!  Life-sized  . . .  as  tall  as  vour  chil­ dren  .  .  .  scene  after  scene  parades  before  them  on  their living  room  wall!  They  actuallv  see  the  Angel  of  God  an­ nouncing  the  Birth  to  the  Shepherds!  Thev  witness  the Star  of  Bethlehem  rising  over  the  world!  Thev  stand  side by  side  with  the  Three  Wise  men  in  silent  adoration!\nBefore  their  very  eyes,  thev  see  Christ  grow  to  ma­ turity.  They  watch  him  astound  the  elders  of  the  Temple as  a  small  child.  They  thrill  to  his  first  meeting  with  John the  Baptist.  They  are  present  at  the  Sermon  on  the  Mount. They witness  each  of the  miracles-see  with  their  own  eves Jesus  calming  the  storm .  .  .  teaching  Peter  to  walk  on  the water .  .  .  raising  Lazarus  from  the  dead.",
+  "enriched_text": "MORE  ROSES  THAN  YOU  EVER  SAW ON  ANY  ROSE  BUSH . . .\nAnd  this  is  the  rose  you  can  have  blooming  in  vour garden  now  and  for  years  to  come,  that  will  make  vour grounds the garden showplaee of  the neighborhood, if vou  accept  this  extraordinary  flower  offer  now!  .  .  .\nOr, as another  example,  this  description  of  the  results  of  a Christmas flashlight projector that shows colored slides of  the Bible:\n.  .  .  You  take  out  the  amazing  invention  we  send  vou. You  simplv  switch  it  on. And  suddenly  even/  person  in  the room  draws  in  his  breath in excitement  and  admiration!\nFor  there  before  vou  on  that  living  room  wall-pro­ jected  four  feet  wide  bv  three  feet  tall-is  one  of the  most beautiful  pictures  you  have  ever  seen!  Before  vour  evesso  real  that  you  can  praeticallv  reach  out  and  touch  heris  the  Virgin  Mary  holding  the  Infant  Jesus  in  her  arms. The picture  actually glows  with  exquisite  color.  You  can  see every magnificent detail .  .  .  the animals huddled around the manger .  .  . the  tenderness  in  the Virgins  eves  .  .  . the  smile on  the  Infant's  face.\nIt's  almost  as  though  you  were  actuallv  there!  Sud­ denly all  the  wonderful  tales  your  children  have  heard  .  .  . all  the  meaning  and  glorv of Christmas  .  .  .  come  alive  be­ fore  your  children's  eves!  Life-sized  . . .  as  tall  as  vour  chil­ dren  .  .  .  scene  after  scene  parades  before  them  on  their living  room  wall!  They  actuallv  see  the  Angel  of  God  an­ nouncing  the  Birth  to  the  Shepherds!  Thev  witness  the Star  of  Bethlehem  rising  over  the  world!  Thev  stand  side by  side  with  the  Three  Wise  men  in  silent  adoration!\nBefore  their  very  eyes,  thev  see  Christ  grow  to  ma­ turity.  They  watch  him  astound  the  elders  of  the  Temple as  a  small  child.  They  thrill  to  his  first  meeting  with  John the  Baptist.  They  are  present  at  the  Sermon  on  the  Mount. They witness  each  of the  miracles-see  with  their  own  eves Jesus  calming  the  storm .  .  .  teaching  Peter  to  walk  on  the water .  .  .  raising  Lazarus  from  the  dead.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/907",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 95,
+            "bbox": {
+              "l": 146.88,
+              "t": 344.5099829101563,
+              "r": 410.6600099999996,
+              "b": 299.5099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              241
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/908",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 95,
+            "bbox": {
+              "l": 123.12,
+              "t": 280.42998291015624,
+              "r": 434.4928499999999,
+              "b": 242.89298291015632,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              140
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/909",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 95,
+            "bbox": {
+              "l": 146.88,
+              "t": 226.90998291015626,
+              "r": 410.91947999999974,
+              "b": 193.42998291015624,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              192
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/912",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 96,
+            "bbox": {
+              "l": 168.72,
+              "t": 684.1099829101563,
+              "r": 432.77675999999974,
+              "b": 579.1099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              556
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/913",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 96,
+            "bbox": {
+              "l": 168.0,
+              "t": 574.9099829101564,
+              "r": 432.05900999999994,
+              "b": 469.90998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              602
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/914",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 96,
+            "bbox": {
+              "l": 167.28,
+              "t": 465.46998291015626,
+              "r": 431.16080999999974,
+              "b": 384.46998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              451
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "MORE  ROSES  THAN  YOU  EVER  SAW ON  ANY  ROSE  BUSH . . ."
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

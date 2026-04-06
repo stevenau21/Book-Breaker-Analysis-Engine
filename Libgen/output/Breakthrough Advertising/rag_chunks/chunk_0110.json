@@ -1,0 +1,203 @@
+{
+  "chunk_id": 110,
+  "text": "The  first  five  chapters  of this  book,  which  vou  have  just  fin­ ished, describe  a  process  which may  take days, or  weeks, or months  to  complete.\nThis  process  begins  with  a  thorough  analysis  of  the  market for your client's  product-with  an  attempt to  measure  the  breadth and depth of that market-to identify the  gigantic emotional forces that  create  that  market-to  define  and  focus  those  forces  in  terms of a  single  image  or  desire  or  need-and  to  channel  those  forces toward  one  inevitable  solution-vour  client's  product.\nIn  order  to  do  this,  the  second  step  of this  process  involves a  meticulous  study  of  the  product  itself-what  it  is  and  what  it does-the  physical  product  that  you  will  deliver,  and  the  func­ tional  product  that  you  will  sell-all  its  various  satisfactions  and performances-again  focussed  to  a  single  image,  a  single  identi­ fication,  a  single  claim  that  will  tap  the  greatest  possible  emo­ tional  force  within  your  market.\nThe  combination  of  these  first  and  second  steps  gives  you the  theme  of your  ad-the  desire  your  market  demands  and  its satisfaction  .  .  . the  need your market feels  and its  solution .  .  . the identification  your  market  gropes  for  and  its  expression.\nAnd  once  you  discover  this  theme,  you  begin  the  process  of expressing  it.  You  explore  the  state  of  maturity  of  vour  market. You  find  out  how  much  people  know  about  vour  product  and what  it  does-how  much  they've  been  told  about  similar  prod­ ucts-and  how  much  they  care  about  both.\nOut  of this  analysis  comes  the  point  of entrv  for  vour  head­ line-the  point  of  contact-the  point  of  greatest  interest  and acceptance  on  the  part  of your  prospect.  It  may  be  located  any­ where-in  your  product  itself,  in  its  price,  in  its  performance, in  the  satisfaction  your  product  promises,  in  the  need  vour  mar­ ket  demands  from  your  product,  or  only  in  the  market  itself. But,  wherever  it  is,  this  is  the  point  where  vou  start.  Here  the searching  and  the  planning  stop.  Here  the  words  begin.\nAgain,  this  process  may  take  weeks  or  even  months.  And  at the  end  of that  time,  you  may  have  written  five  or  ten  words.",
+  "enriched_text": "In  Summary\nThe  first  five  chapters  of this  book,  which  vou  have  just  fin­ ished, describe  a  process  which may  take days, or  weeks, or months  to  complete.\nThis  process  begins  with  a  thorough  analysis  of  the  market for your client's  product-with  an  attempt to  measure  the  breadth and depth of that market-to identify the  gigantic emotional forces that  create  that  market-to  define  and  focus  those  forces  in  terms of a  single  image  or  desire  or  need-and  to  channel  those  forces toward  one  inevitable  solution-vour  client's  product.\nIn  order  to  do  this,  the  second  step  of this  process  involves a  meticulous  study  of  the  product  itself-what  it  is  and  what  it does-the  physical  product  that  you  will  deliver,  and  the  func­ tional  product  that  you  will  sell-all  its  various  satisfactions  and performances-again  focussed  to  a  single  image,  a  single  identi­ fication,  a  single  claim  that  will  tap  the  greatest  possible  emo­ tional  force  within  your  market.\nThe  combination  of  these  first  and  second  steps  gives  you the  theme  of your  ad-the  desire  your  market  demands  and  its satisfaction  .  .  . the  need your market feels  and its  solution .  .  . the identification  your  market  gropes  for  and  its  expression.\nAnd  once  you  discover  this  theme,  you  begin  the  process  of expressing  it.  You  explore  the  state  of  maturity  of  vour  market. You  find  out  how  much  people  know  about  vour  product  and what  it  does-how  much  they've  been  told  about  similar  prod­ ucts-and  how  much  they  care  about  both.\nOut  of this  analysis  comes  the  point  of entrv  for  vour  head­ line-the  point  of  contact-the  point  of  greatest  interest  and acceptance  on  the  part  of your  prospect.  It  may  be  located  any­ where-in  your  product  itself,  in  its  price,  in  its  performance, in  the  satisfaction  your  product  promises,  in  the  need  vour  mar­ ket  demands  from  your  product,  or  only  in  the  market  itself. But,  wherever  it  is,  this  is  the  point  where  vou  start.  Here  the searching  and  the  planning  stop.  Here  the  words  begin.\nAgain,  this  process  may  take  weeks  or  even  months.  And  at the  end  of that  time,  you  may  have  written  five  or  ten  words.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/808",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 82,
+            "bbox": {
+              "l": 158.4,
+              "t": 656.9529829101564,
+              "r": 469.9381499999999,
+              "b": 619.6929829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              159
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/809",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 82,
+            "bbox": {
+              "l": 157.44,
+              "t": 614.4729829101564,
+              "r": 469.50372000000004,
+              "b": 534.9729829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              415
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/810",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 82,
+            "bbox": {
+              "l": 156.24,
+              "t": 529.7529829101563,
+              "r": 468.9222900000004,
+              "b": 436.3329829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              480
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/811",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 82,
+            "bbox": {
+              "l": 155.76,
+              "t": 430.6329829101563,
+              "r": 467.50350000000043,
+              "b": 378.9729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              281
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/812",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 82,
+            "bbox": {
+              "l": 154.8,
+              "t": 373.51298291015627,
+              "r": 466.97064000000006,
+              "b": 307.9329829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              325
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/813",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 82,
+            "bbox": {
+              "l": 154.08,
+              "t": 303.1929829101563,
+              "r": 465.8926499999998,
+              "b": 195.85298291015624,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              571
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/815",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 83,
+            "bbox": {
+              "l": 158.64,
+              "t": 684.3129829101563,
+              "r": 469.74174,
+              "b": 660.4929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              140
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "In  Summary"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

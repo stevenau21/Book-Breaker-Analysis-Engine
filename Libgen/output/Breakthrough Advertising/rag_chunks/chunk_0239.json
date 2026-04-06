@@ -1,0 +1,229 @@
+{
+  "chunk_id": 239,
+  "text": "2.  The  sub  headlines-two  of  them,  one  following  directly on  the  other.  Verv  Nineteenth  Century,  really.  Abandoned  years ago  by  99%  of all  American  newspapers.  But  the Journal uses  it, and  therefore  the  ad  uses  the  same  treatment.  And  the  very  fact that  it  is  so  unusual,  and  so  old-fashioned,  makes  its  adaptation that  much  more  belief-carrying  in  this  context.\n3.  The  two  bars  directly  above  and  below  the  first  sub  head One  of  those small touches that defines individualitv. The ac would  lose some  of  its atmosphere  without  them. And  atmo­ sphere (believabilitv, trust) is what  you're seeking with these adaptations.\n4.  The  placement  of subheads  to  the  extreme  left  of the  col­ umn.  Another  minute  detail.  Bad  lavout  according  to  the  a^encx art director. But  again, in  perfect  harmony  with  the  format  of the  editorial  content.\n5.  The  line  drawing  of  the  author. An  uglv  rendering. Far less  attractive  than  the  photograph  of the  same  man  in  the  mag­ azine ad. And  yet  the Journal does not  use  photographs  of  the men  they  picture  in  their  editorial  columns.  And  so  this  ad  must do  the  same,  even  at  the  cost  of  harrowing  screams  of pain  from its  authors  (until  they  see  their  rovaltv  checks).\nThus,  what  has been  done  by  these  adaptations, is that a corny, old-fashioned, rather  ugly  advertisement  has  been  devel­ oped  for  this  specific  medium-which  has  about  twice  the  be­ lievability,  twice  the  pulling  power,  and  twice  the  staving  power of the same exact copy and illustration presented the massproduced  wav.\nIs  it  worth  the  extra  cost?  Yes. Should  it  be  done  for  each important  medium  in  turn?  Yes.\nWhy?  Because  in  so  doing,  you  are  tapping  the  ingrained trust  that  the  reader  has  for  each  medium  in  turn,  and  channel­ ing  at  least  part  of  it,  unconsciously,  onto  vour  product.\nThis,  then,  is  the  first  method  of borrowing  this  built-in  be­ lievability: adopting format.",
+  "enriched_text": "Let's  Look  at  a  Few  Examples\n2.  The  sub  headlines-two  of  them,  one  following  directly on  the  other.  Verv  Nineteenth  Century,  really.  Abandoned  years ago  by  99%  of all  American  newspapers.  But  the Journal uses  it, and  therefore  the  ad  uses  the  same  treatment.  And  the  very  fact that  it  is  so  unusual,  and  so  old-fashioned,  makes  its  adaptation that  much  more  belief-carrying  in  this  context.\n3.  The  two  bars  directly  above  and  below  the  first  sub  head One  of  those small touches that defines individualitv. The ac would  lose some  of  its atmosphere  without  them. And  atmo­ sphere (believabilitv, trust) is what  you're seeking with these adaptations.\n4.  The  placement  of subheads  to  the  extreme  left  of the  col­ umn.  Another  minute  detail.  Bad  lavout  according  to  the  a^encx art director. But  again, in  perfect  harmony  with  the  format  of the  editorial  content.\n5.  The  line  drawing  of  the  author. An  uglv  rendering. Far less  attractive  than  the  photograph  of the  same  man  in  the  mag­ azine ad. And  yet  the Journal does not  use  photographs  of  the men  they  picture  in  their  editorial  columns.  And  so  this  ad  must do  the  same,  even  at  the  cost  of  harrowing  screams  of pain  from its  authors  (until  they  see  their  rovaltv  checks).\nThus,  what  has been  done  by  these  adaptations, is that a corny, old-fashioned, rather  ugly  advertisement  has  been  devel­ oped  for  this  specific  medium-which  has  about  twice  the  be­ lievability,  twice  the  pulling  power,  and  twice  the  staving  power of the same exact copy and illustration presented the massproduced  wav.\nIs  it  worth  the  extra  cost?  Yes. Should  it  be  done  for  each important  medium  in  turn?  Yes.\nWhy?  Because  in  so  doing,  you  are  tapping  the  ingrained trust  that  the  reader  has  for  each  medium  in  turn,  and  channel­ ing  at  least  part  of  it,  unconsciously,  onto  vour  product.\nThis,  then,  is  the  first  method  of borrowing  this  built-in  be­ lievability: adopting format.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1910",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 199,
+            "bbox": {
+              "l": 172.8,
+              "t": 296.95298291015627,
+              "r": 484.4642999999999,
+              "b": 216.25298291015633,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              412
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1914",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 202,
+            "bbox": {
+              "l": 174.24,
+              "t": 676.1899829101563,
+              "r": 484.7111999999998,
+              "b": 612.4699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              276
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1915",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 202,
+            "bbox": {
+              "l": 173.52,
+              "t": 605.1499829101564,
+              "r": 482.84139,
+              "b": 555.1099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              236
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1916",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 202,
+            "bbox": {
+              "l": 172.08,
+              "t": 548.5099829101563,
+              "r": 484.0950599999999,
+              "b": 469.90998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              416
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1917",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 202,
+            "bbox": {
+              "l": 170.88,
+              "t": 463.5499829101563,
+              "r": 482.73567000000025,
+              "b": 386.14998291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              348
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1918",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 202,
+            "bbox": {
+              "l": 170.4,
+              "t": 378.58998291015627,
+              "r": 481.0905899999998,
+              "b": 356.6299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              105
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1919",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 202,
+            "bbox": {
+              "l": 169.92,
+              "t": 350.02998291015626,
+              "r": 481.00575000000015,
+              "b": 313.66998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              207
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1920",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 202,
+            "bbox": {
+              "l": 169.44,
+              "t": 308.02998291015626,
+              "r": 477.9863999999997,
+              "b": 286.06998291015634,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              101
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Let's  Look  at  a  Few  Examples"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

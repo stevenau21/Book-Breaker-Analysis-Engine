@@ -1,0 +1,203 @@
+{
+  "chunk_id": 105,
+  "text": "As  we  have  repeated  throughout  this  first  part  of  the  book, the  copy writer's  primary job  is  to  know his  market.  Many times, he  has  to  know  more  about  that  market  than  the  market  knows about  itself.\nBefore  MR,  he  did  this  mostly  by  personal  digging,  reading, talking-and guessing.  With  MR,  lie  has  some  pretty professional guessers working with him.  And they have the  equipment to prove their  guesses  far  more  easily  and  inexpensively  than  writing  a campaign  and  testing  it.\nThe  copy  writer  can  use MR  in  two  ways. It  can be a tremendous  source  of  information  to  him. Information about the  most  powerful  needs  and  desires  of his  market-desires  that may  be  hidden,  verbally  unacceptable,  or  completely  unknown. It  shows  him  the  strength  of  those  desires-their  drift  and  mo­ mentum-the  taboos  that  accompany  them,  and  limit  their  ex­ pression.  It  helps  him  locate  splits  in  his  market-gauge  their\npoints  of  difference-design  pinpoint  appeals  for  each  of  them. And  it  feeds  back  to  him  early  reactions  to  his  own  phraseol­ ogy-to  test  his  own  worry-points  in  the  ad-to  enable  him  to shift  emphasis-and  even  to  emerge  with  a completely new idea.\nAll  well  and  good.  But  a  motivation  research  finding  is  not a  headline,  nor  even  the  central  theme  of an  ad,  nor  will  it  ever be.  Like  any  other  fact,  it  is  a  direction.  First  it  tells  vou  where not  to  go,  to  avoid  wasting  your  time.  And  then  it  indicates  the general  area  of your  solution.\nBut  the  transformation  of  those  facts  into  an  idea,  and  the expression  of  that  idea  in  the  strongest  possible  form, still  re­ quires  as  much  creative  talent  as  any  other  starting  point.  The source  of  an  idea,  no  matter  how  profound,  is  still  only  the  be­ ginning.  The  copy  writer  has  to  take  it  from  there.\nThe  second  great  service  that  MR  can  perform  for  the  copy­ writer  is  that  of testing  his  own  hunches,  in  answering  the  ques­ tions  he  uncovers  in  dealing  with  his  market  over  a  period  of time.",
+  "enriched_text": "On  Motivation  Research  and  Its Relation  to  the  Copy  Writer\nAs  we  have  repeated  throughout  this  first  part  of  the  book, the  copy writer's  primary job  is  to  know his  market.  Many times, he  has  to  know  more  about  that  market  than  the  market  knows about  itself.\nBefore  MR,  he  did  this  mostly  by  personal  digging,  reading, talking-and guessing.  With  MR,  lie  has  some  pretty professional guessers working with him.  And they have the  equipment to prove their  guesses  far  more  easily  and  inexpensively  than  writing  a campaign  and  testing  it.\nThe  copy  writer  can  use MR  in  two  ways. It  can be a tremendous  source  of  information  to  him. Information about the  most  powerful  needs  and  desires  of his  market-desires  that may  be  hidden,  verbally  unacceptable,  or  completely  unknown. It  shows  him  the  strength  of  those  desires-their  drift  and  mo­ mentum-the  taboos  that  accompany  them,  and  limit  their  ex­ pression.  It  helps  him  locate  splits  in  his  market-gauge  their\npoints  of  difference-design  pinpoint  appeals  for  each  of  them. And  it  feeds  back  to  him  early  reactions  to  his  own  phraseol­ ogy-to  test  his  own  worry-points  in  the  ad-to  enable  him  to shift  emphasis-and  even  to  emerge  with  a completely new idea.\nAll  well  and  good.  But  a  motivation  research  finding  is  not a  headline,  nor  even  the  central  theme  of an  ad,  nor  will  it  ever be.  Like  any  other  fact,  it  is  a  direction.  First  it  tells  vou  where not  to  go,  to  avoid  wasting  your  time.  And  then  it  indicates  the general  area  of your  solution.\nBut  the  transformation  of  those  facts  into  an  idea,  and  the expression  of  that  idea  in  the  strongest  possible  form, still  re­ quires  as  much  creative  talent  as  any  other  starting  point.  The source  of  an  idea,  no  matter  how  profound,  is  still  only  the  be­ ginning.  The  copy  writer  has  to  take  it  from  there.\nThe  second  great  service  that  MR  can  perform  for  the  copy­ writer  is  that  of testing  his  own  hunches,  in  answering  the  ques­ tions  he  uncovers  in  dealing  with  his  market  over  a  period  of time.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/767",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 77,
+            "bbox": {
+              "l": 156.72,
+              "t": 420.5529829101563,
+              "r": 467.9868900000001,
+              "b": 365.5329829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              227
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/768",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 77,
+            "bbox": {
+              "l": 157.44,
+              "t": 361.51298291015627,
+              "r": 469.0597500000003,
+              "b": 294.0129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              304
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/769",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 77,
+            "bbox": {
+              "l": 158.4,
+              "t": 289.99298291015634,
+              "r": 470.4175800000004,
+              "b": 196.57298291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              474
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/772",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 78,
+            "bbox": {
+              "l": 153.6,
+              "t": 688.8729829101563,
+              "r": 465.2549699999999,
+              "b": 637.2129829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              281
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/773",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 78,
+            "bbox": {
+              "l": 152.64,
+              "t": 633.1929829101563,
+              "r": 464.7977399999998,
+              "b": 567.6129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              340
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/774",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 78,
+            "bbox": {
+              "l": 151.68,
+              "t": 560.9529829101564,
+              "r": 463.83861000000013,
+              "b": 495.3729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              356
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/775",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 78,
+            "bbox": {
+              "l": 150.96,
+              "t": 490.6329829101563,
+              "r": 462.41441999999984,
+              "b": 438.9729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              223
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "On  Motivation  Research  and  Its Relation  to  the  Copy  Writer"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

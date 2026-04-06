@@ -1,0 +1,125 @@
+{
+  "chunk_id": 246,
+  "text": "Now,  of  course,  comes  the  most  obvious  kind  of  believability  copy.  Your  proof:  your  statistics;  your  tests;  vour  testimonials: your  authorities;  vour  trends;  vour  documentation;  vour  seals  of approval;  your  awards  won.  Any  fact  at  all  that  vou  can  use,  any­ where  in  the  copy,  to  show  that  your  product  does  what  vou  saxit  does.\nThe  key  words  here  are anyichere  in your  copy. Because,  as I hax-e tried to shoxv  in the last  four  chapters, the  placement  of your  proof  is as important  to its overall effect as the content itself.\nI  can't  tell  you  anything  about  gathering  proof that  xour  oxxn research  department  doesn't  knoxv  a  hundred  times  better.  Or,  if you  have  no  research  department,  that  good  hard  digging  won't give  you.\nThere  are  no  special  rules  to  phrasing  proof-except,  perhaps,",
+  "enriched_text": "Verification-How  to  Offer  Authorities  and  Proof\nNow,  of  course,  comes  the  most  obvious  kind  of  believability  copy.  Your  proof:  your  statistics;  your  tests;  vour  testimonials: your  authorities;  vour  trends;  vour  documentation;  vour  seals  of approval;  your  awards  won.  Any  fact  at  all  that  vou  can  use,  any­ where  in  the  copy,  to  show  that  your  product  does  what  vou  saxit  does.\nThe  key  words  here  are anyichere  in your  copy. Because,  as I hax-e tried to shoxv  in the last  four  chapters, the  placement  of your  proof  is as important  to its overall effect as the content itself.\nI  can't  tell  you  anything  about  gathering  proof that  xour  oxxn research  department  doesn't  knoxv  a  hundred  times  better.  Or,  if you  have  no  research  department,  that  good  hard  digging  won't give  you.\nThere  are  no  special  rules  to  phrasing  proof-except,  perhaps,",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1982",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 208,
+            "bbox": {
+              "l": 158.16,
+              "t": 386.2699829101563,
+              "r": 470.09583000000015,
+              "b": 308.8699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              379
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1983",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 208,
+            "bbox": {
+              "l": 157.44,
+              "t": 301.54998291015636,
+              "r": 468.89982000000003,
+              "b": 265.18998291015623,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              212
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1984",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 208,
+            "bbox": {
+              "l": 156.72,
+              "t": 259.06998291015634,
+              "r": 468.02576999999997,
+              "b": 209.02998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              227
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1985",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 208,
+            "bbox": {
+              "l": 178.56,
+              "t": 202.66998291015625,
+              "r": 467.3707199999997,
+              "b": 193.66998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              69
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Verification-How  to  Offer  Authorities  and  Proof"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

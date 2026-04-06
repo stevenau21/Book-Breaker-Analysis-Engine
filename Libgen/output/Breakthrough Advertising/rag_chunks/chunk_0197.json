@@ -1,0 +1,257 @@
+{
+  "chunk_id": 197,
+  "text": "Another  device  used  at  the  beginning  of  the  ad,  to  establish immediate, and deep, agreement  between the reader and the copy. Here,  instead  of  asking  questions  to  set  up  your  Yes-train, you  detail  symptoms  or  problems  that  are  your  prospect's  reasons for  desiring  your  product. Thus,  again,  your  reader  knows  that vou  are  talking  about him -that  vou  \"have  been  there  vourself\"and  therefore  that  your  recommendations  will  help  answer  these problems, his problems,  that  you  have  catalogued  so  well.\nFor  example,  in  this  ad  for  a  course  to  improve  the  prospect's child's  grades  in  school:\nLet  me  explain.  I  don't  care  whether  your  child  is  six years old  or  twenty-boy  or  girl-in  grade  school high school  or  college. It  makes  no  difference  how  badly  that child  is  doing  in  school  today-how difficult  it  is  for  him to  concentrate .  .  .  how  poor  his  memory  mav  be .  .  . howmuch  a  prisoner  he  is  of  crippling  mental  habits  .  .  . how terrified  he  mav  be  of  mathematics,  or  grammar,  or  social studi  es,  or  even  the  hardest  science  course.\nOf  course,  here-as  in  the  Inclusion-Question-vour  copv reader's If  vou  don't, the must  be accurate. You must  know  enough about the problems  to  make  every  word  you  write  ring  true. you'll shatter  your believability-net, and he'll simply'  turn page. So-before  you  write-research. Learn to know  vour  cus­\ntomer.  This  is  alwavs  the  essential  first  step,  in  anv  kind  of  copv\n3. Contradiction  of  Present  (False) Beliefs\nAgain, used  at  the  beginning  of  the  ad.  And  again  used  to prepare  a  foundation  for  strong  claim-statements  that  the  reader might  never  accept  raw. Here,  you  come  bluntly  out  and  say,  \"I know you  think  this  is  true;  but  I'm  going  to  show  YOU  it's  false.\" Best  used,  of course,  in  conjunction  with  strong  authority strong enough  to  contradict  present  (unpleasant) beliefs, and  get  away with  it. ad  for  cosmetics  invented  by  a  famous\nFor  example,  in an plastic  surgeon:",
+  "enriched_text": "2. Detailed  Identification\nAnother  device  used  at  the  beginning  of  the  ad,  to  establish immediate, and deep, agreement  between the reader and the copy. Here,  instead  of  asking  questions  to  set  up  your  Yes-train, you  detail  symptoms  or  problems  that  are  your  prospect's  reasons for  desiring  your  product. Thus,  again,  your  reader  knows  that vou  are  talking  about him -that  vou  \"have  been  there  vourself\"and  therefore  that  your  recommendations  will  help  answer  these problems, his problems,  that  you  have  catalogued  so  well.\nFor  example,  in  this  ad  for  a  course  to  improve  the  prospect's child's  grades  in  school:\nLet  me  explain.  I  don't  care  whether  your  child  is  six years old  or  twenty-boy  or  girl-in  grade  school high school  or  college. It  makes  no  difference  how  badly  that child  is  doing  in  school  today-how difficult  it  is  for  him to  concentrate .  .  .  how  poor  his  memory  mav  be .  .  . howmuch  a  prisoner  he  is  of  crippling  mental  habits  .  .  . how terrified  he  mav  be  of  mathematics,  or  grammar,  or  social studi  es,  or  even  the  hardest  science  course.\nOf  course,  here-as  in  the  Inclusion-Question-vour  copv reader's If  vou  don't, the must  be accurate. You must  know  enough about the problems  to  make  every  word  you  write  ring  true. you'll shatter  your believability-net, and he'll simply'  turn page. So-before  you  write-research. Learn to know  vour  cus­\ntomer.  This  is  alwavs  the  essential  first  step,  in  anv  kind  of  copv\n3. Contradiction  of  Present  (False) Beliefs\nAgain, used  at  the  beginning  of  the  ad.  And  again  used  to prepare  a  foundation  for  strong  claim-statements  that  the  reader might  never  accept  raw. Here,  you  come  bluntly  out  and  say,  \"I know you  think  this  is  true;  but  I'm  going  to  show  YOU  it's  false.\" Best  used,  of course,  in  conjunction  with  strong  authority strong enough  to  contradict  present  (unpleasant) beliefs, and  get  away with  it. ad  for  cosmetics  invented  by  a  famous\nFor  example,  in an plastic  surgeon:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1483",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 159,
+            "bbox": {
+              "l": 157.68,
+              "t": 311.6299829101563,
+              "r": 469.5738599999998,
+              "b": 205.18998291015635,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              554
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1485",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 160,
+            "bbox": {
+              "l": 157.44,
+              "t": 686.9899829101563,
+              "r": 468.6657599999999,
+              "b": 665.2699829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              102
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1486",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 160,
+            "bbox": {
+              "l": 179.76,
+              "t": 646.6699829101564,
+              "r": 444.20243999999997,
+              "b": 553.6699829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              514
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1487",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 160,
+            "bbox": {
+              "l": 177.36,
+              "t": 534.1099829101563,
+              "r": 466.7360099999994,
+              "b": 484.78998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              89
+            ]
+          },
+          {
+            "page_no": 160,
+            "bbox": {
+              "l": 154.08,
+              "t": 520.6699829101564,
+              "r": 462.86582999999933,
+              "b": 454.3099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              90,
+              326
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1488",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 160,
+            "bbox": {
+              "l": 153.84,
+              "t": 449.3899829101563,
+              "r": 463.37735999999995,
+              "b": 440.3899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              79
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1489",
+        "parent": {
+          "cref": "#/groups/47"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 160,
+            "bbox": {
+              "l": 241.92,
+              "t": 414.34998291015626,
+              "r": 464.35122,
+              "b": 405.34998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              46
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1490",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 160,
+            "bbox": {
+              "l": 151.92,
+              "t": 392.5099829101563,
+              "r": 464.3247000000001,
+              "b": 312.7099829101562,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              436
+            ]
+          },
+          {
+            "page_no": 160,
+            "bbox": {
+              "l": 151.2,
+              "t": 308.02998291015626,
+              "r": 462.42080999999996,
+              "b": 284.14998291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              437,
+              490
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1491",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 160,
+            "bbox": {
+              "l": 150.96,
+              "t": 293.14998291015627,
+              "r": 268.5530699999999,
+              "b": 271.90998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              38
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "2. Detailed  Identification"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

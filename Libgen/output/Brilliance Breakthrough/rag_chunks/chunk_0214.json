@@ -1,0 +1,47 @@
+{
+  "chunk_id": 214,
+  "text": "This  is  much  sharper  than  'Suddenly  I  kissed  her.  At first she was  simply  startled. Then  she  pulled  back  her  arm and slapped  me.'",
+  "enriched_text": "3. Parallel  Phrases,  Here's  an  example:\nThis  is  much  sharper  than  'Suddenly  I  kissed  her.  At first she was  simply  startled. Then  she  pulled  back  her  arm and slapped  me.'",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/4107",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 281,
+            "bbox": {
+              "l": 42.72806800000004,
+              "t": 149.64327158312494,
+              "r": 319.3843120000001,
+              "b": 109.5596107831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              146
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "3. Parallel  Phrases,  Here's  an  example:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "chunk_id": 37,
+  "text": "There  has  been  much  confusion  about  how  much  of  a  sell­ ing  job  your  headline  should  be  required  to  do. Actually,  your headline  does  not  need  to  sell  at  all. It  does  not  have  to  mention your  product.  It  does  not  even  have  to  mention  vour  main  ap­ peal.  To  demand  that  a  headline  should  do  any  of  these  is  to place  the  full  selling  burden  on  approximately  10%  to  20%  of the  total  physical  space  of your  ad .  .  . that  physical  space  taken up  by  the  headline  itself.\nYour  headline  has  only  one job -to  stop  your  prospect  and compel  him  to  read  the  second  sentence  of  your  ad. In  exactly the  same  way,  your  second  sentence  has  only  one  job-to  force him  to  read  the  third  sentence  of vour  ad.  And  the  third  sentence\n-and  every  additional sentence in your ad-has  exactly  the same  job.\nIt  is  simply  common  sense  that  the  more  of  vour  storv  vou can  force  your prospect  to  read,  the  more  thoroughly you  can  sell him.  To  attempt  to  do  the  same  selling  job  in  ten  words,  instead of  a  hundred,  or  a  thousand,  is  to  shoot  craps  with  vour  clients money.  You  might  as  well  bnv  only  enough  space  to  print  vour headline,  and  use  the  rest  of  the  budget  for  repeat  insertions.\nIt  is  the  copy  writer's  job  to  force  the  prospect  to  read  his client's full story-not  just a skimmed  version  of  it. Only  to prospects  actively  seeking  the  client's  specific  brand-name  prod­ uct,  and  in  a  case  where  you  can  offer  them  a  special  price  re­ duction,  can  your  headline  do  the  full  selling  job.  To  attempt  a complete  selling job  with  anv  other  kind  of  headline  is  simply  to admit  defeat.",
+  "enriched_text": "Your  Headline's  Real  Job\nThere  has  been  much  confusion  about  how  much  of  a  sell­ ing  job  your  headline  should  be  required  to  do. Actually,  your headline  does  not  need  to  sell  at  all. It  does  not  have  to  mention your  product.  It  does  not  even  have  to  mention  vour  main  ap­ peal.  To  demand  that  a  headline  should  do  any  of  these  is  to place  the  full  selling  burden  on  approximately  10%  to  20%  of the  total  physical  space  of your  ad .  .  . that  physical  space  taken up  by  the  headline  itself.\nYour  headline  has  only  one job -to  stop  your  prospect  and compel  him  to  read  the  second  sentence  of  your  ad. In  exactly the  same  way,  your  second  sentence  has  only  one  job-to  force him  to  read  the  third  sentence  of vour  ad.  And  the  third  sentence\n-and  every  additional sentence in your ad-has  exactly  the same  job.\nIt  is  simply  common  sense  that  the  more  of  vour  storv  vou can  force  your prospect  to  read,  the  more  thoroughly you  can  sell him.  To  attempt  to  do  the  same  selling  job  in  ten  words,  instead of  a  hundred,  or  a  thousand,  is  to  shoot  craps  with  vour  clients money.  You  might  as  well  bnv  only  enough  space  to  print  vour headline,  and  use  the  rest  of  the  budget  for  repeat  insertions.\nIt  is  the  copy  writer's  job  to  force  the  prospect  to  read  his client's full story-not  just a skimmed  version  of  it. Only  to prospects  actively  seeking  the  client's  specific  brand-name  prod­ uct,  and  in  a  case  where  you  can  offer  them  a  special  price  re­ duction,  can  your  headline  do  the  full  selling  job.  To  attempt  a complete  selling job  with  anv  other  kind  of  headline  is  simply  to admit  defeat.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/265",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 30,
+            "bbox": {
+              "l": 216.48,
+              "t": 350.2329829101563,
+              "r": 528.8678399999998,
+              "b": 241.21298291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              541
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/266",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 30,
+            "bbox": {
+              "l": 216.0,
+              "t": 236.95298291015627,
+              "r": 527.9064300000001,
+              "b": 184.57298291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              285
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/269",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 31,
+            "bbox": {
+              "l": 89.76,
+              "t": 675.6729829101563,
+              "r": 401.19419999999985,
+              "b": 651.6129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              72
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/270",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 31,
+            "bbox": {
+              "l": 90.72,
+              "t": 646.6329829101563,
+              "r": 402.09186000000017,
+              "b": 565.9329829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              443
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/271",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 31,
+            "bbox": {
+              "l": 90.72,
+              "t": 561.6729829101563,
+              "r": 402.19974000000036,
+              "b": 466.8129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              457
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Your  Headline's  Real  Job"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

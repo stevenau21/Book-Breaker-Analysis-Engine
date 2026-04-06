@@ -1,0 +1,47 @@
+{
+  "chunk_id": 108,
+  "text": "'We  must  be  able to detect, in  advance, the  Turning Point.  The  point  where  a  beneficial  process  becomes  suddenly  and  invisibly  harmful.'",
+  "enriched_text": "Expansion  of Normal  Sentence  Structure.\n'We  must  be  able to detect, in  advance, the  Turning Point.  The  point  where  a  beneficial  process  becomes  suddenly  and  invisibly  harmful.'",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2024",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 140,
+            "bbox": {
+              "l": 89.83222512000002,
+              "t": 233.18350558312517,
+              "r": 380.3778651199998,
+              "b": 190.71341458312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              152
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Expansion  of Normal  Sentence  Structure."
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

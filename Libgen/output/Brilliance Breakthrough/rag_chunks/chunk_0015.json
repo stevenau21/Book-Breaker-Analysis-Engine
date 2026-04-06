@@ -1,0 +1,295 @@
+{
+  "chunk_id": 15,
+  "text": "However,  when  you  say  a  Connecting  Word  alone,  you  see tirely  different  from  the  Picture  Words  we've  been  using.  Those Picture  Words  all  had  a  built-in  image  within  them.  You  could say  them alone (hit... yesterday... Harry), and  you  would automatically  see  a  picture. :\nno  picture  at all (a...and...in...  when...  if.  They  are  almost  invisible  words,  whose  main  purpose  is  to  connect  your Picture  Words  in  the  right  order.\nSo, when  you start to compose  your sentence, you  first choose  your  pictures.  And  then  you  choose-the  Connecting Words  that  link  up these pictures  in  the  most  easily  understood  order,\nLet's look at  some  of  these Connecting  Words  now.  And see  what  kinds  of  connections,  links, 'road  maps'  they  allow you  to  build  into  your  sentence  for  your  listener.\nSome  Connecting  Words  tell  your  listener  where  your  pictures  go  in  space.  For  example,  if  you  wanted  to  tell  where  you hit Harry, you  would  choose the Connecting  Words in and the, and  then  the  additional  Picture  Word  face.\nThere are,  fortunately,  many  Connecting  Words  for  space. Some of  them are: on... over... under... to... from... above... below...  etc.\nThis  would  allow  you to say, 'Yesterday  I  hit  Harry in the face.'  And  your  listener  would  know  exactly  where  your  blow had  landed.\nThen  there  are  the  Connecting  Words  that  tell  your  listener where  your  pictures  go in time. For example, you could add more  detail  to  your  sentence  about  Harry  by  choosing  the  Connecting  Words  and  then.  Put  in  a  few  more  pictures, and  you get  this: Yesterday  I  hit  Harry, and  then  I  hit  him  again.'\nThen  there  are  the  Connecting  Words  that  tell  your  listener how  your  pictures  relate  to  each  other  as  cause-and-effect.  For example,  to  give  the  cause  of  your  hitting  poor  old  Harry,  you might  choose  the  Connecting  Word because, and  go  on  from there like this: 'Because  I  could stand tt no longer, I  hit  Harry yesterday.'\nThere  are  also  many  other  Connecting  Words  for  time.  Some of  them  are:  before.  ..after...until...during...when  ...  ete.",
+  "enriched_text": "How  to  Put  These Two  Word-Parts  Together to  Write  a  Single  Sentence\nHowever,  when  you  say  a  Connecting  Word  alone,  you  see tirely  different  from  the  Picture  Words  we've  been  using.  Those Picture  Words  all  had  a  built-in  image  within  them.  You  could say  them alone (hit... yesterday... Harry), and  you  would automatically  see  a  picture. :\nno  picture  at all (a...and...in...  when...  if.  They  are  almost  invisible  words,  whose  main  purpose  is  to  connect  your Picture  Words  in  the  right  order.\nSo, when  you start to compose  your sentence, you  first choose  your  pictures.  And  then  you  choose-the  Connecting Words  that  link  up these pictures  in  the  most  easily  understood  order,\nLet's look at  some  of  these Connecting  Words  now.  And see  what  kinds  of  connections,  links, 'road  maps'  they  allow you  to  build  into  your  sentence  for  your  listener.\nSome  Connecting  Words  tell  your  listener  where  your  pictures  go  in  space.  For  example,  if  you  wanted  to  tell  where  you hit Harry, you  would  choose the Connecting  Words in and the, and  then  the  additional  Picture  Word  face.\nThere are,  fortunately,  many  Connecting  Words  for  space. Some of  them are: on... over... under... to... from... above... below...  etc.\nThis  would  allow  you to say, 'Yesterday  I  hit  Harry in the face.'  And  your  listener  would  know  exactly  where  your  blow had  landed.\nThen  there  are  the  Connecting  Words  that  tell  your  listener where  your  pictures  go in time. For example, you could add more  detail  to  your  sentence  about  Harry  by  choosing  the  Connecting  Words  and  then.  Put  in  a  few  more  pictures, and  you get  this: Yesterday  I  hit  Harry, and  then  I  hit  him  again.'\nThen  there  are  the  Connecting  Words  that  tell  your  listener how  your  pictures  relate  to  each  other  as  cause-and-effect.  For example,  to  give  the  cause  of  your  hitting  poor  old  Harry,  you might  choose  the  Connecting  Word because, and  go  on  from there like this: 'Because  I  could stand tt no longer, I  hit  Harry yesterday.'\nThere  are  also  many  other  Connecting  Words  for  time.  Some of  them  are:  before.  ..after...until...during...when  ...  ete.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/374",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 24,
+            "bbox": {
+              "l": 47.558459120000045,
+              "t": 163.23123462312458,
+              "r": 342.9247071200001,
+              "b": 149.3588115831247,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              63
+            ]
+          },
+          {
+            "page_no": 24,
+            "bbox": {
+              "l": 36.01147512000003,
+              "t": 219.53201326312467,
+              "r": 343.3935831200001,
+              "b": 163.03650358312473,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              64,
+              303
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/375",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 24,
+            "bbox": {
+              "l": 35.569223119999926,
+              "t": 148.85318358312463,
+              "r": 343.4100911199999,
+              "b": 108.31205158312457,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              172
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/376",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 24,
+            "bbox": {
+              "l": 35.57078711999999,
+              "t": 107.68214598312483,
+              "r": 343.90204311999986,
+              "b": 53.921527463124676,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              201
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/377",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 24,
+            "bbox": {
+              "l": 35.59815112000011,
+              "t": 53.02910598312428,
+              "r": 343.4434191200002,
+              "b": 12.032528703124854,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              187
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/380",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 25,
+            "bbox": {
+              "l": 78.88991600000006,
+              "t": 531.1081742831251,
+              "r": 383.77348600000005,
+              "b": 474.102643583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              251
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/381",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 25,
+            "bbox": {
+              "l": 78.43421799999997,
+              "t": 433.424805403125,
+              "r": 383.311128,
+              "b": 391.059021583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              142
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/382",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 25,
+            "bbox": {
+              "l": 76.98753,
+              "t": 475.426025023125,
+              "r": 384.26397999999995,
+              "b": 432.82134158312493,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              146
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/383",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 25,
+            "bbox": {
+              "l": 77.960234,
+              "t": 392.115258483125,
+              "r": 383.801174,
+              "b": 321.9427775831252,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              339
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/384",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 25,
+            "bbox": {
+              "l": 77.04000000000003,
+              "t": 294.7120424831252,
+              "r": 383.3528879999999,
+              "b": 210.106975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              361
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/385",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 25,
+            "bbox": {
+              "l": 77.98222599999995,
+              "t": 322.5271212831251,
+              "r": 382.86245399999996,
+              "b": 293.38479358312514,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              134
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How  to  Put  These Two  Word-Parts  Together to  Write  a  Single  Sentence"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

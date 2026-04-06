@@ -1,0 +1,411 @@
+{
+  "chunk_id": 64,
+  "text": "'Next, you  pick up the  small  wrench  marked  Number  16. Then  you  use this w ich  fo © tighten each  of  the  engine nuts, from  left  to right, int\nOr:\n'You  hold  your  dancing  partner  with  your  right  hand  firmly around  her  waist,  and  your  left  hand  firmly  in  her  right.  In  this way,  you  begin  to  lead  her  around  the  floor.'\nNotice also that  this  three-word  phrase, In this  way, condenses  the  entire  se ntenc e  in  front  of  it:  'You  hold  your  dancing partner  with  your right arm  firmly  aroun nd her waist  @ nd  your left hand firmly  in her  right. 'Aad by so  doing, it  allows  the  listener to put that entire  sentence into  this  motion: 'you \"be gin to lead er without  the  slightest  mental effort  on eT  nart .\n88 THE  BRILLIANCE  BREAKTHROUGH\nSo  you have  now  seen  two separate tasks that  these  condensing  Connectors  can  perform  for  you:\n2. To  carry  forward  that  entire  sentence  -  or  its  core  meaning  -  into the  next  sentence  for  you.\n2. 1, To  carry  forward  a  part  of  a  sentence.  And\nAnd, as  I  have  pointed  out  to  you  before {in  the  last  Harry example,  a  few  pages  back),  not  only  can  they  be  used  to  carry a  thought from one sentence to the next, but throughout  a whole  stream  of  sentences.\n'There  is  no  doubt  in  my  mind  that  this  is the  best  team  the Yankees  have  had  in  years.  They  have  not  only  been  completely rebuilt  in  the  past  five  years,  but  their  pitching  can't  be  matched anywhere  in  the  country  today.\nHere is an  example of this continuing  stream of  connections:\n'And  just  look  what  happened  to them  in their  first three games.  Both  Baltimore  and  Boston  only  managed  to  get  two hits  each  from  them  in  twenty-seven  innings.\nNow, this stream of  sentences is rich in insights for  you. Notice,  first of all, that the starting  image (the best team the Yankees  have  had  in  years)  is  carried  by  they, their,  them, they're, and  these  through  five  additional  sentences,  without  the  slightest  confusion.\n'And  they're  averaging  six  runs a  game  right  now.  Yes  Sir, brother,  these  are  the  Yankees  that  are  going  to  bring  the  pennant  back  to  New  York.'\nIn each  of  these  additional  sentences, more  information  is given  the  reader  about the best  team the Yankees have had  in years.  His  understanding  of  them  deepens  with  each  sentence.",
+  "enriched_text": "Or:\n'Next, you  pick up the  small  wrench  marked  Number  16. Then  you  use this w ich  fo © tighten each  of  the  engine nuts, from  left  to right, int\nOr:\n'You  hold  your  dancing  partner  with  your  right  hand  firmly around  her  waist,  and  your  left  hand  firmly  in  her  right.  In  this way,  you  begin  to  lead  her  around  the  floor.'\nNotice also that  this  three-word  phrase, In this  way, condenses  the  entire  se ntenc e  in  front  of  it:  'You  hold  your  dancing partner  with  your right arm  firmly  aroun nd her waist  @ nd  your left hand firmly  in her  right. 'Aad by so  doing, it  allows  the  listener to put that entire  sentence into  this  motion: 'you \"be gin to lead er without  the  slightest  mental effort  on eT  nart .\n88 THE  BRILLIANCE  BREAKTHROUGH\nSo  you have  now  seen  two separate tasks that  these  condensing  Connectors  can  perform  for  you:\n2. To  carry  forward  that  entire  sentence  -  or  its  core  meaning  -  into the  next  sentence  for  you.\n2. 1, To  carry  forward  a  part  of  a  sentence.  And\nAnd, as  I  have  pointed  out  to  you  before {in  the  last  Harry example,  a  few  pages  back),  not  only  can  they  be  used  to  carry a  thought from one sentence to the next, but throughout  a whole  stream  of  sentences.\n'There  is  no  doubt  in  my  mind  that  this  is the  best  team  the Yankees  have  had  in  years.  They  have  not  only  been  completely rebuilt  in  the  past  five  years,  but  their  pitching  can't  be  matched anywhere  in  the  country  today.\nHere is an  example of this continuing  stream of  connections:\n'And  just  look  what  happened  to them  in their  first three games.  Both  Baltimore  and  Boston  only  managed  to  get  two hits  each  from  them  in  twenty-seven  innings.\nNow, this stream of  sentences is rich in insights for  you. Notice,  first of all, that the starting  image (the best team the Yankees  have  had  in  years)  is  carried  by  they, their,  them, they're, and  these  through  five  additional  sentences,  without  the  slightest  confusion.\n'And  they're  averaging  six  runs a  game  right  now.  Yes  Sir, brother,  these  are  the  Yankees  that  are  going  to  bring  the  pennant  back  to  New  York.'\nIn each  of  these  additional  sentences, more  information  is given  the  reader  about the best  team the Yankees have had  in years.  His  understanding  of  them  deepens  with  each  sentence.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1290",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 88,
+            "bbox": {
+              "l": 0.9843221200002333,
+              "t": 200.31475558312508,
+              "r": 299.3980151200002,
+              "b": 159.54761958312486,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              153
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1291",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 88,
+            "bbox": {
+              "l": 11.797736120000287,
+              "t": 158.23401558312497,
+              "r": 26.28261312000028,
+              "b": 147.12216098312496,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1292",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 88,
+            "bbox": {
+              "l": 0.5401951200002963,
+              "t": 145.31328758312497,
+              "r": 299.17853612000016,
+              "b": 103.75363486312511,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              199
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1293",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 88,
+            "bbox": {
+              "l": 0.08131512000027676,
+              "t": 103.99287958312505,
+              "r": 298.7332281200003,
+              "b": 15.31707558312496,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              414
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1294",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 89,
+            "bbox": {
+              "l": 33.72000000000001,
+              "t": 589.079975583125,
+              "r": 396.0,
+              "b": 537.227975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              32
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1295",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 89,
+            "bbox": {
+              "l": 33.708668,
+              "t": 521.429684783125,
+              "r": 332.1773320000001,
+              "b": 492.34631458312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              104
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1296",
+        "parent": {
+          "cref": "#/groups/185"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 89,
+            "bbox": {
+              "l": 45.23237399999998,
+              "t": 480.60379550312496,
+              "r": 332.18188299999986,
+              "b": 452.02519458312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              112
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1297",
+        "parent": {
+          "cref": "#/groups/185"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 89,
+            "bbox": {
+              "l": 45.71194900000002,
+              "t": 493.336325423125,
+              "r": 263.536257,
+              "b": 478.90570858312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              53
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1298",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 89,
+            "bbox": {
+              "l": 33.70265999999985,
+              "t": 454.942161763125,
+              "r": 333.14491300000003,
+              "b": 397.0618415831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              234
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1299",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 89,
+            "bbox": {
+              "l": 33.71604899999968,
+              "t": 371.19219598312486,
+              "r": 333.62525999999974,
+              "b": 315.214243583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              258
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1300",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 89,
+            "bbox": {
+              "l": 29.155762999999826,
+              "t": 399.338152183125,
+              "r": 332.6646449999998,
+              "b": 369.6363925831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              63
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1301",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 89,
+            "bbox": {
+              "l": 34.18872199999958,
+              "t": 316.7156487831249,
+              "r": 333.1530319999997,
+              "b": 274.41034858312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              181
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1302",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 89,
+            "bbox": {
+              "l": 34.681794999999674,
+              "t": 235.53491378312515,
+              "r": 334.12257399999964,
+              "b": 165.20186258312526,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              292
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1303",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 89,
+            "bbox": {
+              "l": 34.203681999999645,
+              "t": 276.10744738312485,
+              "r": 333.1565159999997,
+              "b": 233.60677758312488,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              168
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1304",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 89,
+            "bbox": {
+              "l": 35.168587999999716,
+              "t": 168.39304641312532,
+              "r": 334.13039799999973,
+              "b": 124.15695658312512,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              199
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Or:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "chunk_id": 266,
+  "text": "- There  are  two  other  devices  we  should  discuss.  Both  of them help  tie  your  ad  together,  though  that's  not  their  primary  function.\n- The  first  is  Momentum.  How  to  draw your  reader  into  vour copy .  .  . keep  him  reading .  .  . making sure he  doesn't quit vou in the  middle.\nCopy's  first  job, of  course,  is  to  be  read. If  its  not  read, it can't  sell.  And  if you  take  some  time  to  make  your  points-to  in­ tensify  your  desire,  to  build  and  rebuild  vour  believability,  to  re­ inforce one claim with another-then  you'd  better  make darn sure that  you've  put  plentv  of momentum-builders into  vour  copv\nThere  are  two  types:\n1.  Actual  momentum  phrases;  and\n2.  Incomplete  statements, or  teasers, that  draw  the  reader further  into  the  copy  in  order  to  complete  them.\nThe  first  type, the  momentum-phrases, are time-honored. They  are used  in almost any  sort of  persuasive or  educational writing.  You  insert  them  in  your  copy primarily  in  your  transitionsentences, to keep interest from flagging, to indicate to vour reader  the general  type  of  material  that's going  to  follow.  They are  \"addy,\"  but  they  work.  Here  are  a  few  examples,  taken  from the  four  book  ads  we  looked  at  in  the  last  section:\n\"They  paid  up  to  $22.50  a  person  to  learn  priceless techniques like  these:\"\n\"You  can  learn  them  all,  in  your  own  home  next  week­ end,  without  risking  a  penny. Here's  how\"\n\"Here  is  the  information  you  will  find  in  this  hook.\" \"Let  me  explain.\" \"All  I  ask  from  you is  this.\" \"What  you  are  going  to  do, in  the  very  first  hour  that you  receive  the  book, is  this.\" \"And  yet it's  only  the  beginning.\" \"THEN  put this simple trick to work for  uou-that VERY SAME HOUR\" \"For example -\" \"Read  the  thrilling  answer  below.\" \". · . to start  with . . .\" \"Just  wait  till  you try  this.\"",
+  "enriched_text": "Momentum-How  to  Draw  Your  Reader  Deeper  and Deeper  Into  Your  Copy\n- There  are  two  other  devices  we  should  discuss.  Both  of them help  tie  your  ad  together,  though  that's  not  their  primary  function.\n- The  first  is  Momentum.  How  to  draw your  reader  into  vour copy .  .  . keep  him  reading .  .  . making sure he  doesn't quit vou in the  middle.\nCopy's  first  job, of  course,  is  to  be  read. If  its  not  read, it can't  sell.  And  if you  take  some  time  to  make  your  points-to  in­ tensify  your  desire,  to  build  and  rebuild  vour  believability,  to  re­ inforce one claim with another-then  you'd  better  make darn sure that  you've  put  plentv  of momentum-builders into  vour  copv\nThere  are  two  types:\n1.  Actual  momentum  phrases;  and\n2.  Incomplete  statements, or  teasers, that  draw  the  reader further  into  the  copy  in  order  to  complete  them.\nThe  first  type, the  momentum-phrases, are time-honored. They  are used  in almost any  sort of  persuasive or  educational writing.  You  insert  them  in  your  copy primarily  in  your  transitionsentences, to keep interest from flagging, to indicate to vour reader  the general  type  of  material  that's going  to  follow.  They are  \"addy,\"  but  they  work.  Here  are  a  few  examples,  taken  from the  four  book  ads  we  looked  at  in  the  last  section:\n\"They  paid  up  to  $22.50  a  person  to  learn  priceless techniques like  these:\"\n\"You  can  learn  them  all,  in  your  own  home  next  week­ end,  without  risking  a  penny. Here's  how\"\n\"Here  is  the  information  you  will  find  in  this  hook.\" \"Let  me  explain.\" \"All  I  ask  from  you is  this.\" \"What  you  are  going  to  do, in  the  very  first  hour  that you  receive  the  book, is  this.\" \"And  yet it's  only  the  beginning.\" \"THEN  put this simple trick to work for  uou-that VERY SAME HOUR\" \"For example -\" \"Read  the  thrilling  answer  below.\" \". · . to start  with . . .\" \"Just  wait  till  you try  this.\"",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2148",
+        "parent": {
+          "cref": "#/groups/67"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 227,
+            "bbox": {
+              "l": 169.68,
+              "t": 253.27298291015632,
+              "r": 481.0993500000002,
+              "b": 229.45298291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              147
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2149",
+        "parent": {
+          "cref": "#/groups/67"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 227,
+            "bbox": {
+              "l": 169.68,
+              "t": 225.43298291015628,
+              "r": 481.21718999999996,
+              "b": 187.69298291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              154
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2152",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 230,
+            "bbox": {
+              "l": 160.8,
+              "t": 678.8299829101563,
+              "r": 472.3755,
+              "b": 613.1899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              360
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2153",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 230,
+            "bbox": {
+              "l": 182.16,
+              "t": 609.4699829101563,
+              "r": 284.33691,
+              "b": 600.4699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              23
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2154",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 230,
+            "bbox": {
+              "l": 182.64,
+              "t": 594.8299829101563,
+              "r": 350.20640999999995,
+              "b": 585.8299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              35
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2155",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 230,
+            "bbox": {
+              "l": 159.36,
+              "t": 579.4699829101563,
+              "r": 470.65704000000034,
+              "b": 557.2699829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              121
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2156",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 230,
+            "bbox": {
+              "l": 157.2,
+              "t": 550.6699829101564,
+              "r": 469.9776299999996,
+              "b": 458.14998291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              472
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2157",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 230,
+            "bbox": {
+              "l": 180.48,
+              "t": 440.02998291015626,
+              "r": 443.70009000000033,
+              "b": 420.70998291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              85
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2158",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 230,
+            "bbox": {
+              "l": 180.0,
+              "t": 410.7499829101563,
+              "r": 440.7852600000002,
+              "b": 390.22998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              109
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2159",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 230,
+            "bbox": {
+              "l": 177.12,
+              "t": 380.2699829101563,
+              "r": 441.4159199999998,
+              "b": 189.3499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              443
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Momentum-How  to  Draw  Your  Reader  Deeper  and Deeper  Into  Your  Copy"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "chunk_id": 134,
+  "text": "In  Chapter  6,  you  learned  how  to  break  overlong  sentences down,  and  transform  them  into  shorter,  and  more  easily  understood  sentences  instead.\nSo,  in  these  two  chapters,  you  have  been  playing  the  vitally important  game  of  transformations.  Of  expanding  and  contracting  sentence  length.  Of  varying  both  the  size  and  style  of  your sentences  to  express  not  only  your  thought,  but  also  your  mood and  emphasis  and  feeling.\nIn  this  chapter,  you  have  learned  the  opposite  process.  You have  learned  how  to  take sentences  so  repetitious  and  short that  they  were  annoying  the  reader,  and  transform  them  into longer  sentences.  These  longer  sentences  add  variety  to  your discourse,  but  are  still  easily  understood  by  your  reader.\nFor  different  types  of  sentences  do  express  different  moods, and  different  feelings.  For  example,  a  series  of  short,  normal, one-part  sentences are direct, clipped,  commanding, even harsh.",
+  "enriched_text": "Exercises  and  Applications for  Chapter  7\nIn  Chapter  6,  you  learned  how  to  break  overlong  sentences down,  and  transform  them  into  shorter,  and  more  easily  understood  sentences  instead.\nSo,  in  these  two  chapters,  you  have  been  playing  the  vitally important  game  of  transformations.  Of  expanding  and  contracting  sentence  length.  Of  varying  both  the  size  and  style  of  your sentences  to  express  not  only  your  thought,  but  also  your  mood and  emphasis  and  feeling.\nIn  this  chapter,  you  have  learned  the  opposite  process.  You have  learned  how  to  take sentences  so  repetitious  and  short that  they  were  annoying  the  reader,  and  transform  them  into longer  sentences.  These  longer  sentences  add  variety  to  your discourse,  but  are  still  easily  understood  by  your  reader.\nFor  different  types  of  sentences  do  express  different  moods, and  different  feelings.  For  example,  a  series  of  short,  normal, one-part  sentences are direct, clipped,  commanding, even harsh.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2509",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 171,
+            "bbox": {
+              "l": 47.84271600000007,
+              "t": 502.240238383125,
+              "r": 360.02205600000025,
+              "b": 456.5857995831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              162
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2510",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 171,
+            "bbox": {
+              "l": 48.80346000000028,
+              "t": 389.3847987831252,
+              "r": 362.423172,
+              "b": 315.21770358312494,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              314
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2511",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 171,
+            "bbox": {
+              "l": 46.88350800000008,
+              "t": 459.74188438312507,
+              "r": 361.4638840000001,
+              "b": 386.02117958312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              341
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2512",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 171,
+            "bbox": {
+              "l": 49.761012000000306,
+              "t": 318.54083506312475,
+              "r": 362.90041600000035,
+              "b": 259.0533755831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              207
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Exercises  and  Applications for  Chapter  7"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

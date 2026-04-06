@@ -1,0 +1,217 @@
+{
+  "chunk_id": 95,
+  "text": "So  we  add  of  the  bucket.  And  get:\n126 THE  BRILLIANCE  BREAKTHROUGH\n'would  move  from  the  center  of  the  bucket  to  the  edge,\nAnd  now  our  reader  sees  a  complete  word-picture.  A  sharp one  after  another.'\nword-picture.  And  there  can  be  no misunderstanding.\n1. Separating  overcrowded word-pictures into smaller, and therefore  instantly  understandable, units.\nSo  that's  it.  A  complete  simplification  procedure.  Done  by:",
+  "enriched_text": "How  to  Write  Simply  So  That  Anyone  Can Understand  Your Most  Complicated  Thoughts\nSo  we  add  of  the  bucket.  And  get:\n126 THE  BRILLIANCE  BREAKTHROUGH\n'would  move  from  the  center  of  the  bucket  to  the  edge,\nAnd  now  our  reader  sees  a  complete  word-picture.  A  sharp one  after  another.'\nword-picture.  And  there  can  be  no misunderstanding.\n1. Separating  overcrowded word-pictures into smaller, and therefore  instantly  understandable, units.\nSo  that's  it.  A  complete  simplification  procedure.  Done  by:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1790",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 126,
+            "bbox": {
+              "l": 18.609423120000073,
+              "t": 43.04860758312475,
+              "r": 173.80946312000006,
+              "b": 27.423684543124637,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              40
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1791",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 52.908,
+              "t": 588.119975583125,
+              "r": 396.48,
+              "b": 544.427975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              33
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1792",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 65.143,
+              "t": 533.092739603125,
+              "r": 351.47775700000005,
+              "b": 511.786975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              64
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1793",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 65.18704100000011,
+              "t": 503.80942658312506,
+              "r": 352.4597000000001,
+              "b": 483.93600758312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              65
+            ]
+          },
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 53.385711000000086,
+              "t": 513.201061983125,
+              "r": 146.68626600000007,
+              "b": 497.375190583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              66,
+              87
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1794",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 53.63893700000018,
+              "t": 490.8478094031248,
+              "r": 319.09081600000013,
+              "b": 469.765327583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              56
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1795",
+        "parent": {
+          "cref": "#/groups/262"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 66.37663600000027,
+              "t": 463.96122638312505,
+              "r": 353.43034700000027,
+              "b": 429.4404985831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              103
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1796",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 66.13087600000023,
+              "t": 477.8600397031251,
+              "r": 351.9854860000002,
+              "b": 456.32499558312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              67
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How  to  Write  Simply  So  That  Anyone  Can Understand  Your Most  Complicated  Thoughts"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,385 @@
+{
+  "chunk_id": 77,
+  "text": "This  is  a  profound  limitation.  A  limitation  that  has  kept  every  other  animal  except  humans  under  the  control  of  nature, rather  than  the controller  of  nature.\nAs  we  have  seen  before,  the  human  mind  cannot  hold  too many  images  in  it  at  one  time.  It  cannot  hold  too  many  words. And  it  cannot  hold  too  many  thoughts  at  one  time.\nLanguage  is the tool humans  have  invented  to overcome this limitation. Language  first  allows  us  to convert  thoughts into words, and  therefore store  them.  And  language  then allows us  to  condense  these  thoughts,  and  thus  elaborate  them  into entire  discourses.\nWe  have  already  seen  the  first  step  in  this  process  of  condensation: The ability to take  an  image  from one sentence, and  carry  it  forward  in  a  single  word  in  the  next  sentence.\nAnd  these  logical and  progressive discourses  enable  us  to work  out  complicated  paths  of  action.  Actions  that  direct  nature, and  borrow  its  powers  for  our  purposes.\nBut there is also a  second  step that  J  want  you  to  become aware  of.  And  that  is  the  combination  of  the  process  of  definition  with  the  process  of  condensation.\nThis  is  the  basic  step  in  definition.  But  it  is  only  the  first  step.\nDefinition, as  we  have  seen,  is the process  of  explaining  a new  word  in  terms  of  old  words.  Thus  one  word,  which  is  new to  your  reader  in  terms  of  old  words,  is  identified  with  a  whole group  of  older  words,  all  of  which,  however,  are  already  familiar.\nWhat  you  have  done  when  you  have  defined  something  is this:  You  have  made  one  new  word  take  the  place  of many  old  ones. Thus,  you  have  condensed  many  old  words  into  one  new  one.\nThus  this  new  word  is  condensed  wisdom.  It  can  carry  an. en:\nAnd  this  new  word  is  now  available  to  your  reader,  to  carry the  whole  idea  it  contains  into  a  whole  series  of  new  sentences and  new  thoughts.\nHow  To  Link  Your  Sentences  Together 105\ntire complex  idea  around  in  it in as little as four letters.  You can  fit  that  newly  condensed  idea  into  a  whole  series  of  brandnew sentences  ~~  brand-new  relationships  -  brand-new ideas. And  you  can  make  that  idea  work  for  you  in  ways  that would  have  been  impossible  if  you  had  to  use all of  its  previous old  words  to  carry  it  along.\nLanguage  grows  that  way.  Wisdom  grows  that  way.  Civilization  grows  that  way.",
+  "enriched_text": "For  example:\nThis  is  a  profound  limitation.  A  limitation  that  has  kept  every  other  animal  except  humans  under  the  control  of  nature, rather  than  the controller  of  nature.\nAs  we  have  seen  before,  the  human  mind  cannot  hold  too many  images  in  it  at  one  time.  It  cannot  hold  too  many  words. And  it  cannot  hold  too  many  thoughts  at  one  time.\nLanguage  is the tool humans  have  invented  to overcome this limitation. Language  first  allows  us  to convert  thoughts into words, and  therefore store  them.  And  language  then allows us  to  condense  these  thoughts,  and  thus  elaborate  them  into entire  discourses.\nWe  have  already  seen  the  first  step  in  this  process  of  condensation: The ability to take  an  image  from one sentence, and  carry  it  forward  in  a  single  word  in  the  next  sentence.\nAnd  these  logical and  progressive discourses  enable  us  to work  out  complicated  paths  of  action.  Actions  that  direct  nature, and  borrow  its  powers  for  our  purposes.\nBut there is also a  second  step that  J  want  you  to  become aware  of.  And  that  is  the  combination  of  the  process  of  definition  with  the  process  of  condensation.\nThis  is  the  basic  step  in  definition.  But  it  is  only  the  first  step.\nDefinition, as  we  have  seen,  is the process  of  explaining  a new  word  in  terms  of  old  words.  Thus  one  word,  which  is  new to  your  reader  in  terms  of  old  words,  is  identified  with  a  whole group  of  older  words,  all  of  which,  however,  are  already  familiar.\nWhat  you  have  done  when  you  have  defined  something  is this:  You  have  made  one  new  word  take  the  place  of many  old  ones. Thus,  you  have  condensed  many  old  words  into  one  new  one.\nThus  this  new  word  is  condensed  wisdom.  It  can  carry  an. en:\nAnd  this  new  word  is  now  available  to  your  reader,  to  carry the  whole  idea  it  contains  into  a  whole  series  of  new  sentences and  new  thoughts.\nHow  To  Link  Your  Sentences  Together 105\ntire complex  idea  around  in  it in as little as four letters.  You can  fit  that  newly  condensed  idea  into  a  whole  series  of  brandnew sentences  ~~  brand-new  relationships  -  brand-new ideas. And  you  can  make  that  idea  work  for  you  in  ways  that would  have  been  impossible  if  you  had  to  use all of  its  previous old  words  to  carry  it  along.\nLanguage  grows  that  way.  Wisdom  grows  that  way.  Civilization  grows  that  way.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1502",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 105,
+            "bbox": {
+              "l": 49.34043300000001,
+              "t": 427.913198743125,
+              "r": 348.0518109999998,
+              "b": 379.75377458312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              180
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1503",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 105,
+            "bbox": {
+              "l": 48.39176200000002,
+              "t": 467.51126174312503,
+              "r": 347.5950090000001,
+              "b": 421.045889583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              197
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1504",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 105,
+            "bbox": {
+              "l": 49.80438099999997,
+              "t": 385.1770308631251,
+              "r": 349.0121529999999,
+              "b": 311.81546858312515,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              281
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1505",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 105,
+            "bbox": {
+              "l": 51.74025199999989,
+              "t": 277.84294338312486,
+              "r": 349.92199499999987,
+              "b": 229.95574458312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              201
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1506",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 105,
+            "bbox": {
+              "l": 50.77007899999998,
+              "t": 318.7008329631252,
+              "r": 349.690358,
+              "b": 271.00565258312514,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              184
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1507",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 105,
+            "bbox": {
+              "l": 52.15809099999996,
+              "t": 236.41677114312517,
+              "r": 350.86734599999977,
+              "b": 189.38698658312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              181
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1508",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 105,
+            "bbox": {
+              "l": 65.09619900000008,
+              "t": 128.5188905431251,
+              "r": 336.91067300000003,
+              "b": 108.24550458312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              81
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1509",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 105,
+            "bbox": {
+              "l": 53.131196000000024,
+              "t": 195.9947111431249,
+              "r": 352.05211299999996,
+              "b": 121.21258258312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              292
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1510",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 105,
+            "bbox": {
+              "l": 54.060863000000026,
+              "t": 114.37055134312487,
+              "r": 352.51075000000014,
+              "b": 67.20259658312489,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              208
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1511",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 105,
+            "bbox": {
+              "l": 66.52577699999992,
+              "t": 32.25765258312481,
+              "r": 353.44672299999996,
+              "b": 12.942449583124812,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              70
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1512",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 105,
+            "bbox": {
+              "l": 54.99048799999993,
+              "t": 74.17663806312476,
+              "r": 353.69998999999996,
+              "b": 26.63095858312488,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              165
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1513",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 106,
+            "bbox": {
+              "l": 14.479983120000004,
+              "t": 590.2799755831251,
+              "r": 358.63999512000004,
+              "b": 541.250374583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              44
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1514",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 106,
+            "bbox": {
+              "l": 13.536464120000032,
+              "t": 522.359975583125,
+              "r": 313.0904741200002,
+              "b": 440.458637063125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              380
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1515",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 106,
+            "bbox": {
+              "l": 13.079621120000168,
+              "t": 385.839265583125,
+              "r": 309.9968561200001,
+              "b": 358.90481358312496,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              87
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "For  example:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

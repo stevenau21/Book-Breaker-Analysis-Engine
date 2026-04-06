@@ -1,0 +1,541 @@
+{
+  "chunk_id": 95,
+  "text": "Nothing more  needed to be  said.  A vast  new  market-opened up  with  four  words.\nwas The  second  challenge  occurred  thirty  vears later. This the  cancer  scare  of  the  late Fifties,  which  continues  into  today It  resulted  in  four  reactions: First,  there  were  cigarette  holders, water  pipes,  ceramic  filters,  etc.-none  of which  succeeded  in  es­ tablishing a national market, since they represented  too  much inconvenience,  too  blatant  an  admission  that  the  purchaser  was worried  about  his  smoking.\nSecondly,  the  scare  produced  a  determined  effort  in  the  in­ dustry  itself  to  conduct  its  own  research, to  counteract  or  cor­ rect  such  claims.\nThird,  it  produced  a  temporary  drop  in  cigarette  sales.\n- And,  fourth,  it  opened  up  a  vast  new  market  for  an  already\nexisting  product-the filter  cigarette-aided  by  the industry  it­ self,  which  wisely  gambled  that  smokers  would  not  move  out  of cigarettes,  but  simply  into  a  different  kind  of  cigarette.\nFilter  cigarettes  had  always  existed,  as  a  small,  specialty  mar­ ket. But  now  they  were  expanded  into  a  mass  market. Millions of  new  prospects,  who  had  never  before  even  considered filter cigarettes,  now  sought  out  information  about  them,  asked  to  be told  which  one  to  buy  A  new  market  opened  up.  And  it  started to  retrace  the  same  Stages  of  Sophistication  as  its  parent  market had  passed  through  fifty  years before:\nFirst Stage:\n- \"KENT'S  MICRONITE  FILTER  TRAPS  TARS  BE­ FORE  THEY  REACH  YOUR  LIPS'\"\nSecond  Stage:\n\"20,000  FILTER  TRAPS  IN  VICEROY!\"\nThird  Stage:\n\"PARLIAMENT-THE  MOST  IMPORTANT V* INCH IN  SMOKING  TODAY-NO  FILTER  FEEDBACK!\"\nFourth  Stage:\n- \"TAREYTON-DUAL  FILTER  FOR  DOUBLE  THE PLEASURE!\"\n- And  the  Fifth  Stage-in  an  industry-wide  stroke  of  geniusright  back  to  the  flavor  again:\n- \"WINSTON  TASTES  GOOD  LIKE  A  CIGARETTE SHOULD!\"\n\"IT'S  WHAT'S  UP  FRONT  THAT  COUNTS!\"\n- \"L  &  M  HAS  FOUND  THE  SECRET  THAT  UN­ LOCKS  THE  FLAVOR!\"\nAnd so it goes.  In  industry after industry.  The  same  life  cycle for  each  market.  The  same  deadly  challenges.  The  same  willing­ ness  to  adapt  rather  than  perish.",
+  "enriched_text": "\"BLOW  SOME  MY  WAV.\"\nNothing more  needed to be  said.  A vast  new  market-opened up  with  four  words.\nwas The  second  challenge  occurred  thirty  vears later. This the  cancer  scare  of  the  late Fifties,  which  continues  into  today It  resulted  in  four  reactions: First,  there  were  cigarette  holders, water  pipes,  ceramic  filters,  etc.-none  of which  succeeded  in  es­ tablishing a national market, since they represented  too  much inconvenience,  too  blatant  an  admission  that  the  purchaser  was worried  about  his  smoking.\nSecondly,  the  scare  produced  a  determined  effort  in  the  in­ dustry  itself  to  conduct  its  own  research, to  counteract  or  cor­ rect  such  claims.\nThird,  it  produced  a  temporary  drop  in  cigarette  sales.\n- And,  fourth,  it  opened  up  a  vast  new  market  for  an  already\nexisting  product-the filter  cigarette-aided  by  the industry  it­ self,  which  wisely  gambled  that  smokers  would  not  move  out  of cigarettes,  but  simply  into  a  different  kind  of  cigarette.\nFilter  cigarettes  had  always  existed,  as  a  small,  specialty  mar­ ket. But  now  they  were  expanded  into  a  mass  market. Millions of  new  prospects,  who  had  never  before  even  considered filter cigarettes,  now  sought  out  information  about  them,  asked  to  be told  which  one  to  buy  A  new  market  opened  up.  And  it  started to  retrace  the  same  Stages  of  Sophistication  as  its  parent  market had  passed  through  fifty  years before:\nFirst Stage:\n- \"KENT'S  MICRONITE  FILTER  TRAPS  TARS  BE­ FORE  THEY  REACH  YOUR  LIPS'\"\nSecond  Stage:\n\"20,000  FILTER  TRAPS  IN  VICEROY!\"\nThird  Stage:\n\"PARLIAMENT-THE  MOST  IMPORTANT V* INCH IN  SMOKING  TODAY-NO  FILTER  FEEDBACK!\"\nFourth  Stage:\n- \"TAREYTON-DUAL  FILTER  FOR  DOUBLE  THE PLEASURE!\"\n- And  the  Fifth  Stage-in  an  industry-wide  stroke  of  geniusright  back  to  the  flavor  again:\n- \"WINSTON  TASTES  GOOD  LIKE  A  CIGARETTE SHOULD!\"\n\"IT'S  WHAT'S  UP  FRONT  THAT  COUNTS!\"\n- \"L  &  M  HAS  FOUND  THE  SECRET  THAT  UN­ LOCKS  THE  FLAVOR!\"\nAnd so it goes.  In  industry after industry.  The  same  life  cycle for  each  market.  The  same  deadly  challenges.  The  same  willing­ ness  to  adapt  rather  than  perish.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/638",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 64,
+            "bbox": {
+              "l": 162.72,
+              "t": 404.5099829101563,
+              "r": 473.8065900000002,
+              "b": 383.2699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              84
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/639",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 64,
+            "bbox": {
+              "l": 160.32,
+              "t": 363.9499829101563,
+              "r": 472.52964000000003,
+              "b": 272.8699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              452
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/640",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 64,
+            "bbox": {
+              "l": 159.84,
+              "t": 264.82998291015633,
+              "r": 468.8658300000002,
+              "b": 230.38998291015628,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              162
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/641",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 64,
+            "bbox": {
+              "l": 181.44,
+              "t": 222.82998291015633,
+              "r": 448.6182300000002,
+              "b": 213.82998291015633,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              63
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/642",
+        "parent": {
+          "cref": "#/groups/14"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 64,
+            "bbox": {
+              "l": 180.96,
+              "t": 208.66998291015625,
+              "r": 470.5340100000002,
+              "b": 199.66998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              69
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/645",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 65,
+            "bbox": {
+              "l": 144.24,
+              "t": 687.7099829101563,
+              "r": 454.1024999999997,
+              "b": 650.3899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              207
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/646",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 65,
+            "bbox": {
+              "l": 144.48,
+              "t": 644.7499829101563,
+              "r": 456.29463000000004,
+              "b": 550.7899829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              476
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/647",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 65,
+            "bbox": {
+              "l": 167.52,
+              "t": 544.6699829101564,
+              "r": 224.3361,
+              "b": 535.6699829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/648",
+        "parent": {
+          "cref": "#/groups/15"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 65,
+            "bbox": {
+              "l": 180.48,
+              "t": 523.3099829101564,
+              "r": 419.42936999999995,
+              "b": 500.3899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              76
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/649",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 65,
+            "bbox": {
+              "l": 168.24,
+              "t": 485.14998291015627,
+              "r": 236.81631000000004,
+              "b": 476.14998291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/650",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 65,
+            "bbox": {
+              "l": 207.36,
+              "t": 463.3099829101563,
+              "r": 396.2292300000001,
+              "b": 454.3099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              37
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/651",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 65,
+            "bbox": {
+              "l": 168.72,
+              "t": 439.5499829101563,
+              "r": 229.85645999999997,
+              "b": 430.5499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/652",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 65,
+            "bbox": {
+              "l": 176.16,
+              "t": 417.9499829101563,
+              "r": 429.87422999999995,
+              "b": 394.3099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              82
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/653",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 65,
+            "bbox": {
+              "l": 170.4,
+              "t": 379.3099829101563,
+              "r": 237.05669999999995,
+              "b": 370.3099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/654",
+        "parent": {
+          "cref": "#/groups/16"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 65,
+            "bbox": {
+              "l": 180.72,
+              "t": 357.22998291015625,
+              "r": 427.0240800000003,
+              "b": 334.3099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              51
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/655",
+        "parent": {
+          "cref": "#/groups/16"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 65,
+            "bbox": {
+              "l": 149.04,
+              "t": 320.7499829101563,
+              "r": 459.8255099999993,
+              "b": 296.6299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              100
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/656",
+        "parent": {
+          "cref": "#/groups/16"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 65,
+            "bbox": {
+              "l": 183.36,
+              "t": 283.54998291015636,
+              "r": 425.33976000000047,
+              "b": 260.14998291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              51
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/657",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 65,
+            "bbox": {
+              "l": 197.52,
+              "t": 248.02998291015626,
+              "r": 412.30743000000007,
+              "b": 239.02998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              40
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/658",
+        "parent": {
+          "cref": "#/groups/17"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 65,
+            "bbox": {
+              "l": 186.72,
+              "t": 220.18998291015635,
+              "r": 420.38574000000017,
+              "b": 196.78998291015637,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              65
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/661",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 66,
+            "bbox": {
+              "l": 178.32,
+              "t": 691.9929829101563,
+              "r": 490.2348000000002,
+              "b": 655.2129829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              180
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "\"BLOW  SOME  MY  WAV.\""
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,609 @@
+{
+  "chunk_id": 137,
+  "text": "And  not  one  part  of  that  sequence  is  out  of  order.  One  ac- tion  directly  follows  another,  as  though  it  were  timed  by  a  stopwatch.\nIn fact, image  after  image in the sentence reinforces that sense  of  time  passing.  For  example:\n- '...as  Macomber  watched,  the  buffalo  got  bigger  and  big-\n- ger...'\n- '., and  then...  they  drew  up  close  and  he  could  see  the plunging  hugeness  of  the  bull.  .  .'\n- .  and  then  he  was  shooting  at  the  bull  as  he  moved  away,\nSo passing  time  -  film-strip time  -  is the structure that\n- hearing  the  bullets  whunk  into  him...'\nglues  together  all  these  words,  without  their  falling  out  of  order  and  confusing  the  reader.\nBut  Hemingway  doesn't  depend  merely  on  this  time  structure  alone.  He  reinforces  it  constantly  with  time  Connectors.\nAnd  here's  where  our  analysis  of  simplicity-in-great-length begins. Now  you  enter  into  the  picture.  Your  first  question  is this:\n1. What  is  the  time  Connector  Hemingway  uses  most  often  to  tie  his  images  together  in  this  sentence?  a\n2. How  many  times  does he use and  in this  sentence?\n3. Sothere  are  fifteenand  Connectors  in  this  one  sentence. And, of  course, shows  time  passing.  But  there  is  a  more emphatic  Connector  that  also shows  time  passing, and Hemingway uses  it  here  too.  Itis  a  combination  ofand  and t. :\n4. How  many  times  does  Hemingway  use  this and then\n5. Connector  in  this  sentence?\n5. So  there  are  thirteen  straight  and's,  and  two  and  then's. But  there  are  also  other  time  Connectors  here:  until... as... while...  when  ...and  still.\nAil  in  all,  how many  of  these  other  time  Connectors  are there  in  this  sentence?\nSo  now  we  have  thirteen  ands,  two  and  thens,  and  nine  other time Connectors.  Twenty-four  Connectors  in  all, in a single sentence.\nSo, in  summary, Hemingway  used  two  devices  to  tie  together  this  huge  sentence.  The  first  is  film-strip  time.  And  the second  is  a  liberal  sprinkling  of  Connectors.\nAnd,  in  addition, as in all of  his  writing, there  is  the  utter simplicity  of  each image  as  it  takes its place  in  this  time-sequence.",
+  "enriched_text": "Like  this:\nAnd  not  one  part  of  that  sequence  is  out  of  order.  One  ac- tion  directly  follows  another,  as  though  it  were  timed  by  a  stopwatch.\nIn fact, image  after  image in the sentence reinforces that sense  of  time  passing.  For  example:\n- '...as  Macomber  watched,  the  buffalo  got  bigger  and  big-\n- ger...'\n- '., and  then...  they  drew  up  close  and  he  could  see  the plunging  hugeness  of  the  bull.  .  .'\n- .  and  then  he  was  shooting  at  the  bull  as  he  moved  away,\nSo passing  time  -  film-strip time  -  is the structure that\n- hearing  the  bullets  whunk  into  him...'\nglues  together  all  these  words,  without  their  falling  out  of  order  and  confusing  the  reader.\nBut  Hemingway  doesn't  depend  merely  on  this  time  structure  alone.  He  reinforces  it  constantly  with  time  Connectors.\nAnd  here's  where  our  analysis  of  simplicity-in-great-length begins. Now  you  enter  into  the  picture.  Your  first  question  is this:\n1. What  is  the  time  Connector  Hemingway  uses  most  often  to  tie  his  images  together  in  this  sentence?  a\n2. How  many  times  does he use and  in this  sentence?\n3. Sothere  are  fifteenand  Connectors  in  this  one  sentence. And, of  course, shows  time  passing.  But  there  is  a  more emphatic  Connector  that  also shows  time  passing, and Hemingway uses  it  here  too.  Itis  a  combination  ofand  and t. :\n4. How  many  times  does  Hemingway  use  this and then\n5. Connector  in  this  sentence?\n5. So  there  are  thirteen  straight  and's,  and  two  and  then's. But  there  are  also  other  time  Connectors  here:  until... as... while...  when  ...and  still.\nAil  in  all,  how many  of  these  other  time  Connectors  are there  in  this  sentence?\nSo  now  we  have  thirteen  ands,  two  and  thens,  and  nine  other time Connectors.  Twenty-four  Connectors  in  all, in a single sentence.\nSo, in  summary, Hemingway  used  two  devices  to  tie  together  this  huge  sentence.  The  first  is  film-strip  time.  And  the second  is  a  liberal  sprinkling  of  Connectors.\nAnd,  in  addition, as in all of  his  writing, there  is  the  utter simplicity  of  each image  as  it  takes its place  in  this  time-sequence.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2549",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 174,
+            "bbox": {
+              "l": 73.99991711999999,
+              "t": 541.839975583125,
+              "r": 376.48403512000004,
+              "b": 527.012539343125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              70
+            ]
+          },
+          {
+            "page_no": 174,
+            "bbox": {
+              "l": 61.98849312000015,
+              "t": 527.925507583125,
+              "r": 376.4773511200002,
+              "b": 500.795312383125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              71,
+              152
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2550",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 174,
+            "bbox": {
+              "l": 61.97758512000012,
+              "t": 498.600559583125,
+              "r": 376.4609171200001,
+              "b": 471.4437363031251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              101
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2551",
+        "parent": {
+          "cref": "#/groups/321"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 174,
+            "bbox": {
+              "l": 73.97158112000014,
+              "t": 471.28160558312504,
+              "r": 375.4960671200001,
+              "b": 456.67793498312506,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              64
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2552",
+        "parent": {
+          "cref": "#/groups/321"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 174,
+            "bbox": {
+              "l": 61.48664712000009,
+              "t": 456.366011583125,
+              "r": 101.87871912000014,
+              "b": 444.1120915831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2553",
+        "parent": {
+          "cref": "#/groups/321"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 174,
+            "bbox": {
+              "l": 60.99683512000006,
+              "t": 442.720525583125,
+              "r": 375.96593112,
+              "b": 414.515608503125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              107
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2554",
+        "parent": {
+          "cref": "#/groups/321"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 174,
+            "bbox": {
+              "l": 91.71202712000003,
+              "t": 413.914101583125,
+              "r": 375.4773131200001,
+              "b": 399.536990503125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              68
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2555",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 174,
+            "bbox": {
+              "l": 72.98380912000003,
+              "t": 386.3224735831251,
+              "r": 375.94803112,
+              "b": 372.16618098312506,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              62
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2556",
+        "parent": {
+          "cref": "#/groups/322"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 174,
+            "bbox": {
+              "l": 60.98792712000004,
+              "t": 400.24794758312504,
+              "r": 267.23138712,
+              "b": 385.9549537431251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              43
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2557",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 174,
+            "bbox": {
+              "l": 60.97536711999997,
+              "t": 371.40799958312505,
+              "r": 375.93964912,
+              "b": 344.4656247031251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              106
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2558",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 174,
+            "bbox": {
+              "l": 60.484441119999936,
+              "t": 344.080919583125,
+              "r": 375.45405311999997,
+              "b": 315.90243646312507,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              131
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2559",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 174,
+            "bbox": {
+              "l": 59.989669119999924,
+              "t": 315.76083958312495,
+              "r": 375.92101711999993,
+              "b": 274.0671403831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              143
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2560",
+        "parent": {
+          "cref": "#/groups/323"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 174,
+            "bbox": {
+              "l": 72.46312311999993,
+              "t": 273.040519583125,
+              "r": 375.42732711999986,
+              "b": 244.55149558312496,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              119
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2561",
+        "parent": {
+          "cref": "#/groups/323"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 174,
+            "bbox": {
+              "l": 71.97318511999987,
+              "t": 244.719439583125,
+              "r": 375.4197751200001,
+              "b": 230.48825018312482,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              56
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2562",
+        "parent": {
+          "cref": "#/groups/323"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 174,
+            "bbox": {
+              "l": 72.07996212000002,
+              "t": 214.399975583125,
+              "r": 375.9710611199999,
+              "b": 146.28554658312515,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              257
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2563",
+        "parent": {
+          "cref": "#/groups/323"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 174,
+            "bbox": {
+              "l": 71.13383612000003,
+              "t": 145.36217458312518,
+              "r": 375.49627112000013,
+              "b": 130.76819838312525,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              56
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2564",
+        "parent": {
+          "cref": "#/groups/323"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 174,
+            "bbox": {
+              "l": 83.61776212000007,
+              "t": 128.96459358312518,
+              "r": 226.45214112000005,
+              "b": 117.50718938312531,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              30
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2565",
+        "parent": {
+          "cref": "#/groups/323"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 174,
+            "bbox": {
+              "l": 71.14087912000005,
+              "t": 117.04289858312518,
+              "r": 374.54264712000014,
+              "b": 75.28513316312558,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              170
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2566",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 174,
+            "bbox": {
+              "l": 94.67239612,
+              "t": 72.8089245831253,
+              "r": 375.50966612,
+              "b": 60.434507183125106,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              64
+            ]
+          },
+          {
+            "page_no": 174,
+            "bbox": {
+              "l": 83.15707912000005,
+              "t": 59.40534058312517,
+              "r": 198.63492011999992,
+              "b": 46.98201458312519,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              65,
+              91
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2567",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 174,
+            "bbox": {
+              "l": 71.16020812000002,
+              "t": 44.48320558312514,
+              "r": 375.9976511200001,
+              "b": 32.12778848312507,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              70
+            ]
+          },
+          {
+            "page_no": 174,
+            "bbox": {
+              "l": 58.63993012000004,
+              "t": 32.07997558312502,
+              "r": 375.5103551200002,
+              "b": 5.391015583125295,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              71,
+              144
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2570",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 175,
+            "bbox": {
+              "l": 41.74991000000004,
+              "t": 540.179495583125,
+              "r": 354.72336100000007,
+              "b": 500.023993583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              185
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2571",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 175,
+            "bbox": {
+              "l": 41.283031999999864,
+              "t": 497.71842258312506,
+              "r": 355.20947399999983,
+              "b": 456.8214805831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              147
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Like  this:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

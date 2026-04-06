@@ -1,0 +1,177 @@
+{
+  "chunk_id": 91,
+  "text": "But  perhaps  the  classic  example  of  an  industry  which  en­ countered  all  five  Stages  of Sophistication-and overcame  themis  the  Cigarette  Industry.  The  history  of  cigarette  advertising  is a  continuous  battle  against  competition,  against  physical  and  so­ cial  taboos,  even  against  the  very  success  of its  own  current  ad­ vertising;  which  saturates  and  exhausts  the  market  bv  the  weight of  its  combined  industry  expenditures,  and  constantly  demands new  approaches.\nLet's  briefly  examine  the  main  current  of cigarette  advertis­ ing first-the  progression  from  the  first  to  the  fifth  Stages  of Sophistication-and  then  discuss  some  of  the  side  problems  it encountered.\nIn  the  First  Stage  of  Sophistication,  when  the  market  was new,  cigarette  advertising  featured  taste,  enjoyment,  pleasure  in the  headline:\n\"I'D  WALK  A  MILE  FOR  A  CAMEL!\"\n\"CHESTERFIELD-THEY SATISFY!\"\nThis  raw  promise  of enjoyment  gradually  became  elaborated and  embellished  to  push  it  to  the  limits  of  believabilitv.  In  this Second  Stage,  since  you  cannot  measure  the  pleasure  a  cigarette gives you, the  promise-growth  took  the form of  broader  and broader  comparisons:",
+  "enriched_text": "Let's  Look  at  an  Industry  That  Went  Through All  Five  Stages  of  Sophistication\nBut  perhaps  the  classic  example  of  an  industry  which  en­ countered  all  five  Stages  of Sophistication-and overcame  themis  the  Cigarette  Industry.  The  history  of  cigarette  advertising  is a  continuous  battle  against  competition,  against  physical  and  so­ cial  taboos,  even  against  the  very  success  of its  own  current  ad­ vertising;  which  saturates  and  exhausts  the  market  bv  the  weight of  its  combined  industry  expenditures,  and  constantly  demands new  approaches.\nLet's  briefly  examine  the  main  current  of cigarette  advertis­ ing first-the  progression  from  the  first  to  the  fifth  Stages  of Sophistication-and  then  discuss  some  of  the  side  problems  it encountered.\nIn  the  First  Stage  of  Sophistication,  when  the  market  was new,  cigarette  advertising  featured  taste,  enjoyment,  pleasure  in the  headline:\n\"I'D  WALK  A  MILE  FOR  A  CAMEL!\"\n\"CHESTERFIELD-THEY SATISFY!\"\nThis  raw  promise  of enjoyment  gradually  became  elaborated and  embellished  to  push  it  to  the  limits  of  believabilitv.  In  this Second  Stage,  since  you  cannot  measure  the  pleasure  a  cigarette gives you, the  promise-growth  took  the form of  broader  and broader  comparisons:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/611",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 62,
+            "bbox": {
+              "l": 167.04,
+              "t": 642.8612829101563,
+              "r": 479.74240800000024,
+              "b": 535.4312829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              517
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/612",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 62,
+            "bbox": {
+              "l": 166.32,
+              "t": 529.8212829101564,
+              "r": 478.24399999999935,
+              "b": 478.79128291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              223
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/613",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 62,
+            "bbox": {
+              "l": 165.84,
+              "t": 473.1812829101563,
+              "r": 477.57908600000087,
+              "b": 436.3112829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              154
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/614",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 62,
+            "bbox": {
+              "l": 229.2,
+              "t": 420.50188291015627,
+              "r": 419.95033571999966,
+              "b": 411.77728291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              36
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/615",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 62,
+            "bbox": {
+              "l": 230.64,
+              "t": 398.9018829101563,
+              "r": 416.4421199999996,
+              "b": 390.1772829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              28
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/616",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 62,
+            "bbox": {
+              "l": 164.16,
+              "t": 375.0212829101563,
+              "r": 476.20798000000025,
+              "b": 310.31128291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              300
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Let's  Look  at  an  Industry  That  Went  Through All  Five  Stages  of  Sophistication"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

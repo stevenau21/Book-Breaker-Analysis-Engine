@@ -1,0 +1,99 @@
+{
+  "chunk_id": 78,
+  "text": "As  simple  as  this  evolution  looks,  it  produces  results.  It  pro­ vided  a  tremendous  lift  to  car  sales  in  the  1950s,  when  50  more horsepower  was  added  to  the  advertisements  everv  vear.  It  was climaxed  in  the  Chrysler  300-a  car  named  after  its  horsepower rating-and  pegged  just  at  the  limit  of  believability,  practicality, and  the  inevitable  public  reaction.\nFor  the  reaction will come.  Toward  the  end,  the  process disintegrates.  The  successful  claim  is  overworked;  enlargement piles  on  enlargement.  New competitors  enter the  field-each  try­ ing  to  promise  more.  Headlines  double  and  triple  in  size.  Words begin  to  lose  their  meaning-\"whiter-than-whites\"  appear.  The prospect  becomes  confused-then  skeptical.  Believability  is  shat­ tered; claims are automatically discounted 50% by their readers.  More  promise  is  poured  in  to  compensate.  The  govern-\nmerit  begins  to  investigate.  And  the  sales  curve  begins  to  turn down-down-down.",
+  "enriched_text": "\"WHO  EVER  HEARD  OF 17,000  BLOOMS FROM A SINGLE  PLANT?\"\nAs  simple  as  this  evolution  looks,  it  produces  results.  It  pro­ vided  a  tremendous  lift  to  car  sales  in  the  1950s,  when  50  more horsepower  was  added  to  the  advertisements  everv  vear.  It  was climaxed  in  the  Chrysler  300-a  car  named  after  its  horsepower rating-and  pegged  just  at  the  limit  of  believability,  practicality, and  the  inevitable  public  reaction.\nFor  the  reaction will come.  Toward  the  end,  the  process disintegrates.  The  successful  claim  is  overworked;  enlargement piles  on  enlargement.  New competitors  enter the  field-each  try­ ing  to  promise  more.  Headlines  double  and  triple  in  size.  Words begin  to  lose  their  meaning-\"whiter-than-whites\"  appear.  The prospect  becomes  confused-then  skeptical.  Believability  is  shat­ tered; claims are automatically discounted 50% by their readers.  More  promise  is  poured  in  to  compensate.  The  govern-\nmerit  begins  to  investigate.  And  the  sales  curve  begins  to  turn down-down-down.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/554",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 56,
+            "bbox": {
+              "l": 158.16,
+              "t": 389.1129829101563,
+              "r": 470.31830999999977,
+              "b": 309.61298291015623,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              407
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/555",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 56,
+            "bbox": {
+              "l": 156.96,
+              "t": 304.3929829101562,
+              "r": 469.6625400000003,
+              "b": 197.0529829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              540
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/558",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 57,
+            "bbox": {
+              "l": 141.36,
+              "t": 681.9129829101563,
+              "r": 452.29623000000026,
+              "b": 657.3729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              89
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "\"WHO  EVER  HEARD  OF 17,000  BLOOMS FROM A SINGLE  PLANT?\""
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

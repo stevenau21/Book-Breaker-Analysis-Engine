@@ -1,0 +1,47 @@
+{
+  "chunk_id": 85,
+  "text": "First  the  mechanism  is  brought  into  the  headline  to  establish a  point  of  difference-to  make  the  old  claims  fresh  and  believable again.  And  then-once  the  prospect  is  told  that  here  is  a  brandnew  chance  for  successthen the  claim  can  he restated  in  full, to make  sure  that  she realizes everything  she is getting. Like this:",
+  "enriched_text": "\"FIRST  WONDER  DRUG FOR  REDUCING!\"\nFirst  the  mechanism  is  brought  into  the  headline  to  establish a  point  of  difference-to  make  the  old  claims  fresh  and  believable again.  And  then-once  the  prospect  is  told  that  here  is  a  brandnew  chance  for  successthen the  claim  can  he restated  in  full, to make  sure  that  she realizes everything  she is getting. Like this:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/584",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 59,
+            "bbox": {
+              "l": 151.44,
+              "t": 403.5499829101563,
+              "r": 462.7098599999998,
+              "b": 337.90998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              362
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "\"FIRST  WONDER  DRUG FOR  REDUCING!\""
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

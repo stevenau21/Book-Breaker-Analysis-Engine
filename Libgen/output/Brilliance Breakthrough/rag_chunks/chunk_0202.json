@@ -1,0 +1,543 @@
+{
+  "chunk_id": 202,
+  "text": "This  forces  the  audience's  mind  to  unconsciously  stop his  epigram.  His  contrast-structure  is  based  on  the  change in  meaning  of  'anybody' from  positive to negative  ... from  promise  to  despair.  And  he  builds  his  implication  at the end of the sentence  by summarizing  the  first halfphrase,  'anybody  could  become  president,'  in  the  single word  'it.'\nat  the  word  'it'...  play  back  the  full  phrase  that  'it'  summarizes  . . .and,  inso  playing  back,  to  realize  that  Darrow is  now  using  'anybody'  to  mean  'any  old  dope' rather than  (as  we  first  assumed)  'any  person  of  great  promise.'\ntence  is this: '... now  I'm beginning  to believe it (that  any old  dope  can  become  president).'\nAnd  so  the total structure of  the last  part of this sen-\nAnother  beautiful  example  of  this  use  of  summary  words to gain  implication  is  the  following  little  gem:\n'Of  two  evils, choose  neither,'\n-  C.  Spurgeon\n-\nBuild  Implication  Into  Your  Sentences 265\nNotice  that  this  five-word  blockbuster  uses  both  implication devices  we  have  detailed  so far. It  uses  the  summary  word  'neither'  to  condense  the  earlier  phrase,  'two evils.'  And  it  uses  the  chop-off  device  by  dropping  off  the final-image-word,  'evil'  from  its  end. So  the  total  structure of  this  sentence  is  actually  this:\n'Of  two  evils, choose  neither (evil).'\n- 3, Give  an  outward  symptom,  to force  your  audience  to  arrive at  the  inward  disease.\nFor  example:\n-\n'Life  is  like  an  onion;  you  peel  off  one  layer  at  a time, and  sometimes  you  weep.'\n-  C.  Sandburg\nHere  we  have  a  three-part  sentence,  with  the  contrast occurring  between  the second  and third parts, ie., the implied  sadness  appears  as  a  surprise  only  in  the  last  word. And  it  appears, not  by  Sandburg  saying  that  life  is  'sad,' but  by  his  giving  us  the  prime  symptom  by  which  we  know someone  else  is  sad  -  weeping.\nSo  the  total  structure  of  the  last  part  of  that  sentence  is this: '... and  sometimes  you  weep (because  it  is  so  sad).'\n- 4, Switch  the  meaning  of  two  words in  your  epigram,  so  that their  meanings  at  the  end  are  different  than they were  at the beginning,",
+  "enriched_text": "Tools  that  Let  You Build  Implication into Your  Sentences\nThis  forces  the  audience's  mind  to  unconsciously  stop his  epigram.  His  contrast-structure  is  based  on  the  change in  meaning  of  'anybody' from  positive to negative  ... from  promise  to  despair.  And  he  builds  his  implication  at the end of the sentence  by summarizing  the  first halfphrase,  'anybody  could  become  president,'  in  the  single word  'it.'\nat  the  word  'it'...  play  back  the  full  phrase  that  'it'  summarizes  . . .and,  inso  playing  back,  to  realize  that  Darrow is  now  using  'anybody'  to  mean  'any  old  dope' rather than  (as  we  first  assumed)  'any  person  of  great  promise.'\ntence  is this: '... now  I'm beginning  to believe it (that  any old  dope  can  become  president).'\nAnd  so  the total structure of  the last  part of this sen-\nAnother  beautiful  example  of  this  use  of  summary  words to gain  implication  is  the  following  little  gem:\n'Of  two  evils, choose  neither,'\n-  C.  Spurgeon\n-\nBuild  Implication  Into  Your  Sentences 265\nNotice  that  this  five-word  blockbuster  uses  both  implication devices  we  have  detailed  so far. It  uses  the  summary  word  'neither'  to  condense  the  earlier  phrase,  'two evils.'  And  it  uses  the  chop-off  device  by  dropping  off  the final-image-word,  'evil'  from  its  end. So  the  total  structure of  this  sentence  is  actually  this:\n'Of  two  evils, choose  neither (evil).'\n- 3, Give  an  outward  symptom,  to force  your  audience  to  arrive at  the  inward  disease.\nFor  example:\n-\n'Life  is  like  an  onion;  you  peel  off  one  layer  at  a time, and  sometimes  you  weep.'\n-  C.  Sandburg\nHere  we  have  a  three-part  sentence,  with  the  contrast occurring  between  the second  and third parts, ie., the implied  sadness  appears  as  a  surprise  only  in  the  last  word. And  it  appears, not  by  Sandburg  saying  that  life  is  'sad,' but  by  his  giving  us  the  prime  symptom  by  which  we  know someone  else  is  sad  -  weeping.\nSo  the  total  structure  of  the  last  part  of  that  sentence  is this: '... and  sometimes  you  weep (because  it  is  so  sad).'\n- 4, Switch  the  meaning  of  two  words in  your  epigram,  so  that their  meanings  at  the  end  are  different  than they were  at the beginning,",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/3860",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 265,
+            "bbox": {
+              "l": 85.08879400000006,
+              "t": 182.156729583125,
+              "r": 347.7265220000001,
+              "b": 168.34532758312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              60
+            ]
+          },
+          {
+            "page_no": 265,
+            "bbox": {
+              "l": 73.08825200000007,
+              "t": 263.48552790312493,
+              "r": 347.74965800000007,
+              "b": 182.02985558312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              61,
+              384
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3861",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 265,
+            "bbox": {
+              "l": 73.54633799999996,
+              "t": 169.15978678312496,
+              "r": 348.4365940000001,
+              "b": 114.35013158312483,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              265
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3862",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 265,
+            "bbox": {
+              "l": 73.52804599999999,
+              "t": 102.72138734312523,
+              "r": 348.652116,
+              "b": 73.55042758312527,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              102
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3863",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 265,
+            "bbox": {
+              "l": 85.06041599999995,
+              "t": 115.382596783125,
+              "r": 347.93836,
+              "b": 100.90572958312487,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              60
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3864",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 265,
+            "bbox": {
+              "l": 85.52122199999998,
+              "t": 74.98195638312507,
+              "r": 348.4073720000001,
+              "b": 60.10602558312519,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              62
+            ]
+          },
+          {
+            "page_no": 265,
+            "bbox": {
+              "l": 73.50883399999998,
+              "t": 61.438548583125225,
+              "r": 295.591434,
+              "b": 46.43049758312509,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              63,
+              117
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3865",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 265,
+            "bbox": {
+              "l": 197.35031200000003,
+              "t": 44.662585583124724,
+              "r": 333.026928,
+              "b": 31.260937583125042,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              34
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3866",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 265,
+            "bbox": {
+              "l": 257.59126800000007,
+              "t": 29.530181183125364,
+              "r": 332.544296,
+              "b": 17.796849583125095,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3867",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 265,
+            "bbox": {
+              "l": 351.305,
+              "t": 390.7932005831251,
+              "r": 351.84506000000005,
+              "b": 378.7788005831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3868",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 266,
+            "bbox": {
+              "l": 10.603995120000004,
+              "t": 585.199975583125,
+              "r": 352.87997512000004,
+              "b": 535.067975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              45
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3869",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 266,
+            "bbox": {
+              "l": 31.262943120000077,
+              "t": 515.879975583125,
+              "r": 307.79825012,
+              "b": 435.17380858312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              366
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3870",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 266,
+            "bbox": {
+              "l": 127.27995612000001,
+              "t": 431.67997558312504,
+              "r": 290.76119511999997,
+              "b": 418.17664898312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              41
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3871",
+        "parent": {
+          "cref": "#/groups/450"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 266,
+            "bbox": {
+              "l": 19.735995120000013,
+              "t": 394.53598230312514,
+              "r": 307.76337912,
+              "b": 368.50303158312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              94
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3872",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 266,
+            "bbox": {
+              "l": 41.32386111999998,
+              "t": 367.2828065431253,
+              "r": 104.22919111999995,
+              "b": 355.058043583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3873",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 266,
+            "bbox": {
+              "l": 110.92425911999997,
+              "t": 367.51168558312503,
+              "r": 111.66828311999997,
+              "b": 355.498245583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3874",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 266,
+            "bbox": {
+              "l": 48.99553911999997,
+              "t": 350.74632158312505,
+              "r": 290.00071511999994,
+              "b": 325.307975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              96
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3875",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 266,
+            "bbox": {
+              "l": 212.47999512000004,
+              "t": 324.35997558312505,
+              "r": 289.7601151200001,
+              "b": 312.34797558312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3876",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 266,
+            "bbox": {
+              "l": 29.83999511999999,
+              "t": 308.559975583125,
+              "r": 306.8041951199999,
+              "b": 227.38497558312469,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              361
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3877",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 266,
+            "bbox": {
+              "l": 29.844995119999933,
+              "t": 226.17797558312463,
+              "r": 306.32511511999985,
+              "b": 200.02597558312465,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              136
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3878",
+        "parent": {
+          "cref": "#/groups/451"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 266,
+            "bbox": {
+              "l": 18.295995120000022,
+              "t": 179.97693558312506,
+              "r": 306.80001912000006,
+              "b": 140.26992558312514,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              149
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Tools  that  Let  You Build  Implication into Your  Sentences"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

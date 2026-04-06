@@ -1,0 +1,333 @@
+{
+  "chunk_id": 212,
+  "text": "'These  TOOLS  DON'T  help  you  build  implication  into your sentences, but they do give any  sentence more power  -  whether  it's  Information or  Impact.\nPull  out  and  throw  away. Or  pull  out  and  put  in later, when  they're  the  focus  of  interest.\n1. Scan  for  boredom. Don't  tell  your  reader  more  than he wants  to  hear  at  that  moment.  Don't  drift  away  from  your main  topic.  Don't  weigh  down  his  mind,  and  his  patience, with words  that block his image-creating, rather  than make  it  effortless  for  him.\n2. Echo  words. These  are  words  that  repeat  the  same  first letters,  such  as  'Spread  sunshine,  not  shadow,'  Three  of these words  begin  with  s, and  there  are  two  sh's  also  included within  them. .\n_\nThe technical term for  such echo wording  is alliteration. It is a  cousin  to  rhyming,  and can  be  thought  of  as first-sound  rhyming,  rather  than  last-sound  rhyming. But thyming  is  too  intrusive  to  use  in  prose  -  it  calls  toomuch attention to itself -  and  alliteration  doesn't.\nThese  echo  words  give  you  two  benefits. They  please your  reader's  inner  ear.  And  they  strengthen,  through  their echoes,  what  you  have  to  say.\n280\nRemember,  your  reader  not  only  sees,  but  hears,  what she reads of  yours. This is the way  she first learned to read,  and  she  unconsciously  continues  it  her  whole  life.\nTaste  the  sound  of  them  as  they  come  out.  Remember, you  have  several  words  available  for  each  picture  you  want to  convey.  Give  your  mind  two  search  commands  for  the way  you'll  string  them  together.\nUsing  alliteration, therefore, makes  your  writing  melodic. The  trick  of  doing  this  is  simple.  When  you  begin moving  in  your  head  from  your  image  to  your  sentence, say  the  words  before  you  write  them.\nFirst,  get  the  sharpest  image. Second,  get  the  strongest  echo. Since  you  have  such  a deep  pool  of  words available, the precise  word  that  will  fill both  commands  -  vision  and sound  - will  come  to  you  far  more  often  than  you  would expect. .",
+  "enriched_text": "Other  Sentence strenetheners\n'These  TOOLS  DON'T  help  you  build  implication  into your sentences, but they do give any  sentence more power  -  whether  it's  Information or  Impact.\nPull  out  and  throw  away. Or  pull  out  and  put  in later, when  they're  the  focus  of  interest.\n1. Scan  for  boredom. Don't  tell  your  reader  more  than he wants  to  hear  at  that  moment.  Don't  drift  away  from  your main  topic.  Don't  weigh  down  his  mind,  and  his  patience, with words  that block his image-creating, rather  than make  it  effortless  for  him.\n2. Echo  words. These  are  words  that  repeat  the  same  first letters,  such  as  'Spread  sunshine,  not  shadow,'  Three  of these words  begin  with  s, and  there  are  two  sh's  also  included within  them. .\n_\nThe technical term for  such echo wording  is alliteration. It is a  cousin  to  rhyming,  and can  be  thought  of  as first-sound  rhyming,  rather  than  last-sound  rhyming. But thyming  is  too  intrusive  to  use  in  prose  -  it  calls  toomuch attention to itself -  and  alliteration  doesn't.\nThese  echo  words  give  you  two  benefits. They  please your  reader's  inner  ear.  And  they  strengthen,  through  their echoes,  what  you  have  to  say.\n280\nRemember,  your  reader  not  only  sees,  but  hears,  what she reads of  yours. This is the way  she first learned to read,  and  she  unconsciously  continues  it  her  whole  life.\nTaste  the  sound  of  them  as  they  come  out.  Remember, you  have  several  words  available  for  each  picture  you  want to  convey.  Give  your  mind  two  search  commands  for  the way  you'll  string  them  together.\nUsing  alliteration, therefore, makes  your  writing  melodic. The  trick  of  doing  this  is  simple.  When  you  begin moving  in  your  head  from  your  image  to  your  sentence, say  the  words  before  you  write  them.\nFirst,  get  the  sharpest  image. Second,  get  the  strongest  echo. Since  you  have  such  a deep  pool  of  words available, the precise  word  that  will  fill both  commands  -  vision  and sound  - will  come  to  you  far  more  often  than  you  would expect. .",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/4090",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 280,
+            "bbox": {
+              "l": 4.643683120000016,
+              "t": 348.279975583125,
+              "r": 311.05239511999997,
+              "b": 303.0611468631251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              158
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4091",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 280,
+            "bbox": {
+              "l": 29.123395120000055,
+              "t": 237.01767558312486,
+              "r": 307.2158101199999,
+              "b": 206.21779058312478,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              104
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4092",
+        "parent": {
+          "cref": "#/groups/459"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 280,
+            "bbox": {
+              "l": 20.95969512000002,
+              "t": 303.959975583125,
+              "r": 309.6161201200001,
+              "b": 234.96644558312477,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              284
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4093",
+        "parent": {
+          "cref": "#/groups/459"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 280,
+            "bbox": {
+              "l": 17.599695120000025,
+              "t": 206.039975583125,
+              "r": 307.1887551199998,
+              "b": 150.798126583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              218
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4094",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 280,
+            "bbox": {
+              "l": 19.032095120000076,
+              "t": 138.33790058312496,
+              "r": 19.812395120000073,
+              "b": 126.31390058312502,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4095",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 280,
+            "bbox": {
+              "l": 25.747595120000128,
+              "t": 151.300150583125,
+              "r": 304.78142012000023,
+              "b": 80.35209558312522,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              303
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4096",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 280,
+            "bbox": {
+              "l": 23.827595120000087,
+              "t": 84.59797558312482,
+              "r": 302.88037512000005,
+              "b": 41.29415758312496,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              161
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4098",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 281,
+            "bbox": {
+              "l": 31.199818000000004,
+              "t": 583.759975583125,
+              "r": 395.99987999999996,
+              "b": 554.025975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4099",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 281,
+            "bbox": {
+              "l": 52.32617399999997,
+              "t": 533.399975583125,
+              "r": 328.5759999999999,
+              "b": 490.20960022312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              184
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4100",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 281,
+            "bbox": {
+              "l": 48.515100999999916,
+              "t": 438.86796558312506,
+              "r": 325.71210999999994,
+              "b": 383.1918445831252,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              228
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4101",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 281,
+            "bbox": {
+              "l": 50.42078299999995,
+              "t": 493.114334583125,
+              "r": 326.672259,
+              "b": 437.757946183125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              227
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4102",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 281,
+            "bbox": {
+              "l": 47.57393099999997,
+              "t": 383.61951658312506,
+              "r": 323.8291349999999,
+              "b": 315.25805690312524,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              271
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Other  Sentence strenetheners"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

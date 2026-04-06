@@ -1,0 +1,151 @@
+{
+  "chunk_id": 136,
+  "text": "9. And there's no need to neglect the Heaven-Or-Hell ap­ proach. Here the negative aspect to every promise-the problem that you are liberating your prospect  from forever-is painted in all its full  black  color. You irritate  the  wound, and  then you apply the salve that heals it.\nThus  you  derive  two  currents  of  motivation-repulsion  away from  the  former  problem  or  inadequate  product,  and  the  attrac­ tion  generated  by  your  own  product's  contrasting  solutions.\nThere  are  several  forms  in  which  vou  can  present  this  beforeand-after  picture. You  can  do  it  through narration  or  the testi­ monial.  You  can  do  it  by  using  the  \"pitch\"  technique  of  product ridicule. Or  you can simply  present straight description  of  the old  product  or  problem,  with  all  its  detailed  drawbacks,  and  then follow  it  directly  with  a  similar  description  of vour  new  solution in  a  perfectly  parallel  style,  item  by  item.  Here,  as  an  example, is  a  passage  from  an  ad  selling  a  new  kind  of  spark  plug:\n.  .  .  Someday,  if  you  ever  have  a  spare  moment,  lift one  of the  old-fashioned  spark  plugs  out  of vour  car!  Look at  the  bottom  of that  plug.  In  10  seconds,  vou'II  learn  more about  gas  waste  than  any  book  could  teach  vou  in  a  vear!\nIf that  plug  has  been  in  your  car  three  thousand  miles or  more,  then  what  you'll  see  on  the  bottom  of  that  plug",
+  "enriched_text": "Picture  the  Black  Side,  Too\n9. And there's no need to neglect the Heaven-Or-Hell ap­ proach. Here the negative aspect to every promise-the problem that you are liberating your prospect  from forever-is painted in all its full  black  color. You irritate  the  wound, and  then you apply the salve that heals it.\nThus  you  derive  two  currents  of  motivation-repulsion  away from  the  former  problem  or  inadequate  product,  and  the  attrac­ tion  generated  by  your  own  product's  contrasting  solutions.\nThere  are  several  forms  in  which  vou  can  present  this  beforeand-after  picture. You  can  do  it  through narration  or  the testi­ monial.  You  can  do  it  by  using  the  \"pitch\"  technique  of  product ridicule. Or  you can simply  present straight description  of  the old  product  or  problem,  with  all  its  detailed  drawbacks,  and  then follow  it  directly  with  a  similar  description  of vour  new  solution in  a  perfectly  parallel  style,  item  by  item.  Here,  as  an  example, is  a  passage  from  an  ad  selling  a  new  kind  of  spark  plug:\n.  .  .  Someday,  if  you  ever  have  a  spare  moment,  lift one  of the  old-fashioned  spark  plugs  out  of vour  car!  Look at  the  bottom  of that  plug.  In  10  seconds,  vou'II  learn  more about  gas  waste  than  any  book  could  teach  vou  in  a  vear!\nIf that  plug  has  been  in  your  car  three  thousand  miles or  more,  then  what  you'll  see  on  the  bottom  of  that  plug",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1003",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 106,
+            "bbox": {
+              "l": 154.32,
+              "t": 501.9499829101563,
+              "r": 466.31793,
+              "b": 438.22998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              283
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1004",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 106,
+            "bbox": {
+              "l": 154.08,
+              "t": 431.14998291015627,
+              "r": 465.73146000000037,
+              "b": 394.3099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              203
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1005",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 106,
+            "bbox": {
+              "l": 152.16,
+              "t": 388.66998291015625,
+              "r": 464.2115099999998,
+              "b": 281.02998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              583
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1006",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 106,
+            "bbox": {
+              "l": 175.44,
+              "t": 269.8699829101563,
+              "r": 439.4769299999999,
+              "b": 225.58998291015632,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              269
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1007",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 106,
+            "bbox": {
+              "l": 174.96,
+              "t": 222.82998291015633,
+              "r": 438.26238,
+              "b": 202.06998291015634,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              131
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Picture  the  Black  Side,  Too"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

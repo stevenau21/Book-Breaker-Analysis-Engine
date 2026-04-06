@@ -1,0 +1,177 @@
+{
+  "chunk_id": 88,
+  "text": "'The  Reverend  will  introduce  the  two  of  us.  There  will be  a  shy  meeting  and  a  short  bow  the  first  time.\nThen  a  second  meeting  in  the  church.\nThen  many  dates  in  the  church.\nThen, he'll  touch  my  hand.'\nThe  pattern  here: Start an action  sequence  in  the  first sentence.  Then  present  fragments  of  the  developing  se- quence  of  events  in  succeeding  sentences,  with  the  time- structure  as  the  Connector.  Try  to  lead  to  a  climax,  as  in  the last  sentence  above.\nWrite  your  own  version  here:",
+  "enriched_text": "12. Set-Apart  Sequence.  For  example:\n'The  Reverend  will  introduce  the  two  of  us.  There  will be  a  shy  meeting  and  a  short  bow  the  first  time.\nThen  a  second  meeting  in  the  church.\nThen  many  dates  in  the  church.\nThen, he'll  touch  my  hand.'\nThe  pattern  here: Start an action  sequence  in  the  first sentence.  Then  present  fragments  of  the  developing  se- quence  of  events  in  succeeding  sentences,  with  the  time- structure  as  the  Connector.  Try  to  lead  to  a  climax,  as  in  the last  sentence  above.\nWrite  your  own  version  here:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1674",
+        "parent": {
+          "cref": "#/groups/255"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 118,
+            "bbox": {
+              "l": 33.905418120000064,
+              "t": 377.425853583125,
+              "r": 312.1700321200001,
+              "b": 348.26480086312506,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              122
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1675",
+        "parent": {
+          "cref": "#/groups/255"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 118,
+            "bbox": {
+              "l": 44.93852912000003,
+              "t": 349.06733458312493,
+              "r": 230.06681212000004,
+              "b": 335.3770064231248,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              42
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1676",
+        "parent": {
+          "cref": "#/groups/255"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 118,
+            "bbox": {
+              "l": 44.93146312000002,
+              "t": 335.62872558312495,
+              "r": 199.8191691200001,
+              "b": 322.19908386312517,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              35
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1677",
+        "parent": {
+          "cref": "#/groups/255"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 118,
+            "bbox": {
+              "l": 44.44400212000004,
+              "t": 322.70945558312496,
+              "r": 182.29753312000005,
+              "b": 308.6821160531249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              30
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1678",
+        "parent": {
+          "cref": "#/groups/255"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 118,
+            "bbox": {
+              "l": 32.40940412000001,
+              "t": 309.267846583125,
+              "r": 310.69533811999986,
+              "b": 241.52501334312518,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              286
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1679",
+        "parent": {
+          "cref": "#/groups/255"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 118,
+            "bbox": {
+              "l": 43.44214112000002,
+              "t": 241.58949358312515,
+              "r": 186.09775611999999,
+              "b": 227.3505307431251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              32
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "12. Set-Apart  Sequence.  For  example:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

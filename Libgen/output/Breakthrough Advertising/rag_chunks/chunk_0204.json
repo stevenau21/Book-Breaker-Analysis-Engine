@@ -1,0 +1,151 @@
+{
+  "chunk_id": 204,
+  "text": "He  was  then  told  this  odor  must  be  eradicated-not  with  an ordinary  soap,  which  was  not  powerful  enough  to  do  the  job but  with  a  soap  with  the  odor-destroying  power  to  make  a  long­ shoreman  acceptable  at  a  society  ball. Lifebuov  was  this  superpowerful  soap.  And  the  overwhelming  proof-that  von  could  smell the  moment  you  opened  the  wrapperwas  the  strong medicinal odor built into every cake.\nThis  is  the  simplest,  and  often  the  most  effective  kind  of  re­ definition.  A  simple  concept-judo.  A  complete  reversal.  Turning a  liability  into  an asset,  with  a  single  idea.\nWherever you  can  use  this  flip-flop  method,  do  so.  But  most\nproblems  of redefinition  are  more  complicated,  and  demand  more complicated  means  of dealing  with  them-using  many  of the  de­ vices  we  have  just  examined  in  the  process  of  Gradualization.\nLet  us  now  turn  to  these  devices,  and  see  how  they  can  pre­ sent an entirelv  different  image of  the  product  to  the  prospect than  vou  would  have  imaginetl,  had  you  not  thought  them  through beforehand.",
+  "enriched_text": "How  to  Remove  Objections  to  Your  Product\nHe  was  then  told  this  odor  must  be  eradicated-not  with  an ordinary  soap,  which  was  not  powerful  enough  to  do  the  job but  with  a  soap  with  the  odor-destroying  power  to  make  a  long­ shoreman  acceptable  at  a  society  ball. Lifebuov  was  this  superpowerful  soap.  And  the  overwhelming  proof-that  von  could  smell the  moment  you  opened  the  wrapperwas  the  strong medicinal odor built into every cake.\nThis  is  the  simplest,  and  often  the  most  effective  kind  of  re­ definition.  A  simple  concept-judo.  A  complete  reversal.  Turning a  liability  into  an asset,  with  a  single  idea.\nWherever you  can  use  this  flip-flop  method,  do  so.  But  most\nproblems  of redefinition  are  more  complicated,  and  demand  more complicated  means  of dealing  with  them-using  many  of the  de­ vices  we  have  just  examined  in  the  process  of  Gradualization.\nLet  us  now  turn  to  these  devices,  and  see  how  they  can  pre­ sent an entirelv  different  image of  the  product  to  the  prospect than  vou  would  have  imaginetl,  had  you  not  thought  them  through beforehand.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1564",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 167,
+            "bbox": {
+              "l": 151.92,
+              "t": 345.22998291015625,
+              "r": 464.2842299999997,
+              "b": 253.42998291015624,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              444
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1565",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 167,
+            "bbox": {
+              "l": 151.44,
+              "t": 246.3499829101563,
+              "r": 462.7429499999998,
+              "b": 210.46998291015632,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              198
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1566",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 167,
+            "bbox": {
+              "l": 172.8,
+              "t": 204.1099829101563,
+              "r": 461.81168999999966,
+              "b": 195.1099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              68
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1569",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 168,
+            "bbox": {
+              "l": 153.84,
+              "t": 686.2699829101564,
+              "r": 464.76138000000003,
+              "b": 648.4699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              208
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1570",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 168,
+            "bbox": {
+              "l": 154.56,
+              "t": 643.0699829101563,
+              "r": 465.1768800000001,
+              "b": 590.8699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              228
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How  to  Remove  Objections  to  Your  Product"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

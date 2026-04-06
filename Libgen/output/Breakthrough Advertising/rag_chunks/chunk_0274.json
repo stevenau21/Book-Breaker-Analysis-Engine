@@ -1,0 +1,99 @@
+{
+  "chunk_id": 274,
+  "text": "And  don't  forget  Campbell's  book, Writing  Non-Fiction. Or those  by  Caples.  Young,  Glim  and  Bedell.  Or  the  motivation  re­ search  books  bv  Dichter  and  Martineau.  Or  the  great  book  on layout, Visual  Persuasion, bv  Baker.\nThen  there  are  the  books  on  American  society'  todav-bv Mills,  Riesman,  Fromm,  Kardiner  and  all  the  rest.  And  the  ar­ ticles  on  the  emerging  trends  in  the  media.  And  the  media  them­ selves.  And  of course-your primarv source-the  ads  themselves.\nKeep  reading.  Keep  analvzing.  Keep  writing.  Keep  looking for  the  new  idea-the  million  dollars  hidden  somewhere  in  that typewriter  of yours.  Always  shoot  for  the  moon-it's  one  of  the few  real  thrills  left  today!",
+  "enriched_text": "EPILOGUE A  COPY WRITER'S LIBRARY\nAnd  don't  forget  Campbell's  book, Writing  Non-Fiction. Or those  by  Caples.  Young,  Glim  and  Bedell.  Or  the  motivation  re­ search  books  bv  Dichter  and  Martineau.  Or  the  great  book  on layout, Visual  Persuasion, bv  Baker.\nThen  there  are  the  books  on  American  society'  todav-bv Mills,  Riesman,  Fromm,  Kardiner  and  all  the  rest.  And  the  ar­ ticles  on  the  emerging  trends  in  the  media.  And  the  media  them­ selves.  And  of course-your primarv source-the  ads  themselves.\nKeep  reading.  Keep  analvzing.  Keep  writing.  Keep  looking for  the  new  idea-the  million  dollars  hidden  somewhere  in  that typewriter  of yours.  Always  shoot  for  the  moon-it's  one  of  the few  real  thrills  left  today!",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2227",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 239,
+            "bbox": {
+              "l": 149.28,
+              "t": 387.1929829101563,
+              "r": 460.8138000000001,
+              "b": 335.5329829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              244
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2228",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 239,
+            "bbox": {
+              "l": 149.04,
+              "t": 330.5529829101563,
+              "r": 460.9919999999998,
+              "b": 278.8929829101562,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              275
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2229",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 239,
+            "bbox": {
+              "l": 149.04,
+              "t": 273.9129829101562,
+              "r": 460.85084999999947,
+              "b": 222.25298291015633,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              239
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "EPILOGUE A  COPY WRITER'S LIBRARY"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

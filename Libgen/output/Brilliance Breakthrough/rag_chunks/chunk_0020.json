@@ -1,0 +1,411 @@
+{
+  "chunk_id": 20,
+  "text": "'Tuts GROUP  of  exercises  is  the  longest  and  the  most  important  in  the  book.  The  reason  for  this  is  simple:  It  gives  you over  50  of  the  almost-invisible  Connecting  Words,  and  shows you  how  they  can  add  clarity  and  punch  to  everything you  say.\nThe  trouble  with  these  Connecting  Words,  of  course,  is  that they  don't  have  built-in  pictures  within  them.  Therefore,  they are  almost  invisible,  In  our  everyday  use  of  language,  we  usually  don't  even  see  them. .\nWhat  we  do  see,  usually,  is  our  Picture  Words.  They  contain  the  things,  actions,  colors,  smells,  sounds,  feelings,  judgments,  ideas,  and  details.  And,  at  first  glance,  that  seems  to  be all  there  is  to  language.\nAnd  these  relations  add  as  much  meaning  to  your sentences as  the  Picture  Words  themselves.\nBut  these  Picture  Words  have  to  be  put  together.  They  have to  be  related  to  each  other.  They  have  to  be  arranged  in  space and  time,  and  then  in  sequence.and  importance,  and  identity.\n1. This  can  be  illustrated  quite  simply.  Let's  take  two  sentences,  both  of  which  have  the  same  Picture  Words,  but different  Connecting  Words.  And  let's  see  how  the  meaning  of the entire  sentence  changes  as  we change  these Connecting  Words:\n'LT  went  into  the  house.'\n'T  went  out  of the  house.'\nHere  is the same person, the same action, the  same object.  But  the  relation  between  the  three  -  and  therefore  the  meaning  of  the  sentence  -  has  been  completely changed  by  simply  switching  Connectors.\nSo  we  know  that these relationships are vital to our sentences.  And  we  know  that  each  new  Connecting  Word gives  us  a  new  relationship.\nSo, as  we  explore  the  Connecting  Words  in  these  exercises, we pick up dozens  of  marvelous tools to express our  thoughts more clearly  and more  precisely  than  we could without them.\nLet's start with Connecting  Words  that  express relationships  in  space.  They  arrange  two  or  more  Picture  Words for  us so that  we can see  them, or  feel  them,  in  physical space,\nThe  first  of  these  is  the  one  we  have  already  used,  in.  In tells us that one  Picture  Word (and the thing  it represents)  is  contained  within  another.\nLet's  make  these Connecting  Words  stand  out.  To  do this, let's put them  at the very  beginning  of  each sentence. So  write  a  sentence  here  starting  with  in:\n- A  classic example  of  such  a  sentence  is one  from  the Bible:  'In  my  Father's  house  are  many  mansions.'",
+  "enriched_text": "Exercises  and  Applications for  Chapter  2\n'Tuts GROUP  of  exercises  is  the  longest  and  the  most  important  in  the  book.  The  reason  for  this  is  simple:  It  gives  you over  50  of  the  almost-invisible  Connecting  Words,  and  shows you  how  they  can  add  clarity  and  punch  to  everything you  say.\nThe  trouble  with  these  Connecting  Words,  of  course,  is  that they  don't  have  built-in  pictures  within  them.  Therefore,  they are  almost  invisible,  In  our  everyday  use  of  language,  we  usually  don't  even  see  them. .\nWhat  we  do  see,  usually,  is  our  Picture  Words.  They  contain  the  things,  actions,  colors,  smells,  sounds,  feelings,  judgments,  ideas,  and  details.  And,  at  first  glance,  that  seems  to  be all  there  is  to  language.\nAnd  these  relations  add  as  much  meaning  to  your sentences as  the  Picture  Words  themselves.\nBut  these  Picture  Words  have  to  be  put  together.  They  have to  be  related  to  each  other.  They  have  to  be  arranged  in  space and  time,  and  then  in  sequence.and  importance,  and  identity.\n1. This  can  be  illustrated  quite  simply.  Let's  take  two  sentences,  both  of  which  have  the  same  Picture  Words,  but different  Connecting  Words.  And  let's  see  how  the  meaning  of the entire  sentence  changes  as  we change  these Connecting  Words:\n'LT  went  into  the  house.'\n'T  went  out  of the  house.'\nHere  is the same person, the same action, the  same object.  But  the  relation  between  the  three  -  and  therefore  the  meaning  of  the  sentence  -  has  been  completely changed  by  simply  switching  Connectors.\nSo  we  know  that these relationships are vital to our sentences.  And  we  know  that  each  new  Connecting  Word gives  us  a  new  relationship.\nSo, as  we  explore  the  Connecting  Words  in  these  exercises, we pick up dozens  of  marvelous tools to express our  thoughts more clearly  and more  precisely  than  we could without them.\nLet's start with Connecting  Words  that  express relationships  in  space.  They  arrange  two  or  more  Picture  Words for  us so that  we can see  them, or  feel  them,  in  physical space,\nThe  first  of  these  is  the  one  we  have  already  used,  in.  In tells us that one  Picture  Word (and the thing  it represents)  is  contained  within  another.\nLet's  make  these Connecting  Words  stand  out.  To  do this, let's put them  at the very  beginning  of  each sentence. So  write  a  sentence  here  starting  with  in:\n- A  classic example  of  such  a  sentence  is one  from  the Bible:  'In  my  Father's  house  are  many  mansions.'",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/443",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 30,
+            "bbox": {
+              "l": 35.255995120000016,
+              "t": 438.21459798312503,
+              "r": 346.17027512000004,
+              "b": 381.469335583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              280
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/444",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 30,
+            "bbox": {
+              "l": 38.38605112000005,
+              "t": 381.57811158312495,
+              "r": 346.17989712,
+              "b": 325.78687158312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              242
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/445",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 30,
+            "bbox": {
+              "l": 38.40184312000003,
+              "t": 324.93597758312507,
+              "r": 344.75505512,
+              "b": 270.5834235831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              243
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/446",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 30,
+            "bbox": {
+              "l": 38.428315120000065,
+              "t": 229.67206998312463,
+              "r": 344.29004312000006,
+              "b": 201.9411595831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              102
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/447",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 30,
+            "bbox": {
+              "l": 38.411523120000034,
+              "t": 271.27948038312473,
+              "r": 344.76239512000006,
+              "b": 229.54085558312488,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              212
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/448",
+        "parent": {
+          "cref": "#/groups/38"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 30,
+            "bbox": {
+              "l": 49.950547120000074,
+              "t": 201.18435958312483,
+              "r": 344.7825951200001,
+              "b": 132.8233115831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              272
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/449",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 30,
+            "bbox": {
+              "l": 72.51673911999997,
+              "t": 132.23597942312512,
+              "r": 191.42337911999996,
+              "b": 118.90459958312493,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              29
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/450",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 30,
+            "bbox": {
+              "l": 72.52625111999997,
+              "t": 117.62841526312502,
+              "r": 199.5872271199999,
+              "b": 105.46575158312493,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              30
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/451",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 30,
+            "bbox": {
+              "l": 60.525811120000036,
+              "t": 105.02006838312474,
+              "r": 344.31740111999983,
+              "b": 50.6350613431249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              223
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/452",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 30,
+            "bbox": {
+              "l": 60.05209112000002,
+              "t": 50.15776982312457,
+              "r": 343.84277112,
+              "b": 9.065191023125294,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              149
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/455",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 31,
+            "bbox": {
+              "l": 102.93924400000007,
+              "t": 531.2799755831251,
+              "r": 384.67044000000004,
+              "b": 475.79199422312513,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              194
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/456",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 31,
+            "bbox": {
+              "l": 101.95295300000005,
+              "t": 475.8356735831251,
+              "r": 383.67704700000013,
+              "b": 420.4453601831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              193
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/457",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 31,
+            "bbox": {
+              "l": 100.49115700000003,
+              "t": 420.152319583125,
+              "r": 382.70210000000003,
+              "b": 377.3157871431249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              167
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/458",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 31,
+            "bbox": {
+              "l": 99.98923800000004,
+              "t": 377.630078583125,
+              "r": 382.182413,
+              "b": 335.239179863125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              172
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/459",
+        "parent": {
+          "cref": "#/groups/39"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 31,
+            "bbox": {
+              "l": 98.15656200000006,
+              "t": 304.159975583125,
+              "r": 381.12,
+              "b": 266.0160210031253,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              116
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Exercises  and  Applications for  Chapter  2"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

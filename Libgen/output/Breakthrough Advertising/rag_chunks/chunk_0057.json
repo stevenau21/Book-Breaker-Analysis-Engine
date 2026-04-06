@@ -1,0 +1,307 @@
+{
+  "chunk_id": 57,
+  "text": "A  frank  discussion  of  a  subject  too  often  avoided.\nA  woman's  arm!  Poets  have  sung  of  its  grace:  artists have  painted  its  beautv.\nIt  should  be  the  daintiest,  sweetest  thing  in  the  world. And  vet,  unfortunatelv.  it  isn't,  alwavs.\nThere's  an  old  offender  in  this  quest  for  perfect  dain­ tiness-an  offender  of which  we  ourselves  niav  be  ever  so unconscious,  but  which  is  just  as  truly  present.\nShall  we  discuss  it  frankly?\nMany  a  woman  who  savs,  \"No,  I  am  never  annoved by  perspiration,\"  does  not  know  the  facts  .  .  .\nOf course, we  aren't to blame  because nature has  made us  so  that  the  perspiration  glands  under  the  arms  are  more active than anywhere else.  Nor are we to blame because .  .  . have  made  normal  evaporation  there  impossible.\nWould  you  be  absolutely  sure  of your  daintiness?\nIt  is  the  chemicals  of the  body,  not  uncleanliness,  that cause  odor.  And  even  though  there  is  no  active  perspira­ tion-no  apparent  moisture-there  may  be  under  the  arms an  odor...\nFastidious  women  who  want  to  be  absolutely  sure  of their  daintiness  have found  that  thev  could not trust to their  own  consciousness;  they  have  felt  the  need  of  a  toi­ let  water  which  would  insure  them  against  any  of this  kind of  underarm  unpleasantness,  either  moisture  or  odor.\nTo  meet  this  need,  a  physician  formulated  Odoronoa  perfectly  harmless  and  delightful  toilet  water .  .  .",
+  "enriched_text": "WITHIN  THE  CURVE  OF  A  WOMAN'S  ARM\nA  frank  discussion  of  a  subject  too  often  avoided.\nA  woman's  arm!  Poets  have  sung  of  its  grace:  artists have  painted  its  beautv.\nIt  should  be  the  daintiest,  sweetest  thing  in  the  world. And  vet,  unfortunatelv.  it  isn't,  alwavs.\nThere's  an  old  offender  in  this  quest  for  perfect  dain­ tiness-an  offender  of which  we  ourselves  niav  be  ever  so unconscious,  but  which  is  just  as  truly  present.\nShall  we  discuss  it  frankly?\nMany  a  woman  who  savs,  \"No,  I  am  never  annoved by  perspiration,\"  does  not  know  the  facts  .  .  .\nOf course, we  aren't to blame  because nature has  made us  so  that  the  perspiration  glands  under  the  arms  are  more active than anywhere else.  Nor are we to blame because .  .  . have  made  normal  evaporation  there  impossible.\nWould  you  be  absolutely  sure  of your  daintiness?\nIt  is  the  chemicals  of the  body,  not  uncleanliness,  that cause  odor.  And  even  though  there  is  no  active  perspira­ tion-no  apparent  moisture-there  may  be  under  the  arms an  odor...\nFastidious  women  who  want  to  be  absolutely  sure  of their  daintiness  have found  that  thev  could not trust to their  own  consciousness;  they  have  felt  the  need  of  a  toi­ let  water  which  would  insure  them  against  any  of this  kind of  underarm  unpleasantness,  either  moisture  or  odor.\nTo  meet  this  need,  a  physician  formulated  Odoronoa  perfectly  harmless  and  delightful  toilet  water .  .  .",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/421",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 45,
+            "bbox": {
+              "l": 196.56,
+              "t": 669.9499829101563,
+              "r": 422.5403699999999,
+              "b": 660.9499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              58
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/422",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 45,
+            "bbox": {
+              "l": 174.48,
+              "t": 657.7099829101563,
+              "r": 438.01901999999984,
+              "b": 636.7099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              89
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/423",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 45,
+            "bbox": {
+              "l": 174.48,
+              "t": 633.4699829101563,
+              "r": 437.8179000000004,
+              "b": 612.4699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              112
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/424",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 45,
+            "bbox": {
+              "l": 174.48,
+              "t": 609.4699829101563,
+              "r": 437.92296000000016,
+              "b": 576.4699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              185
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/425",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 45,
+            "bbox": {
+              "l": 197.04,
+              "t": 572.9899829101563,
+              "r": 320.3999399999998,
+              "b": 563.9899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              32
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/426",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 45,
+            "bbox": {
+              "l": 174.48,
+              "t": 560.7499829101563,
+              "r": 437.8040400000003,
+              "b": 539.7499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              112
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/427",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 45,
+            "bbox": {
+              "l": 174.48,
+              "t": 536.5099829101563,
+              "r": 437.64377999999965,
+              "b": 491.5099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              241
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/428",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 45,
+            "bbox": {
+              "l": 196.08,
+              "t": 488.2699829101563,
+              "r": 421.20203999999995,
+              "b": 479.2699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              54
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/429",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 45,
+            "bbox": {
+              "l": 174.24,
+              "t": 476.02998291015626,
+              "r": 437.4612000000001,
+              "b": 431.02998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              203
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/430",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 45,
+            "bbox": {
+              "l": 174.24,
+              "t": 427.78998291015625,
+              "r": 437.6789999999998,
+              "b": 370.78998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              316
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/431",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 45,
+            "bbox": {
+              "l": 174.24,
+              "t": 366.34998291015626,
+              "r": 437.50536000000017,
+              "b": 345.34998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              118
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "WITHIN  THE  CURVE  OF  A  WOMAN'S  ARM"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

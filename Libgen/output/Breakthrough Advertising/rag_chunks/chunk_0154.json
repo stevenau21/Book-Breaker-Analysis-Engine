@@ -1,0 +1,99 @@
+{
+  "chunk_id": 154,
+  "text": "The desires, wants, needs and cravings  of  mankind  that  we  have  just  discussed  are,  above  all, obvious.  The  hungry  man feels the  contractions  in  his  stomach: the  sick  man feels his  pain.  The  woman  who  is  overweight feels her  embarrassment,  her  discomfort,  her  shame.  The  desire  for satisfaction,  or  for  relief,  displays  itself openly.  It  announces  both its  wants  and  its  needs.  It  responds  whole-heartedly  and  imme­ diately  to  mechanisms  that  achieve  its  aims.\nTherefore,  the  recognition  and  magnification  of this  desire  is the  first  and  most  obvious  task  of copy writing.  All  the  principles and  techniques  described  in  the  last  chapter  were  practiced  to perfection  by  the  patent-medicine  copy writers  of  the  1890's.  Be­ fore  the  First  World  War,  Claude  Hopkins  had  lifted  them  out  of patent-medicine  and  established  them  in  every  category  of  gen­ eral  advertising.  Until  1954,  they  literally  dominated  advertising.\nBut  there  is  another  kind  of desire  that  exists  in  the  human mind-far  more  subtle,  partly  unconscious,  longing  not  for  satis­ faction,  but  for  expression.  This  second  kind  of desire  is  so  differ­ ent  from  the  first,  and  operates  under  such  different  rules,  that it  can  justly  be  described  as  a  second  dimension  of  the  human mind.  It  ma}-  be  titled  the  Longing  for  Identification.  Its  rise  to prominence  as  a  buying  motive  marks  the  great  revolution  in merchandising  of our  time.  Its  utilization  in  copy  writing-as  an adjunct  to  desire-building-constitutes  our  second  Mechanism  of Persuasion  .  .  .  that  of building  the  proper Identification into  vour product.",
+  "enriched_text": "How  to  Build  a  Saleable  Personality  Into  Your  Product\nThe desires, wants, needs and cravings  of  mankind  that  we  have  just  discussed  are,  above  all, obvious.  The  hungry  man feels the  contractions  in  his  stomach: the  sick  man feels his  pain.  The  woman  who  is  overweight feels her  embarrassment,  her  discomfort,  her  shame.  The  desire  for satisfaction,  or  for  relief,  displays  itself openly.  It  announces  both its  wants  and  its  needs.  It  responds  whole-heartedly  and  imme­ diately  to  mechanisms  that  achieve  its  aims.\nTherefore,  the  recognition  and  magnification  of this  desire  is the  first  and  most  obvious  task  of copy writing.  All  the  principles and  techniques  described  in  the  last  chapter  were  practiced  to perfection  by  the  patent-medicine  copy writers  of  the  1890's.  Be­ fore  the  First  World  War,  Claude  Hopkins  had  lifted  them  out  of patent-medicine  and  established  them  in  every  category  of  gen­ eral  advertising.  Until  1954,  they  literally  dominated  advertising.\nBut  there  is  another  kind  of desire  that  exists  in  the  human mind-far  more  subtle,  partly  unconscious,  longing  not  for  satis­ faction,  but  for  expression.  This  second  kind  of desire  is  so  differ­ ent  from  the  first,  and  operates  under  such  different  rules,  that it  can  justly  be  described  as  a  second  dimension  of  the  human mind.  It  ma}-  be  titled  the  Longing  for  Identification.  Its  rise  to prominence  as  a  buying  motive  marks  the  great  revolution  in merchandising  of our  time.  Its  utilization  in  copy  writing-as  an adjunct  to  desire-building-constitutes  our  second  Mechanism  of Persuasion  .  .  .  that  of building  the  proper Identification into  vour product.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1140",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 121,
+            "bbox": {
+              "l": 160.32,
+              "t": 399.4329829101563,
+              "r": 472.1070599999999,
+              "b": 290.4129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              515
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1141",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 121,
+            "bbox": {
+              "l": 160.56,
+              "t": 285.4329829101563,
+              "r": 472.2856799999997,
+              "b": 190.57298291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              513
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1145",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 122,
+            "bbox": {
+              "l": 162.72,
+              "t": 686.2329829101564,
+              "r": 477.01527,
+              "b": 537.1329829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              749
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How  to  Build  a  Saleable  Personality  Into  Your  Product"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

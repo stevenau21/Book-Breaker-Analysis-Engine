@@ -1,0 +1,373 @@
+{
+  "chunk_id": 1,
+  "text": "Copyright  ©  1994  by  Eugene  M.  Schwartz\nPublished  by  Instant  Learning,  Inc.,  210  East  86th  Street,  Suite  501,  New York,  New  York  10028.\nAll  Rights  Reserved.\nNo  part  of  this  book  may  be  reproduced  by any  mechanical,  photographic, or  electronic  process,  or  in  the  form  of  a  phonographic,  or  other  recording, nor  may  it  be  stored  ina  retrieval  system,  transmitted,  or  otherwise  copied for public or private use other than for 'fair  use' without  the written permission  of  the  publisher.\nPrinted  in  the  United  States  of  America.\nLibrary  of  Congress  Cataloging-in-Publication  Data Schwartz,  Eugene  M.\nThe  brilliance  breakthrough  :  how  to  talk  and  write  so  that  people will  never  forget  you  /  Eugene  M.  Schwartz.\np. cm.\nISBN 0-9838684-0-3\n1.  English  language--Grammar, 2.  English  language--Rhetoric. 3. Public  speaking. I.  Title.\nPE1112.5355 1994 808'.042--de20\n93-37516 CIP\nbo etna Teche  eet",
+  "enriched_text": "The  Brilliance  Breakthrough by  Eugene  M.  Schwartz\nCopyright  ©  1994  by  Eugene  M.  Schwartz\nPublished  by  Instant  Learning,  Inc.,  210  East  86th  Street,  Suite  501,  New York,  New  York  10028.\nAll  Rights  Reserved.\nNo  part  of  this  book  may  be  reproduced  by any  mechanical,  photographic, or  electronic  process,  or  in  the  form  of  a  phonographic,  or  other  recording, nor  may  it  be  stored  ina  retrieval  system,  transmitted,  or  otherwise  copied for public or private use other than for 'fair  use' without  the written permission  of  the  publisher.\nPrinted  in  the  United  States  of  America.\nLibrary  of  Congress  Cataloging-in-Publication  Data Schwartz,  Eugene  M.\nThe  brilliance  breakthrough  :  how  to  talk  and  write  so  that  people will  never  forget  you  /  Eugene  M.  Schwartz.\np. cm.\nISBN 0-9838684-0-3\n1.  English  language--Grammar, 2.  English  language--Rhetoric. 3. Public  speaking. I.  Title.\nPE1112.5355 1994 808'.042--de20\n93-37516 CIP\nbo etna Teche  eet",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/5",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 3,
+            "bbox": {
+              "l": 46.50500000000001,
+              "t": 467.53879553312504,
+              "r": 226.3240450000001,
+              "b": 455.628975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              44
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/6",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 3,
+            "bbox": {
+              "l": 46.03599500000004,
+              "t": 442.92640858312507,
+              "r": 351.60664999999995,
+              "b": 419.389505583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              109
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/7",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 3,
+            "bbox": {
+              "l": 46.25400000000001,
+              "t": 412.4340687831251,
+              "r": 132.00226599999993,
+              "b": 400.90897558312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              22
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/8",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 3,
+            "bbox": {
+              "l": 46.527000000000015,
+              "t": 394.355106863125,
+              "r": 352.0855770000001,
+              "b": 334.4297035831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              363
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/9",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 3,
+            "bbox": {
+              "l": 47.22600000000001,
+              "t": 326.22239388312477,
+              "r": 217.6831040000001,
+              "b": 316.190975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              46
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/10",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 3,
+            "bbox": {
+              "l": 47.48700000000002,
+              "t": 285.62598203312496,
+              "r": 269.522183,
+              "b": 261.46901558312493,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              76
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/11",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 3,
+            "bbox": {
+              "l": 59.96099399999995,
+              "t": 261.5777591931248,
+              "r": 353.52080299999983,
+              "b": 236.98806458312487,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              128
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/12",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 3,
+            "bbox": {
+              "l": 84.43851099999998,
+              "t": 236.38892498312487,
+              "r": 112.31612799999999,
+              "b": 225.22239058312488,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/13",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 3,
+            "bbox": {
+              "l": 72.43511399999998,
+              "t": 224.17786980312468,
+              "r": 163.66816300000002,
+              "b": 212.97823058312486,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              18
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/14",
+        "parent": {
+          "cref": "#/groups/0"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 3,
+            "bbox": {
+              "l": 60.91000599999997,
+              "t": 213.2772837831244,
+              "r": 353.5072329999999,
+              "b": 188.98647958312483,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              96
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/15",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 3,
+            "bbox": {
+              "l": 60.90444599999995,
+              "t": 188.4069296331249,
+              "r": 144.461912,
+              "b": 164.50624258312484,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              31
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/16",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 3,
+            "bbox": {
+              "l": 313.6251679999999,
+              "t": 176.81948984312498,
+              "r": 353.01862099999994,
+              "b": 153.39884858312485,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/17",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 4,
+            "bbox": {
+              "l": 13.515995120000008,
+              "t": 490.43997558312503,
+              "r": 17.519995120000004,
+              "b": 473.159975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              2
+            ]
+          },
+          {
+            "page_no": 4,
+            "bbox": {
+              "l": 13.514995120000009,
+              "t": 459.239975583125,
+              "r": 18.519995120000008,
+              "b": 415.314175583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              3,
+              18
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The  Brilliance  Breakthrough by  Eugene  M.  Schwartz"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,437 @@
+{
+  "chunk_id": 114,
+  "text": "Notice, once  again,  that  in  using  both  time order  and space  order,  we  first  signaled  our  reader  what  was  about to  come,\nThis  is  called  Jorward-signaling.  It  serves  two  functio\nHere is how we fulfilled both these functions in our time-order ex. exam mpl: :\nFirst  as  a  road-sign, to  tell  him  what  direction your  thou tight is  about to take.  And second  as  a  presummary,  to  tell  him how  extensive that next unit  of  thought will  be.\n'There are  s i eps  necessary to  build  the  wing.  They  take place  in this or,\n144 THE BRILLIANCE BREAKTHROUGH\nFirst,  we  used  the  forward-signaling  Connector There are.  Then  we  named  the  number  of  steps  we  were  going to give the reader. Then  we told her  what these steps would  accomplish  (build  the  wing).\nThere  are,  of  course,  many  forward-signaling  Connectors,  and  connecting  phrases. Some  of  them  are:\nAnd  then  gave  her  a  second  forward-signaling  Connector, in this  order.  And  then  we  used  the  forward-signaling  punctuation  mark  the  full  colon.  This  showed  her, once  again,  that  what  was  to  follow  was  equal  to  its  summary,  which  had  just  been  given.\nLike  this...\nAs  follows...\nIn this  way...\nNow  let's  put  them  into  action...\nLet us look  at  a  few  others...\nPlus any  forward-signaling  uses  of  are. Such  as There are...  They  are...  Some of them are...\nAnd  remember,  your  forward-signal  is  most  clear  when you  do  this:  Name  the  number  of  elements  to  follow.  And tell  your  reader  what  it  is  that  all  these  elements  are  parts of.",
+  "enriched_text": "8. Forward-Si  ignaling.\nNotice, once  again,  that  in  using  both  time order  and space  order,  we  first  signaled  our  reader  what  was  about to  come,\nThis  is  called  Jorward-signaling.  It  serves  two  functio\nHere is how we fulfilled both these functions in our time-order ex. exam mpl: :\nFirst  as  a  road-sign, to  tell  him  what  direction your  thou tight is  about to take.  And second  as  a  presummary,  to  tell  him how  extensive that next unit  of  thought will  be.\n'There are  s i eps  necessary to  build  the  wing.  They  take place  in this or,\n144 THE BRILLIANCE BREAKTHROUGH\nFirst,  we  used  the  forward-signaling  Connector There are.  Then  we  named  the  number  of  steps  we  were  going to give the reader. Then  we told her  what these steps would  accomplish  (build  the  wing).\nThere  are,  of  course,  many  forward-signaling  Connectors,  and  connecting  phrases. Some  of  them  are:\nAnd  then  gave  her  a  second  forward-signaling  Connector, in this  order.  And  then  we  used  the  forward-signaling  punctuation  mark  the  full  colon.  This  showed  her, once  again,  that  what  was  to  follow  was  equal  to  its  summary,  which  had  just  been  given.\nLike  this...\nAs  follows...\nIn this  way...\nNow  let's  put  them  into  action...\nLet us look  at  a  few  others...\nPlus any  forward-signaling  uses  of  are. Such  as There are...  They  are...  Some of them are...\nAnd  remember,  your  forward-signal  is  most  clear  when you  do  this:  Name  the  number  of  elements  to  follow.  And tell  your  reader  what  it  is  that  all  these  elements  are  parts of.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2098",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 144,
+            "bbox": {
+              "l": 34.26564312,
+              "t": 173.10621558312516,
+              "r": 310.48592311999994,
+              "b": 133.6161749431251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              136
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2099",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 144,
+            "bbox": {
+              "l": 44.83083512000001,
+              "t": 133.3019355831252,
+              "r": 295.14817112000003,
+              "b": 116.60026966312506,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              62
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2100",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 144,
+            "bbox": {
+              "l": 32.366131119999885,
+              "t": 79.53132758312529,
+              "r": 308.60605911999994,
+              "b": 50.721117663125256,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              79
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2101",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 144,
+            "bbox": {
+              "l": 31.151627120000033,
+              "t": 119.37843958312521,
+              "r": 309.53865112,
+              "b": 76.61649686312535,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              191
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2102",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 144,
+            "bbox": {
+              "l": 31.892019119999805,
+              "t": 51.23519158312524,
+              "r": 307.15741911999976,
+              "b": 24.304378623125558,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              83
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2103",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 145,
+            "bbox": {
+              "l": 10.8,
+              "t": 603.919975583125,
+              "r": 353.0447000000001,
+              "b": 550.427975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              31
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2104",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 145,
+            "bbox": {
+              "l": 77.85072400000004,
+              "t": 534.2082736631249,
+              "r": 353.545472,
+              "b": 476.744675583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              215
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2105",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 145,
+            "bbox": {
+              "l": 78.35985999999987,
+              "t": 409.39570710312495,
+              "r": 353.0866439999997,
+              "b": 380.976827583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              110
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2106",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 145,
+            "bbox": {
+              "l": 77.85804800000001,
+              "t": 478.26648998312504,
+              "r": 353.08941599999986,
+              "b": 408.09793158312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              286
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2107",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 145,
+            "bbox": {
+              "l": 90.3518559999999,
+              "t": 380.95193654312504,
+              "r": 146.4292959999999,
+              "b": 367.534919583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2108",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 145,
+            "bbox": {
+              "l": 89.3935119999999,
+              "t": 366.96615578312526,
+              "r": 154.11647799999997,
+              "b": 353.13334758312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2109",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 145,
+            "bbox": {
+              "l": 90.36804399999991,
+              "t": 352.726591583125,
+              "r": 159.39572799999996,
+              "b": 339.93299558312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2110",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 145,
+            "bbox": {
+              "l": 89.89351999999992,
+              "t": 327.15721158312516,
+              "r": 244.84982000000005,
+              "b": 313.05043158312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              38
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2111",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 145,
+            "bbox": {
+              "l": 90.37031199999991,
+              "t": 340.3419355831251,
+              "r": 225.16579200000004,
+              "b": 326.49208758312506,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              34
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2112",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 145,
+            "bbox": {
+              "l": 78.85701599999994,
+              "t": 315.5269452631252,
+              "r": 353.578168,
+              "b": 285.2060035831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              100
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2113",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 145,
+            "bbox": {
+              "l": 78.38125199999989,
+              "t": 288.3551005831249,
+              "r": 353.5874080000001,
+              "b": 230.72002358312506,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              202
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "8. Forward-Si  ignaling."
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

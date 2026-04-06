@@ -1,0 +1,177 @@
+{
+  "chunk_id": 139,
+  "text": "10. To  repeat  again, the variations are limitless. At  everv point  that  your  product  touches  the  life  of  vour  prospect price, availability, ease of  use, durability, portability replacement  and maintenance, even unwrapping  the carton it  comes  in-it  fur­ nishes  you  with another  fresh  perspective  in which  to  reiterate and  reemphasize  its  benefits. Here  is  just  one  examplestress­ ing the ease of  application, and contrasting it with the tremen­ dous benefits that that application gives you:\n.  .  . One  week from  today,  vou  are  going down  to your car.  You  are  going  to  lift  up  its  hood-vou  are  going  to  take the  black,  shining  can  we  send  you-and  vou  are  going  to simply  pour  its  contents  into  the  oil  filler  pipe  of vour  car!\nthat's  all  the  work you  will  do!  That's  all  the  skill  vou need!  And  yet  in  that  30  seconds  work,  vou  will  improve that  cars  performance  in  eight  different  wavs!\nWith  just  30  seconds  work,  you  will strengthen  the engine  of  that  car  so  greatly  that  you  will  get 2 to  3  to  5 miles  more  per  gallon  from  every  gallon  vou  buv.  .  .\nWith just  30  seconds  work,  you  will  lubricate  that  en­ gine  so  thoroughly that you  will  drive  up  to  5.000  full  miles without  even  looking  at  vour  oil.  .  .\nAnd,  with  just  30  seconds  work,  you  will  protect  that engine  so  completely  that  you  will  add  up  to  four  years  to its  power  and  life!  . . .  You  will  push  off  the  ring  and  pis­ ton  jobs  that  might  cost  you  $75  each-for  vears!.",
+  "enriched_text": "Show  How  Easy  It  Is  to  Get  These  Benefits\n10. To  repeat  again, the variations are limitless. At  everv point  that  your  product  touches  the  life  of  vour  prospect price, availability, ease of  use, durability, portability replacement  and maintenance, even unwrapping  the carton it  comes  in-it  fur­ nishes  you  with another  fresh  perspective  in which  to  reiterate and  reemphasize  its  benefits. Here  is  just  one  examplestress­ ing the ease of  application, and contrasting it with the tremen­ dous benefits that that application gives you:\n.  .  . One  week from  today,  vou  are  going down  to your car.  You  are  going  to  lift  up  its  hood-vou  are  going  to  take the  black,  shining  can  we  send  you-and  vou  are  going  to simply  pour  its  contents  into  the  oil  filler  pipe  of vour  car!\nthat's  all  the  work you  will  do!  That's  all  the  skill  vou need!  And  yet  in  that  30  seconds  work,  vou  will  improve that  cars  performance  in  eight  different  wavs!\nWith  just  30  seconds  work,  you  will strengthen  the engine  of  that  car  so  greatly  that  you  will  get 2 to  3  to  5 miles  more  per  gallon  from  every  gallon  vou  buv.  .  .\nWith just  30  seconds  work,  you  will  lubricate  that  en­ gine  so  thoroughly that you  will  drive  up  to  5.000  full  miles without  even  looking  at  vour  oil.  .  .\nAnd,  with  just  30  seconds  work,  you  will  protect  that engine  so  completely  that  you  will  add  up  to  four  years  to its  power  and  life!  . . .  You  will  push  off  the  ring  and  pis­ ton  jobs  that  might  cost  you  $75  each-for  vears!.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1020",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 108,
+            "bbox": {
+              "l": 153.12,
+              "t": 662.0299829101564,
+              "r": 466.25331000000017,
+              "b": 555.1099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              522
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1021",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 108,
+            "bbox": {
+              "l": 176.64,
+              "t": 543.9499829101563,
+              "r": 440.5115999999999,
+              "b": 498.9499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              273
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1022",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 108,
+            "bbox": {
+              "l": 175.92,
+              "t": 495.70998291015627,
+              "r": 439.3218,
+              "b": 462.70998291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              186
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1023",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 108,
+            "bbox": {
+              "l": 175.44,
+              "t": 458.9899829101563,
+              "r": 438.9700800000005,
+              "b": 425.9899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              192
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1024",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 108,
+            "bbox": {
+              "l": 174.48,
+              "t": 422.9899829101563,
+              "r": 438.1792199999997,
+              "b": 389.9899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              178
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1025",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 108,
+            "bbox": {
+              "l": 174.0,
+              "t": 386.02998291015626,
+              "r": 437.6823900000004,
+              "b": 341.02998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              264
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Show  How  Easy  It  Is  to  Get  These  Benefits"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

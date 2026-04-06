@@ -1,0 +1,229 @@
+{
+  "chunk_id": 209,
+  "text": "- Onlv  15  Minutes  a  Day.\n- Nor  is  there  verv  much  to  learn.  In  Mr.  Cody's  years of  experimenting,  he  brought  to  light  some  highly  aston­ ishing  facts  about  English.\nFor  instance, statistics  show that a  list  of  sixty-nine words  (with  their  repetitions) make  up  more  than  half  of all  our  speech and  letter-icritin<i. Obviously, if  we  could learn  to  spell,  use  and  pronounce  these  words  correctly, we  would  go  far  toward  eliminating  incorrect  spelling  and pronunciation.\nSimilarly,  Mr.  Cody  proved  that  there  were  no  more than  one  dozen  fundamental  principles  of  punctuation.  If we  mastered  these  principles,  there  would  be  no  bugbear of  punctuation  to  hamper  us  in  our  writing.\nFinally  he  discovered  that  twenty-five  typical  errors  in grammar  constitute  nine-tenths  of  our  everyday  mistakes. When  one has learned how  to avoid these twenty-five\npitfalls, how  readily  one  can  obtain  the  facility  of  speech which  denotes  the  person  of  breeding  and  education!\nWhen  the  study  of  English  is  made  so  simple,  it  be­ comes  clear that progress  can  be  made  in  a  very  short  time. No  more  than  fifteen  minutes  a  dav  is  required\nThus the complicated  becomes simple-the  hard  becomes easy. This  is  the  first  use  of  Redefinition. Now  let's look  at  the second:",
+  "enriched_text": "1. Simplification\n- Onlv  15  Minutes  a  Day.\n- Nor  is  there  verv  much  to  learn.  In  Mr.  Cody's  years of  experimenting,  he  brought  to  light  some  highly  aston­ ishing  facts  about  English.\nFor  instance, statistics  show that a  list  of  sixty-nine words  (with  their  repetitions) make  up  more  than  half  of all  our  speech and  letter-icritin<i. Obviously, if  we  could learn  to  spell,  use  and  pronounce  these  words  correctly, we  would  go  far  toward  eliminating  incorrect  spelling  and pronunciation.\nSimilarly,  Mr.  Cody  proved  that  there  were  no  more than  one  dozen  fundamental  principles  of  punctuation.  If we  mastered  these  principles,  there  would  be  no  bugbear of  punctuation  to  hamper  us  in  our  writing.\nFinally  he  discovered  that  twenty-five  typical  errors  in grammar  constitute  nine-tenths  of  our  everyday  mistakes. When  one has learned how  to avoid these twenty-five\npitfalls, how  readily  one  can  obtain  the  facility  of  speech which  denotes  the  person  of  breeding  and  education!\nWhen  the  study  of  English  is  made  so  simple,  it  be­ comes  clear that progress  can  be  made  in  a  very  short  time. No  more  than  fifteen  minutes  a  dav  is  required\nThus the complicated  becomes simple-the  hard  becomes easy. This  is  the  first  use  of  Redefinition. Now  let's look  at  the second:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1619",
+        "parent": {
+          "cref": "#/groups/49"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 172,
+            "bbox": {
+              "l": 200.88,
+              "t": 397.78998291015625,
+              "r": 311.3382599999998,
+              "b": 388.78998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              26
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1620",
+        "parent": {
+          "cref": "#/groups/49"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 172,
+            "bbox": {
+              "l": 178.32,
+              "t": 385.5499829101563,
+              "r": 441.7786799999998,
+              "b": 352.0699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              158
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1621",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 172,
+            "bbox": {
+              "l": 178.08,
+              "t": 349.0699829101563,
+              "r": 441.7218300000006,
+              "b": 280.06998291015634,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              336
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1622",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 172,
+            "bbox": {
+              "l": 178.56,
+              "t": 277.06998291015634,
+              "r": 442.0950299999998,
+              "b": 232.06998291015634,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              237
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1623",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 172,
+            "bbox": {
+              "l": 179.04,
+              "t": 229.06998291015634,
+              "r": 442.4413799999997,
+              "b": 196.06998291015634,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              180
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1626",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 173,
+            "bbox": {
+              "l": 195.12,
+              "t": 686.5099829101563,
+              "r": 458.2950900000001,
+              "b": 665.2699829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              126
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1627",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 173,
+            "bbox": {
+              "l": 194.88,
+              "t": 661.5499829101564,
+              "r": 457.9774500000001,
+              "b": 629.0299829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              185
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1628",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 173,
+            "bbox": {
+              "l": 169.68,
+              "t": 614.9899829101563,
+              "r": 480.89925,
+              "b": 581.5099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              139
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "1. Simplification"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

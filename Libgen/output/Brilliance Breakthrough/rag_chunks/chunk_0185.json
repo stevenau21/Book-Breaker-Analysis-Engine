@@ -1,0 +1,255 @@
+{
+  "chunk_id": 185,
+  "text": "Now,  why  would  anyone  want  to  talk  in  flat  sentences  like our  first  example,  when  she  could  just  as  easily  talk,  and  write, in  punchy  sentences  like  our  second  example?  And  when  she could  fill  every  one  of  her  conversations,  or  reports, or letters, or  speeches with  exactly  this kind of  quotable  phrase  -  not copied  from someone  else, but manufactured  by  herself, to order, right  on  the  spot.\nThat  was  -  until  now!\ndiscovered  the  rules  that  make  these  punchy  statements  work. These  are  the  very  rules  that  these  'brilliant'  phrase-makers used  themselves,  although  I  think  they  did  so  unconsciously.\nYou  see,  what's  happened  in  the  last  few  years  is  that  we've\nBut  now  these  rules  have  been  made  conscious, and  deliberate,  and  are  quite  usable  by  everybody.  These  rules  are  based ona  few  simple  facts  -  which  you've  just  read  in  the  first  part of  this  book.  There,  these  rules  are  used  in a  straightforward direction,  to  help  you  speak  clearly,  so  that  anyone  can  undetstand  what  you  say  at  once.\nOgden  Nash  did this,  in  our  sample  sentence  above, by  cremites a daliharsta dauthla meaning  for  the word  'progress.'\nHere,  however,  we  turn  these  same  rules  around, and  create deliberate  double  meanings  -  so  your  reader  still  understands  what  you  say,  but  now  it  has  an  extra  double  punch.\nHis  double  meaning  in  this  sentence  was  this:  As  you  know, 'progress'  usually  means  'getting  better.'  And  that's  the  way he scemed  to  use  it  in  the first part of  his  sentence  -  'There has  been a lot  of progress  in  my  lifetime.'\nSo  far, so good.  It  looks, up  to  now,  like  a  perfectly  normal statement;  and  we're  cruising  right  along,  effortlessly,  with  Mr. Nash.  And  then  he  drops  the  bomb  on  us!  Then  he  fwists  the meaning  of  the word  'progress'  -~  gives it a new, double meaning  by  saying, 'but  I'm afraid  it's  headed  in the  wrong  direction.'",
+  "enriched_text": "Say  it  Well!\nNow,  why  would  anyone  want  to  talk  in  flat  sentences  like our  first  example,  when  she  could  just  as  easily  talk,  and  write, in  punchy  sentences  like  our  second  example?  And  when  she could  fill  every  one  of  her  conversations,  or  reports, or letters, or  speeches with  exactly  this kind of  quotable  phrase  -  not copied  from someone  else, but manufactured  by  herself, to order, right  on  the  spot.\nThat  was  -  until  now!\ndiscovered  the  rules  that  make  these  punchy  statements  work. These  are  the  very  rules  that  these  'brilliant'  phrase-makers used  themselves,  although  I  think  they  did  so  unconsciously.\nYou  see,  what's  happened  in  the  last  few  years  is  that  we've\nBut  now  these  rules  have  been  made  conscious, and  deliberate,  and  are  quite  usable  by  everybody.  These  rules  are  based ona  few  simple  facts  -  which  you've  just  read  in  the  first  part of  this  book.  There,  these  rules  are  used  in a  straightforward direction,  to  help  you  speak  clearly,  so  that  anyone  can  undetstand  what  you  say  at  once.\nOgden  Nash  did this,  in  our  sample  sentence  above, by  cremites a daliharsta dauthla meaning  for  the word  'progress.'\nHere,  however,  we  turn  these  same  rules  around, and  create deliberate  double  meanings  -  so  your  reader  still  understands  what  you  say,  but  now  it  has  an  extra  double  punch.\nHis  double  meaning  in  this  sentence  was  this:  As  you  know, 'progress'  usually  means  'getting  better.'  And  that's  the  way he scemed  to  use  it  in  the first part of  his  sentence  -  'There has  been a lot  of progress  in  my  lifetime.'\nSo  far, so good.  It  looks, up  to  now,  like  a  perfectly  normal statement;  and  we're  cruising  right  along,  effortlessly,  with  Mr. Nash.  And  then  he  drops  the  bomb  on  us!  Then  he  fwists  the meaning  of  the word  'progress'  -~  gives it a new, double meaning  by  saying, 'but  I'm afraid  it's  headed  in the  wrong  direction.'",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/3612",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 241,
+            "bbox": {
+              "l": 53.933167999999895,
+              "t": 405.22554638312505,
+              "r": 351.3806279999998,
+              "b": 309.2211955831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              444
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3613",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 241,
+            "bbox": {
+              "l": 65.9458119999999,
+              "t": 227.99019018312492,
+              "r": 178.5863479999999,
+              "b": 213.6947935831248,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              25
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3614",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 241,
+            "bbox": {
+              "l": 53.9537399999999,
+              "t": 202.28126190312474,
+              "r": 351.3958539999997,
+              "b": 159.45374758312465,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              207
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3615",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 241,
+            "bbox": {
+              "l": 65.94645799999991,
+              "t": 216.5051291031249,
+              "r": 351.15128799999997,
+              "b": 200.2533135831248,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              71
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3616",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 241,
+            "bbox": {
+              "l": 54.91299800000007,
+              "t": 162.91923808312475,
+              "r": 351.4059320000003,
+              "b": 78.57478358312494,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              389
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3617",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 241,
+            "bbox": {
+              "l": 55.40616399999994,
+              "t": 39.598346383124635,
+              "r": 351.44367200000005,
+              "b": 14.732395583124685,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              127
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3618",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 241,
+            "bbox": {
+              "l": 54.45012799999993,
+              "t": 81.88093638312466,
+              "r": 350.92955200000006,
+              "b": 37.0554275831247,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              199
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3621",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 242,
+            "bbox": {
+              "l": 13.042343120000002,
+              "t": 515.839975583125,
+              "r": 311.1730471200001,
+              "b": 462.8262035831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              259
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3622",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 242,
+            "bbox": {
+              "l": 12.09147111999999,
+              "t": 463.59668358312507,
+              "r": 310.22189912,
+              "b": 380.83549238312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              357
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Say  it  Well!"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

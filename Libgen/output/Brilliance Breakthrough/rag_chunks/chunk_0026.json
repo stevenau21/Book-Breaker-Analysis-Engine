@@ -1,0 +1,385 @@
+{
+  "chunk_id": 26,
+  "text": "64. The  next  cause-and-effect  Connector  is  since.  There  are two  meanings  to  the  word since. The  first  is as in 'Since 1983  I've  wanted  to  hit  Harry.'  The  second  is  as  in 'Since Harry  is  such  a  lowlife,  I finally  couldn't  resist.'  The  firstis  a time  Connector,  The  second  is  a  cause-and-effect  Connector.  Write  an  example  of  the  second  here:\n65. The  next  cause-and-effect  Connector  is as. It is often simply  substituted  for  because  or  since.  Write  your  as  sentence  here:\n3. But  66. as is more correctly used in a cause-and-effect phrase.  Such a  phrase is as a result  of.  Write  a  sentence using  that  phrase  here: .\nThe  67. next cause-and-effect  Connector  is  for. Usually, when  we  use  for,  we actually  mean  for  this  reason.  Thus, when  we  say,  'I  went  out for  a  book,'  we  really  mean, 'I went  out  for  this  reason;  To  get  a  book.'\nWrite  your for  sentence  here.  It  can  either  start  with  for, or  have  it  in  the  middle:\n68. The  next  cause-and-effect  Connector  is  thus.  When  thus is  used within a sentence, it  is  usually  accompanied  by and.  When  it  is  used  between  two  sentences,  the and  is usually  dropped.\n69. Write  two  sentences  connected  by  thus. Start  the sec- ond  sentence  with  thus:\n70. Therefore  is often used  instead  of thus. Write  a single sentence using therefore. (You  will  find  you  want.to  add and  to it again.)\n71. Now  write  two  sentences  linked  by  therefore;\nWrite  a  single  sentence  using  and  thus:\nL  a\n- The next  cause-and-effect  Connector  is if. If  is a  very special  cause-and-effect  Connector,  for  this  reason:\nAll  the  other  cause-and-effect  Connectors  link  events that  have  already  happened.  For  example:  'Because  he  hit me,  I fell  down'  -  both  past.  Or:  'Since  I'm  broke,  I'll  have to  get  a  job'  -  both  present.\nAll  these  events  have  happened,  and  are  therefore  cer- tain. But if  deals with  the future,  with events that  have not  yet  happened,  and  that  are  therefore  uncertain.",
+  "enriched_text": "Exercises  and  Applications for  Chapter  2\n64. The  next  cause-and-effect  Connector  is  since.  There  are two  meanings  to  the  word since. The  first  is as in 'Since 1983  I've  wanted  to  hit  Harry.'  The  second  is  as  in 'Since Harry  is  such  a  lowlife,  I finally  couldn't  resist.'  The  firstis  a time  Connector,  The  second  is  a  cause-and-effect  Connector.  Write  an  example  of  the  second  here:\n65. The  next  cause-and-effect  Connector  is as. It is often simply  substituted  for  because  or  since.  Write  your  as  sentence  here:\n3. But  66. as is more correctly used in a cause-and-effect phrase.  Such a  phrase is as a result  of.  Write  a  sentence using  that  phrase  here: .\nThe  67. next cause-and-effect  Connector  is  for. Usually, when  we  use  for,  we actually  mean  for  this  reason.  Thus, when  we  say,  'I  went  out for  a  book,'  we  really  mean, 'I went  out  for  this  reason;  To  get  a  book.'\nWrite  your for  sentence  here.  It  can  either  start  with  for, or  have  it  in  the  middle:\n68. The  next  cause-and-effect  Connector  is  thus.  When  thus is  used within a sentence, it  is  usually  accompanied  by and.  When  it  is  used  between  two  sentences,  the and  is usually  dropped.\n69. Write  two  sentences  connected  by  thus. Start  the sec- ond  sentence  with  thus:\n70. Therefore  is often used  instead  of thus. Write  a single sentence using therefore. (You  will  find  you  want.to  add and  to it again.)\n71. Now  write  two  sentences  linked  by  therefore;\nWrite  a  single  sentence  using  and  thus:\nL  a\n- The next  cause-and-effect  Connector  is if. If  is a  very special  cause-and-effect  Connector,  for  this  reason:\nAll  the  other  cause-and-effect  Connectors  link  events that  have  already  happened.  For  example:  'Because  he  hit me,  I fell  down'  -  both  past.  Or:  'Since  I'm  broke,  I'll  have to  get  a  job'  -  both  present.\nAll  these  events  have  happened,  and  are  therefore  cer- tain. But if  deals with  the future,  with events that  have not  yet  happened,  and  that  are  therefore  uncertain.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/598",
+        "parent": {
+          "cref": "#/groups/106"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 41,
+            "bbox": {
+              "l": 75.599675,
+              "t": 408.639975583125,
+              "r": 375.6,
+              "b": 315.1701830831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              387
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/599",
+        "parent": {
+          "cref": "#/groups/106"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 41,
+            "bbox": {
+              "l": 71.27971400000003,
+              "t": 283.079975583125,
+              "r": 371.28000000000003,
+              "b": 211.79397558312502,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              142
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/600",
+        "parent": {
+          "cref": "#/groups/106"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 41,
+            "bbox": {
+              "l": 85.21638600000009,
+              "t": 201.039975583125,
+              "r": 369.1200600000001,
+              "b": 148.74626114312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              149
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/601",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "footnote",
+        "prov": [
+          {
+            "page_no": 41,
+            "bbox": {
+              "l": 81.82801599999992,
+              "t": 118.23997558312499,
+              "r": 366.7200600000001,
+              "b": 52.834406543124715,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              243
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/602",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 41,
+            "bbox": {
+              "l": 81.33804599999996,
+              "t": 55.766657583124584,
+              "r": 363.50806199999994,
+              "b": 9.235975583124969,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              99
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/605",
+        "parent": {
+          "cref": "#/groups/108"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 42,
+            "bbox": {
+              "l": 33.48799512,
+              "t": 520.719975583125,
+              "r": 333.7547101200001,
+              "b": 465.942445583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              208
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/606",
+        "parent": {
+          "cref": "#/groups/109"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 42,
+            "bbox": {
+              "l": 32.07199512000002,
+              "t": 409.839975583125,
+              "r": 331.3647451199999,
+              "b": 381.944669583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              90
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/607",
+        "parent": {
+          "cref": "#/groups/110"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 42,
+            "bbox": {
+              "l": 31.555995120000016,
+              "t": 340.239975583125,
+              "r": 330.8553951199999,
+              "b": 281.156975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              144
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/608",
+        "parent": {
+          "cref": "#/groups/111"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 42,
+            "bbox": {
+              "l": 31.291995120000017,
+              "t": 257.199975583125,
+              "r": 281.43091511999984,
+              "b": 243.07694598312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              54
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/609",
+        "parent": {
+          "cref": "#/groups/107"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 42,
+            "bbox": {
+              "l": 61.78131512000001,
+              "t": 465.997900583125,
+              "r": 254.0912201200001,
+              "b": 452.0796777831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              45
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/610",
+        "parent": {
+          "cref": "#/groups/107"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 42,
+            "bbox": {
+              "l": 48.79999512000001,
+              "t": 366.719975583125,
+              "r": 197.83999512000003,
+              "b": 344.99597558312496,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/611",
+        "parent": {
+          "cref": "#/groups/112"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 42,
+            "bbox": {
+              "l": 47.36085112000004,
+              "t": 211.19997558312502,
+              "r": 329.95414511999996,
+              "b": 160.0826715831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              118
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/612",
+        "parent": {
+          "cref": "#/groups/107"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 42,
+            "bbox": {
+              "l": 46.87794712000015,
+              "t": 161.1990475831251,
+              "r": 328.99565111999993,
+              "b": 105.6271996631254,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              233
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/613",
+        "parent": {
+          "cref": "#/groups/107"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 42,
+            "bbox": {
+              "l": 46.39613912000014,
+              "t": 105.7533675831254,
+              "r": 328.01608712000007,
+              "b": 63.2340571831254,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              183
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Exercises  and  Applications for  Chapter  2"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

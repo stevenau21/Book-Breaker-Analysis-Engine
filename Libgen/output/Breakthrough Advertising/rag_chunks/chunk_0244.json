@@ -1,0 +1,255 @@
+{
+  "chunk_id": 244,
+  "text": "And  who  is  willing  to  make  the  incredible  sacrifices necessary  to  get  there  in  the  shortest  possible  time.\nHere  is  the  most  realistic  handbook  ever  written  for vou-and  vou  alone.\nThis  is  a  private  advertisement.\nIt  is  not  meant  for  ninety-nine  men  out  of everv  hun­ dred.  These  men  do  not  have  the  drive-the  impossible pride-the  absolute  compulsion  to  succeed  that  this  ad­ vertisement  demands . . .\nAnd  so  on.  You  can  see  immediately,  in  the  first  few  para­ graphs  of this  ad,  how  the  tone  of utter  frankness  is  set.  The  use of  such  \"non-advertising  phraseology\"  as \"incredible  sacrifice\".  . . \"impassible pride\". . . \"absolute compulsion\". . . \"this advertise­ ment  demands\" set  the  ad  off  from  the  others  around  it-give  it an  air  of  unpredictability  that  induces  the  reader  to  go  on.\nIn  our  next  chapter  when  we  discuss Reinforcement, we  shall see  how  this tone  of  complete  fairness, and  even  criticism, can make  a  comparatively  minor  claim  take  on  immense  emotional impact.  But  for  now  it  is  sufficient  to  point  out  that  this  is  one more  way  to  break  out  of  the  hard-sell  stereotype, and  gain  al­ most  the  same  type  of  believability  that  would  be  given  to  a  fac­ tual report.\nLet's  now  review what  we've  done up  to  this  point,  and  the  last  few problems  that  we  have  to  con­ sider.\nWe  started  this  book  with  the  idea  that  there  was  a  definite technique  that  could  produce  better headlines than  the  ones  you were  using  yesterday.  And. since the headline  is so  vitally  im­ portant  to  the  success  or  failure  of vour  ads,  we  devoted  the  first part  of  our  book  to  this  creative  search.\nThen,  in the second  part, we  investigated  the  equally  im­ portant  problem  of how  to exploit that  headline. How  to  lead  the prospect  from  the  feeding  of  interest  and  curiosity  that  your  head­ line  had  aroused  in  him,  into  a  constantly  mounting  conviction that this  product has  what  he  wants,  and  that  it  is  absolutely  ca­ pable  of  giving  it  to  him.",
+  "enriched_text": "TO  THE  MAN  WHO  WILL  SETTLE  FOR  NOTHING LESS  THAN  THE  PRESIDENCY  OF  HIS  FIRM\nAnd  who  is  willing  to  make  the  incredible  sacrifices necessary  to  get  there  in  the  shortest  possible  time.\nHere  is  the  most  realistic  handbook  ever  written  for vou-and  vou  alone.\nThis  is  a  private  advertisement.\nIt  is  not  meant  for  ninety-nine  men  out  of everv  hun­ dred.  These  men  do  not  have  the  drive-the  impossible pride-the  absolute  compulsion  to  succeed  that  this  ad­ vertisement  demands . . .\nAnd  so  on.  You  can  see  immediately,  in  the  first  few  para­ graphs  of this  ad,  how  the  tone  of utter  frankness  is  set.  The  use of  such  \"non-advertising  phraseology\"  as \"incredible  sacrifice\".  . . \"impassible pride\". . . \"absolute compulsion\". . . \"this advertise­ ment  demands\" set  the  ad  off  from  the  others  around  it-give  it an  air  of  unpredictability  that  induces  the  reader  to  go  on.\nIn  our  next  chapter  when  we  discuss Reinforcement, we  shall see  how  this tone  of  complete  fairness, and  even  criticism, can make  a  comparatively  minor  claim  take  on  immense  emotional impact.  But  for  now  it  is  sufficient  to  point  out  that  this  is  one more  way  to  break  out  of  the  hard-sell  stereotype, and  gain  al­ most  the  same  type  of  believability  that  would  be  given  to  a  fac­ tual report.\nLet's  now  review what  we've  done up  to  this  point,  and  the  last  few problems  that  we  have  to  con­ sider.\nWe  started  this  book  with  the  idea  that  there  was  a  definite technique  that  could  produce  better headlines than  the  ones  you were  using  yesterday.  And. since the headline  is so  vitally  im­ portant  to  the  success  or  failure  of vour  ads,  we  devoted  the  first part  of  our  book  to  this  creative  search.\nThen,  in the second  part, we  investigated  the  equally  im­ portant  problem  of how  to exploit that  headline. How  to  lead  the prospect  from  the  feeding  of  interest  and  curiosity  that  your  head­ line  had  aroused  in  him,  into  a  constantly  mounting  conviction that this  product has  what  he  wants,  and  that  it  is  absolutely  ca­ pable  of  giving  it  to  him.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1960",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 205,
+            "bbox": {
+              "l": 190.8,
+              "t": 246.58998291015632,
+              "r": 453.5396700000002,
+              "b": 225.3499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              122
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1961",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 205,
+            "bbox": {
+              "l": 190.56,
+              "t": 221.38998291015628,
+              "r": 453.8553299999999,
+              "b": 199.18998291015635,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              81
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1963",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 206,
+            "bbox": {
+              "l": 213.84,
+              "t": 679.5499829101564,
+              "r": 357.1761600000001,
+              "b": 670.5499829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              36
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1964",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 206,
+            "bbox": {
+              "l": 191.04,
+              "t": 666.8299829101563,
+              "r": 454.6822199999996,
+              "b": 622.5499829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              212
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1965",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 206,
+            "bbox": {
+              "l": 166.32,
+              "t": 616.1899829101563,
+              "r": 477.9609600000001,
+              "b": 537.5899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              434
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1966",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 206,
+            "bbox": {
+              "l": 164.88,
+              "t": 531.4699829101563,
+              "r": 476.9147099999999,
+              "b": 438.9499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              449
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1969",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 207,
+            "bbox": {
+              "l": 157.68,
+              "t": 453.22998291015625,
+              "r": 468.3602399999999,
+              "b": 415.90998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              120
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1970",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 207,
+            "bbox": {
+              "l": 157.44,
+              "t": 410.5099829101563,
+              "r": 468.60056999999995,
+              "b": 344.8699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              340
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1971",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 207,
+            "bbox": {
+              "l": 157.92,
+              "t": 339.46998291015626,
+              "r": 468.8447700000004,
+              "b": 259.66998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              394
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "TO  THE  MAN  WHO  WILL  SETTLE  FOR  NOTHING LESS  THAN  THE  PRESIDENCY  OF  HIS  FIRM"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

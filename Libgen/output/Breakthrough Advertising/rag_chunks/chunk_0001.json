@@ -1,0 +1,99 @@
+{
+  "chunk_id": 1,
+  "text": "Finally,  there  was  Gene  IV-an  amazing  talent  as  an  art  col­ lector,  together  with  his  wife  Barbara,  a  famous  interior  designer. They  built a  fabulous art collection betting on Hans Hoffman Morris  Lewis,  Frank  Stella,  Donald  Judd  and  Milton  Averv  well before  anyone  else  had  heard  of them.  Their  first  acquisition  was by  the  color-pioneer  Hans  Hoffman. It  took  me  years  to  appre­ ciate  Hoffman's  work. Barbara  also  helped  me  build  an  incredi­ ble  collection  of photographs  that  are  now  at  the  Art  Institute  of Chicago. On my  first gallery tour with t hem-I discovered a crumpled  photo  by  the  Starn  twins  that  had  two  words  on  i t Confusion/Order. That is what I'm devoted t o - b r i n g i n g order from  confusion. So Barbara  and  I built a  very  exciting Lessons in Life collection. I was  her  first art advisory  client. And  it is with  her  generous  permission  that  we  bring  Gene's  classic  book back  into  the  world.\nMartin Edelston Founder and President. Boardroom Inc. Publisher of Bottom Line/Personal\nJanuary  2004",
+  "enriched_text": "FOREWORD\nFinally,  there  was  Gene  IV-an  amazing  talent  as  an  art  col­ lector,  together  with  his  wife  Barbara,  a  famous  interior  designer. They  built a  fabulous art collection betting on Hans Hoffman Morris  Lewis,  Frank  Stella,  Donald  Judd  and  Milton  Averv  well before  anyone  else  had  heard  of them.  Their  first  acquisition  was by  the  color-pioneer  Hans  Hoffman. It  took  me  years  to  appre­ ciate  Hoffman's  work. Barbara  also  helped  me  build  an  incredi­ ble  collection  of photographs  that  are  now  at  the  Art  Institute  of Chicago. On my  first gallery tour with t hem-I discovered a crumpled  photo  by  the  Starn  twins  that  had  two  words  on  i t Confusion/Order. That is what I'm devoted t o - b r i n g i n g order from  confusion. So Barbara  and  I built a  very  exciting Lessons in Life collection. I was  her  first art advisory  client. And  it is with  her  generous  permission  that  we  bring  Gene's  classic  book back  into  the  world.\nMartin Edelston Founder and President. Boardroom Inc. Publisher of Bottom Line/Personal\nJanuary  2004",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/12",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 3,
+            "bbox": {
+              "l": 135.36,
+              "t": 522.8299829101563,
+              "r": 450.0570299999996,
+              "b": 318.9499829101562,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1011
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/13",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 3,
+            "bbox": {
+              "l": 251.28,
+              "t": 307.54998291015636,
+              "r": 445.8053099999998,
+              "b": 270.7099829101562,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              87
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/14",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 3,
+            "bbox": {
+              "l": 379.44,
+              "t": 250.66998291015625,
+              "r": 444.90176999999994,
+              "b": 241.66998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              13
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "FOREWORD"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

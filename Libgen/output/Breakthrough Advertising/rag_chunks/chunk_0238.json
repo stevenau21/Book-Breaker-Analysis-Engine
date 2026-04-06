@@ -1,0 +1,281 @@
+{
+  "chunk_id": 238,
+  "text": "I'll try  to  show  you  the  three  different  ways  you  can  borrow this  built-up  believability:\nFirst,  of  course,  and  most  obvious,  is  Format.  Each  publi­ cation  has  its  own  look.  You  have your copy.  Your job  is  to  merge both  of  them  into  a  combination  that  will:\n1. Allow  the  reader  to  enter  into  your  ad  with  the  least possible  mental  shifting  of  gears  from  \"editorial\"  to  \"advertise­ ment.\"\n2. Carrv  along  the  greatest  possible  amount  of  believability through  every  sentence  of  the  ad.\nI  have  not  discussed  layout  in  this  book,  because  I  do  not  be­ lieve  layout  is  nearly  as  effective  as  copy  in  determining  the  re­ sults of your ad. Here, however, layout is important. A single change in  format  can  add  50%  to  your  readership,  and  your  results.\nYour  job  here,  once  again,  is  to  approximate  as  closely  as possible  the  format  of the  medium  in  which  you  are  advertising. This  means,  ideally,  letting  them  set  vour  ad .  .  . using  their  kind of  headline-to-body-copy  transition .  .  . using their illustrations, their  sub  heads,  their  break-up  of  space.\nOn  the  following  pages  are  two  ads  for  the  same  book  on handling  people.  The  first  is  an  all-purpose,  house-set  magazine ad that was  shotgunned over twelve  or fifteen media.  It was  mildly successful.\nThe  second  is  the  same  ad.  adapted  feature  for  feature  for the Wall  Street Journal. It  was  enormously  successful-so  much so  that  it  has  been  repeated  i at  the  time  of  this  writing)  nine­ teen  times,  once  a  month,  with  no  drop-off  in  pull.\nLet's  look  at  the  changes  that  give  this  adapted  format  such continued  believability:\n1.  The  headline,  set  by  the journal in journal type.  There is  no  difference  between  this  old-fashioned,  upper-and-lower-case headline  and  any  other  headline  in  the  editorial  content  of  this issue.  Therefore,  it  does  not  immediately  signal  the  reader:  \"This is  an  ad:  beware!\"  To  have  made  it  bolder,  or  more  modern,  or in  all  caps,  would  simply  diminish  its  effectiveness.",
+  "enriched_text": "Let's  Look  at  a  Few  Examples\nI'll try  to  show  you  the  three  different  ways  you  can  borrow this  built-up  believability:\nFirst,  of  course,  and  most  obvious,  is  Format.  Each  publi­ cation  has  its  own  look.  You  have your copy.  Your job  is  to  merge both  of  them  into  a  combination  that  will:\n1. Allow  the  reader  to  enter  into  your  ad  with  the  least possible  mental  shifting  of  gears  from  \"editorial\"  to  \"advertise­ ment.\"\n2. Carrv  along  the  greatest  possible  amount  of  believability through  every  sentence  of  the  ad.\nI  have  not  discussed  layout  in  this  book,  because  I  do  not  be­ lieve  layout  is  nearly  as  effective  as  copy  in  determining  the  re­ sults of your ad. Here, however, layout is important. A single change in  format  can  add  50%  to  your  readership,  and  your  results.\nYour  job  here,  once  again,  is  to  approximate  as  closely  as possible  the  format  of the  medium  in  which  you  are  advertising. This  means,  ideally,  letting  them  set  vour  ad .  .  . using  their  kind of  headline-to-body-copy  transition .  .  . using their illustrations, their  sub  heads,  their  break-up  of  space.\nOn  the  following  pages  are  two  ads  for  the  same  book  on handling  people.  The  first  is  an  all-purpose,  house-set  magazine ad that was  shotgunned over twelve  or fifteen media.  It was  mildly successful.\nThe  second  is  the  same  ad.  adapted  feature  for  feature  for the Wall  Street Journal. It  was  enormously  successful-so  much so  that  it  has  been  repeated  i at  the  time  of  this  writing)  nine­ teen  times,  once  a  month,  with  no  drop-off  in  pull.\nLet's  look  at  the  changes  that  give  this  adapted  format  such continued  believability:\n1.  The  headline,  set  by  the journal in journal type.  There is  no  difference  between  this  old-fashioned,  upper-and-lower-case headline  and  any  other  headline  in  the  editorial  content  of  this issue.  Therefore,  it  does  not  immediately  signal  the  reader:  \"This is  an  ad:  beware!\"  To  have  made  it  bolder,  or  more  modern,  or in  all  caps,  would  simply  diminish  its  effectiveness.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1898",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 198,
+            "bbox": {
+              "l": 159.36,
+              "t": 301.75298291015633,
+              "r": 471.04949999999974,
+              "b": 278.6529829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              101
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1899",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 198,
+            "bbox": {
+              "l": 158.64,
+              "t": 273.4329829101563,
+              "r": 470.08155000000005,
+              "b": 236.1729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              193
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1900",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 198,
+            "bbox": {
+              "l": 158.16,
+              "t": 231.43298291015628,
+              "r": 469.4997299999998,
+              "b": 195.13298291015633,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              147
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1903",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 199,
+            "bbox": {
+              "l": 168.24,
+              "t": 684.0729829101563,
+              "r": 479.9088599999995,
+              "b": 658.5729829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              106
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1904",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 199,
+            "bbox": {
+              "l": 168.72,
+              "t": 654.0729829101563,
+              "r": 480.3922199999998,
+              "b": 601.6929829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              292
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1905",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 199,
+            "bbox": {
+              "l": 169.2,
+              "t": 597.4329829101563,
+              "r": 481.10627999999997,
+              "b": 530.8929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              342
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1906",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 199,
+            "bbox": {
+              "l": 169.92,
+              "t": 526.6329829101563,
+              "r": 482.06289000000015,
+              "b": 474.01298291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              222
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1907",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 199,
+            "bbox": {
+              "l": 170.88,
+              "t": 470.2329829101563,
+              "r": 482.1777599999997,
+              "b": 417.8529829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              274
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1908",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 199,
+            "bbox": {
+              "l": 171.6,
+              "t": 412.15298291015625,
+              "r": 482.5491299999997,
+              "b": 386.4129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              96
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1909",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 199,
+            "bbox": {
+              "l": 171.84,
+              "t": 381.91298291015624,
+              "r": 483.61560000000014,
+              "b": 301.21298291015637,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              422
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Let's  Look  at  a  Few  Examples"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

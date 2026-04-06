@@ -1,0 +1,411 @@
+{
+  "chunk_id": 226,
+  "text": "Advertising  copywriters  use  hooks  all  the  time  in  their headlines. Think of 'De you make  these mistakes in English?'... 'Doctors'  Amazing  Secret  Home  Remedies'... or even 'Free!'  They're  all  hooks,  and  the  more  compelling the questions they raise, the more  readers will venture\n_into  the  ad  to get  their  answers,\nSevens  vents\nOther  Sentence  Strengtheners\nWhere  do  you  place  your  hooks,  and  how  do  you  build the  most  power  into  them?  First,  at  the  beginning  of  your discourse  and  your  sentence. The  first hook  there  is  the incomplete  Connecting  Word  -  If  When,  Because,  Tf ever, By  the  way,  And  then,  Is this, etc.\nNext,  the  warning:  Vital  Note,  Beware,  Be  careful  of,  Don't, etc,\nNext,  make  the  usual  unusual.  For  example,  go  beyond our  shrewd  friend  on  the  plane.  Say, 'I  have  a  heart-rending  problem.'  Ox, 'There  is  a  hidden  contradiction in  what you  say.'  Or, 'Do  you  know  who  John  was  seen  with at  two o'clock  last  night?' .\nRealize that life is a series  of  opportunities for  headlines. Read ads, not for their  promises, but for their seductors.\nListen  to  gossips.  Read  their  columns  in  the  daily  paper. Study  their  leads.  Jot  down  the  hooks  in  them.\nStart  each  discourse  with  a  hook.  Then  start  each  chapter  with  one,  Then  start  each  paragraph  with  one. Insert them  more  and  more  throughout  your  writing,  until  they become  intrusive.  And  then  cut  out  those  that  call  attention  to  themselves,  and  not  to  what's  coming  next.\n'But  the  most  pathetic  results  are  still  to  come.'\nThen  place  them  at  the  end,  There,  they're  often  called 'cliff  hangers.'  Every  chapter  should  end  with  one.  Here are  some  examples:\n'The  next  chapter  will  be  devoted  to  some  of the  most  devastating  of  these  errors.'\n'She  had  to  fix  her face, and  think  about  what  little lies to tell  Arlene.' ,\nNotice  the  words  that  transform  an  ordinary  statement into  a  hook:  Some  of the,  what  (little  lies),  who  (he  was  seen with), a (problem), it  might  be  a, etc. All of  them  are  general. Therefore,  they-force-the  reader  to  look ahead to fill' in the details",
+  "enriched_text": "9. First  get  the  idea  down. Then  sharpen  it.\nAdvertising  copywriters  use  hooks  all  the  time  in  their headlines. Think of 'De you make  these mistakes in English?'... 'Doctors'  Amazing  Secret  Home  Remedies'... or even 'Free!'  They're  all  hooks,  and  the  more  compelling the questions they raise, the more  readers will venture\n_into  the  ad  to get  their  answers,\nSevens  vents\nOther  Sentence  Strengtheners\nWhere  do  you  place  your  hooks,  and  how  do  you  build the  most  power  into  them?  First,  at  the  beginning  of  your discourse  and  your  sentence. The  first hook  there  is  the incomplete  Connecting  Word  -  If  When,  Because,  Tf ever, By  the  way,  And  then,  Is this, etc.\nNext,  the  warning:  Vital  Note,  Beware,  Be  careful  of,  Don't, etc,\nNext,  make  the  usual  unusual.  For  example,  go  beyond our  shrewd  friend  on  the  plane.  Say, 'I  have  a  heart-rending  problem.'  Ox, 'There  is  a  hidden  contradiction in  what you  say.'  Or, 'Do  you  know  who  John  was  seen  with at  two o'clock  last  night?' .\nRealize that life is a series  of  opportunities for  headlines. Read ads, not for their  promises, but for their seductors.\nListen  to  gossips.  Read  their  columns  in  the  daily  paper. Study  their  leads.  Jot  down  the  hooks  in  them.\nStart  each  discourse  with  a  hook.  Then  start  each  chapter  with  one,  Then  start  each  paragraph  with  one. Insert them  more  and  more  throughout  your  writing,  until  they become  intrusive.  And  then  cut  out  those  that  call  attention  to  themselves,  and  not  to  what's  coming  next.\n'But  the  most  pathetic  results  are  still  to  come.'\nThen  place  them  at  the  end,  There,  they're  often  called 'cliff  hangers.'  Every  chapter  should  end  with  one.  Here are  some  examples:\n'The  next  chapter  will  be  devoted  to  some  of the  most  devastating  of  these  errors.'\n'She  had  to  fix  her face, and  think  about  what  little lies to tell  Arlene.' ,\nNotice  the  words  that  transform  an  ordinary  statement into  a  hook:  Some  of the,  what  (little  lies),  who  (he  was  seen with), a (problem), it  might  be  a, etc. All of  them  are  general. Therefore,  they-force-the  reader  to  look ahead to fill' in the details",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/4286",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 293,
+            "bbox": {
+              "l": 30.33607999999985,
+              "t": 107.88046758312498,
+              "r": 308.08023999999983,
+              "b": 40.11858598312472,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              298
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4287",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 293,
+            "bbox": {
+              "l": 25.05267599999984,
+              "t": 38.326443583124956,
+              "r": 185.67411599999994,
+              "b": 25.283175823124566,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              39
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4288",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 293,
+            "bbox": {
+              "l": 357.5950000000001,
+              "t": 90.11997558312498,
+              "r": 362.6000000000001,
+              "b": 64.43997558312526,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4290",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 294,
+            "bbox": {
+              "l": 2.479815120000004,
+              "t": 595.959975583125,
+              "r": 348.07999512000004,
+              "b": 549.707975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              30
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4291",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 294,
+            "bbox": {
+              "l": 23.613195120000064,
+              "t": 528.119975583125,
+              "r": 300.2955551200001,
+              "b": 460.2248248331249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              297
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4292",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 294,
+            "bbox": {
+              "l": 23.151565119999997,
+              "t": 461.4309455831249,
+              "r": 298.41398512,
+              "b": 434.4959505831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              74
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4293",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 294,
+            "bbox": {
+              "l": 20.77627011999991,
+              "t": 432.82874058312484,
+              "r": 298.42473011999977,
+              "b": 361.8799105831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              284
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4294",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 294,
+            "bbox": {
+              "l": 19.36387511999994,
+              "t": 337.5367055831249,
+              "r": 296.55198512,
+              "b": 297.66937138312466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              124
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4295",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 294,
+            "bbox": {
+              "l": 20.311225119999882,
+              "t": 364.41871558312494,
+              "r": 296.51810011999993,
+              "b": 335.4706097831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              121
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4296",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 294,
+            "bbox": {
+              "l": 17.960265119999903,
+              "t": 296.7324555831249,
+              "r": 295.37428511999985,
+              "b": 226.23729908312498,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              314
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4297",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 294,
+            "bbox": {
+              "l": 29.024135119999922,
+              "t": 188.03806058312495,
+              "r": 243.56333511999986,
+              "b": 171.830905233125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              58
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4298",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 294,
+            "bbox": {
+              "l": 17.49725011999992,
+              "t": 228.8422955831249,
+              "r": 294.1926651200001,
+              "b": 187.775180583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              150
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4299",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 294,
+            "bbox": {
+              "l": 17.03360511999991,
+              "t": 173.35688058312496,
+              "r": 292.7602101199997,
+              "b": 146.46542378312506,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              96
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4300",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 294,
+            "bbox": {
+              "l": 16.08544011999998,
+              "t": 145.75372058312502,
+              "r": 292.77255511999994,
+              "b": 118.19620648312491,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              86
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4301",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 294,
+            "bbox": {
+              "l": 8.686900120000093,
+              "t": 78.58491058312507,
+              "r": 294.72772512000006,
+              "b": 10.883567433124881,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              280
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "9. First  get  the  idea  down. Then  sharpen  it."
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,463 @@
+{
+  "chunk_id": 187,
+  "text": "single  sentence,  which, by the  way  it's stated,\nThis  definition  tells  us  several  things.  First,  it  tells  us  that  an\nAn  epigram  is a makes  its  content  twice  as  strong  as  it  would  otherwise  be.\nepigram  (a  punchy  sentence) has  nothing  to  do  with the  content  that  it  expresses.  That  content  can  be  anything  whatsoever.  That  content  does  not  have  to  be  strong  or  dramatic  or funny  in  itself.  It  is  the  way  you  phrase  that  content  that  adds  the strength, and  the  drama,  and  the  wit.\nAnd,  since  it  is  short,  the  epigram  must  also  necessarily  be\nSecond,  this definition  tells us that  an  epigram  is a  single sentence. A  'one-liner,' as  stand-up comedians  call  it. This means  that  the epigram  is  necessarily  short.  Therefore, it is quick;  its  punch  comes  fast;  it's  easily  remembered,  and  easily retold.\nsimple. Because  there  just  isn't enough  room  in  that single sentence  for  it  to  get  complicated  -  not  if  it  wants  to  retain  its punch.\nentire essence  of  an epi-\nAnd  punch  it must.  Because  the gram  is  the  strength  its  phraseology  gives  its  content.\nNow,  to  set  up  any  punch  -  physical  or  verbal  -  you  need at  least  two  ingredients.  One  of  them  sets  up  the  punch.  And the  other  delivers  it,\nAnd  exactly  the  same  mule  works  in  the  epigram.  Every  epigram  therefore  has  at  least  two  parts. One  part  to set  up  the punch.  And  a  second  part  to  deliver  it.\nFor  example, to deliver  his  punch, a boxer  must  first pull back  his  arm  (part  one),  and  then  swing  it  forward  (part  two). Anda golfer  has  her  backswing,  and  then  her  delivery.  And  so does  a  tennis  player, a  billiards  player, a  squash  player  . .. or any  player  at all  who  has  to deliver a great deal of  concentrated  energy,  fast,  to  a  fixed  point.\nSo  we  can  now  expand  our  original  definition  like  this:\nNow,  how  do  these  two  simple,  short  sentence  parts  work together  to  deliver  their  punch?  This is  the critical  question. And  the  answer  is  equally  simple:\nAn  epigram  is  a  single  sentence, of  at  least  two  parts, which  by the  way  they  verbally  work  together,  make  the  content  twice  as  strong as  it  ordinarily  would  be.\nBy  contrast!\nEpigrams  work  by  contrast!",
+  "enriched_text": "Les  START  WITH  a  fundamental  definition:\nsingle  sentence,  which, by the  way  it's stated,\nThis  definition  tells  us  several  things.  First,  it  tells  us  that  an\nAn  epigram  is a makes  its  content  twice  as  strong  as  it  would  otherwise  be.\nepigram  (a  punchy  sentence) has  nothing  to  do  with the  content  that  it  expresses.  That  content  can  be  anything  whatsoever.  That  content  does  not  have  to  be  strong  or  dramatic  or funny  in  itself.  It  is  the  way  you  phrase  that  content  that  adds  the strength, and  the  drama,  and  the  wit.\nAnd,  since  it  is  short,  the  epigram  must  also  necessarily  be\nSecond,  this definition  tells us that  an  epigram  is a  single sentence. A  'one-liner,' as  stand-up comedians  call  it. This means  that  the epigram  is  necessarily  short.  Therefore, it is quick;  its  punch  comes  fast;  it's  easily  remembered,  and  easily retold.\nsimple. Because  there  just  isn't enough  room  in  that single sentence  for  it  to  get  complicated  -  not  if  it  wants  to  retain  its punch.\nentire essence  of  an epi-\nAnd  punch  it must.  Because  the gram  is  the  strength  its  phraseology  gives  its  content.\nNow,  to  set  up  any  punch  -  physical  or  verbal  -  you  need at  least  two  ingredients.  One  of  them  sets  up  the  punch.  And the  other  delivers  it,\nAnd  exactly  the  same  mule  works  in  the  epigram.  Every  epigram  therefore  has  at  least  two  parts. One  part  to set  up  the punch.  And  a  second  part  to  deliver  it.\nFor  example, to deliver  his  punch, a boxer  must  first pull back  his  arm  (part  one),  and  then  swing  it  forward  (part  two). Anda golfer  has  her  backswing,  and  then  her  delivery.  And  so does  a  tennis  player, a  billiards  player, a  squash  player  . .. or any  player  at all  who  has  to deliver a great deal of  concentrated  energy,  fast,  to  a  fixed  point.\nSo  we  can  now  expand  our  original  definition  like  this:\nNow,  how  do  these  two  simple,  short  sentence  parts  work together  to  deliver  their  punch?  This is  the critical  question. And  the  answer  is  equally  simple:\nAn  epigram  is  a  single  sentence, of  at  least  two  parts, which  by the  way  they  verbally  work  together,  make  the  content  twice  as  strong as  it  ordinarily  would  be.\nBy  contrast!\nEpigrams  work  by  contrast!",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/3631",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 244,
+            "bbox": {
+              "l": 159.18941112000005,
+              "t": 303.3312690231248,
+              "r": 378.86952412000005,
+              "b": 285.91081358312493,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              51
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3632",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 244,
+            "bbox": {
+              "l": 77.57257712000005,
+              "t": 275.219196723125,
+              "r": 380.3139541199999,
+              "b": 255.9384035831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              78
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3633",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 244,
+            "bbox": {
+              "l": 65.56904912000009,
+              "t": 298.844135163125,
+              "r": 341.4225981200001,
+              "b": 269.8605775831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              87
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3634",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 244,
+            "bbox": {
+              "l": 66.05277111999999,
+              "t": 261.0739830331248,
+              "r": 381.75863411999995,
+              "b": 184.64039558312493,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              330
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3635",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 244,
+            "bbox": {
+              "l": 80.96621311999994,
+              "t": 119.13361298312498,
+              "r": 383.6858411200001,
+              "b": 100.625734583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              70
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3636",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 244,
+            "bbox": {
+              "l": 67.97847511999998,
+              "t": 190.43319805312507,
+              "r": 384.1628131199999,
+              "b": 114.54682858312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              280
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3637",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 244,
+            "bbox": {
+              "l": 69.42444911999996,
+              "t": 106.201566023125,
+              "r": 384.64811612000005,
+              "b": 57.65307858312474,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              152
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3638",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 244,
+            "bbox": {
+              "l": 254.99221812,
+              "t": 63.22074518312468,
+              "r": 384.64913012,
+              "b": 47.349626583124746,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              27
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3639",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 244,
+            "bbox": {
+              "l": 70.86734712000003,
+              "t": 60.234858503124656,
+              "r": 344.32281212000015,
+              "b": 29.327764583124804,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              98
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3643",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 245,
+            "bbox": {
+              "l": 58.562635000000064,
+              "t": 553.839975583125,
+              "r": 372.0647130000001,
+              "b": 510.834352303125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              166
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3644",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 245,
+            "bbox": {
+              "l": 56.17836200000018,
+              "t": 426.13422158312505,
+              "r": 369.6821850000002,
+              "b": 382.4142431431251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              185
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3645",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 245,
+            "bbox": {
+              "l": 56.65493900000014,
+              "t": 511.113635583125,
+              "r": 371.591144,
+              "b": 424.622789823125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              391
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3646",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 245,
+            "bbox": {
+              "l": 68.66739600000015,
+              "t": 384.12990758312503,
+              "r": 348.565781,
+              "b": 366.32572440312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              64
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3647",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 245,
+            "bbox": {
+              "l": 53.80474400000022,
+              "t": 327.9607475831251,
+              "r": 368.2623920000001,
+              "b": 283.92272270312486,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              174
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3648",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 245,
+            "bbox": {
+              "l": 54.75407300000018,
+              "t": 370.20829558312505,
+              "r": 369.2161180000001,
+              "b": 327.1972649831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              186
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3649",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 245,
+            "bbox": {
+              "l": 66.28832100000018,
+              "t": 284.713578583125,
+              "r": 126.04215300000017,
+              "b": 271.68663398312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3650",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 245,
+            "bbox": {
+              "l": 65.8101480000002,
+              "t": 271.551549583125,
+              "r": 204.08290900000023,
+              "b": 255.92206698312498,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              29
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Les  START  WITH  a  fundamental  definition:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "chunk_id": 130,
+  "text": "5. The  number  of variations,  of fresh,  startling  viewpoints  is endless. Here  is another  departure from the product-in-action theme:  showing  the  product  at  work,  not  for  just  an  hour  or  a\nday,  but  over  a  span  of weeks  and  months.  Here  vou  extend  vour reader's  vision  further  and  further  into  time-showing  him  a  con­ tinuous  flow  of  benefits.  This  passage  is  taken  from  an  ad  for  an English  plant  food:\n.  .  .  First,  the  amazing  English  pellets  give  vour  plants a  tremendous  new  burst  of  growth!  New  plants  and  oldthey  send  out  dozens  of hidden  shoots  and  buds!  Some  of your  plants  may  actually  DOUBLE  in  height  and  breadth the  verv  first  month!\nBut  this  is  just  the  beginning!  Within  one  or two  short weeks-without  your  even  touching  vour  plant-this  amaz­ ing  pellet  AUTOMATICALLY  begins  the  second  stage  of its  work!  It automatically sends  out a second wonder-working nutrient-that  enters  into  even cell of  vour  plants'  bod­ ies-that fills those  cells  with  health  and  strength  and  sturdiness .  .  .  Great,  tall  stems  stand  up with  militarv precision! Giant buds  begin  to  swell with  vigor  and  vitalitv!  Even  tired old  shrubs and  trees-that  you  had almost given up for lost-begin to straighten out-fatten up-send out the voung green  growth  that  you  had  never  hoped  to  see  again!\nAnd  then, the most  remarkable  part  of  all! Just as these  fantastically  beautiful  plants  have  reached  their  full, glorious height  and  strength-at  that moment  these  tinv English  pellets  automatically  liberate  still  a  third  wonder­ working ingredient!. . . .",
+  "enriched_text": "Stretch  Out  Your  Benefits  in  Time\n5. The  number  of variations,  of fresh,  startling  viewpoints  is endless. Here  is another  departure from the product-in-action theme:  showing  the  product  at  work,  not  for  just  an  hour  or  a\nday,  but  over  a  span  of weeks  and  months.  Here  vou  extend  vour reader's  vision  further  and  further  into  time-showing  him  a  con­ tinuous  flow  of  benefits.  This  passage  is  taken  from  an  ad  for  an English  plant  food:\n.  .  .  First,  the  amazing  English  pellets  give  vour  plants a  tremendous  new  burst  of  growth!  New  plants  and  oldthey  send  out  dozens  of hidden  shoots  and  buds!  Some  of your  plants  may  actually  DOUBLE  in  height  and  breadth the  verv  first  month!\nBut  this  is  just  the  beginning!  Within  one  or two  short weeks-without  your  even  touching  vour  plant-this  amaz­ ing  pellet  AUTOMATICALLY  begins  the  second  stage  of its  work!  It automatically sends  out a second wonder-working nutrient-that  enters  into  even cell of  vour  plants'  bod­ ies-that fills those  cells  with  health  and  strength  and  sturdiness .  .  .  Great,  tall  stems  stand  up with  militarv precision! Giant buds  begin  to  swell with  vigor  and  vitalitv!  Even  tired old  shrubs and  trees-that  you  had almost given up for lost-begin to straighten out-fatten up-send out the voung green  growth  that  you  had  never  hoped  to  see  again!\nAnd  then, the most  remarkable  part  of  all! Just as these  fantastically  beautiful  plants  have  reached  their  full, glorious height  and  strength-at  that moment  these  tinv English  pellets  automatically  liberate  still  a  third  wonder­ working ingredient!. . . .",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/964",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 101,
+            "bbox": {
+              "l": 139.44,
+              "t": 236.26998291015627,
+              "r": 450.8157899999999,
+              "b": 198.94998291015634,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              206
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/966",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 102,
+            "bbox": {
+              "l": 160.32,
+              "t": 687.2299829101563,
+              "r": 471.85502999999983,
+              "b": 636.4699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              247
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/967",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 102,
+            "bbox": {
+              "l": 183.36,
+              "t": 629.3899829101563,
+              "r": 448.00200000000007,
+              "b": 573.3499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              280
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/968",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 102,
+            "bbox": {
+              "l": 182.64,
+              "t": 568.6699829101564,
+              "r": 446.93492999999984,
+              "b": 439.66998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              698
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/969",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 102,
+            "bbox": {
+              "l": 181.92,
+              "t": 435.70998291015627,
+              "r": 446.09385,
+              "b": 378.70998291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              279
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Stretch  Out  Your  Benefits  in  Time"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

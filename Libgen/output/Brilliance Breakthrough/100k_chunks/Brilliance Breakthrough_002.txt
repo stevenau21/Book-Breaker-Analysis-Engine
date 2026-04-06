@@ -1,0 +1,1407 @@
+  just  another  way  of  expressing  our  basic  rule of  making each  sentence  understandable:  Make  each  word  image in that  sentence  less  than ten  words, and  make  it  complete.
+
+Let's  go  back  to  that  urtreadable  expansion  of  our  Yesterday, I  hit  Harry  sentence,  and  see  how  this  could  be  done. Here  is that  33-word  sentence  again:
+
+'Yesterday  morning  at eleven  o'clock,  I,  because  Iwas  at my  wit's end,  decided  that,  no  matter  what  the  consequences,  I  was  going  to haul  off  and  hit  that  low-down,  miserable,  son-of-a-gun,  Harry.'
+
+Notice how  many  images  there are in this one sentence. This  many:
+
+- Yesterday  morning  at  eleven  o'clock  .. .
+- I... AN
+- because  Iwas  at  my  wit's  end...
+- no  matter  what  the  consequences,
+- decided  that... 5  xf id
+- I  was  going  to haul  off  and  hit  that  low-down  miserable, . son-of-a-gun,  Harry 7
+
+[hope  you'll  agree  with  me  that  six  separate  images  in  one sentence  is  too  much  for  any  reader  to  absorb  instantly.
+
+And  if  that  weren't  bad  enough,  some  of  these  images  block one  another.  That  is, they  intrude  into the  middle  of another  image, and  prevent  it from  completing  itself  in ten words  or  less.
+
+So the easiest  way  of  correcting  this sentence  is  just to remove  those  blocks,  and  put  them  somewhere  else.  Here's  one way  to do  it:
+
+Start  with  Images  1  and  2:  Yesterday  morning  at  eleven  o'clock, 1. Cut  out  Image 3, and  continue  with  Image  4: Decided  that. Cut out Image  5, and continue  with Image  6: I  was going  to
+
+:
+
+b
+
+;
+
+n
+
+\
+
+haul  off and  hit  that  low-down,  miserable  son-of-a-gun,  Harry.
+
+Yesterday  morning  at  eleven  o'clock,  I  decided  that  Iwas  going  to haul  off  and  hit  that  low-down, miserable, son-of-a-gun,  Harry.
+
+50  now  you  have  a  new  two-image  sentence  that  reads:
+
+There  are  still a  few  too  many  details  in  it  to be  effortlessly clear, but  it  still  is  understandable.  The  risk of  boredom does enter  into  it,  though,  because  you  may  have  given  your  readey more  of those  details  than  she  wants.  Jt  would  probably  have  more punch  if  you  pared  it  down  like  this:
+
+Hither  way, the  rest  of  the  original  sentence (Images  3  and  5} can now  be  put  into-a  second, three-image  sentence, like this:
+
+Yesterday,  I  hit  that  miserable  son-of-a-gun, Harry.
+
+I  decided  to  do  it  because  I  was  at  my  wit's  end,  and  to  hit  him  no matter  what  the  consequences.
+
+What  have  we seen here?  First, that the shorter  your  images,  the  easier  they  are  to  understand.  Too  much  detail  overloads  them.  It  prevents  your  reader  from  completing  them  fast enough  to be comfortable  with them. This overload-detail, therefore, should  be  split  off  into  another  image  or  sentence.
+
+images  become  impossible  to  understand.  When  you  find  that happening  in  your  first  draft,  pull  out  the  blocking  image,  and put  it  by  itself.  Give  it  a  separate  place  in  that  sentence, or  put it  in  a  new  sentence  of  its  own.
+
+Second,  if  one  image  blocks  the  completion  of  another,  both
+
+Always  make  sure  an  image  or  sentence  is  complete  before
+
+If  you  send  incomplete  images,  you  get  back  incomplete  un- you go on to the next  one. Never  allow  an  image  to  remain incomplete.  Never  allow  one  image  to  block  another. Arrange them  as  a  continuing  series  of  completions,  so  your  reader  can understand  you  every  step  of  the  way.
+
+derstandings.  If  you  send  complete  images,  you  get  back  complete  understandings.  It's  as  simple  as  that.
+
+image  with the  image  that  precedes  it  -  and  then  connect  each  sentence with  the  sentence  that  precedes  it  -  so  your  reader  can  follow yout  logic  every  step  of  the  way.
+
+Now  only  one task  remains:  To  connect  each
+
+i
+
+.
+
+You do this, of  course,  with  your  Connecting  Words.  The procedure is simple. Every time you link two images together, they  must  have  a Connecting  Word  that  ties them to each other. And that Connecting  Word  must  be  as close to the  front of  each image  as  possible.
+
+Let's  see  how  this  rule  works  by  applying  it  to  the  two  new Harry  sentences.
+
+Yesterday,  I  hit  that  miserable  son-of-a-gun,  Harry.  I  decided  to do  it  because  I  was  at  my  wit's  end, and  to  hit  him  no  matter  what the  consequences. -.
+
+Let's  start  with  the  last  sentence  first.  This  sentence  is  made up  of  three  images.  They  are:
+
+1. I  decided  to  do  it
+2. because  I  was  at  my  wit's  end,
+3. and  to  hit  him  no  matter  what  the  consequences.
+
+When  you  wrote  this  sentence,  your  job  was  to  connect  together  these  three  images  as  clearly  as  possible.  You  did  it  this way:
+
+You connected  the  second  image  to the first by  using  the Connecting  Word  because.
+
+Then  you  connected  the  third  image  to  the  second  by  using the  Connecting  Word  and.
+
+This  gave  you  a  complete,  connected,  instantly  understandable  sentence.  Since  the  three  separate  images  in  it  are  linked together  so  strongly,  your  reader  has  no  trouble  following  your train  of  thought  perfectly.  The  'road-sign'  Connectors  because and  and  make  sure  of  that.
+
+And  now  we  go  back  to  the  first  sentence.  This,  though  even more  simple,  with  only  two  images, is  even  more  interesting, because  here  the  Connecting  Word  is  invisible.
+
+Now,  as  you  can  see,  there  is  no  Connecting  Word  in  this sentence.  Instead,  the  necessary  connection  is  provided  by  the structure  of  the sentence  itself. In  that  structure,  the  first  image,  Yesterday,  is  deliberately  open-ended,  and  therefore  needs a second image  to give your  reader the complete  image he demands.
+
+Yesterday,  I  hit  that  miserable  son-of-a-gun,  Harry.
+
+70!
+
+mea
+
+It  is  this  awareness  of  his  -  his  automatic  expectation  that
+
+In  other  words,  when  you  say  Yesterday,  yout  listener  automatically  knows  that  this  word-picture  is  only  a  prelude.  That it is  just the introduction  to  the other  word-picture  that  will immediately  follow  it.
+
+you  will  immediately  add  a  second  word-picture  to  complete the  thought  -  that  provides  the  connective  here.
+
+tablished in our language, you do not need an actual Connecting  Word  to  convey  it  to  your  listener.  She  picks  it  up  automatically.
+
+And, since this open-end  sentence  pattern  is  so  firmly  es-
+
+(Also, of  course, the comma  here reinforces the fact that you have something  more  to say. Or, if  you  were  speaking, you  would  not  lower  your  voice  as  completely  as  you  do  when you have finished a sentence. And  this would  give  your  listener  an  additional  signal  that  you  had  not  yet  expressed  your complete  thought.)
+
+Now,  these  'invisible  Connectors'  occur  quite  frequently  in
+
+And,  of  course, there are  many  kinds  of  images  in  our  lan- both  our  speaking  and  our  writing. They  are  additional  tools to  make  our  meaning  clear.  We  shall  therefore  touch  on  many of  them  in  the  following  chapters.
+
+guage  that  announce  immediately  that  they  are  open-ended. That  they  are  only  an  introduction  to  another  part  of your  complete  thought.
+
+In  fact,  we  have  several  Connecting  Words  whose  main  function  it  is  to  make  just  such  an  announcement  to  your  listener. They  are:
+
+When.
+
+For  example, When  I  left  the  house, If.
+
+it  was  raining.
+
+a  example,  If you  touch  me,  I'll  scream. Until.
+
+For  example, Until  I  met  you,  I  was  happy.
+
+Because.
+
+For  example,  Because  he  was  poor,  he  never  had  enough to eat. And  go  on.
+
+So,  when  you  use  these  introductory  Connectors,  you  know that  your  sentence  has  to  have  at  least  two  images  in  it.
+
+So those are all the strategies  there  are for  writing  a clear sentence,  The  rest  is  only  application.
+
+(And  if  you  want it  most easily  understood, it probably should  not  have  more  than  two  images.  Otherwise,  you  may overload it. But this strategy, also, we  will exarnine  in later chapters.)
+
+You  have  only  three  rules  to  remember.  They  are:
+
+- '1. Tocompose  a  sentence,  you first  combine  Picture  Words and  Connecting  Words  into  complete  images.
+2. You  make  each  image  complete  in  as few  words  as  possible.  And  you  don't  let  one  word-picture  interrupt  another.
+3. If your  sentence  has  two  or  more  images  in  it,  you  must link  them  together  with  a  Connector.  And  that  Connector  should  be  as  close  to  the  front  of  the  second  image  as possible.
+
+These  three  rules  tell  you  how  to  write  a  clear,  understandable  sentence.  With  them,  you  have  learned  as  much  as  all  the years of the old grammar  could  teach  you. And  you  have learned  it  more  easily, and  better.
+
+NOTE:  To  introduce  you to  images,  and  how  to construct and connect them, I have assumed  that  each  image  should include an actor and  an action, or an  identification (is, was, are, like, etc.).
+
+And  now you  are  about  to  go  beyond  anything  the  old  grammar  ever  dreamed  of.  You  are  about  to  see  how  to  link  these sentences  together,  to  give  your  listener  that  clear,  logical,  constantly  developing  stream  of  thought  that  we  call  discourse,  or argument, or  literature. .
+
+This  is,  however,  by  no  means  a  necessary  rule. It's  simply easier  to look  at  images  that  way  first.  And  it  makes  the  images  as  large  as  possible.
+
+Tcould  have,  however,  made  the  images  smaller  by  not  having  each of  them  include an action or  an  identification. Any one  of  them  could  have had, for  example, simply  a  separate
+
+72
+
+|
+
+\
+
+In  that  case,  this  sentence  --~  I  decided  to  do  it  because  Iwas  at my  wit's  end, and  to  hit  him  no  matter  what  the  consequences  would  have  four  images  instead  of  three.  They  would  be:
+
+image  of  two  or  more  words.
+
+1. I  decided  to  do  it
+3. and  to  hit  hin
+2. because  Iwas  at  my  wit's  end,
+4. no  matter  what  the  consequences.
+
+So  there  is  no  hard  and  fixed  rule  that  tells  you  how  to  measure the number  of  words  in an individual image. No  more than there is such a rule that tells  you how  to measure the number  of  words  in  an  individual  sentence,
+
+Image  4, therefore,  would  have  the  Connecting  Words no matter  what. .
+
+Language,  like  the world  it reflects, is  adaptable. Its images, of course,  must  be  complete,  or  they can't  be  instantly  understood,  But a  complete  image  can  be  carried  best  in  one  case  with  the  actoraction  sequence  ...  and,  in  another,  without  it.
+
+If it does, keep  it  -  whether  or  not  it has an actor-action sequence.
+
+The  strategy  is  simple.  Write  the  sentence,  Read  its  images. See  if  each  one  of  them  forms  a  complete  image  in  your  own mind. .
+
+The  important  thing  is  that  it  leaps the gap between  your mind  and  your  reader's  mind.  Everything  else  is  simply  a  tool for  doing  that.
+
+## Exercises  and  Applications for  Chapter  3
+
+For  each exercise, either fill in the blank correct  word  or  phrase. line or circle the
+
+Again,  let's  review.  You  have  taken  you ur of  communication  -  Picture  Words a and  you  have  linked  them  together  to two building  blocks Connecting Words -orm  images.
+
+Therefore,  from  words,  you  have  generate from  these  images,  you  will  generate  sen dimages.  Andnow tences.
+
+And  from  these  sentences,  you  wi courses. Stories,  reports,  instructions,  poe shared  emotions  and  thoughts. generate  entire  disms...a  universe  of
+
+It is all a  process of  constant  building simplest  words, and end  up  with  the most  c courses. But discourses  that  are  organize mediately  understandable  from  beginn ing You start  with the mplicated  disd  and  therefore  imto end.
+
+One  step  leads logically  to another. The from  start  to  finish. same  rules apply
+
+Here  they  are:
+
+1. This chapter  showed  you Words  and  your  Connecting  Wo ages.  And  then  put  the  images  to The first  rule  concerns  the  number image.  Your  objective  here  is to make  eac plete  with  as  (many/few)  words rds gether  to as  pos your Picture gether  to  make  immake  sentences of  words in each h  image  comsible.
+3. 50  don't  try  to  crowd  all  your  details  into  one you  have  lots of  details  to tell more)  images  to  tell  it  to  her. your  rea mage.  If der, use (one/tivo/
+2. fan  image  has  too  (many/few) probably  confuse  your  reader words  in it, then  it  will
+4. You  can  tell  her all the det one  image  after  another,  and  then  one other.  But  keep  each  of those fore clear. mages  (sho ails  you  want, as  you  write sentence  after  a ri/long)  and  there-
+5. 5...  From. time to  time,  of  course, you  w write  an  image,
+
+74
+
+Or a sentence, that is too long. Everyone  does  it. Then, when  you  reread  it, you  will realize  it  is  confusing.  And .you  will  want  to  shorten  it,
+
+Right  now,  however,  the  important  first  rule  to  remember is this; An  image that is too (long/short) is.  also too often  misunderstood.
+
+There are  techniques that  help  you  shorten and  simplity  these  overlong  word-pictures  and  sentences.  We  will discuss  them  thoroughly  in  Chapter  6,
+
+6. So  that's our  first  rule. Now  let's  go  on  to  our  second. Our  second  rule  deals  with  this  possibility:  That  one  image  can  sometimes  end  up  in  the  middle  of  another  one, and  therefore  block  its  full  meaning. \_
+2. 7, And  your  reader  wants  your  images  to  be (visual/complete), Because  only  when  they  are  complete  can  she  truly understand  them.
+
+Thus  the  first  image  interrupts  the  second,  It  prevents the  second  image  from  being  (complete/short),
+
+8. So our  second  rule is this: Don't  let  one  image  intertupt  another.  Always  make  each  image (interesting/complete),
+
+For  example:  'And  then  he  saw,  as  the  carriage  turned the corner  of  the  road,  Melinda  running  up  the  road  toward  him.'
+
+9. We  have  already  seen  what  to  do  when  one  image  interrupts  another.  We  simply  remove  the  interrupting  image, and  place  it  somewhere  else.
+
+Rewrite  this  sentence  here, to  remove  the  block:
+
+10. There  are several  ways  to do this of  course.  Here  are two:
+
+'And  then,  as  the  carriage  tumed  the  corner  of the  road,  he saw  Melinda  running  up  the  road  toward  him.'
+
+'And  then  the  carriage  turned  the  corner  of  the  road. ea And  he  saw  Melinda tunning up  the  road  toward  him.'
+
+oe
+
+a
+
+Both  are correct. Both contain  complete  images,  with no  blockage  or  interruptions.  Both  are  therefore  easier  to understand  than  the  original  sentence  I  gave  you.  Which one  you  choose  is  a  matter  of  your  own  personal  taste,
+
+The  nice thing  about  language,  as  about  life,  is  that  it has  so  many  ways  to  be  right.
+
+11. Now,  it's  important  that  we  ask  what  causes  blockage. Expectation,  of  course.  The  fact  that  we're  used  to  a  certain  type  of  sentence  structure:  Actor...  action...  thing acted  upon.  And  once  you  start  that  structure,  yourreader expects  you  to  complete  it  as  soon  as  possible.
+
+So, when  you  introduce  an actor,  your  reader  wants (the  action/his  name)  right  away.
+
+12. And  if  the  action  is  not  complete  by  itself,  then  your reader  wants  you  to (repeat  it/complete  it)  as  soon  as  possible.
+13. | Sonow we  know  why  the  original  sentence  above  gave the feeling  of  being  blocked, and  therefore  was hard  to understand.  Because  once  we  had  read  the  word  he  in  it, we  wanted  to  know  what  it  was  he  was  (claiming/doing).
+14. So  this  too  is  an  easy  and  evident  rule  to  follow.  Once you  introduce  an  actor,  then  immediately  introduce  your
+15. And  if  the action isn't  complete,  then it as soon  as  possible.
+16. And  don't let any other  images  come  in  between. If they  do,  put  them  somewhere  else.
+6. 17, So that's our second  rule. And  now  we  go  on  to our third. The  third  rule talks  about  the  fact  that  each  image has  to  be  connected  to  the  image  in  front  of  it.  You  make this  connection  -  naturally  enough  -  with  a  Connector.
+7. So our  third  rule says  this:  Every  two  images  must  be
+18. And  that  Connector  should  come  as  close  to  the  (front/ back)  of  the  second  image  as  possible,
+
+linked  together  with  a  (Picture  Word/Connector).
+
+19. Why  do  you  want  that  Connector  as  close  to  the  previous as  possible?  Because, that  way,  you
+
+troductory  Connectors.  Which  shows  us  another  marvelous  property  of our  Connecting  Words:  That  they  can  serve double  duty  for  us,  depending  on  how  we  choose  to  use them. -
+
+For  example,  take  this  sentence: 'I  saw  Helen  when  I  went  downtown.'
+
+Here  you  have  a  sentence  with  two  images:  I  saw  Helen, and  when  I  went  downtown.  They  are  connected  by  when, which  starts  the  second  image.
+
+But  there  is, of  course, another  way  to  write  this sentence, so that  you start it  with when, Write that  second way  here:
+
+25. This  way,  you  have  told  your  reader  about  the  setting first  (When  I  went  downtown),  and  then  about  the  event  (I saw  Helen).  Before,  you  told  her  about  the  event  first,  and then  put  it  in  its  setting.
+
+Either  way  is  correct.  It  all  depends  on  the  sequence  of events  that  you  want  your  reader  to  see  in  your  story.
+
+In the first  sentence, you  use when as a  straight  time Connector. In  the  second  sentence,  you  use when  as  an introductory  Connector.
+
+Either  way,  it  joins  two  images  together.  It  shows  your reader  the (relationship/conflict)  between  them.
+
+26. So Connecting  Words  can  start  sentences, as well as the  images  within  them.  But,  in  any  case,  whenever  you have  more  than images  in  a  sentence, you  want  to  show  the  relationship  between  them  with  a
+27. So these are our  three rules. They  show  you  how  to write  a  good,  clear  sentence.  Like  this:
+
+28.
+
+First,  you  keep  all  the  images  you  use  in  that  sentence as (short/long)  as  possible.
+
+- Second,  you  don't  let  one  of  the  images in that  sentence (interrupt/relate  to)  another.
+
+76     N
+
+tell  your  reader exactly  what type of  relationship these two  images  have  to  each  other.  And  you  tell  it  to  her  as soon  as  possible,
+
+20. Remember,  no  image,  and  no  sentence,  ever  exists  by itself. They  are always  part  of  an  ongoing  conversation. They  are always  connected  to other  images, and other sentences.
+
+And  you  always  want  to  show  your  reader  exactly  what those  connections  are.  Exactly  how  these  images  relate  to each  other.
+
+21. So  get  those  Connectors  up  in  the of  your images. Put  them  in at the beginning. If  you can, start your  word-pictures  with  them.
+
+And  you  want  to  show  it  to  him  as  (fasi/slowly)  as  possible. So  he  has  ail  the  information  he  needs,  in  advance.
+
+22. Once  again,  we'll  have  practice  doing  this  in  the  next chapter,  and  ail  the  way  through Chapter  6.
+
+And  that's  the  introductory  Connectors  that  we  talked about in this chapter. Like when... if... until... because...ete.
+
+Right  now,  however,  just  want  to  point  out  that  there's one  kind  of  Connector  that  most  people  automatically  put at  the  beginning  of  a  word-picture  or  sentence.
+
+- 23, For  example,  when  you  see  when  at  the  beginning  of  a sentence,  and  that  sentence  is not a  question, then  you know  that  that  sentence  is  going  to  have  more  than  one image  in  it.
+
+And  you  know  that  its  first  image  is  going  to  be  openended  -  that  it's  going  to  need another  image  to  complete  its  thought. -.
+
+- 24, Now,  we've  met  these  introductory  Connectors  before. We've  met  some  of  them  as  time  Connectors.  And we've met  some  of  them  as  cause-and-effect  Connectors,
+
+So any  sentence  that  begins  with one of  these introductory  Connectors  is  sure  to  have or  more  images  in it.
+
+And  now  we  meet  them  again  -  but  this  time  as  in-
+
+Chapter  4
+
+## How'lo  Link Your. Sentences  Together
+
+S  O  -  YOU  NOW know how  to  link  your  Picture  Words  and your  Connecting  Words  together  to  make  images.  And  you know  how  to  link  your  images  together  to  make  a  single  sentence,  And  you  also  know  how  to  make  that  sentence  clear  and understandable,  with  as  much  detail in it as it  will  hold  without  overloading  your  listener's  mind.
+
+This no-overload  factor  is, of course, essential. You  have found  out, in fact, that  the art  of  writing  a  clear  sentence  depends  as  much  on  what  you  leave  out  as on  what  you  put  in. 'There  is  always  a  tendency,  when  you  first  start  to  write,  to  put too  much  detail  into  each  sentence.
+
+It's  as  though  you  wanted  to  express  your  complete  story  in that  first  sentence.  As  though  you  wanted  to tell it all, as it were,  in  one  breath.
+
+But, as  we've  seen,  if  you  put  too  much  detail  into  a  single sentence,  your  listener  can't  follow  you. His  ability  to  understand  you  breaks  down.  You  practically  hear  him  shouting  at you:  'Stop!  It's  too  much  at  one  time!  Let  me  pause  for  a  moment,  to  understand  what  you've  already  said!'
+
+So  you  do  pause.  You  give  him  only  as  much  of your  thought as you  feel is adequate  at  that  time.  You  call  that  composed, understandable  fragment  of your  thought  a  sentence.  And  then you  go  on,  to  continue  your  thought  in  the  next  sentence.
+
+Thus  ~-  sentence  by  sentence -  understandable  thought  by understandable  thought  -  you  build  up  your  complete  story.
+
+29.  78 THE  BRILLIANCE  BREAKTHROUGH
+
+Once  you  have  applied  these  three  rules,  you  have  written a  sentence  that  is  clear  and  understandable. It  then serves  as  a  perfect  building  block  of  your  overall  discourse.
+
+- And  third,  if  that  sentence  has  two or  more  images  in it,  you  always  tie  them  together  with  a  (Picture  Word/  Connector).
+
+And  that  sentence  is  now  ready  to  be  joined  to  the  sentence  before  it, and  the  sentence  after  it, in  a  logical  and effortless  stream  of  thought.
+
+80 THE  BRILLIANCE  BREAKTHROUGH
+
+Once  again,  it's  like  you  were  building  a  'road  map'  to  your thought  for  your  listener.  Laying  down  a  line  of  expected  words for  her  to  follow, from  your  first  thought  to  its end.  With  little resting  stops  along  the  way,  called  sentences.
+
+In  other  words,  when  she  travels  from  sentence  to  sentence of  yours,  she  would  appreciate  it  if  there  were  no  surprises,  no sudden  turns  or  twists  in  your  flow  of  thought.  She  wants  every  change  in  direction  clearly  road-marked  for  her  in  advance, nothing  that  will  leave  her  behind,  bewildered  and  confused.
+
+Because, when  your  listener  travels along  the line of  your thought  -  just as  when  she  travels  along  a  highway -  she likes  to  know  where  she's  going. She asks  you to  make  that journey  as  easy  as  possible  for  her,  Which  means  as  predictable  as  possible.
+
+What  she  wants  from  you, then, are bridges. Road  signs between  one  sentence  and  the  next.  Verbal  road  signs  that  tell her,  as  soon  as  possible,  that  your  thought  is  either  continuing in  the  same  direction,  or  that  it's  now  going  to  turn.
+
+You  have  already  used  these  Connecting  Words  to  link  together  the  Images  that  made  up  your  sentences.  Now  you  are going  to  use  them  to  link  together  the  sentences  themselves. To  link  them  into  a  completely  understandable  flow  of  thought. So  that  your  listener  follows  that  flow  of  thought  effortlessly, without  ever  having  to  figure  out  by  himself  where  it's  going.
+
+Fortunately,  you  have  these  road  signs, all laid out  for  you in the language  itself. They  are, primarily, our  Connecting Words.  The  same  Connecting  Words  you' ve  been  using  up  tll now.  But  ready,  at  this  moment,  to  take  on  a  new  task.
+
+You  link  each  two  sentences  together  with  this  rule  (which is  simply  an  extension  of  the  rule  you  mastered  in  the  last  chapter):
+
+The  first  sentence,  of  course,  doesn't  need  a  sentence  Connector  in it. It  starts  from  zero. It grabs  your  listener's attention, and  opens  your  story fot  her. a
+
+Each sentence after the  first  must  have  a Connector  in it that links it  up  to  the  sentence  before,  And  that  Connector  should  be  as close  to the  front  of  the  second  sentence  as  possible.
+
+How  To  Link  Your  Sentences  Together 81
+
+Therefore,  it's  completely  different  from  the  other  sentences in  your  story.  That's  why  it's  often  so  hard  to  write.  And  that's why  we put  titles, usually, at the front of  our stories, or discourses. To tell the listener: 'This is what  I'm going  to talk about  now.'
+
+But, when  you  have  written  yout  first  sentence,  you  must then  go  on  from  there.  And  you  must  make  your  second  sentence  tie  into  your  first.
+
+Thus, for  example,  Yesterday,  I  hit  Harry  is  a  good  first  sentence. It sets the scene.  Grabs  the  listener's.  attention. Is  dra~ matic  enough  to  make  him  want  to  hear  more.
+
+And  you  do  this  by  deliberately  putting  a  sentence  Connector  into  that  second  sentence,  to  show  your  listener  instantly and  precisely  how  that  second  sentence  relates  to  the  first.
+
+The  first  type  of  sentence  Connector  is  the  linking  Connector. It is used  here, however, not  to  connect  two  word-pictures within  a  sentence,  but  two  sentences  themselves.
+
+There are three types of  sentence Connectors. And  you should  be  able  to  use  them  all.
+
+Let's  see  how  some  of  these  same  linking  Connectors  can be used  as sentence-links, to show  your  listener  just  where your  thought  is  going  at  any  moment.
+
+For  example:
+
+Here, the linking  Connectors and then serve as  your sentence-links.  They  tell  your  listener  that  your  thought  is  flowing in a straight line.  That  you  are going  to  repeat  the  same action  again.
+
+'Yesterday,  1  hit  Harry.  And  then  I  hit  him  again.'
+
+Oras  another  example:
+
+'Yesterday,  |  hit  Harry.  Because  he's  a  low-down  rat.'
+
+Here,  the  linking  Connector  Because  is  your  sentence-link. It  connects,  for  your  listener,  the  effect  to  the  cause.  It  tells  her why  you  hit  Harry. ,
+
+Or,  as  another  example:
+
+'Yesterday,  I  hit  Harry.  But  today  we're  friends.'
+
+Here,  a  'U-turn'  road-sign  word  is  absolutely  essential.  Be-
+
+tence contradicts  the first.  And  your  listener  would  run  right over  the  edge  of  your  thought,  unless  you  gave  her  a  road  sign to  tell  her  that  it  was  going  to  make  an  about-face.
+
+So  you  used  the  linking  Connector  But.  Because  But  shows her,  in  advance,  that  a  contradiction  is  coming, 50,  when  she encounters  the  words today  we're  friends, she is already ex~ pecting  them.  And  you  haven't  lost  her.  And  she  is  not  confused.
+
+Now,  many  of  the linking  Connectors  that  we've already examined  really  come  into  their  own  when  they  are  used  between  sentences.  In  fact,  though  we  have  never  become  aware of  this  function  before,  they  were  really  developed  by  the  language  in  order  to  serve  as  sentence-links.
+
+Some  of  the  most  important  of  them  are:
+
+Therefore  or thus.  For  example:  'I  am  your  husband. Therefore, |  will  be  faithful  to  you  unto  death.'
+
+However.  For  example:  'You  are  a  beautiful  woman. However,  you  have  no  soul.'
+
+So. For  example:  'He  hit  me.  So  I  hit  him  back.'
+
+Or.  For  example:  'We  can  stay  in  Paris  for  the  night. Or  we can  go  on  to  Versailles.'
+
+In  fact. For  example:  'Yes,  I  like  you. In  fact, I  love  you.'
+
+On  the  other  hand.  For  example:  'Yes, like  you.  On  the  other hand,  sometimes  I  don't  like  you.'
+
+At  the  same  time.  For  example: 'Yes, I like  you. At  the  same time, I  dislike  certain  of  your  flaws.'
+
+Meanwhile.  For  example:  'So  the  Third  Army  broke  through in  the  North.  Meanwhile,  in  the  South, the  enemy  lines  were also  giving  way.'
+
+For  example.  For  example:  'A  sentence  is  a  complete  thought. For  example, Yesterday,  1  hit  Harry.'
+
+And  so  on.
+
+Notice  that  each  of  the  Connectors  we  have  used  so  far  has been  placed  at  the  very  beginning  of  the  second  sentence.  This is  not  at  all  necessary,  of  course.  Such  linking  words  can  just  as easily  be  placed  elsewhere  in  the  second  sentence.  For  example:
+
+'Yes,  Hike  you~]  also-like  Joan,  Mary,  Betty, and Ruth.'  |
+
+How  To  Link  Your  Sentences  Together 83
+
+'Yes,  Or: |  like  you. 1  like  Mary  better, though.'
+
+Notice  that  this  second  sentence  contains  not  one,  but  two Connectors.  Both  tie  the  two  sentences  together.  One  by  comparison  (vetter). The  other  by  contrast (though).
+
+## Or:
+
+'Yes,  I like  you. But  such a feeling  is so foreign  to me  that I'm  frightened.'
+
+Here, again, we have  two Connectors  in the  second  sentence.  But,  showing  contrast.  And  such,  tying  the  Picture  Word feeling,  in  the  second  sentence  into  the  Picture  Word  like  in  the first  sentence.
+
+And  so  on. As  we have  seen, you  have literally  dozens of such  linking  Connectors  as  these to  choose  from,  when  you want  to  link  any  two  sentences  together.  They  are,  indeed,  our first  type  of  sentence  Connector.
+
+But  now  we  go  on  to  a  new  type of  Connecting  Word. A second  kind of  sentence Connector.  A  kind of  Connecting Word  that  you  have  not  encountered  before,  which  joins  two sentences  together  in a  different  way.
+
+This  new  kind of  Connecting  Word  is  not  simply  a  way  to link  two  word-pictures together, like the other  Connecting Words  we  have  already  examined.
+
+Instead,  our  second  kind  of  Connecting  Word  does  this: It condenses  the  thought  in  the first  sentence  (or  a  part  of that  thought) into a single  word, and  then carries that  condensed thought forward  in  the  second  sentence.
+
+This  is  why  we  call  it  a  condensing  Connector. For  example:
+
+'The  handsome  young  knight  in  shining  white  armor  rode up  to  the  castle. Then  he  imperiously  knocked  at  the  gate.'
+
+Why  is  this  done? Once  again,  to  help  your  listener's  mind understand  your  developing  thought,  as  you  carry  it  along from Sentence  to sentence.
+
+The  condensation  here  is  of  the  image  'The  handsome  young knight  in  shining  white  armor.'  And  in  the  second  sentence  this entite  image  is  summarized  in  the  condensing  Connector  he
+
+84 THE  BRILLIANCE  BREAKTHROUGH
+
+As  we  said  before,  the  human  mind  cannot  hold  too  many words,  or  too  many  thoughts,  in  conscious  focus  at  one  time. Therefore,  you  should  think  of  your  listener's  mind as a  kind of  movie  screen, upon  which  you  flash  one  thought, let her understand  it, and  then  flash  another.
+
+This  is  what  we  have  done  in  the  example  above.  We  started out  with  a  long  and  complicated  word-picture, The  handsome young  knight  in  the  shining  white  armor.  We  paused  long  enough at  the  end  of  this sentence  to  let  our  listener  understand  it.
+
+But  - since  you  do  not  want  her  to  forget  the  first  thought when  you  give  her  the  second  you  condense  some  part  of that first thought  into a  single word, and include that condensing  word  in  your  second  thought.
+
+And  then  -  because  she  had  understood  it,  because  she  did not  therefore  nced  it  repeated  in  the  second  sentence,  but instead  wished  to  go  on  with  the  next  thought  -  we  condensed it  into  the single Connecting  Word  he.  And  then  we  let  he  be the  actor  in  the  next  sentence.
+
+'Let  us  therefore  look  at  some  more  of  these  condensing  Connectors,  and  how  they  enable  us  to  carry  forward  the  thought of  whole  sentences  in  a  single  word:
+
+This  use  of  condensing  Connectors  is,  as  you  can  see,  a  marvelous  way  of  developing  your  thought  from  one  sentence  to the  next.  It  is  especially  powerful  when  you  use  it  in  conjunction with the road-sign  words  we  have  already explored in this  chapter.
+
+We  have  already  used  the  condensing  Connector  he,  which can  carry  forward  the  full  description  of  any  male  actor  in  your first  sentence.  Now  let's  look  at  its  partner  she,  which  we  use in  this  way: .
+
+Here, the  condensing  Connector she is  used twice in the second  sentence,  to  bind  that  sentence  firmly,  in  the  liste  ner's imagination, to the  first.  You  tan  practicaliy-see the  blond,
+
+'Then  I  was  introduced  to  a tall, blond,  infinitely  beautiful creature  named  Rachael.  Although  1am  sure  that  she  had  heard of  me  before,  from  Martin,  she  showed  no  sign  of  recognition, or  of  interest.'
+
+beautiful  face  turning  to  meet  the  narrator,  and  feel  his  disappointment  when  she  shows  no  sign  of  interest  in  him.
+
+Notice,  too,  that  we  could  have  changed  that  second  sentence slightly, to include  still  another  condensing  Connector  in  it. And  thus  bind  it  in a different  way  to  the  first.  Like  this:
+
+'Then  I  was introduced  to  a tall,  blond, infinitely  beautiful creature  named  Rachael.  Although  Jam  sure  thatshe  had  heard of  me  before, there  was  no  sign  of  recognition, or of  interest, in  her  eyes.'
+
+Once  again,  the image  of  the  beautiful face is carried  over from  the  first  sentence  to  the  second.  And  then  evoked  twice in  that  second sentence, without  ever  repeating  the original description.
+
+This  is  how  you  build  a  unified  story  out  of  a  series  of  sentences.  How  you  carry  your  listener  along  with  you  through  a series of  continually  expanding  images,  that  are  yet  perfectly connected  together.
+
+Now,  of  course,  we  can  go  from  a single  actor  to  a  group  of actors.  And  develop  this  expanding  image:
+
+'The  corporal  chose  O'Hara, and  Bernstein,  and  Marcello, and  Washington.  Each  of  them  selected  a rifle,  a  revolver,  and twenty  rounds  of  ammunition.  And  then they  mounted  their horses  and  slowly  rode  off  toward  the  mountain.'
+
+I suggest  that  you study  the  four  condensing  Connectors used  to  tie  these  three  sentences  together.  First, five  men  are pointed  out  to the listener  in  the first  sentence.  Then,  in  the second  sentence,  they  are  evoked  again  - first  separately,  by each,  and  then  collectively, by  them. .
+
+This  is  far  more  efficient  than  trying  to  carry  the  image  from sentence  to  sentence  by  mechanically  repeating  it.  For  example, like this:
+
+And  then, in  the  third  sentence,  the  listener  is  made  to  see all  five  of  them  mounting  their  horses and  riding  off  by the condensing  Connectors  they  and  their.
+
+'The  corporal  chose  O'Hara,  and  Bernstein, and  Marcello, and  Washington.  The  corporal  and  O'Hara  and  Bernstein  and Marcello  and  'Washington  each  selected a  rifle,.a revolver,  and
+
+86 THE  BRILLIANCE  BREAKTHROUGH
+
+twenty  rounds of  ammunition. And then the corporal and CYHara  and  Bernstein  and  Marcello  and  Washington  mounted the  corporal's  horse  and  O'Hara's  horse  and  Bernstein's  horse and  Marcello's  horse  and  Washington's  horse  and  slowly  rode off  toward  the  mountain.'
+
+So,  what you  do  when  you  write  a  stream  of  sentences  is  this:
+
+No  listener  wants  this  kind  of  repetition.  No  listener's  mind needs  this  kind  of  repetition. In fact, what  it  does  is  block  the new  Images  you  are  trying  to  give  him.
+
+1. The first image, in its  own sentence, must  be developed  as  vividly  as  possible. 'Yesterday,  I  hit  that  miserable son-of-a-gun,  Harry.' .
+3. And  then  you  make  that  condensing  Connector  a  part of  the  image  that  you  are  developing  in  the  next  sentence. 'And  then  I  hit  him  again.'
+2. Then  you  condense  at  least  part  of  that  image  -  that miserable  son-of-a-gun,  Harry  -  into  a  condensing  Connector  ~-  him.
+4. 4, Andsoon.  'Until  he  fell  to  the  ground,  with  his  mouth bleeding.'  Sentence  after  sentence.  'And  then  he  looked up at me, and  begged  me not  to hit him again.' Until your  listener  has  your  full  story.
+
+And  -  notice  again  -  that  you  have  done  this  not  only  with condensing  Connectors,  but  also  in  each  sentence  with  linking  Connectors:  'And  then  1  hit  him  again. Until  he fell to the ground, with  his  mouth  bleeding. And  then  he looked  up  at me  and  begged  me  not  to  hit  him  again.'
+
+Each  step of  the  way, your sentences  are  connected. Your listener  knows  exactly  how  each  one  fits  into  the  sentence  before  it.
+
+Fortunately,  our  language  is  almost  as  full  of  these  condensing  Connectors  as  it  is of  the  linking  Connectors. Here  are  a few  of  the  most  important:
+
+This. For  example: 'Follow  this  road for a mile, and then turn  left  at thé first  stoplight.  This  is  by  far  the  best  way  to  get
+
+It. For  example: 'The  table is genuine  Chippendale.  If  cost us  $3,000.'
+
+How  To  Link  Your  Sentences  Together
+
+(Notice that this, tke many  other Connectors, can serve double duty. It can simply be part of  a sentence, as it is in 'Follow  this  road.'  Or  it can  serve a sa condens sing Connector between  two sentences, as  it  does in 'This is by far  the best way.'  It  all depends o a  how w you  choose  to  use  it.)
+
+That,  For e  nl  a  am  staying  here. I  will never  move. And  that is all there is to  it.'
+
+These.  For e  example:  You may leave  on  your  own  two  feet. Or  you will be carried  out. These  are  your two  choices.'
+
+Both. For ex example:  'You  may  say,  jan  eand I will  go  to  school tomorrow,' or  'Jane and  I  shall  go to school  tomotrow.'  Both are correct.'
+
+One. For  example: 'There  stands  Macbeth on the  brow  of the hill, and  there strides  Macduff  toward  him. One  shall  not live  till  morning.'
+
+Which.  For  example:  ' 'But  you still  pleaded  with Bim  for  my life.  Which  shows  again how  insane your love for me  really is.'
+
+Such,  For  example: 'He suffers  from gout,  diabetes,  and  perpetual  indigestion.  Such,  my  dear  Watson,  are  the  penalties  of gluttony.'
+
+Notice, incidentally,  that  these  condensing'  Connectors  do not  have to  be  used  alone to  link two  sentences  together.  You may  also join  t  them with a Picture  Word, to form  a linkingphrase.  like t
+
+'Next, you  pick up the  small  wrench  marked  Number  16. Then  you  use this w ich  fo © tighten each  of  the  engine nuts, from  left  to right, int
+
+Or:
+
+'You  hold  your  dancing  partner  with  your  right  hand  firmly around  her  waist,  and  your  left  hand  firmly  in  her  right.  In  this way,  you  begin  to  lead  her  around  the  floor.'
+
+Notice also that  this  three-word  phrase, In this  way, condenses  the  entire  se ntenc e  in  front  of  it:  'You  hold  your  dancing partner  with  your right arm  firmly  aroun nd her waist  @ nd  your left hand firmly  in her  right. 'Aad by so  doing, it  allows  the  listener to put that entire  sentence into  this  motion: 'you "be gin to lead er without  the  slightest  mental effort  on eT  nart .
+
+88 THE  BRILLIANCE  BREAKTHROUGH
+
+So  you have  now  seen  two separate tasks that  these  condensing  Connectors  can  perform  for  you:
+
+2. To  carry  forward  that  entire  sentence  -  or  its  core  meaning  -  into the  next  sentence  for  you.
+2. 1, To  carry  forward  a  part  of  a  sentence.  And
+
+And, as  I  have  pointed  out  to  you  before {in  the  last  Harry example,  a  few  pages  back),  not  only  can  they  be  used  to  carry a  thought from one sentence to the next, but throughout  a whole  stream  of  sentences.
+
+'There  is  no  doubt  in  my  mind  that  this  is the  best  team  the Yankees  have  had  in  years.  They  have  not  only  been  completely rebuilt  in  the  past  five  years,  but  their  pitching  can't  be  matched anywhere  in  the  country  today.
+
+Here is an  example of this continuing  stream of  connections:
+
+'And  just  look  what  happened  to them  in their  first three games.  Both  Baltimore  and  Boston  only  managed  to  get  two hits  each  from  them  in  twenty-seven  innings.
+
+Now, this stream of  sentences is rich in insights for  you. Notice,  first of all, that the starting  image (the best team the Yankees  have  had  in  years)  is  carried  by  they, their,  them, they're, and  these  through  five  additional  sentences,  without  the  slightest  confusion.
+
+'And  they're  averaging  six  runs a  game  right  now.  Yes  Sir, brother,  these  are  the  Yankees  that  are  going  to  bring  the  pennant  back  to  New  York.'
+
+In each  of  these  additional  sentences, more  information  is given  the  reader  about the best  team the Yankees have had  in years.  His  understanding  of  them  deepens  with  each  sentence.
+
+This  is  the  process  of  elaboration  -  of  giving  your  reader  (or listener)  more  and  more  information  about  a  core-image  as  she  goes-
+
+All  this  information  could  have  never  been  loaded  into  one sentence.  Such  a  sentence  would  simply  have  been  incomprehensible.  So  the  main  thought  of  that  sentence  was  taken  out  of  it, and  spread  across  five additional sentences, where the  necessary information  could  be  fed  to the reader  step by  step, with  complete understanding.
+
+PE
+
+or  rere 89
+
+om  sentence  to  sentence. It  is  only  possible  through  the  use  of ese  condensing  Connectors.
+
+We  will  spend  an  entire  chapter  on  elaboration  later  on.  But is  shows  you  now  the  enormous  communication power these arious  types  of  Connectors  immediately  give  you.
+
+So  we  now  have  two  types  of  sentence  Connectors:  We  have onnecting  Words  that  serve  as  links  between  sentences.  And e  have  Connecting  Words  that  serve  as  condensers,  to  carry oughts  from  one  sentence  to  another.
+
+And  we  also  have  a  third, and  last,  type  of  sentence  Conector, which  is not  a  word  at all. This  type  of  Connector  is ade  up of  all  those  punctuation  marks,  and  sentence  strucres,  that  tell  our  reader  how  any  two  sentences fit  together.
+
+For  example,  there  are  two  punctuation  marks  that  can  serve s  sentence  Connectors.  They  are:
+
+The  full colon. (For  example, throughout  this  book, i  have sed  this  full-colon  structure:  For  example:)
+
+Or,  to  give  another  example,  from  earlier  in  this  book:
+
+'So  we  can  combine  both  problems  of understanding  -  and  their utions  -  into  this  simple  rule:
+
+'Always try to make  each image  complete,  and  do  it in  as  few ords  as  possible.'
+
+Notice,  in  both  these  examples,  that  the full  colon  works as n identity  Connector. It tells  your  reader  immediately  that e  sentence  that  follows  it  is identical  with  the  sentence, or rase,  that  preceded  it.
+
+Thus,  in  the  second  example,  the  full  colon  told  your  reader at 'this simple rule'  was identical  with 'Always try to  make ch  image  complete  . . .'  etc.
+
+In  fact,  what you  are  doing  with  this full  colon  is  signali  ing our  reader,  in  advance,  that your  next  sentence is  going to  be ual  to  part  of  your  first.  Thus,  the  full  colon  serves  the  same nction,  between  sentences,  as  the  identity  Connecting  Words uch  as is  or  are)  serve  within  each  sentence.
+
+Just as is or are  tells  you that  two  words  are  equal  within  a ntence  (Sally  is  my  wife), so the  full  colon  tells  you  that  two entences  are  equal  when  it  joins  them  together.
+
+90 THE  BRILLIANCE  BREAKTHROUGH
+
+And,  in  the  same  way,  when  you  use  the  second  punctuation  mark  as  a  sentence  Connector  -  the  question  mark  -  you also show  identity.
+
+Like  this:
+
+'And  what  does  this  tyrant  wish  from  us?  Our  homes, our produce, our  fields  and  our  families!'
+
+Here, the question mark  tells  your reader  that 'What  does this tyrant  wish  from  us'  is  identical  to everything  listed  in  the second  sentence.
+
+Thus, it is available, when  you  wish  to  use it, as  another identity  Connector  between  sentences.
+
+So there  we  have the  two  punctuation  marks  that  are  used as  sentence  Connectors  -  the full  colon,  and  the  question  mark.  Notice that, until  your attention  is called to  them,  they  are  even  less noticeable  than  our  shy  little  Connecting  Words.
+
+And  now  we  come  to  our  final  sentence  Connectors,  which are  completely  invisible,  since  they  are  simply  the  sentence  structure  itself.  The  way  we  arrange  our  words  to  show  the  connection  between  one  sentence  and  the  next.
+
+The  simplest  of  them  is  repetition.  Here  is  an  example  of  how it  can  be  used  to  tie  two  sentences  together:
+
+'And  at  the  end  of  this  sentence,  he  sees  the  same  thing  that you  do.  He  thinks the  same  thing  that  you  do.'
+
+Here, the  identical  phrase, the  same  thing, is  repeated  twice in  two  sentences.  By  making  this  repetition,  you  have  signaled the reader  that  your  core  thought  -  the  thought  that  you  wish to  carry  over from  one  sentence  to  the  next  -  is  contained  in  these three  words.
+
+And  yet, at  the  same  time,  you  have  elaborated  and  devel- oped  this  core  thought  as  you  moved  it  from  the  first  sentence to  the second.  You  have  done  this  with the Picture  Word  sees in  the  first  sentence.  And  then  the  Picture  Word  thinks  in  the second.
+
+So  you  have  led  your  reader  from  one aspect  of  your  core thought  to  the  next.  But, at  the  same  time,  you  have  kept  that core  thought  in  his  mind  in  both  sentences  through  repetition.
+
+Once-again,  this  is the-process  of  elaboration  -  the  planned
+
+development  of  your  thought  from  sentence  to  sentence.  And  we shall  explore  it  more  deeply  in  a  later  chapter.
+
+The  second  is sentence-structure  expectation,  It  is  simply  the fact, once  again, that  your  reader  expects  your  sentence  to  take  a certain  form.  And  you  can  use  that  expectation  ~~  you  can  deliberately  exploit  it  -  to  connect  two  or  more  sentences together  so  that she  will  immediately  understand  them.
+
+So  the  first  way  we  use  the  sentence  structure  itself  to  connect  our  sentences  together  is  repetition.
+
+Here  are  some  examples:
+
+'If  I  understand  her  correctly, she  must  have had  at least one  lover  before  you. Or  two. Or  three. Or four.'
+
+Because  they  exploit a thought-structure  that  is  firmly  imprinted  on  your  mind:  That  one  is  followed  by  two.  And  then three.  And  then  four.
+
+Here  you  have  one  long  sentence,  followed  by  three  short ones.  The  three  short  sentences  have  no  actor-word,  and  no action-word,  and  yet  you  understand  them  immediately.  Why?
+
+It  is  this  known  thought-structure,  this  accepted  numerical thought-structure,  that  allows  these  sentences  to  be  separated -  emphasized  by  their  separation  -  and  yet  immediately  understood.
+
+Also,  of  course,  the  three  later  sentences  are  prepared  for  in the  first  sentence  by  the  phraseat  least.  And  each  of  them  starts with  the  road-sign  Connector  Or.
+
+He  simply  cannot  go  wrong,  He  understands  immediately, effortlessly.  And  then  is  ready  to  go  on.
+
+50 everything  is  laid out  for  the  reader.  He  is  tipped  off  in advance  about  what  is coming.  He  is  directed  by  a  road-sign at  each  sentence-interval.  And  the  numerical  structure  he  has followed  all  his  life  is  reinforced  by  the  sequence  and  content of  the  four  sentences. .
+
+Here  is  another  example:
+
+'Each  one  of  these  words  carries  a  picture  inside  itself.  That Picture  stands out  by  itself.  You  need  no  other  words  to  support it. It is there. It exists. You can see it, Smell it, Taste it. Touch  it. Draw  it. Show  it  on  movie  film.'
+
+92 THE  BRILLIANCE  BREAKTHROUGH
+
+Here,  you exploit  another  expectation  on  the part of  your reader:  That  of  the  normal  sentence  structure  -  actor...  action...  thing  acted  upon.
+
+And  then  you  can go on  to repeat  that structure  over  and over  again (Taste it. Touch it. Draw  it, Show  it on  movie  film.) And  she  will  understand  that  all  of  these  continuing  sentences still  have  the  same  actor.
+
+Thus,  when  you  have  given  your  reader  a  normal  sentence (You  can  see  it), and  then  repeat  the  last  part  of  the  structure  of that  sentence (Smell it)  she  will  understand  immediately  that the  actor (You)  is  the  same  in  this  second  sentence.
+
+Your  sentence  Connections  here  are  obtained  entirely  from her  familiarity  with  the  normal  sentence  structure.  And  therefore  from  her  willingness  to  extend  part  of  that  structure  over into  a  number  of  similar  sentences.
+
+Here  is  another  example  of  how  you  use  this  extended  sentence  to  connect  a  series  of  short  and  simple  sentences:
+
+This is an  important  insight. Because  there are  dozens  of ways  to  use  it.  And  because,  as  we  shall  see  later,  it  gives  you the  key  to  making  your  sentences  as  simple  as  you  want  them to be.
+
+'They  tell  us  how  Picture  Words  are  connected  to  each  other in time. In  space. In  meaning.  And  in  sequence.'
+
+Also,  because  your  reader  is  so  familiar  and  so  comfortable with the normal  sentence  structure, you don't  even  have  to give  it all  to  him  in  the  first  sentence.  You  can  separate  it  into two  sentences.  And,  if  the  connection  is  close  enough,  he  will still  understand  you.
+
+Here,  the  last  part  of  the  first  sentence  depends  on  the  Connecting  Word  in. So, not  only  is  the structure  of  that  part  repeated  in  each  succeeding  sentence,  but  the  Connecting  Word is  too.  Thus,  the  reader  is  given  two  clues  to  make  sure  he  can move  effortlessly  into  each  new  sentence.
+
+Like  this:
+
+This  thought, of  course, could  have  been  conveyed  in  one eee Se \_icinnan Rut to oain oreater  emphasis, itis separated  into
+
+'This  is  important.  For  two  reasons.'
+
+s
+
+two.  And it  still  gains  the  same  immediate  unders tanding
+
+In addition, the structure in  the  second  senten even  have to be similar  to that  in the first. It  can  actually  be opposed  to  it  -  as  long  as  that  opposition  is  a  common  and accepted  one. Like  this: ce does not
+
+Here,  you  have exploited  the  commonly  accep tion  between  only  enough  and  and  no  more.  By  sep opposition  into  two  sentences,  you  have  gained  bo ity  and  emphasis.  And  then  you  have  reinforced sis by  your  third sentence,  which  repeats  the  last  part first  sentence  with a slight  variation. ted  oppo arating  th. th  simplicthat  emphaof  the siat
+
+'A  sentence needs to have only  enough  words understood.  And  no  more. Only  enough  to  be  unders tood
+
+And  so on. Once  again, there  are  dozens  of  ways  you can passag them in the use structure to  tie  your  sentences  -  and  whole sentences  -  together.  We  shall  look  at  many  of chapters  to  come. es of
+
+- 1, The  linking  Connectors,  which  tell your  read thought-flow  is  linked  together  from  one  sent next.  Like:  and...  but... however...  still  .. in  fact... and  all  the  rest. er  how your ence  to  the use  .
+
+So there  you  have them  all. All  three  ways of your  sentences  together.  They  are,  once  again: connecting
+
+2. The  condensing  Connectors,  which  conden; your  thought  forward  from  one  sentence  tot he  next he... she...  it... they... that... one. which ... and  all  the  rest. se  and  carry Like:
+3. The  non-word  Connectors - the  punctua and  sentence-structure  expectations ~--  that give you  a third  way, not  only  to  carry  your  thought  forward  from er exactly in sentence to sentence, but to tell  your  read which  direction  it's  going. tion  marks
+
+How  do  you  use  any  and  all  of  these  Connectors?  The only  one  simple  rule: re 18
+
+\_ Fach sentence after the  first must  have  a Connec links it  up  to  the  sentence  before.  And  that  Connector close  to  the  front  of  the  second  sentence  as  possible. tor shots. Id  be  as
+
+94 THE  BRILLIANCE  BREAKTHROUGH
+
+You  can  use  any  one  of  the  three  types  of  Connectors  you wish.  Or  you  can  use  two  or  more  of  them.  But  each  sentence you  compose  must  have  at  least  one  of  them  in  it.
+
+Then  come  the  Connecting  Words  -  and  even  Connectors that  are  not  made  of  words  that  enable  us  to  join  these  Picture  Words  into  immediately  understandable  sentences.  And then  enable  us to  join  these sentences  into  whole stories, or reports, or  textbooks,  or  poems.
+
+These,  then,  are  our  tools.  First  among  them  are  the  Picture Words,  which  form  the  images  we  use  to  communicate with other  people.
+
+Throughout  this  entire  process,  our  goal  is  to  be  understood. To  transmit  the  thoughts  and  images  in  our  minds  into  other people's  minds.  And  to  do  it  as  vividly  and  clearly  as  possible.
+
+But  first,  always,  with  every  sentence  that  we  write,  we  must be  understood.
+
+We  now  have  the  first  rules  we need  to  do  this. Rules  that have taught  us  how  to  link  two  sentences together  in  complete understanding. Now  we  will go on, and learn  how  to write  as  clearly  and  as  simply  as  we  wish.  Or,  if  we  wish,  how to  write  with  symbolism  or  metaphor  or  wit.  And  how  to  gain emphasis  and  power  in  our  writing,  and  avoid  monotony.
+
+The  rest  of  the  book  gives  you  these  guidelines.  You  provide the  images;  I  try  to  give  you  the  best  way  to  get  them  across.
+
+How  To  Link  Your  Sentences  Together 95
+
+## Exercises  and  Applications for  Chapter  4
+
+In  this  chapter,  you  have  gained  two  vital  new  tools:  First,  a new  use  for  the  linking  Connectors. How  to  use  them  to  link together  two  sentences,  just  as  you  have  already  used  them  to link  together  two  word-pictures.
+
+This is merely  an extension  of  what  you  have  learned  before.  The  same  rules and  techniques  apply.  In  fact, you  have already  practiced  this  kind  of  sentence-linking  in  the  exercises for  Chapter  2.
+
+So  you  need  no  further  practice  with  them  here. For  each exercise, either  fill  in  the  blank  line  or  circle the  correct  word or  phrase.
+
+We  can  assume  that  you  already  know  what  these linking Connectors  are,  and  how  you  use  them  to  join  together  your sentences.
+
+So  we'll  go  on  now  to  the  new  Connectors  that  you  have  not used  before,  The  first  of  these  is  the  condensing  Connectors.
+
+1. As  you  know,  a  condensing  Connector  takes  a  thought from  one  sentence,  condenses  that into  a  single word,  and  then  uses  that  word  as  a  part  of  the next  sentence,
+
+This  is  terribly  important,  because  we  cannot  retain  too many  fully stated thoughts in our  minds at one time. Therefore, we  have  to  condense them  continually.  And use  these  condensing  Connectors  to  carry  forward  our  core thought  into  wider  and  wider  elaborations  of  that  thought.
+
+3. Now, our  first task in learning  to use a  new  kind  of word  is  simply  to  see  it. If  we can't  see it, we  can't  use  it.
+2. So  we  understand  the  full  core  thought  in  the  first  sentence,  And  then  we  (condense/expand)  it  into  a  single  word in  the  second  sentence.  And  use  that  word  to  carry  it  forward, and  learn  more  about  it,  from  that  moment  on.
+
+So let's take a series of  double-sentences  right  now, and  find out  what  kinds  of  thoughts we can condense Into a  single  word.  \_
+
+O96 THE  BRILLIANCE  BREAKTHROUGH
+
+## For  example:
+
+What  is  the  condensing  Connector  used  in  the  second sentence?
+
+I  met  my  first  German  today. He  tells  me  many  interesting secrets.'
+
+4. What  part  of  the  first  sentence  does  it  condense?
+5. Your  answer  might  be my  first  German (which  is the answer  I've  left  the  blanks  for). Or  it  may  simply  be German.  like  the  first  answer.  But  the  second  answet  is  not wrong,  just (to  my  way  of  thinking) a  little  incomplete.
+
+So  we  now  have  an  example  of  a  condensing  Connector that carries along  part  of  the sentence  in  front of it. Here's  another  one:
+
+But  the  first  part  of  the  question, What  is  the  condensing Connector  has  only  one  answer.  It  has  to  be  he.
+
+'Grant  and  McNeill  had  long  since  learned  to  regulate  their lives. They  moved  and  thought  now  with  grace  and  beauty.'
+
+6. What  part  of  the  first  sentence  does  it  condense?
+
+What  is  the  condensing  Connector  in  the  second  sentence?
+
+Here,  the  two  main  actors  in  a  story  are  introduced  in its first sentence.  And  then  are  carried  along  in the next sentence  (and  in  many  more  sentences).  by  the  condensing  Connector  they.
+
+Now  take  this  example:
+
+What  is  the  condensing  Connector  in  the  second  sentence?
+
+7.
+
+He  had  planned  to  wait  a  hundred  years.  More  than that he  dared  not  delay.'
+
+- 8, What  part of the first sentence does it  condense?
+
+|
+
+How  To  Link  Your  Sentences  Together 97
+
+(Notice that any  part of a sentence, beginning, or middle, or  end, can be carried  along  into the next sentence  by  the  condensing  Connector.)
+
+Notice,  also,  that  two  condensing  Connectors  are  used here. He, in  the  second  sentence,  which  carries  forth  the condensing  Connector He,  of  the  first  sentence.  And  more than  that,  which  condenses  a  hundred  years,
+
+Now,  as  we  have  seen,  the  same  condensing  Connector can be used  to carry the original  image along, not through  just  one  more  sentence,  but  through  several.
+
+'T  met  my first  German  today.  He  tells  me  many  interesting secrets, He  was  in  Hitler's  army. Then  he  escaped  to  Argentina, then to the LLS.A.  He  has  volunteered  in  the  American Army  because  in this  way  he  can  kill  more  Communists  and become  an  American  citizen.'
+
+Here's  how  this  was  done  in  the continuation of  our first  example:
+
+Here  is  a  stream  of  five  sentences,  all  linked  by  the  condensing  Connector .
+
+By  using  this  condensing  Connector,  the  original  image, , is carried through  all  five  sentences,  without  having  to  be  repeated each  time.
+
+Notice  that  you  still,  automatically,  retain  the  original image  in  each  succeeding  sentence. You  still  know  that it's  the  German  who's  the  actor  in  each  one  of  these  sentences.
+
+But  it is an incredible  convenience  not  to have  to repeat  that  original  image  every  time  you  want  to  use  itina new  sentence.  Let's  see  just  how  tedious  that  would  be.
+
+10.
+
+11.
+
+Here  is  the  same  stream  of  sentences,  This  time,  however,  you  write  in  the  original  image  in  each  succeeding sentence:
+
+| 'Tmet  my first  German  today. tells me  many  interesting  secrets. was in Hitler's army. Then escaped to \_ Argentina, then  to the  USA has   |
+|---------------------------------------------------------------------------------------------------------------------------------------------------|
+
+volunteered in the  American Army  because in this way can  kill  more  Communists  and  become  an  American  citizen.'
+
+12. And  this  is  especially  important  when  you  carry  along, not  just  part  of  the  first  sentence,  but  the  entire  sentence itself.
+
+What  work! And  this is a brief  example, because | wanted  to  spare  both  of  us.  How  much  easier  it  is  simply to  roll  up  this  whole  image  into  a  single  word,  he,  and  use that  to  carry  it  along  from  that  point  on.
+
+For  example:
+
+What  is  the  condensing  Connector  in  the  second  sentence? -
+
+'T believe in the existence of  a God  who  watches over  us, protects  us,  and  makes  us  all  happy.  And  that's  inborn, in  my blood.'
+
+13. What  is  the  thought (really, the entire first sentence) that  it  condenses?
+
+Can  you  imagine  trying  to  repeat  that  entire  first  sentence as part of the second  sentence! The second  sentence  would  then  be  so  long, and  so  complicated,  that  tt just  couldn't  be  understood.
+
+In fact, without  this characteristic, we  really communicate  with  each  other  at  all.  We'd  never  be  able to escape  from  our  first  thought.  We'd  never  be able to develop  a stream  of  thoughts, each  one  of  which  elaborates the  one  in  front of it.
+
+And  this  is  why  condensation  -  the  ability  to  condense whole  thoughts, and  carry  them  forward  from  that  moment  onina  single  word  - is  sucha  powerful  characteristic  of  language. couldn't
+
+We'll  explore  some  other  benefits  of  condensation  later jn this  exercise.  Right now,  however,  let's  go  on  with  the ewo  Kinds  of  condensations that our  condensing  Connce.
+
+How  To  Link  Your  Sentences  Together 99
+
+tors  can give  us.
+
+.
+
+14. The  first  is  the  ability  to  condense  part  of  the  preceding sentence.  And  the  second  is  the ability  to  condense  that entire  preceding  sentence  as  a  whole.
+
+Here  is  another  example  of  that  second  ability:
+
+'Twill  give  you  $100,000  down, and  $10,000  a  month  for six  months  thereafter. But  this  is  my final  offer.'
+
+What  is  the  condensing  Connector  used  in  the  second sentence? .
+
+15. Whatis  the  thought  it  condenses?
+
+16. Now,  what  are the condensing  Connectors  we  have available  to carry  thoughts  like  these  forward? Let's ex- amine  each  of  them  in  turn. .
+
+Let's  start  with  he.  When  you  talk  about  a  man  in  your first  sentence,  and  wish  to  carry  his  image  forward  in  sub- sequent sentences, the  first  condensing  Connector  you have  to  do  so  is  he,
+
+So  write a  description of a friend  of  yours in the first sentence  here (Like, 'John is a  rugged, six-foot-two-inch- tall  Irishman, who  looks like he  was  carved  out  of  a  block  of granite.')  And  then  condense  that  image  into  the  actor  of your  second  sentence,  by  usinghe.  (Like,  'But  he  loves flow- "ers,  and  grows  the  most  beautiful  orchids  I've  ever  seen,')
+
+17. Allright.  But  it  isn't  necessary,  of  course,  to  make  that condensation  the  actor  of  the  second  sentence.  It  can  ap- pear  anywhere  in  that  sentence  at  all.  And  if  it's  the  per- mon  acted  upon,  then  we  use  the  condensing  Connector im.
+
+So  write  a  third  sentence  now,  using  him:
+
+18. And,  in  another  sentence,  if  you  want  to  show  posses- sion,  you  use  still  another  condensing  Connector, his. Write  a  fourth  sentence  here,  using  his:
+
+- So,  19. that exhausts our  male  condensing  Connectors. Now,  how  about  the  females?  You  know  all  of  them  too, of  course.  Ifa  female  is  going  to  be  the  actor  in  the  second sentence,  you  use  she. .
+
+Write  your  first  sentence, and  then  your  second, she, sentence  here:
+
+20. Now,  if she's going  to  be acted  upon in that  second sentence,  we  use  her.  Write  your  her  sentence  here:
+
+21. Andifwe  want  to  show  possession,  we  write  hers.  Write
+
+- your  hers  sentence  here:
+
+22. Which  takes  care  of our  female  friends.  Now,  how  about animals,  things,  and  ideas?  We  can  catty  forwardeach  one of  those  by  the  condensing  Connector  it.
+
+Write  your  first  sentence,  and  then  your  second  using it as  the actor, here:
+
+23. Now,  if  the  animal,  thing, or  idea  is  acted  upon  in that second  sentence,  we  still  use  the  same  condensing  Con- nector,  it.  In  this  case,  for  some  obscure  reason,  it  doesn't chanee. ee se
+
+How  To  Link  Your  Sentences  Together 101
+
+24. And,  to  show  possession,  we  use  its.  Write  your  its  sen- tence  here: .
+
+25. I  know  this  is all  perfectly  simple, and  that  you  know all of it already. But that's the beautiful part of it: Our language  has  already  taught  us,  automatically,  99%  of what we  need  to  know  to  communicate  correctly.
+
+26. To  show  that they  have  been  acted  upon, we  use, of course, them. So  write  a  them  sentence  here:
+
+So write another  it sentence  -  but  this time  with if acted  upon  -  here:
+
+All  we  have  to  do  is  make  ourselves  a little  more  aware of  these  tools,  which  we've  already  used  every  day  of  our lives. And  then  we  can  put  them  to  work  again, with  far greater  control.
+
+Let's go on  to  the  plural  condensing  Connectors. The ones  that  allow  us  to  carry  forward  the  image of more  than  one  person,  place,  thing,  animal,  idea,  or  what have  you.
+
+The first of  them  is they. It is  used as the actor  of  the second  sentence.
+
+So  write  your  first  sentence,  and  then  your  second  sen- tence  using  they, here:
+
+102 THE  BRILLIANCE  BREAKTHROUGH
+
+- 27, To  show  possession,  we  use  their,  or  theirs.  You  already know  where  each  goes.  So  write  a  their  or  theirs  sentence here:
+
+28. We  can  also  point  out  our  plural  Picture  Words  in  our second  sentence.  In  this  case,  we  use  these. (For  example: 'T like pickles and  malted milkshakes.  But these are the worst  foods  in the  world  for  me.')
+
+So  write  your these  sentence  here:
+
+- 29, Or,  we  can  use those.  Write  your  those  sentence  here:
+
+So  now we've  reviewed  our  condensing  Connectors  for persons,  places,  things,  ideas,  animals,  etc.  Most  of  them, as  you can  immediately  see, carry  forth  part of  the sen- tence  that  precedes  them.
+
+30. But  what  condensing  Connectors  do  we  have  if  we wish to carry  forth  all  of  the  preceding  sentence?  Let's  review them  now.
+
+The  first  of  them  is  this.  For  example:  'The  United  States of  America  is  the greatest country  in  the  world.  I  believe this  with  all  my  heart  and  soul.'
+
+So  write  a  first  sentence,  and  then  a  this  sentence  here:
+
+31. Then  we  have that. It  works  the  same  way  as this. 50 let's see  your  that  sentence  here:
+
+eee  eee
+
+Src
+
+- 32, And, as we  saw  in Chapter  4 itself,  you  may  also  use both  in  this  way.  Write  your  two  both  sentences  here:
+
+33. You  may  also  use it in this  way. Write  your  first  sen- tence, and  then  your  it  sentence  here:
+
+34. You  may  also  use these  to  carry  forth  the  full  sentence preceding  it.  Write  your  two  these  sentences  here:
+
+35. And  you  may  use  those.  Write  your  two  those  sentences here:
+
+Now, this by no means  exhausts  all  the  condensing Connectors available to  you.  We  have touched, for ex- ample,  on  one  or  which,  both  of  which  are  given  to  you  in Chapter  4.
+
+36. But, by  now,  you do get  the  idea.  You  do see that an entire  image,  composed  of  many  words,  in  one  sentence can  be  condensed  into  one  (word/sentence)  in  the  next  sen- tence.
+
+- 37, And  that  single  word  in  that  second  sentence  can  carry that  image  forward  in  all  its  original  power. .
+
+No wonder  we  call these power-packed  little  words the Connectors.
+
+38.
+
+- And  we  have  also  reviewed  the  most  important of  them. You  have  used  each  of  them  to  write  your  own  condens- ing  sentences.  And  they  are  now  consciously  and  delib- erately  available to  you, to  condense  your  thoughts  and carry  them forward  whenever you  want  to  b stlate them. with  another  persone" a
+
+104 THE  BRILLIANCE  BREAKTHROUGH
+
+You  now  have  the  principle  of  language  condensation  as  an available tool to you. I  think, however,  that  we  should  sidetrack  here  for  a  moment,  and  discuss  another  use  of  that  principle  that  may  also  be  of  great  value  to  you.
+
+This  is  a  profound  limitation.  A  limitation  that  has  kept  every  other  animal  except  humans  under  the  control  of  nature, rather  than  the controller  of  nature.
+
+As  we  have  seen  before,  the  human  mind  cannot  hold  too many  images  in  it  at  one  time.  It  cannot  hold  too  many  words. And  it  cannot  hold  too  many  thoughts  at  one  time.
+
+Language  is the tool humans  have  invented  to overcome this limitation. Language  first  allows  us  to convert  thoughts into words, and  therefore store  them.  And  language  then allows us  to  condense  these  thoughts,  and  thus  elaborate  them  into entire  discourses.
+
+We  have  already  seen  the  first  step  in  this  process  of  condensation: The ability to take  an  image  from one sentence, and  carry  it  forward  in  a  single  word  in  the  next  sentence.
+
+And  these  logical and  progressive discourses  enable  us  to work  out  complicated  paths  of  action.  Actions  that  direct  nature, and  borrow  its  powers  for  our  purposes.
+
+But there is also a  second  step that  J  want  you  to  become aware  of.  And  that  is  the  combination  of  the  process  of  definition  with  the  process  of  condensation.
+
+This  is  the  basic  step  in  definition.  But  it  is  only  the  first  step.
+
+Definition, as  we  have  seen,  is the process  of  explaining  a new  word  in  terms  of  old  words.  Thus  one  word,  which  is  new to  your  reader  in  terms  of  old  words,  is  identified  with  a  whole group  of  older  words,  all  of  which,  however,  are  already  familiar.
+
+What  you  have  done  when  you  have  defined  something  is this:  You  have  made  one  new  word  take  the  place  of many  old  ones. Thus,  you  have  condensed  many  old  words  into  one  new  one.
+
+Thus  this  new  word  is  condensed  wisdom.  It  can  carry  an. en:
+
+And  this  new  word  is  now  available  to  your  reader,  to  carry the  whole  idea  it  contains  into  a  whole  series  of  new  sentences and  new  thoughts.
+
+How  To  Link  Your  Sentences  Together 105
+
+tire complex  idea  around  in  it in as little as four letters.  You can  fit  that  newly  condensed  idea  into  a  whole  series  of  brandnew sentences  ~~  brand-new  relationships  -  brand-new ideas. And  you  can  make  that  idea  work  for  you  in  ways  that would  have  been  impossible  if  you  had  to  use all of  its  previous old  words  to  carry  it  along.
+
+Language  grows  that  way.  Wisdom  grows  that  way.  Civilization  grows  that  way.
+
+So definition ts the  process of  exchanging  many  old words  for one  new  word.  And  condensation  works  frorn  that  point  on  by allowing  that  one  new  word  to  relate  that  condensed  idea  toa whole  series  of  other  ideas.
+
+It's  a  powerful  process,  and  I  think  we  should  put  it  to  work on  a trial  basis  right  now.
+
+39. Let's see how  a new  definition of an everyday  word opens  up a  whole  new  world  of  meaning  to  us.  As  just one  exainple,  some  religions  define justice  as  protection for society's  victims.  As  you can  see, this is not  at all like the usual  definition,  which  is  punishment for  wrongdoing.
+
+This  definition-shift  could  provide  hours  of  fruitful  discussion  for  us.  For  example,  we  could  say:
+
+'Tustice is not as we've thought, but protection  for  society's  victims.
+
+40,
+
+- Then  we  could  carry  on  the  discussion  further,  by  saying:  'This  means  that is  not  done  in  courts,  by judges and juries, but  in  the  streets, by  those  who  will  risk  themselves to  help  others.'
+
+Do  you see how  the whole new  definition is carried forward  in  that  single  old  word?  How  you  are  using  one word  to represent  an  entire  new  idea?  And  how  this  allows  you to  pack  thought  into smaller  and more  usable packages  each  time  you  do  so?
+
+41. Now,  the  next  time  you  encounter  another  new  word, write  its  definition  here:
+
+- 42, Now,  use  that  new  definition-word  in  a  new  sentence, to  combine  it  with  another  idea:
+
+Now,  and  this  may  be a little hard, can  you  use that
+
+Let  me  give  you  an  example:  Let's  say  that  you've  been new  definition-word  of  yours  as  part  of  another  definition,  for  another  new  word?
+
+studying  psychology.  And  you  come  across id.  And  you define  it as the  basic, unconscious  mass  of  life  instincts.
+
+43. So  you  use id  in  sentence  after  sentence, until it becomes  an  automatic  part  of  your  vocabulary.  Try  one  of these  sentences  here  (for  example, 'I  spend  most  of  my life  serving  the  needs  of  my  id, and  not  my  adult  self.'):
+
+And  now  you go  on  with  your  study  of  psychology.  And
+
+So  you  have  used  your  first  definition-word  as  a  part  of  your second  definition.  Once  again,  you  are  continuing  to  condense complicated  ideas  into  smaller  and  smaller  packages.  Each  of which  becomes  easier  and  easier  to  use.
+
+you  encounter  the  term super-ego.  And  you define it as that part  of  the  id  that  serves  as  a  person's  unconscious  moral  judge.
+
+Any  field  of  study,  such  as  science,  is  first  of  all  a  collection
+
+The  more.  condensed  the  definition-words (i.e., one  word of  such  definition-words.  When  you  study  the  science,  therefore,  you  first  learn  the  definition-words.  And  then  you  learn the  rules  for  putting  them  to  work.
+
+contains  several  layers  of  condensed  definitions  within  it),  the more  mature  and  more  powerful  the  science.  And  the  more you  can  do  with  any  one  of  its  terms.
+
+tools  language  can  give  you.
+
+So  definition  and  condensation  are  two  of  the  most  powerful
+
+So  we  have  now  looked  at  the  condensing  Connectors,  and how  they  work.  And  how  condensation  can  provide  us  with  a second  powerful  tool  to  share  our  thoughts  with  others.
+
+Now  let's  go on to our third type  of  sentence  Connector: The  no-word  Connector.
+
+44. The  first  of  these,  as  you  remember,  was  the  full  colon. So  let's  put  it  to  work.  Write  two full-colon  sentences  here:
+
+45. The  second  punctuation-mark  Connector  is  the ques- tion  mark.  Write  two  question-mark  sentences  here:
+
+- So  46. those  are our  two  punctuation-mark  Connectors. Now  we  go  beyond  them  to  our  sentence  structure  Con- nectors,  where  we  use  the  sentence  structure  itself  to  link together  our  sentences  in  an  immediately  apparent  rela- tionship.
+
+The  first  of  these  is  repetition.  You've  seen  an  example of  how  it's  used  on  page  95. Now  use  it  yourself  here:
+
+Next  is  sentence-structure  expectation.  There  are  several ways  to  use  this.  Let's  briefly  review  each  one.
+
+We  can  use  numerical  expectation  as  we  did  on  page  95. But this structure is rather limited. And  your  example would  have  to  follow  mine  too  closely  to  ask  you  to  do  it here,
+
+So  let's  pass  on  to  our  next  structure:  Normal  sentence- structure  expectation,  with  all  its  variations.  Here  the  oppor- tunities  are  wide  open.
+
+- 47, First  of  all,  you  can  vary  the  action  Picture  Words  of  the first  sentence  in  the  sentences  that  follow  it,  as  we  did  on page  96.
+
+Write  your  own  version  of  this  structure-linking  mecha- nism  here:
+
+How  To  Link  Your  Sentences  Together 109
+
+52. So  there  we  have  our  three  types  of  Connectors.  The first are the linking  Connectors, which  tell  your reader how  your  thought-flow  is  (interrupted/linked)  together  from one  sentence  to  the  next.
+2. 53, The second are the condensing  Connectors, which a  thought  from  one sentence down  to one  word,  and  then  carry  it  forward  in  the  next  sentence.
+54. And  the  last  are  the  non-word  Connectors. First, the two  punctuation  marks:  the full colon, and  the (comma/ question  mark).
+55. And then the  sentence-structure Connectors, which show  how  two  sentences  are  connected  by  the  use  of  the (word-content/sentence-structure) itself.
+56. Three types of  Connectors. Hundreds  of  individual words  and  symbols  in  all.  But  they  all  follow  one  simple tule:
+
+Every  sentence  after  the first must  have  a in  it  that  links  it  up  to  the  sentence  before.
+
+- 57, And  that  Connector  should  be  as  close  to  the of that  second  sentence  as  possible.
+
+That's  all  you  need,  It  is  our  basic  operating  rule.  The  rest  is application.
+
+And  it  is  to  that  application  that  we  turn  now.
+
+108 THE  BRILLIANCE  BREAKTHROUGH
+
+48. Next,  we  can  take  the  last  connecting  phrase  in  the  first sentence, and  vary  it  in  the sentences  that  follow, as  we did  with in  on  page  97.
+
+Write  your  version  here:
+
+- 49, Or,  we  can  interrupt  the  normal  sentence-structure  ex- pectation, and give it to our  reader  in  two sentences  in- stead  of  one.  We  saw  an  example  of  this  on  page  97.
+
+Now  write  your  own  version  here:
+
+Now,  in  your  two  examples,  did  you  use  the  same  two Connecting  Words  that  I  did  in  mine  -  in  and for?  There was  no need to do so, of  course. You  could have used other  Connecting  Words: Of...  from... to... on... and.,. and  dozens  more.
+
+50. Let's  run  quickly  through  some  of  them  now.  Write  a sentence  whose  last  connecting  phrase  begins  with  fo.  And then  write  a  series  of  sentences  connected  to  the  first  by  a series  of  variations  on  that fo  phrase:
+
+- 51, Now  write an  interrupted sentence (changing  it into two  smaller  sentences  for  the  purpose of  simplicity and emphasis),  revolving  around  the  Connecting  Word  on:
+
+And  you  could  go  on  and  on, of  course.  The possibili- ties are enormous.  We  will  explore more  of  them  in the next  chapter,  when  we  sce how  to make  our sentences any  length  we  desire.
+
+## How  to  Choose the  Right  Length for  Your  Sentences
+
+S OWEHAVYVE our pictures  and  our  Connectors.  And we  want to  put  them  together  in  a  series  of  understandable  and  related thoughts  for  our  reader.
+
+We call these complete  and immediately  understandable units  of  thought  sentences.  In  Chapter  2,  we  defined  a sentence as this:
+
+As  much  of  your  thought  as  you  choose  to  give  the  other  person at  one  time. So  that  he  can  understand  this  part  of your  thought  the moment  he  hears  it.  And  then  pass  on to the  next.
+
+We  have  already  seen  how  to  construct  each  of  these  sentences  by  itself,  in  Chapter  3.  And  then,  in  Chapter  4,  we  looked at  the  between-sentence Connectors, which  made  sure  that your  reader  could  pass  from  one  sentence  to  the  next  without confusion.
+
+Now, in this chapter, we are going  to see  how  each  sentence  fits  into  the  total flow  of  your  thought.  And  how  an  awarehess  of  this  thought-flow  can  enable  you  to  adjust  the  length of  your  sentences to give  you as much  simplicity, clearness, and  emphasis  as  you  want.
+
+That  each of  your  sentences only has to be understood  at the particular  moment  you  speak  or  write  it.
+
+The  key, here,  is  this:
+
+Or  three. Or  four.
+
+Look  at  the sentences  in  this chapter. Many  of  them  have fewer  than  three  or  four  words,  But  you  have  probably  understood  them  all.
+
+But  you  still  understood  them.  Because  they  made  sense  in the  thought-flow  of  this  chapter.
+
+Many  of  them  have  not  even had  a single actor-word, or action-word.
+
+So  now  we  know  that  a  sentence  needs  only  enough  words  in  it to  be  understood.  And  understood  atthe  particular  moment  that the  reader  encounters  it.
+
+And  that  some  sentences  get  most  of  their  meaning  from the  sentence  that  comes  before  them.  Rather  than  from  their own  words.
+
+So  we  can  make  our  sentences  any  length  we  choose.  From  one word  to  dozens  of  words.  Any  number  is  right.
+
+So,  if we feel  a  sentence  is  too  long  to  be  clear,  we  can  break  it  up, We  can  make  two  or  more  sentences  out  of  it.
+
+All  a  good  sentence  has  to  do  is  be  understood.  And  all  the words  it  needs  are  enough  words  to  be  understood.
+
+And  - if  we  put  in  the  right  Connecting  Words, and  the right  sentence-structure  explanation  -  we  can  build  as  much clarity  into  those  sentences  as  we  need,
+
+Because  this gives  us  the  tool  we need  to  build  variety  and clarity  and  emphasis  into  our  flow  of  thought.
+
+This  is  why  it's  so  valuable  to  know  that  we  can  make  our sentences  as  long, or  as  short,  as  we  choose,
+
+Once  again, then,  our  basic  operating  rules  are  these:
+
+2. Each sentence  after the  first, no  matter  how long  or  how short, must  have  a Connector  that  links it  up to that  flow  of thought,  as it  is  developing  in  the  sentence  before.
+1. Each  of your  sentences  needs  to  have  only  enough  words  in it  to  be  understood  in  the flow  of your  thought.
+
+(Although, as  we saw  in the last chapter, that  Connector need be nothing  more than an invisible sentence-structure expectation.)
+
+These, then, are our  rules. Now  let's put  them  to  work  to develop.  our  flow:  of  thought  ...
+
+In other  words, it has to have  meaning  -  it  has  to  make sense  -  only  within  the  flow  of  your  thought  at  that  very  moment.  And  not  at  any  other  time.
+
+Let  me  give  you  an  example.  Do  you  think  that  the  following  is  a  sentence:
+
+'None.'
+
+And  you  are right - since  it  was  just sitting  there on the page  by  itself.
+
+Probably you'd  say  no.  Why?  Because  it  doesn't  make  sense, It  is  not  immediately  understandable  the  moment  the  reader encounters  it.
+
+But  what  would  happen  if  we  put  it  into  a  flow  of  thought? Like  this:
+
+'How  many  people  paid  $100  per  ticket?'
+
+'None.'
+
+Why?  Because  the  flow  of  thought  has  given  it  meaning  that it  didn't  have  when  it  stood  alone.
+
+Now  it  makes  sense.  Perfect  sense.
+
+This  is  important  for  two  reasons:
+
+1. Because  it  shows  again  that  no sentence is ever  used alone.  It's  always  used  with  other  sentences,  as  part  of  a flow  of  thought.
+
+## And
+
+In  fact,  it  can  get  as  much  meaning  from  the  preceding sentence  as  it  does  from  its  own  words  within  it,
+
+2. Because  it  shows  that  a  sentence  can get much  of  its meaning  from  the  sentence  in  front  of  it.
+
+So  our  next  Operating  Rule  is  this:
+
+This  means  that a good  sentence, a  working  sentence, an effective  sentence,  need  only  have  one  word.
+
+Each  of your  sentences  needs to  have  only  enough  words in it to be understood  in the  flow  of  your  thought.  And  no  more. Only enough  to  be  understood.
+
+It  can  be  as  simple  as  'Yes.'  Or  'No.'  'Up.'  Or  'Down.'
+
+\_  Ifthat  preceding  sentence sets  up  the  new  sentence's  mean ine.  then  that  new  sentence  need  have  only  one  word.  Ortwo.
+
+It all depends  on  the  sentence  that  came  before  it. On  the way  your  flow  of  thought  is  developing.
+
+aa
+
+The  pattern  here;  Say  something.  Then  comment on it. Try  one  yourself  here:
+
+- 4, Set-Apart  Cause.  For  example:
+
+'There is no car like a  Volvo. Because  it  never  grows old.'
+
+The  pattern  here: State  a  fact, then  give  your  reason  in the  next  sentence.  (You  can  give  more  than  one,  of course, if  you wish, And  you can put them  each  in a separate sentence.)
+
+Write  your  version  here:
+
+5. Set-Apart  Detail.  For  example:
+
+'So  [hit  him  with  a  bottle.  Hard  on  his  head.'
+
+The  pattern  here:  First  the  main  word-picture.  Then  an isolated  detail.
+
+Write  your  version  here:
+
+6. Set-Apart  Time.  For  example: . 'Thave  always  been  fascinated  by  the  English.  Since  the very  beginning.' The pattern here: State the event. Then specify  how long  it  exists  -  or  has  existed  -  in  time. Write  your  version  here:
+
+7. Set-Apart  Reason.  For  example:
+
+'I like French-speaking  people. They  pay  well. They seldom  insult. They  give me a chance to  improve my French,'
+
+## Exercises  and  Applications for  Chapter  5 :
+
+In  the  following  exercises,  either  circle  the  correct  choice,  or fill  in  the  blank  line. sentence. It
+
+4. Eachofyoursentences  needsto  have  only enough words snitto  be  (understood/rephrased)  in  the  flow  ofyour  thought.
+
+This chapter dealt with the art of the short showed  you  how  to  make  your  sentences  as  short  as  you  wish. by  following  these  two  rules:  | .
+
+- &gt;. Andeach  sentence  after  the  first,  no  matter  how  long  or how  short,  must  have  a that  links  it  up to that flow  of  thought, as  it  was  developed  in  the  sentence  before.
+
+Now,  you  don't  want  to  make  all  your  sentences  short.  But, when  you  need  a  short  sentence  -  to  punch  home  a point,  or make  it  perfectly  clear -  you  want  to  be  able  to  construct  one automatically. designed  for  one  pur-
+
+These  two  rules  are  quite  simple.  And,  even  better,  they come  right  out  of  the  rules  you've  already  le  arned.  So  you can  put  them  to  work  at  once.
+
+So the exercises  I give you  here are pose:  To make  you  familiar  with  the  use of short  sentences. 'And the  many  different  ways  you can build them  into  your thought-flow.  So  they're  available  to  you  when  you  want  them.
+
+We've  already  started  this,  in  the  last  set  of  exercises,  when we  dealt  with  sentence-structures  as  a  kind  of  Connector.
+
+To  do  this,  I'm  going  to  show  you  various  opportunities,  in your  ordinary  thought  flow,  that  you  can  turn  into  short  sentences.
+
+Now let's  go  on.  Here  are  some  other  opportunities:  Ill  name the  pattern  first,  initalics,  and  then  show  you  how  to  reproduce it.
+
+- -'You  are  a  beautiful  girl. 1  mean  it.'
+3. Commentary.  For  example:
+
+116 THE  BRILLIANCE  BREAKTHROUGH
+
+The  pattern  here:  State.a  fact.  Give  your  reasons.  (Same as  exercise 3 above, but  here  the  Connecting  Word, because,  is  dropped.  The sentence  structure  itself  provides the  connection.)
+
+Write  your  version  here:
+
+8. Set-Apart  Contrast.  For  example:
+
+The  pattern  here: State  a fact. Contradict  it  in  the  next sentence.  Let  your  reader  wait  till the third  sentence to realize  how  the  two  fit  together.
+
+'Tt  was  a  messy  life.  But  very  instructive.'
+
+Write  your  version  here:
+
+9. Split-Up  Action.  For  example: 'T  accept  reality.  I  face it.'
+
+This  pattern  is  a  variation  of  exercise  46  in  the  last  chapter.  But  there  we  dropped  the  actor  after  the  first  sentence. Here  we  keep  him  in  the  second  sentence.
+
+The  pattern  here:  Take  a  complicated  action  (with  more than  two  parts). State  the  first  part  in  one  sentence.  And the  second  in  the  next  sentence.
+
+You  can  do  it  either  way.  Write  your  version  here:
+
+10. Expanded-Repetition.  For  example:
+
+The  pattern  here:  Ifa  point  in  the  first  sentence  is  impor tant enough,  repeat  it. But, this time, emphasize, comment,  or  expand  on  it.
+
+'They  gave  me  lessons  about  religion,  hygiene,  behavior,  sex.  Even  sex.'
+
+Write  your  version  here:
+
+How  To  Choose  The  Right  Length
+
+## 11. Set-Apart  Definition.  For  example:
+
+'Ladore  Doctor  Williams.  My second  father,  my  teacher, my  everything.'
+
+The  pattern  here:  Name  something  or  someone  in  the first  sentence.  Identify  him  in  the  second  with  or  without an  identity  Connector.
+
+Write  your  version  here:
+
+## 12. Set-Apart  Sequence.  For  example:
+
+'The  Reverend  will  introduce  the  two  of  us.  There  will be  a  shy  meeting  and  a  short  bow  the  first  time.
+
+Then  a  second  meeting  in  the  church.
+
+Then  many  dates  in  the  church.
+
+Then, he'll  touch  my  hand.'
+
+The  pattern  here: Start an action  sequence  in  the  first sentence.  Then  present  fragments  of  the  developing  se- quence  of  events  in  succeeding  sentences,  with  the  time- structure  as  the  Connector.  Try  to  lead  to  a  climax,  as  in  the last  sentence  above.
+
+Write  your  own  version  here:
+
+## 13. Repeated  Action.  For  example:
+
+'Paris  fell.  Henry  wept.  1  wept.  My  father  wept.'
+
+The  pattern  here: In  the first (or, in this  case,  second) sentence,  set  up  an  action. In  succeeding  sentences,  shift it  from  one  actor,  to  another, to  another.
+
+Write  your  version  here:
+
+118
+
+Others  have  almost  infinite  application,  such  as  the  setapart  detail.  For  example,  here  are  two  other  ways  it  can  be used:
+
+Still  shy,  respectful, holy.'
+
+'1  felt  her  slow  pulse. Still slow  and  erratic.
+
+'He  kept  avoiding  my  lips. Or:
+
+Very  slow.
+
+Notice,  in  this  second  example,  how  the  drama  grows by  the  use  of  nothing  more  than  added  details  to  the  Picture  Word  slow.
+
+Too  slow.'
+
+Here,  a detail (slow) is first set  apart  from  the original sentence,  and  then  elaborated  or  expanded  upon.  So  two patterns (4 and  9 above) are  used  here  to reinforce one another.  To  gain  an even  stronger  effect.
+
+14. Try  this  yourself. Take  any  two  of  the  patterns  you've learned  here.  And  weave  them  together  in  one  developing sequence:
+
+## Now,  two  words  of  caution:
+
+Once  again,  your  primary  goal  is  always  to  be  immediately understood.  You  want  your  reader  to  understand  every  sentence  you  write.
+
+First,  the  real  reason  you  learn  how  to  write  short  sentences is this: Because, as  you'll see in the next  chapter, short sentences  are  simple  sentences.  And  simple  sentences  are  easily understood.
+
+And  when  your  ideas  are  complicated  (have  many  elements), or difficult (are unfamiliar  to your  reader), then  you  have  to shorten  your sentences to:  make sure  she  understands their every  step.. prefer
+
+And  the  next  chapter will 6yplain to  you,  in  detail,  how  these
+
+You  do not use these short  sentences  because  you them  over  longer  sentences.  It  is  not  a  matter  of  taste at all. It is  a  matter  of efficiency.  Of  being  understood.
+
+How  To  Choose  The  Right  Length
+
+And, as  a final caution, you  don't  want  to  write  too  many short  sentences, one after  another, anyway.  If  you did, your writing  would  be  too  choppy.  And  too  boring.
+
+And  you  want  to  mix  them  up  with  longer  sentences  for  the easy  stretches.
+
+50 you  want to save these short sentences for the rough points in  your  discourse. For  the  hard  thoughts. For the important  ideas  that  you  want  to  slam  home.
+
+This technique  -  of  building  variety  into your  sentenceflow  -  will  be  shown  to  you  in  Chapter  7.
+
+But  right  now,  let's  turn  back  to  the  text  itself,  And  learn  the simple  art  of  simplicity...
+
+Chapter  6
+
+## How  to  Write  Simply  So  That  Anyone  Can Understand  Your Most  Complicated  Thoughts
+
+You  ARE  NOW  ready  to  tell  other  people  your  ideas.  You are  about to pick  up a pencil, or start to speak, and  transfer your:thoughts  into  their  minds.
+
+\_ And,  once  again,  you have  a  single  continuing  goal:  To  be 'understood  every  step  of  the  way. So  that  you  never  confuse 'or lose  your  reader. So that  she  follows  you effortlessly  from beginning  to  end.
+
+'Once again, you do this through  words  and sentences. Through  images  and Connectors.  Till  you  have  taken  an  en'tire  flow of  thought  as complicated  as a novel, for  example, and  conveyed  it, intact, from  your  mind  to  another's.
+
+\_
+
+- You  want  it  to be simple, so  that  your  reader  understands  every  step  in  your  thought,  before  you  take  her ., on  to  the next.
+
+Todo  this,  you  want  to  build  certain  characteristics  into  your writing.  They  ate: \_*
+
+- -You  want  it to be clear, so that  your  reader doesn't think  that  you're  saying  one  thing,  when  you're  really ..  Saying  another.
+- You  want  it to be predictable, so that  your reader  is 'Prepared  fora  new  thotight  before'she  encounters it
+
+122 THE  BRILLIANCE  BREAKTHROUGH
+
+So that  your train of  thought develops the  way  she expects  it  to  develop.
+
+Let  us  now  devote  one  chapter  to  each  of  these  characteristics, and see how  to build each of them  into your train of thought.
+
+* And  you  want  it  to  be complete, so  that  you  have  said everything  you  have  wanted  to  say,  in  exactly  the  right place.
+
+The  first  is  simplicity.  The art  of  writing  simply, so  that  your reader  understands  every  step  in  your  thought,  before  you  take him  on  to  the  next.
+
+- The  various  Connectors  that  show  your  reader  exactly
+
+We  already  have  the  two  keys  to  simplicity.  They  are:
+
+1. how  your  Pictures (or  ideas) fit  together. And
+
+To  write  simply, build  a sentence  that  states that thought  in the fewest  possible  words,  and  with  the  greatest  number  of  Connectors. Or, to  put  it  another  way:
+
+2. The ability  to  make  your  sentences  shorter  or  longer, depending  on  whether  you  ne ed  more  or  less  simplicity. Therefore,  the  basic  rule of  writing  simply  is  this:
+
+Simplicity  is  a  ratio  between the  total  number  of  words  in  a  sentence and  the  number  of  Connecting  Words  in it. The higher  the number  of  Connecting  Words to total  words  in  that  sentence, the simpler  it ts.
+
+To  make  an  idea  more  simple, break  it  up  into  a  number  of short sentences.  And  use  as  many  Connectors  as  possible  to  link  up  those sentences.
+
+Or, to  put  it  another  way:
+
+Let's  see  how  this  idea  works.  Let's  take  some  complicated ideas  and  make  them  simple.
+
+'They  all  stood  fascinated  forming  a  wall  around  the  bucket where  the  drops  of  water  were  producing  ripples  that  would move  from  the  center  to  the edge  one  after  another.'
+
+Here's  one  from  a  book  of  children's  stories:
+
+And  here's  how  we'd  simplify  it.  The first step  is simply  to pick  out  all  the images  in  it, arid  number  them,  like  this: . ...
+
+How  To  Write  Simply
+
+'(1)  They  all  stood  fascinated  . . . (2)  forming  a  wall  around the  bucket . . . (3) where  the drops  of  water  were  producing ripples . . . (4) that  would  move  from  the center  to  the  edge one  after  another.'
+
+Now,  after  we've  separated  our  images,  we  check  each  one of  them  to see if  it's clear  as  it  stands.
+
+if  it is clear, we  leave  it  alone. If  it's  not  clear,  we  simplify  it by  adding  Connectors,  and  then  putting  each basic  image,  into a  separate  sentence  of  its  own.
+
+And  we  come  up  with  something  like  this:
+
+\_T  have italicized the  new  Connectors for you. I  have also numbered  each new  simplification, to correspond  with the similar  image  in  the  original  sentence,
+
+'They  all stood  fascinated, and  formed  a wall around the bucket.  In  the  bucket,  the  drops  of  water  were  producing  ripples. These  ripples would  move  from  the  center  of  the  bucket  to the edge, one  after  another.'
+
+Now  let's  see  how  each  of  these  simplifications  was  created:
+
+Simplification 1. It  will  help if  you look  at the story  told in the  original  sentence  as  if  you  saw  it  through  a  movie  camera. Your  first  shot, therefore,  is  a  long  shot,  showing  the  children standing  around the bucket. This long  shot  should be  your first  revised  sentence.
+
+The  first thing  your  reader  sees  in  this  long  shot  is  the  first image  of  the  original  sentence. They  all  stood fascinated.
+
+Simplification  2.  The  second  image, forming  a  wall  around  the bucket, is  not  quite  clear  enough  yet.
+
+This  image  is  perfectly  clear  as it  stands.  So  we  leave  it  as  it is, and  go  on  to  the  next  one: \_
+
+Why?  Because  a  Connector  between  these  first  two  images is  missing. So  I  have  added  the  Connector  and.  And  then, to give  even  a  stronger  tie-in  between  the  two  word-pictures,  I nave  changed forming  to formed,  to  make  its  ending  fit  in  with stood, .
+
+And  then  I  ended  the  first  sentence. So  that  it  now  contains these  two  parallel actions:
+
+5  ae all stood fascinated, and  formed  a wall around  the ticket' vam ace
+
+-
+
+124 THE  BRILLIANCE  BREAKTHROUGH
+
+The  action  is  now  perfectly  clear  throughout  the  entire  sentence.  It  shows  the  reader  all  we  want  her  to  see  from  far  away.
+
+This is the beginning  of  our close-up shot. We  are  now through  with our long shot, and  - beginning  with these words  -  we  bring  our  reader  up  close  to  see  what  happens  in the  bucket.
+
+Simplification 3. Now  we  go  on  to  the third  original  wordpicture: Where  the  drops  of  water  were  producing  ripples.
+
+But,  to  make  this  shift  from  long  shot  to  close-up,  we  have to  give  our  reader  a  bridge.  A  connecting  bridge  between  what she  sees  far  away,  and  what  she  sees  close  up.
+
+So  we  make  it  stronger  by  naming, once  again,  the  place  in which  the  close-up  action  occurred.  We  thus  start  our  second sentence  with  the  phrase  In  the  bucket...
+
+The  original sentence  tries to provide  this bridge  with  the Connector  where.  But  it  is  not  strong  enough,  because  it  is  not visual  enough.
+
+And  then  we  go  on  to  show  our  reader  the  first  step  of  what was  happening  in  that  bucket: The  drops  of  water  were  producing  ripples.
+
+'In the 

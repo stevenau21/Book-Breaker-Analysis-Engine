@@ -1,0 +1,99 @@
+{
+  "chunk_id": 92,
+  "text": "But,  without  measurement,  the  limits of  enlargement  are soon  reached.  So  Third-Stage  strategy  began  to  be  emploved-a continuous  stream  of  brilliant  new  mechanisms:\n\"LUCKIES-THEY'RE  TOASTED!\"\nand  hciiai:",
+  "enriched_text": "\"LIGHT UP A  LUCKY,  AND YOU WONT  MISS THE  SWEETS  THAT  MAKE YOU  FAT!\"\nBut,  without  measurement,  the  limits of  enlargement  are soon  reached.  So  Third-Stage  strategy  began  to  be  emploved-a continuous  stream  of  brilliant  new  mechanisms:\n\"LUCKIES-THEY'RE  TOASTED!\"\nand  hciiai:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/618",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 62,
+            "bbox": {
+              "l": 163.2,
+              "t": 256.46128291015634,
+              "r": 474.8746980000004,
+              "b": 219.11128291015632,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              182
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/619",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 62,
+            "bbox": {
+              "l": 233.52,
+              "t": 204.3812829101563,
+              "r": 403.97630000000015,
+              "b": 194.3912829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              27
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/620",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 62,
+            "bbox": {
+              "l": 558.0,
+              "t": 589.1012829101563,
+              "r": 609.3827719999998,
+              "b": 579.1112829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              12
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "\"LIGHT UP A  LUCKY,  AND YOU WONT  MISS THE  SWEETS  THAT  MAKE YOU  FAT!\""
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

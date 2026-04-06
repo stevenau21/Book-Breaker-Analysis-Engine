@@ -1,0 +1,125 @@
+{
+  "chunk_id": 32,
+  "text": "The  Analysis  of  Your  Product: What  It  Is-and  What  It  Does In  reality,  every  product  vou  are  given  to  sell  is  actually  two products. One  of  them  is  the physical product-the  steel,  glass, paper  or  tobacco  that  the manufacturer  has shaped  into a  par­ ticular  pattern,  of which  he  is  justly  proud.  The  other  is  the func­ tional product-the  product  in  action-the  series  of  benefits  that vour  product  performs  for  vour  consumer, and  on the basis of which  he  buys  vour  product. The  physical  product  does  not  sell. People  do  not  buy  the steel  in  a  car, the  glass  in  a  vase, the  tobacco  in  a  cigarette,  or the  paper  in  a  book. The  physical  part  of  your  product is  of  value  only  because it  enables  your  product  to do  things for  people.  The  important part  of  your  product  is what  it  does. The  rest-the  steel  skele­ ton-the  chrome  or  metal  case  that  vou  actually  deliver  to  your customer-is  only your  excuse  for  charging  them  your  price.  What they  are  reallv  paying  you  for  is  what  the  product  will do. No  physical  part  of  vour  product  can  ever  become  a  head­ line. No  one  will  buy  the  size  of  vour  clients  plant,  the  weight of  vour  client's steel, the care of  vour  client's  construction. All these  facts  can  only  be  used,  later  on.  to  document  and  reinforce the  primary  performance  that  vou  promise  your  reader  in  your headline,  in  the  following  wavs:\nBy  justifying your  price. This is the common-sense theory that  the  longer  the  car,  the  more  tubes  in  the  television  set,  the more  stitches  per  inch  in  the  suit,  then  the  greater  the  number of  dollars  your  product  can  command-if  that  product  first  de­ livers  the  performance  that  your  prospect  demands.\nBy documenting the quality of  your performance. Tell your\nprospect  the  weight  of  steel  in  vour  car's door, and  he's  more likely  to  believe  that  your  car  will  protect  his  life  if  he  should have  an  accident  on  the  highway.  Tell  vour  prospect  the  number of  times  your  plant  removes  the  impurities  in  vour  face  cream, and  she's  more  likely  to  believe  that  vour  cream  will  remove  the impurities  in  her  skin.",
+  "enriched_text": "How  to  Channel  Mass  Desire Onto  Your  Particular  Product\nThe  Analysis  of  Your  Product: What  It  Is-and  What  It  Does In  reality,  every  product  vou  are  given  to  sell  is  actually  two products. One  of  them  is  the physical product-the  steel,  glass, paper  or  tobacco  that  the manufacturer  has shaped  into a  par­ ticular  pattern,  of which  he  is  justly  proud.  The  other  is  the func­ tional product-the  product  in  action-the  series  of  benefits  that vour  product  performs  for  vour  consumer, and  on the basis of which  he  buys  vour  product. The  physical  product  does  not  sell. People  do  not  buy  the steel  in  a  car, the  glass  in  a  vase, the  tobacco  in  a  cigarette,  or the  paper  in  a  book. The  physical  part  of  your  product is  of  value  only  because it  enables  your  product  to do  things for  people.  The  important part  of  your  product  is what  it  does. The  rest-the  steel  skele­ ton-the  chrome  or  metal  case  that  vou  actually  deliver  to  your customer-is  only your  excuse  for  charging  them  your  price.  What they  are  reallv  paying  you  for  is  what  the  product  will do. No  physical  part  of  vour  product  can  ever  become  a  head­ line. No  one  will  buy  the  size  of  vour  clients  plant,  the  weight of  vour  client's steel, the care of  vour  client's  construction. All these  facts  can  only  be  used,  later  on.  to  document  and  reinforce the  primary  performance  that  vou  promise  your  reader  in  your headline,  in  the  following  wavs:\nBy  justifying your  price. This is the common-sense theory that  the  longer  the  car,  the  more  tubes  in  the  television  set,  the more  stitches  per  inch  in  the  suit,  then  the  greater  the  number of  dollars  your  product  can  command-if  that  product  first  de­ livers  the  performance  that  your  prospect  demands.\nBy documenting the quality of  your performance. Tell your\nprospect  the  weight  of  steel  in  vour  car's door, and  he's  more likely  to  believe  that  your  car  will  protect  his  life  if  he  should have  an  accident  on  the  highway.  Tell  vour  prospect  the  number of  times  your  plant  removes  the  impurities  in  vour  face  cream, and  she's  more  likely  to  believe  that  vour  cream  will  remove  the impurities  in  her  skin.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/220",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 25,
+            "bbox": {
+              "l": 130.32,
+              "t": 616.9099829101564,
+              "r": 442.1138400000002,
+              "b": 273.5899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1529
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/221",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 25,
+            "bbox": {
+              "l": 131.04,
+              "t": 268.18998291015623,
+              "r": 442.4540100000001,
+              "b": 202.54998291015636,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              341
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/222",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 25,
+            "bbox": {
+              "l": 152.88,
+              "t": 197.38998291015628,
+              "r": 442.3361999999999,
+              "b": 188.38998291015628,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              58
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/225",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 26,
+            "bbox": {
+              "l": 198.96,
+              "t": 681.1929829101563,
+              "r": 510.6377399999999,
+              "b": 600.4929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              399
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How  to  Channel  Mass  Desire Onto  Your  Particular  Product"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

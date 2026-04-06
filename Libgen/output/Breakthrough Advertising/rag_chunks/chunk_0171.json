@@ -1,0 +1,151 @@
+{
+  "chunk_id": 171,
+  "text": "The  owner  of  the  car  is  young,  wiry,  yirile,  but  he  too  has been  around.  (Put  into  words,  these  images  must  take  on  a  mea­ sure of  disbelief,  which  we  express  by  saying  they're \"corny.\" However,  expressed  in  visual  terms,  where  they  can  be  symbol­ ized,  and  therefore  implied  rather  than  named,  they  enter  into our  minds  unnoticed,  and we  accept  them  without  question.  Ver­ bal  terms-words  and  sentences-can  be  used  to  imply  images of identification;  but  these  are  different  tvpes  of images,  and  must be  conveyed  in  a  different  way.  We  will  touch  on this  verbal image building again, as related to excitement and mood, in Chap­ ter  14.\nThe  owner  is  not  a  professional  driver,  but  he  races  the  car for  sport  (we  know  this  bv  the  roll-over  bar  over  the  back  of the seats).  He  loves  this  car  (its  perfect  shine,  its  gleaming  chrome engine,  its  complete  absence  of  even  a  spot  of  dirt).  He  too  is precise  (the  chronometer  on  his  wrist).  And  he  carries  his  suc­ cess  with  a  complete  casualness  (the  absence  of anv  special  driv­ ing  outfit-just  slacks  and  a  sport  shirt).\nAnd  what  about  the relationship between  the  two  men? Knowledge  complementing skill.  The  expert  in  one  field  advising the  expert  in  another.  Comfort,  understanding,  teamwork-lead­ ing  to  mutual  achievement.\nAnd  what  are  thev  doing?  Replacing  rings,  of  course.  But not  because  the  old  rings  have  developed  trouble  (nothing  in  this car  would  be  left  unchecked  long  enough  to  have  developed  a flaw).  But  because  this  mechanic  is  installing  these  new  rings  in this  car  as  high-performance  equipment,  exactly  as  he  would  in­ stall  a  supercharger  to  increase  its  horsepower.\nEverything  about  the  picture-its  camera  angle,  its  compo­ sition,  its  lighting,  the  angle  of the  men's  heads  and  arms  as  thev examine  the  rings-develops  the  emotion  of  precision  and  the excitement  and  drama  of  discovering  new  performance  through greater  and  greater  precision.",
+  "enriched_text": "How  to  Build  New  Images  Into  Your  Product\nThe  owner  of  the  car  is  young,  wiry,  yirile,  but  he  too  has been  around.  (Put  into  words,  these  images  must  take  on  a  mea­ sure of  disbelief,  which  we  express  by  saying  they're \"corny.\" However,  expressed  in  visual  terms,  where  they  can  be  symbol­ ized,  and  therefore  implied  rather  than  named,  they  enter  into our  minds  unnoticed,  and we  accept  them  without  question.  Ver­ bal  terms-words  and  sentences-can  be  used  to  imply  images of identification;  but  these  are  different  tvpes  of images,  and  must be  conveyed  in  a  different  way.  We  will  touch  on this  verbal image building again, as related to excitement and mood, in Chap­ ter  14.\nThe  owner  is  not  a  professional  driver,  but  he  races  the  car for  sport  (we  know  this  bv  the  roll-over  bar  over  the  back  of the seats).  He  loves  this  car  (its  perfect  shine,  its  gleaming  chrome engine,  its  complete  absence  of  even  a  spot  of  dirt).  He  too  is precise  (the  chronometer  on  his  wrist).  And  he  carries  his  suc­ cess  with  a  complete  casualness  (the  absence  of anv  special  driv­ ing  outfit-just  slacks  and  a  sport  shirt).\nAnd  what  about  the relationship between  the  two  men? Knowledge  complementing skill.  The  expert  in  one  field  advising the  expert  in  another.  Comfort,  understanding,  teamwork-lead­ ing  to  mutual  achievement.\nAnd  what  are  thev  doing?  Replacing  rings,  of  course.  But not  because  the  old  rings  have  developed  trouble  (nothing  in  this car  would  be  left  unchecked  long  enough  to  have  developed  a flaw).  But  because  this  mechanic  is  installing  these  new  rings  in this  car  as  high-performance  equipment,  exactly  as  he  would  in­ stall  a  supercharger  to  increase  its  horsepower.\nEverything  about  the  picture-its  camera  angle,  its  compo­ sition,  its  lighting,  the  angle  of the  men's  heads  and  arms  as  thev examine  the  rings-develops  the  emotion  of  precision  and  the excitement  and  drama  of  discovering  new  performance  through greater  and  greater  precision.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1278",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 137,
+            "bbox": {
+              "l": 151.44,
+              "t": 651.1929829101563,
+              "r": 463.74327,
+              "b": 502.0929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              718
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1279",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 137,
+            "bbox": {
+              "l": 151.2,
+              "t": 495.91298291015624,
+              "r": 462.97677,
+              "b": 402.4929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              499
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1280",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 137,
+            "bbox": {
+              "l": 150.96,
+              "t": 396.5529829101563,
+              "r": 463.00703999999985,
+              "b": 344.89298291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              227
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1281",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 137,
+            "bbox": {
+              "l": 150.72,
+              "t": 339.91298291015624,
+              "r": 462.46491,
+              "b": 260.4129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              415
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1282",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 137,
+            "bbox": {
+              "l": 150.72,
+              "t": 254.95298291015627,
+              "r": 462.42786,
+              "b": 189.37298291015622,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              312
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How  to  Build  New  Images  Into  Your  Product"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

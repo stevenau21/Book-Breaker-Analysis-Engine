@@ -1,0 +1,309 @@
+{
+  "chunk_id": 154,
+  "text": "- 34, So  you  correct  this  ambiguity  by  substituting  the  correct  Picture  Word  in  the  second  sentence.  Like  this:\n33. It  is  ambiguous  because  it  can  refer  to  any  one  of  three Picture  Words  in  the  preceding  sentence. These  Picture Words  are  p ,?P and  d .\n'And  don't  begin  working  on  your till  I  give you  the  signal.'\nOnce  again,  the  process  is  the  same  as  for  all  other  clarifications:  Write  the  sentence.  Leave  it  alone  for  a  while.  Then  check it  again to pick  up ambiguities. And  correct them  as  we've learned  here.\nThat's  all  there  is  to clarification. It  is  a  powerful  tool,  and\nyet  extremely  simple  to  use.\nCombine  it  with  simplification,  and  your  reader  must  under- stand  your  sentences  the  moment  she  encounters  them.  As we have said before, these  two  tools  enable  you to lick the understanding  problem.\nBut  there are also several delightful side benefits of  these clarification  insights.  And  now  let's  go  on  to  put  them  to  work.\n|\nChapter  9",
+  "enriched_text": "Exercises  and  Applications for  Chapter  8\n- 34, So  you  correct  this  ambiguity  by  substituting  the  correct  Picture  Word  in  the  second  sentence.  Like  this:\n33. It  is  ambiguous  because  it  can  refer  to  any  one  of  three Picture  Words  in  the  preceding  sentence. These  Picture Words  are  p ,?P and  d .\n'And  don't  begin  working  on  your till  I  give you  the  signal.'\nOnce  again,  the  process  is  the  same  as  for  all  other  clarifications:  Write  the  sentence.  Leave  it  alone  for  a  while.  Then  check it  again to pick  up ambiguities. And  correct them  as  we've learned  here.\nThat's  all  there  is  to clarification. It  is  a  powerful  tool,  and\nyet  extremely  simple  to  use.\nCombine  it  with  simplification,  and  your  reader  must  under- stand  your  sentences  the  moment  she  encounters  them.  As we have said before, these  two  tools  enable  you to lick the understanding  problem.\nBut  there are also several delightful side benefits of  these clarification  insights.  And  now  let's  go  on  to  put  them  to  work.\n|\nChapter  9",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2940",
+        "parent": {
+          "cref": "#/groups/370"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 197,
+            "bbox": {
+              "l": 56.00306000000005,
+              "t": 148.725025583125,
+              "r": 362.39655000000016,
+              "b": 119.35360258312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              125
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2941",
+        "parent": {
+          "cref": "#/groups/370"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 197,
+            "bbox": {
+              "l": 56.502910000000256,
+              "t": 191.2092755831249,
+              "r": 363.36741000000023,
+              "b": 146.86403478312496,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              159
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2942",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 197,
+            "bbox": {
+              "l": 73.50374000000009,
+              "t": 120.62937558312501,
+              "r": 362.3735800000001,
+              "b": 93.04641988312551,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              70
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2943",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 197,
+            "bbox": {
+              "l": 48.51840000000009,
+              "t": 91.55847558312507,
+              "r": 362.3549600000003,
+              "b": 36.689425983125034,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              228
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2944",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 197,
+            "bbox": {
+              "l": 60.99341000000008,
+              "t": 35.397895583124864,
+              "r": 362.32778000000013,
+              "b": 19.922707983124837,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              73
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2947",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 198,
+            "bbox": {
+              "l": 69.43999511999999,
+              "t": 561.039975583125,
+              "r": 384.55999512,
+              "b": 528.826975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              32
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2948",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 198,
+            "bbox": {
+              "l": 82.39999512,
+              "t": 527.919975583125,
+              "r": 383.12002512000015,
+              "b": 514.906975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              67
+            ]
+          },
+          {
+            "page_no": 198,
+            "bbox": {
+              "l": 69.91899512000005,
+              "t": 513.479975583125,
+              "r": 383.59987512000004,
+              "b": 473.321975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              68,
+              219
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2949",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 198,
+            "bbox": {
+              "l": 81.91899512000003,
+              "t": 472.238975583125,
+              "r": 383.59875511999985,
+              "b": 458.79097558312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              62
+            ]
+          },
+          {
+            "page_no": 198,
+            "bbox": {
+              "l": 69.91899512000005,
+              "t": 458.28997558312494,
+              "r": 383.12331512000003,
+              "b": 445.066975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              63,
+              138
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2950",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 198,
+            "bbox": {
+              "l": 394.63999512000004,
+              "t": 458.319975583125,
+              "r": 395.11995512000004,
+              "b": 445.306975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2951",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 200,
+            "bbox": {
+              "l": 24.007995120000004,
+              "t": 593.599975583125,
+              "r": 353.83991512,
+              "b": 509.621975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              10
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Exercises  and  Applications for  Chapter  8"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "chunk_id": 141,
+  "text": "12. To  repeat  again,  there  is  an  infinite  number  oi  new  ap­ proaches. No  list  of  them can ever  be  complete,  because  new applications,  new  perspectives,  new  viewpoints  are  being  discov­ ered  every  day.\nWhich  of  them, and  how  many  of  them  you  will  use  in a single  ad,  is  a  matter  of  timing  and  balance  as  you  begin  to  put your  ad  together.  As long  as  each additional fresh perspective  con­ tinues to huild  the  dominant  desire in your  prospect's mind, use it.\nBut if the additional  perspective is not different or  dramatic  enough to renew your  prospect's interest in your  claims, then leave it  out. To  a  large  degree,  this  is  a  matter  of  sensitivity  and  originality  on your  part.  The  sensitivity  comes  from  intuition  and  experience;  the originality  often  comes  from  nothing  more  than  hard  work.  And perhaps  the  best  way  to  measure  the  balance  between  the  twothat  critical  turning  point  where  reinforcement  becomes  mere  rep­ etition-is  to  re-read  your  ad,  some  davs  after  vou  have  first  writ­ ten  it.\nThere are, however, two conventional summary devices which  are almost always used, and  which must  be  mentioned here.\nThe  first  of  these  is  the \"catalog.\" This is  a  brief  condensed listing of  all the product's performances, benefits, and/or applica­ tions, one after the other, without description, dramatization or elaboration. Each of the benefits or perspectives which might have been  given three or  four  paragraphs at the beginning  of your  ad,  is  here  summed  up  in  a  single  line.\nThere  are  two  types of  catalogs. Those  that  expand  desire horizontally, among  ever-enlargening groups of  applications or prospects.  And  those  that  expand  desire  vertically  bv  deepening or  magnifying  that  desire.\nHere  is  an  example  of  the  first  type  of  catalog-used  to  list all  the  applications  of  a  blow  torch  kit  that  might  conceivably  sell it  to  a  home  owner:",
+  "enriched_text": "Before  You're  Done,  Summarize\n12. To  repeat  again,  there  is  an  infinite  number  oi  new  ap­ proaches. No  list  of  them can ever  be  complete,  because  new applications,  new  perspectives,  new  viewpoints  are  being  discov­ ered  every  day.\nWhich  of  them, and  how  many  of  them  you  will  use  in a single  ad,  is  a  matter  of  timing  and  balance  as  you  begin  to  put your  ad  together.  As long  as  each additional fresh perspective  con­ tinues to huild  the  dominant  desire in your  prospect's mind, use it.\nBut if the additional  perspective is not different or  dramatic  enough to renew your  prospect's interest in your  claims, then leave it  out. To  a  large  degree,  this  is  a  matter  of  sensitivity  and  originality  on your  part.  The  sensitivity  comes  from  intuition  and  experience;  the originality  often  comes  from  nothing  more  than  hard  work.  And perhaps  the  best  way  to  measure  the  balance  between  the  twothat  critical  turning  point  where  reinforcement  becomes  mere  rep­ etition-is  to  re-read  your  ad,  some  davs  after  vou  have  first  writ­ ten  it.\nThere are, however, two conventional summary devices which  are almost always used, and  which must  be  mentioned here.\nThe  first  of  these  is  the \"catalog.\" This is  a  brief  condensed listing of  all the product's performances, benefits, and/or applica­ tions, one after the other, without description, dramatization or elaboration. Each of the benefits or perspectives which might have been  given three or  four  paragraphs at the beginning  of your  ad,  is  here  summed  up  in  a  single  line.\nThere  are  two  types of  catalogs. Those  that  expand  desire horizontally, among  ever-enlargening groups of  applications or prospects.  And  those  that  expand  desire  vertically  bv  deepening or  magnifying  that  desire.\nHere  is  an  example  of  the  first  type  of  catalog-used  to  list all  the  applications  of  a  blow  torch  kit  that  might  conceivably  sell it  to  a  home  owner:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1033",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 109,
+            "bbox": {
+              "l": 154.8,
+              "t": 306.3499829101563,
+              "r": 466.23320999999964,
+              "b": 251.9899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              226
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1034",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 109,
+            "bbox": {
+              "l": 155.76,
+              "t": 246.58998291015632,
+              "r": 466.83483,
+              "b": 195.1099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              288
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1036",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 110,
+            "bbox": {
+              "l": 155.76,
+              "t": 689.3899829101563,
+              "r": 467.71151999999995,
+              "b": 569.0299829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              605
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1037",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 110,
+            "bbox": {
+              "l": 155.28,
+              "t": 561.4699829101563,
+              "r": 466.50278999999995,
+              "b": 526.0699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              120
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1038",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 110,
+            "bbox": {
+              "l": 153.84,
+              "t": 519.4699829101563,
+              "r": 465.99716999999987,
+              "b": 440.8699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              387
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1039",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 110,
+            "bbox": {
+              "l": 153.6,
+              "t": 434.5099829101563,
+              "r": 465.1440899999999,
+              "b": 383.7499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              231
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1040",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 110,
+            "bbox": {
+              "l": 153.12,
+              "t": 377.3899829101563,
+              "r": 464.2218599999997,
+              "b": 341.9899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              175
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Before  You're  Done,  Summarize"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

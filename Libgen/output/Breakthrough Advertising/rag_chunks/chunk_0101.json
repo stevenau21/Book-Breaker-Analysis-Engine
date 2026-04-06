@@ -1,0 +1,437 @@
+{
+  "chunk_id": 101,
+  "text": "\"HERE'S  WHAT DOCTORS  DO WHEN  THEY FEEL  ROTTEN!\" 15.  Before-and-after  the  claim: \"BEFORE  COLDENE  A  CHILD  GOT  OVER  A COLD  AFTER  5  DAYS  OF  ACHING,  SNEEZING, WHEEZING, DRIPPING, SUFFERING,  COUGH­ ING,  CRYING,  GAGGING,  SPITTING.\" \"WITH  COLDENE  A  CHILD  GETS  OVER  A COLD  IN  FIVE  DAYS!\" 16.  Stress  the  newness  of  the  claim: \"ANNOUNCING! GUIDED MISSILE SPARK PLUGS!\" \"NOW! CHROME PLATE WITHOUT HEAT, ELECTRICITY,  MACHINERY!\" 17.  Stress  the  exclusivity  of  the  claim: \"OURS ALONE! PERSIAN  LAMB  ORIGINALS$389.40!\" \"ONLY  GLEEM  HAS  GL-70  TO  KEEP  TEETH CLEAN  ALL  DAY  LONG  WITH  ONE  BRUSHING!\" 18.  Turn  the  claim  into  a  challenge  for  the  reader: \"WHICH TWIN  HAS THE TONI? AND WHICH HAS  THE  $15  PERMANENT?\" \"DOES  SHE  OR  DOESN'T  SHE?  HAIR  COL­ ORING  SO  NATURAL  ONLY  HER  HAIRDRESSER KNOWS  FOR  SURE!\" 19.  State  the  claim  as  a  case-history  quotation: \"LOOK,  MOM-NO  CAVITIES!\"\n\"WOULD YOU BELIEVE IT-I HAVE A COLD!\"\n27.  Give  a  name  to  the  problem  or  need:\n\"WHEN  YOU'RE  WEARY WITH DAY-TIME  FA­ TIGUE, TAKE  ALKA-SELTZER.\"\n28.  Warn  the  reader  about  possible  pitfalls  if  he  doesn't  use the  product:\n\"DON'T  INVEST  ONE  CENT  OF  YOUR  HARDEARNED MONEY UNTIL YOU CHECK THIS GUIDE!\"\n29.  Emphasize  the  claim  bv  its  phraseology-bv  breaking  it into  two  sentences,  or  repeating  it,  or  a  part  of  it:\n\"A  MAN  YOU  CAN  LEAN  ON!  THAT'S  KLOPERMAN!\"\n\"NOBODY  BUT  NOBODY  UNDERSELLS  GIMBEL'S!\"\n30.  Show  how  easv  the  claim  is  to  accomplish  bv  imposing a  imiversallv-overcome  limitation:\n\"IF  YOU  CAN  COUNT  TO  ELEVEN, YOU  CANINCREASE  YOUR  SPEED  AND  SKILL  AT  NUM­ BERS!\"\n31.  State  the  difference  in  the  headline:\n\"THE DIFFERENCE IN PREMIUM GASO­ LINES  IS  RIGHT  IN  THE  ADDITIVES!\"\n32.  Surprise  vour  reader  into realizing  that  former  limita­ tions  have  now  been  overcome:\n\"SEE  WHAT  HAPPENS  WHEN  YOU  CRUSH  A HARTMAN  DC-8?  NOTHING!\"\n33.  Address  the  people  who can't buv  vour  product:",
+  "enriched_text": "38  WAYS  TO  STRENGTHEN  YOUR  HEADLINE\n\"HERE'S  WHAT DOCTORS  DO WHEN  THEY FEEL  ROTTEN!\" 15.  Before-and-after  the  claim: \"BEFORE  COLDENE  A  CHILD  GOT  OVER  A COLD  AFTER  5  DAYS  OF  ACHING,  SNEEZING, WHEEZING, DRIPPING, SUFFERING,  COUGH­ ING,  CRYING,  GAGGING,  SPITTING.\" \"WITH  COLDENE  A  CHILD  GETS  OVER  A COLD  IN  FIVE  DAYS!\" 16.  Stress  the  newness  of  the  claim: \"ANNOUNCING! GUIDED MISSILE SPARK PLUGS!\" \"NOW! CHROME PLATE WITHOUT HEAT, ELECTRICITY,  MACHINERY!\" 17.  Stress  the  exclusivity  of  the  claim: \"OURS ALONE! PERSIAN  LAMB  ORIGINALS$389.40!\" \"ONLY  GLEEM  HAS  GL-70  TO  KEEP  TEETH CLEAN  ALL  DAY  LONG  WITH  ONE  BRUSHING!\" 18.  Turn  the  claim  into  a  challenge  for  the  reader: \"WHICH TWIN  HAS THE TONI? AND WHICH HAS  THE  $15  PERMANENT?\" \"DOES  SHE  OR  DOESN'T  SHE?  HAIR  COL­ ORING  SO  NATURAL  ONLY  HER  HAIRDRESSER KNOWS  FOR  SURE!\" 19.  State  the  claim  as  a  case-history  quotation: \"LOOK,  MOM-NO  CAVITIES!\"\n\"WOULD YOU BELIEVE IT-I HAVE A COLD!\"\n27.  Give  a  name  to  the  problem  or  need:\n\"WHEN  YOU'RE  WEARY WITH DAY-TIME  FA­ TIGUE, TAKE  ALKA-SELTZER.\"\n28.  Warn  the  reader  about  possible  pitfalls  if  he  doesn't  use the  product:\n\"DON'T  INVEST  ONE  CENT  OF  YOUR  HARDEARNED MONEY UNTIL YOU CHECK THIS GUIDE!\"\n29.  Emphasize  the  claim  bv  its  phraseology-bv  breaking  it into  two  sentences,  or  repeating  it,  or  a  part  of  it:\n\"A  MAN  YOU  CAN  LEAN  ON!  THAT'S  KLOPERMAN!\"\n\"NOBODY  BUT  NOBODY  UNDERSELLS  GIMBEL'S!\"\n30.  Show  how  easv  the  claim  is  to  accomplish  bv  imposing a  imiversallv-overcome  limitation:\n\"IF  YOU  CAN  COUNT  TO  ELEVEN, YOU  CANINCREASE  YOUR  SPEED  AND  SKILL  AT  NUM­ BERS!\"\n31.  State  the  difference  in  the  headline:\n\"THE DIFFERENCE IN PREMIUM GASO­ LINES  IS  RIGHT  IN  THE  ADDITIVES!\"\n32.  Surprise  vour  reader  into realizing  that  former  limita­ tions  have  now  been  overcome:\n\"SEE  WHAT  HAPPENS  WHEN  YOU  CRUSH  A HARTMAN  DC-8?  NOTHING!\"\n33.  Address  the  people  who can't buv  vour  product:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/710",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 71,
+            "bbox": {
+              "l": 179.04,
+              "t": 684.3129829101563,
+              "r": 447.18093000000033,
+              "b": 198.97298291015636,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              947
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/711",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 71,
+            "bbox": {
+              "l": 201.12,
+              "t": 188.47298291015636,
+              "r": 446.93799,
+              "b": 178.57298291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              37
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/718",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 73,
+            "bbox": {
+              "l": 181.44,
+              "t": 683.1812829101564,
+              "r": 386.42326800000023,
+              "b": 673.1912829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              47
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/719",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 73,
+            "bbox": {
+              "l": 181.68,
+              "t": 664.9412829101564,
+              "r": 445.5718659999999,
+              "b": 640.3112829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              67
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/720",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 73,
+            "bbox": {
+              "l": 159.12,
+              "t": 627.2612829101563,
+              "r": 470.5585240000004,
+              "b": 603.3512829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              85
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/721",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 73,
+            "bbox": {
+              "l": 180.72,
+              "t": 595.3412829101563,
+              "r": 448.8515280000001,
+              "b": 570.9512829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              82
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/722",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 73,
+            "bbox": {
+              "l": 158.88,
+              "t": 557.4212829101564,
+              "r": 470.21484000000055,
+              "b": 531.5912829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              129
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/723",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 73,
+            "bbox": {
+              "l": 181.44,
+              "t": 524.9018829101562,
+              "r": 446.26597999999973,
+              "b": 501.6978409101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              49
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/724",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 73,
+            "bbox": {
+              "l": 181.2,
+              "t": 493.10128291015627,
+              "r": 445.3840040000001,
+              "b": 468.9512829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              44
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/725",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 73,
+            "bbox": {
+              "l": 158.88,
+              "t": 456.1412829101563,
+              "r": 470.20847200000065,
+              "b": 431.99128291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              103
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/726",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 73,
+            "bbox": {
+              "l": 180.96,
+              "t": 423.98128291015627,
+              "r": 445.3851680000001,
+              "b": 385.67128291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              92
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/727",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 73,
+            "bbox": {
+              "l": 180.72,
+              "t": 372.3812829101563,
+              "r": 377.5442779999999,
+              "b": 362.3912829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              47
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/728",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 73,
+            "bbox": {
+              "l": 180.72,
+              "t": 354.3812829101563,
+              "r": 445.14087000000023,
+              "b": 330.4712829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              71
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/729",
+        "parent": {
+          "cref": "#/groups/26"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 73,
+            "bbox": {
+              "l": 158.4,
+              "t": 317.6612829101563,
+              "r": 466.9827059999999,
+              "b": 293.5112829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              100
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/730",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 73,
+            "bbox": {
+              "l": 180.72,
+              "t": 285.0212829101563,
+              "r": 447.7952979999999,
+              "b": 260.8712829101562,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              66
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/731",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 73,
+            "bbox": {
+              "l": 180.24,
+              "t": 248.54128291015627,
+              "r": 436.10222200000044,
+              "b": 238.55128291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              56
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "38  WAYS  TO  STRENGTHEN  YOUR  HEADLINE"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

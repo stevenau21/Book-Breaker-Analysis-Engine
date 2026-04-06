@@ -1,0 +1,515 @@
+{
+  "chunk_id": 174,
+  "text": "- 'I. The immense  profits made  by  Wall  Street suddenly  stopped. .\n- '2. Public  offerings  of  stock  for  new  and  untried firms dried  up.\n- '3. Price-earnings  ratios (the  evaluation of future earnings by the market) were drastically  reduced...'\nAnd  so  on.  Here  again,  the  simplest  possible  structure is  used  to  present  this  rather  complicated  material.\n5. How  an  event  unfolds.  This  is  not  a  presentation of  the causes  or  effects.  It  is,  rather,  the  appearance  of  the  event as  it  has  unfolded  itself  at  the  moment.\nLike  this:\n'The  first  faint  warnings  of  the  impending  decline  were felt in  December  of  1968.  At  that  moment  the  Dow-Jones  Index  topped  out, at  988.\n'Month  after  month  thereafter,  it  slipped  lower\nAnd  so on. Here  the  words  serve  as  a  movie  camera, seeing  only  the  surface of  the  event.  They  do  not  probe beneath  the  surface,  just  as  description  of  a  person  does not  probe  beneath her  surface  appearance, or  examine her  motives.\nand  lower  -  moderately  at  first.  But  then,  in  January  1970,  the  rate  of  decline  steepened.  And  a growing  gloom,  and  then  panic  set  in...'\n6. Contrast.  Here  you  show  the  difference  between  the  core idea  you  are  describing  now,  and  another  one.  Like  this: 'How  different  were  these  dismal  months  from\n'Then,  stock  prices  climbed  almost  every  month.\nthe  holiday  mood  of  the  late  sixties. .\nOld  standbys  increased  by  half  their  value  in  a  year. Growth  companies  shot  up  four  and  five  times.  New issues  often  trebled  the  very  first  day  they  were  offered  to  the  public...'\n7. Example.  Here  you  go  from  the  general  to  the  specific.\nAnd  so  on.  One  idea  -  or  situation  -  or  person  -  or event  -  set  against  another.  So  that  both  stand  out  more clearly.\n- From  principle  to  application.  From  abstract  to  concrete. To  do  this,  you  slow  down  the  pace,  and  fill  in  the  detail. Like  this:\nchange  is  Ling-Temco-Vought.  When  it  first  came out in 1963, it  traded at 3. In  the  ensuing  years it climbed to  35...  46...67...  109...  132...  and finally,  without  pause,  to  168.\n'Perhaps  the  perfect  example  of  this  catastrophic",
+  "enriched_text": "How  to  Develop Your  Flow  of  Thought From  Sentence  to  Sentence\n- 'I. The immense  profits made  by  Wall  Street suddenly  stopped. .\n- '2. Public  offerings  of  stock  for  new  and  untried firms dried  up.\n- '3. Price-earnings  ratios (the  evaluation of future earnings by the market) were drastically  reduced...'\nAnd  so  on.  Here  again,  the  simplest  possible  structure is  used  to  present  this  rather  complicated  material.\n5. How  an  event  unfolds.  This  is  not  a  presentation of  the causes  or  effects.  It  is,  rather,  the  appearance  of  the  event as  it  has  unfolded  itself  at  the  moment.\nLike  this:\n'The  first  faint  warnings  of  the  impending  decline  were felt in  December  of  1968.  At  that  moment  the  Dow-Jones  Index  topped  out, at  988.\n'Month  after  month  thereafter,  it  slipped  lower\nAnd  so on. Here  the  words  serve  as  a  movie  camera, seeing  only  the  surface of  the  event.  They  do  not  probe beneath  the  surface,  just  as  description  of  a  person  does not  probe  beneath her  surface  appearance, or  examine her  motives.\nand  lower  -  moderately  at  first.  But  then,  in  January  1970,  the  rate  of  decline  steepened.  And  a growing  gloom,  and  then  panic  set  in...'\n6. Contrast.  Here  you  show  the  difference  between  the  core idea  you  are  describing  now,  and  another  one.  Like  this: 'How  different  were  these  dismal  months  from\n'Then,  stock  prices  climbed  almost  every  month.\nthe  holiday  mood  of  the  late  sixties. .\nOld  standbys  increased  by  half  their  value  in  a  year. Growth  companies  shot  up  four  and  five  times.  New issues  often  trebled  the  very  first  day  they  were  offered  to  the  public...'\n7. Example.  Here  you  go  from  the  general  to  the  specific.\nAnd  so  on.  One  idea  -  or  situation  -  or  person  -  or event  -  set  against  another.  So  that  both  stand  out  more clearly.\n- From  principle  to  application.  From  abstract  to  concrete. To  do  this,  you  slow  down  the  pace,  and  fill  in  the  detail. Like  this:\nchange  is  Ling-Temco-Vought.  When  it  first  came out in 1963, it  traded at 3. In  the  ensuing  years it climbed to  35...  46...67...  109...  132...  and finally,  without  pause,  to  168.\n'Perhaps  the  perfect  example  of  this  catastrophic",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/3361",
+        "parent": {
+          "cref": "#/groups/407"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 223,
+            "bbox": {
+              "l": 86.88300000000018,
+              "t": 249.03897558312525,
+              "r": 344.88412000000005,
+              "b": 221.62597558312524,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              68
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3362",
+        "parent": {
+          "cref": "#/groups/407"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 223,
+            "bbox": {
+              "l": 86.40300000000019,
+              "t": 220.7189755831252,
+              "r": 344.8830000000002,
+              "b": 194.26597558312523,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              73
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3363",
+        "parent": {
+          "cref": "#/groups/407"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 223,
+            "bbox": {
+              "l": 86.40200000000019,
+              "t": 192.87897558312523,
+              "r": 344.40388000000013,
+              "b": 151.5459755831252,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              107
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3364",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 223,
+            "bbox": {
+              "l": 74.40200000000021,
+              "t": 150.1589755831252,
+              "r": 363.3616000000001,
+              "b": 123.2259755831252,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              122
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3365",
+        "parent": {
+          "cref": "#/groups/408"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 223,
+            "bbox": {
+              "l": 61.92200000000017,
+              "t": 121.8389755831252,
+              "r": 363.3634800000003,
+              "b": 80.50497558312532,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              187
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3366",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 223,
+            "bbox": {
+              "l": 85.92200000000025,
+              "t": 79.59797558312539,
+              "r": 132.72206000000028,
+              "b": 66.58497558312536,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3367",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 223,
+            "bbox": {
+              "l": 86.40200000000019,
+              "t": 65.19797558312541,
+              "r": 344.88176000000027,
+              "b": 24.34497558312546,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              156
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3370",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 224,
+            "bbox": {
+              "l": 114.44299511999999,
+              "t": 549.107022523125,
+              "r": 362.0097721200001,
+              "b": 533.8669755831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              53
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3371",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 224,
+            "bbox": {
+              "l": 89.98493112000006,
+              "t": 492.576440463125,
+              "r": 380.76120412000006,
+              "b": 420.813826583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              262
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3372",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 224,
+            "bbox": {
+              "l": 101.95813411999998,
+              "t": 536.0102771431251,
+              "r": 361.05813912000025,
+              "b": 491.86137058312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              160
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3373",
+        "parent": {
+          "cref": "#/groups/409"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 224,
+            "bbox": {
+              "l": 78.49010212000015,
+              "t": 420.6968445831251,
+              "r": 381.24926012000003,
+              "b": 379.05518158312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              183
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3374",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 224,
+            "bbox": {
+              "l": 115.46029812000009,
+              "t": 365.53131994312497,
+              "r": 363.0282821200002,
+              "b": 350.4942785831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              53
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3375",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 224,
+            "bbox": {
+              "l": 102.49384112000007,
+              "t": 379.1745812231251,
+              "r": 355.8228391200001,
+              "b": 364.65173658312506,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              45
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3376",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 224,
+            "bbox": {
+              "l": 102.98474812000012,
+              "t": 351.58621330312496,
+              "r": 363.9954721200003,
+              "b": 293.8515035831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              208
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3377",
+        "parent": {
+          "cref": "#/groups/410"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 224,
+            "bbox": {
+              "l": 79.96711612000009,
+              "t": 252.4911861831252,
+              "r": 382.2544781199999,
+              "b": 236.96367058312524,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              66
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3378",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 224,
+            "bbox": {
+              "l": 91.48030512000017,
+              "t": 294.47182385312516,
+              "r": 382.7253511200002,
+              "b": 251.3674755831252,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              139
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3379",
+        "parent": {
+          "cref": "#/groups/411"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 224,
+            "bbox": {
+              "l": 91.48928712000007,
+              "t": 238.36005398312517,
+              "r": 382.7377021200001,
+              "b": 194.48695758312527,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              148
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3380",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 224,
+            "bbox": {
+              "l": 103.98130312000016,
+              "t": 181.18703713312527,
+              "r": 365.47617912000027,
+              "b": 123.21067058312508,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              197
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3381",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 224,
+            "bbox": {
+              "l": 116.4587021200001,
+              "t": 195.39814008312527,
+              "r": 364.9839751200002,
+              "b": 180.33348158312526,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              55
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How  to  Develop Your  Flow  of  Thought From  Sentence  to  Sentence"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

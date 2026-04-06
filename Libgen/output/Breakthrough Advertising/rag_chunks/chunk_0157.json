@@ -1,0 +1,73 @@
+{
+  "chunk_id": 157,
+  "text": "What  are  these  roles?  Where  do  they  come  from?  How  do they  operate?  How  do  you  put  them  to  work  for  your  product?\nFirst  of all-the  roles  themselves.  There are two kinds.  There are  roles  that  define  character.  And  there  are  roles  that  express achievement.  Let's  glance  brieflv  at  each:",
+  "enriched_text": "The  Roles  Your  Prospect  Desires\nWhat  are  these  roles?  Where  do  they  come  from?  How  do they  operate?  How  do  you  put  them  to  work  for  your  product?\nFirst  of all-the  roles  themselves.  There are two kinds.  There are  roles  that  define  character.  And  there  are  roles  that  express achievement.  Let's  glance  brieflv  at  each:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1165",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 124,
+            "bbox": {
+              "l": 148.56,
+              "t": 447.4329829101563,
+              "r": 460.5254399999999,
+              "b": 423.6129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              134
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1166",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 124,
+            "bbox": {
+              "l": 148.08,
+              "t": 419.35298291015624,
+              "r": 459.75861000000003,
+              "b": 381.6129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              190
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The  Roles  Your  Prospect  Desires"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

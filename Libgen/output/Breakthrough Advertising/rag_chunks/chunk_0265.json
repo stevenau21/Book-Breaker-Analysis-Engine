@@ -1,0 +1,177 @@
+{
+  "chunk_id": 265,
+  "text": "- product?  Could you  put  another  brand-name  on  it,  and  not  make any  difference?\n- Have  you  left  anything  out? Will  this  bare  promise  earrv  the sale?  Or  could  you  increase  its  impact  bv  paving  its  wav  with some  mechanism  or  believabilitv  copv?  How  about  a  proof  sec­ tion?  A  use  photo?  A  fuller  description  of  the  wav  it  works?\n- Mind  you, this  is  not  content  alone  that  ice  are  discussing. If  you  take  the  same  content,  and  give  it  a  new  structure,  you are  going  to  create  a  new  ad.  Trv  it. See  for  yourself.  If  vou're stuck sometime, throw awav vour headline, throw awav vour rough copy  flow,  and  start  off  again  ISO  degrees  away  from  where  you started  before.\n- I  want  to  repeat  this  again: A  new  structure  is  a  new  ad. It brings  out  new  ideas.  Gives  vour  promises  new  sharpness,  new flavor,  new believabilitv and  even  begins  to  create  whole  new sec­ tions  that  you  never  dreamed  were  there  in  the  product  before.\n- So we've  come  full  circle.  You  start  vour  ad  bv creating your headline.  You  develop  your  copv  storv  from  that  headline.  But  if the copv  story doesn't develop-if  vou  gradually  find  that  the headline  isn't  really  that  good  after  allthen  perhaps  the  very elements  that  are  begging  to  come  out  of your  6-point  type  should be  at  the  top  of  your  ad.\n- This  is  what  makes  this  copv  writing  so  interesting.  You're always  being  surprised-with  ideas  from  the  most  ungodly places. Just  make  sure  you've  got  vour  eves  open  wide  enough  to  catch all  of  them.",
+  "enriched_text": "See How  the  Structure  Differs\n- product?  Could you  put  another  brand-name  on  it,  and  not  make any  difference?\n- Have  you  left  anything  out? Will  this  bare  promise  earrv  the sale?  Or  could  you  increase  its  impact  bv  paving  its  wav  with some  mechanism  or  believabilitv  copv?  How  about  a  proof  sec­ tion?  A  use  photo?  A  fuller  description  of  the  wav  it  works?\n- Mind  you, this  is  not  content  alone  that  ice  are  discussing. If  you  take  the  same  content,  and  give  it  a  new  structure,  you are  going  to  create  a  new  ad.  Trv  it. See  for  yourself.  If  vou're stuck sometime, throw awav vour headline, throw awav vour rough copy  flow,  and  start  off  again  ISO  degrees  away  from  where  you started  before.\n- I  want  to  repeat  this  again: A  new  structure  is  a  new  ad. It brings  out  new  ideas.  Gives  vour  promises  new  sharpness,  new flavor,  new believabilitv and  even  begins  to  create  whole  new sec­ tions  that  you  never  dreamed  were  there  in  the  product  before.\n- So we've  come  full  circle.  You  start  vour  ad  bv creating your headline.  You  develop  your  copv  storv  from  that  headline.  But  if the copv  story doesn't develop-if  vou  gradually  find  that  the headline  isn't  really  that  good  after  allthen  perhaps  the  very elements  that  are  begging  to  come  out  of your  6-point  type  should be  at  the  top  of  your  ad.\n- This  is  what  makes  this  copv  writing  so  interesting.  You're always  being  surprised-with  ideas  from  the  most  ungodly places. Just  make  sure  you've  got  vour  eves  open  wide  enough  to  catch all  of  them.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2141",
+        "parent": {
+          "cref": "#/groups/66"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 227,
+            "bbox": {
+              "l": 171.12,
+              "t": 678.0729829101563,
+              "r": 482.79972000000015,
+              "b": 654.2529829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              87
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2142",
+        "parent": {
+          "cref": "#/groups/66"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 227,
+            "bbox": {
+              "l": 171.12,
+              "t": 649.5129829101563,
+              "r": 482.79776999999996,
+              "b": 597.8529829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              284
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2143",
+        "parent": {
+          "cref": "#/groups/66"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 227,
+            "bbox": {
+              "l": 170.88,
+              "t": 593.3529829101564,
+              "r": 482.3184600000002,
+              "b": 513.8529829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              377
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2144",
+        "parent": {
+          "cref": "#/groups/66"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 227,
+            "bbox": {
+              "l": 170.64,
+              "t": 508.39298291015626,
+              "r": 482.56920000000014,
+              "b": 456.7329829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              288
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2145",
+        "parent": {
+          "cref": "#/groups/66"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 227,
+            "bbox": {
+              "l": 169.92,
+              "t": 451.51298291015627,
+              "r": 481.9400100000001,
+              "b": 372.01298291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              392
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2146",
+        "parent": {
+          "cref": "#/groups/66"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 227,
+            "bbox": {
+              "l": 169.92,
+              "t": 366.3129829101563,
+              "r": 481.60214999999994,
+              "b": 314.6529829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              227
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "See How  the  Structure  Differs"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

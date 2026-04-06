@@ -1,0 +1,151 @@
+{
+  "chunk_id": 107,
+  "text": "One  of  the  most  potent  discoveries  of  motivation research is  that  a  product,  or  a  store,  or  a  whole  group  of products  has  a distinct  and  complete  personality  to  the  consumer.  This  person­ ality  is  a  complex  quality,  embracing  many  traits.  In  the  case  of the  Cadillac,  for  example,  it  consists  of  quality,  prestige,  perfor­ mance,  appearance,  comfort,  resale  value,  freedom  from  repairs and  much  more.\nBut-and  this  is  the  important  point  to  consider  in  writing vour  headlineone  of these  traits  will  always  be  the  most  effec­ tive  in  summarizing  and  expressing  this  personality. In  the  case of Cadillac,  it  has  always  been,  and  will  always  be,  quality.  This\nsummary trait  is  featured  in  a  series  of headlines,  or  headline  il­ lustrations-perhaps  blended  with  one  or  two  of the  other  traits to  give  it  variety  but  always  strengthening  those  other  traits  bv interrelating  them  to  this  one  dominant  quality.\nThus  the  personality  is simplified, symbolized  and  sharp­ ened  to  grasp  the  reader.  And  then-as  the  reader  moves  on through  the  body  copy  of  the  ad-this  personality  is  expanded and  examined  in  all  its  appeals-an  ever-enlarging  pyramid  of persuasion,  drawing  in  all  the  necessary  information-charging that  information  with  desire-terminating  inevitably  in  the  one source  of  satisfaction  for  that  desire-vour  product.\nWe  will  examine  this  concept  more  thoroughly  in  Chapter 8-on  Identification.",
+  "enriched_text": "On  Expressing  the  Personality  of  a Product  in  Your  Headline\nOne  of  the  most  potent  discoveries  of  motivation research is  that  a  product,  or  a  store,  or  a  whole  group  of products  has  a distinct  and  complete  personality  to  the  consumer.  This  person­ ality  is  a  complex  quality,  embracing  many  traits.  In  the  case  of the  Cadillac,  for  example,  it  consists  of  quality,  prestige,  perfor­ mance,  appearance,  comfort,  resale  value,  freedom  from  repairs and  much  more.\nBut-and  this  is  the  important  point  to  consider  in  writing vour  headlineone  of these  traits  will  always  be  the  most  effec­ tive  in  summarizing  and  expressing  this  personality. In  the  case of Cadillac,  it  has  always  been,  and  will  always  be,  quality.  This\nsummary trait  is  featured  in  a  series  of headlines,  or  headline  il­ lustrations-perhaps  blended  with  one  or  two  of the  other  traits to  give  it  variety  but  always  strengthening  those  other  traits  bv interrelating  them  to  this  one  dominant  quality.\nThus  the  personality  is simplified, symbolized  and  sharp­ ened  to  grasp  the  reader.  And  then-as  the  reader  moves  on through  the  body  copy  of  the  ad-this  personality  is  expanded and  examined  in  all  its  appeals-an  ever-enlarging  pyramid  of persuasion,  drawing  in  all  the  necessary  information-charging that  information  with  desire-terminating  inevitably  in  the  one source  of  satisfaction  for  that  desire-vour  product.\nWe  will  examine  this  concept  more  thoroughly  in  Chapter 8-on  Identification.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/787",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 79,
+            "bbox": {
+              "l": 153.84,
+              "t": 350.71298291015626,
+              "r": 465.2237100000001,
+              "b": 255.85298291015624,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              457
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/788",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 79,
+            "bbox": {
+              "l": 153.84,
+              "t": 251.83298291015626,
+              "r": 465.6498600000003,
+              "b": 200.1729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              290
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/791",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 80,
+            "bbox": {
+              "l": 167.76,
+              "t": 683.5929829101564,
+              "r": 479.9539499999998,
+              "b": 631.9329829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              279
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/792",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 80,
+            "bbox": {
+              "l": 166.56,
+              "t": 626.7129829101564,
+              "r": 478.69976999999955,
+              "b": 533.2929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              466
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/793",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 80,
+            "bbox": {
+              "l": 166.32,
+              "t": 528.0729829101563,
+              "r": 477.85676999999987,
+              "b": 505.45298291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              85
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "On  Expressing  the  Personality  of  a Product  in  Your  Headline"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

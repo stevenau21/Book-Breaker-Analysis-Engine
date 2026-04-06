@@ -1,0 +1,61 @@
+{
+  "chunk_id": 259,
+  "text": "The  B o o k  That  T o o k Forty  Y e a r s  t o  W r i t e in  the  entire  United  States,  only  one  man teaches  these  techniques.  His  name  is  Paul P.  Parker,  L.L.D.  He  has  concentrated  his 1 entire  lifetime  in  one  fietd-discovering  the best  methods  of  winning  people  over  to  your way  of  thinking,  without  anugomring  them. Or.  Parker  believes  that  that*  methods  are",
+  "enriched_text": "Sample  Ad  #1\nThe  B o o k  That  T o o k Forty  Y e a r s  t o  W r i t e in  the  entire  United  States,  only  one  man teaches  these  techniques.  His  name  is  Paul P.  Parker,  L.L.D.  He  has  concentrated  his 1 entire  lifetime  in  one  fietd-discovering  the best  methods  of  winning  people  over  to  your way  of  thinking,  without  anugomring  them. Or.  Parker  believes  that  that*  methods  are",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2097",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 220,
+            "bbox": {
+              "l": 258.48,
+              "t": 53.24538046875,
+              "r": 333.0173480899998,
+              "b": 40.42288046875001,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              60
+            ]
+          },
+          {
+            "page_no": 220,
+            "bbox": {
+              "l": 225.12,
+              "t": 37.40538046874997,
+              "r": 362.72256159999995,
+              "b": 1.5428804687500133,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              61,
+              405
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Sample  Ad  #1"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

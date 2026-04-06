@@ -1,0 +1,47 @@
+{
+  "chunk_id": 54,
+  "text": "Problem:  To  re-vitalize  the  sales  of  a  coffee  substitute,  long after  health  headlines  and  pep  headlines  and  taste  headlines  had failed.  Secondary  problem:  To  overcome  a  slipping  brand  name, that  was no  longer  an  asset  in  either  the headline  or  the  logo. The  solution:",
+  "enriched_text": "Exploiting  a  Hidden  Fear\nProblem:  To  re-vitalize  the  sales  of  a  coffee  substitute,  long after  health  headlines  and  pep  headlines  and  taste  headlines  had failed.  Secondary  problem:  To  overcome  a  slipping  brand  name, that  was no  longer  an  asset  in  either  the headline  or  the  logo. The  solution:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/401",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 43,
+            "bbox": {
+              "l": 151.44,
+              "t": 260.7499829101563,
+              "r": 462.56870999999995,
+              "b": 195.1099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              304
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Exploiting  a  Hidden  Fear"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

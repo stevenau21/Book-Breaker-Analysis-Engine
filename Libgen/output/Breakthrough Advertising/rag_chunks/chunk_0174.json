@@ -1,0 +1,99 @@
+{
+  "chunk_id": 174,
+  "text": "And,  in  addition,  if  mv  prospect  believes  that  my  product does  possess  these  target-traits,  but  doesn't  believe  that  they  re­ late  to  his  life,  as  it  exists  in  either  the  present  or  the  future, then  again  I  have  to  use  a  bridge-image.  I  have  to  insert  a  firstseen  image  that  he  can  immediately  identify  with,  and  use  that acceptable identification as^a hook to hang my target-image on to.\nFor  example,  in  the  Marlboro  ad,  men  who  would  never identify  themselves  immediately  with  a  yachting  costume  or  an opera  hat,  accepted  the  image  completely  after  it  was  introduced by the  acceptable  virility  concept  of the  male  model  smoking  the cigarette.\nIf you  demand that your prospect jump  across  a believabilitychasm,  vour  ad  will  fail.  If,  however,  you  build  a  bridge  of ideas or  images  across  that  chasm-starting  on  his  side-then  he  will let  vou  lead  him  almost  anywhere.",
+  "enriched_text": "On  the  Limits  to  the  Images  Your Prospects  Will  Identify  With\nAnd,  in  addition,  if  mv  prospect  believes  that  my  product does  possess  these  target-traits,  but  doesn't  believe  that  they  re­ late  to  his  life,  as  it  exists  in  either  the  present  or  the  future, then  again  I  have  to  use  a  bridge-image.  I  have  to  insert  a  firstseen  image  that  he  can  immediately  identify  with,  and  use  that acceptable identification as^a hook to hang my target-image on to.\nFor  example,  in  the  Marlboro  ad,  men  who  would  never identify  themselves  immediately  with  a  yachting  costume  or  an opera  hat,  accepted  the  image  completely  after  it  was  introduced by the  acceptable  virility  concept  of the  male  model  smoking  the cigarette.\nIf you  demand that your prospect jump  across  a believabilitychasm,  vour  ad  will  fail.  If,  however,  you  build  a  bridge  of ideas or  images  across  that  chasm-starting  on  his  side-then  he  will let  vou  lead  him  almost  anywhere.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1295",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 139,
+            "bbox": {
+              "l": 170.64,
+              "t": 544.1529829101563,
+              "r": 481.83264000000037,
+              "b": 463.45298291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              442
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1296",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 139,
+            "bbox": {
+              "l": 170.64,
+              "t": 459.1929829101563,
+              "r": 481.93704000000025,
+              "b": 392.6529829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              289
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1297",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 139,
+            "bbox": {
+              "l": 170.64,
+              "t": 388.39298291015626,
+              "r": 481.9825500000001,
+              "b": 336.01298291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              250
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "On  the  Limits  to  the  Images  Your Prospects  Will  Identify  With"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

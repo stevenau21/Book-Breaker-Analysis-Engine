@@ -1,0 +1,177 @@
+{
+  "chunk_id": 45,
+  "text": "amorphous  desires,  and  brought  them  into  razor-sharp focus in a  single  statement  in  their  headline:\n\"Light  a Lucky, you  fat.\"\n- and vou'll  never  miss  sweets  that  make \"Who  else  wants  a whiter wash-with  no  hard  work':\"\" \"How  to  win  friends  and  influence  people. \"To  men  who  want  to cjuit  work some  day. \"When doctors feel  rotten-this  is  what they do.' \"Now!  Run  your  car  without  spark  plugs''\n- \"Who ever heard of 17,000 / > / < >om* ironi  a  single plant 0 \"\nAnd  dozens  more. Here,  amorphous  desire  has  been  crys­ tallized in the  headline.  Then sharpened and expanded  in  the first  few  paragraphs;  satisfied  and  documented  in  the  body  of the ad:  and  focussed  inevitably  on  the  product  throughout.\nSometimes  the  simplest  statement  of  the  desire  is  the  best. \"How  to  win  friends  and  influence  people\"  needs  no  verbal  twist to  increase  its  impact. At  other  times,  the  desire  itself  must  be reinforced  by  fresh  proof  that  it  can  be  achieved,  \"When doctors feel rotten-this  is  what they do\". Or  by  mystery,  \"Now! Run your  car  without  spark  plugs!\"  Or  by  wonderment, \"Who  ever heard  of 17,000  blooms from  a  single  plant?\".  The  next  two  chap­ ters  will  discuss,  first,  the  strategy  of  determining  when  to  use  a fresh  approach;  and  second,  how-  to  sharpen  that  first  statement of  desire  with  verbalization.",
+  "enriched_text": "ILLUSTRATION:\namorphous  desires,  and  brought  them  into  razor-sharp focus in a  single  statement  in  their  headline:\n\"Light  a Lucky, you  fat.\"\n- and vou'll  never  miss  sweets  that  make \"Who  else  wants  a whiter wash-with  no  hard  work':\"\" \"How  to  win  friends  and  influence  people. \"To  men  who  want  to cjuit  work some  day. \"When doctors feel  rotten-this  is  what they do.' \"Now!  Run  your  car  without  spark  plugs''\n- \"Who ever heard of 17,000 / > / < >om* ironi  a  single plant 0 \"\nAnd  dozens  more. Here,  amorphous  desire  has  been  crys­ tallized in the  headline.  Then sharpened and expanded  in  the first  few  paragraphs;  satisfied  and  documented  in  the  body  of the ad:  and  focussed  inevitably  on  the  product  throughout.\nSometimes  the  simplest  statement  of  the  desire  is  the  best. \"How  to  win  friends  and  influence  people\"  needs  no  verbal  twist to  increase  its  impact. At  other  times,  the  desire  itself  must  be reinforced  by  fresh  proof  that  it  can  be  achieved,  \"When doctors feel rotten-this  is  what they do\". Or  by  mystery,  \"Now! Run your  car  without  spark  plugs!\"  Or  by  wonderment, \"Who  ever heard  of 17,000  blooms from  a  single  plant?\".  The  next  two  chap­ ters  will  discuss,  first,  the  strategy  of  determining  when  to  use  a fresh  approach;  and  second,  how-  to  sharpen  that  first  statement of  desire  with  verbalization.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/343",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 37,
+            "bbox": {
+              "l": 110.64,
+              "t": 682.1899829101563,
+              "r": 421.32575999999995,
+              "b": 658.3099829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              110
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/344",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 37,
+            "bbox": {
+              "l": 134.4,
+              "t": 641.3899829101563,
+              "r": 221.19573,
+              "b": 619.4299829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              27
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/345",
+        "parent": {
+          "cref": "#/groups/12"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 37,
+            "bbox": {
+              "l": 156.72,
+              "t": 641.3899829101563,
+              "r": 398.38592999999975,
+              "b": 534.4699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              295
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/346",
+        "parent": {
+          "cref": "#/groups/12"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 37,
+            "bbox": {
+              "l": 157.44,
+              "t": 528.5694829101564,
+              "r": 398.86734000000007,
+              "b": 517.4299829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              65
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/347",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 37,
+            "bbox": {
+              "l": 111.6,
+              "t": 498.58998291015627,
+              "r": 422.7627899999999,
+              "b": 447.10998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              263
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/348",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 37,
+            "bbox": {
+              "l": 112.08,
+              "t": 441.70998291015627,
+              "r": 423.7001699999999,
+              "b": 305.2699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              684
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "ILLUSTRATION:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

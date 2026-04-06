@@ -1,0 +1,167 @@
+{
+  "chunk_id": 167,
+  "text": "Hete, again, simplicity  is  combined  with  style  to  produce  great  profundity.  Joan's  last  speech  abounds  in  metaphors:  Fire... bosom...  child.  All  of  which  add  great  poetry  and  depth of  feeling  to  her  simple  words.\nSo  we  have  seen  -  with  the  use  of  wit,  puns,  metaphors,  and symbolism  --  how  to  add  surprise  and  laughter  and  depth  and power  to  our  simplest  statements.\nSuspense  and allegory also  work on the  same Pivot  Word mechanism  that  we  have  already  explored  in  these  exercises. They are simply  more  elaborate  than  the  examples  we  have considered.\nSo  we  have  finished  with  the  devices  of  adding  style  to  our individual  sentences.  Now  we  go  on  to  our  final  step:  To  unify these  sentences  into  a  complete  and  coherent  overall  discourse.",
+  "enriched_text": "for  Chapter  9\nHete, again, simplicity  is  combined  with  style  to  produce  great  profundity.  Joan's  last  speech  abounds  in  metaphors:  Fire... bosom...  child.  All  of  which  add  great  poetry  and  depth of  feeling  to  her  simple  words.\nSo  we  have  seen  -  with  the  use  of  wit,  puns,  metaphors,  and symbolism  --  how  to  add  surprise  and  laughter  and  depth  and power  to  our  simplest  statements.\nSuspense  and allegory also  work on the  same Pivot  Word mechanism  that  we  have  already  explored  in  these  exercises. They are simply  more  elaborate  than  the  examples  we  have considered.\nSo  we  have  finished  with  the  devices  of  adding  style  to  our individual  sentences.  Now  we  go  on  to  our  final  step:  To  unify these  sentences  into  a  complete  and  coherent  overall  discourse.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/3218",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 214,
+            "bbox": {
+              "l": 37.830889120000045,
+              "t": 238.36830758312522,
+              "r": 314.39687912,
+              "b": 184.6687715831252,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              241
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3219",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 214,
+            "bbox": {
+              "l": 28.219551120000034,
+              "t": 185.1162875031253,
+              "r": 314.38570512000007,
+              "b": 170.51276358312515,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              71
+            ]
+          },
+          {
+            "page_no": 214,
+            "bbox": {
+              "l": 17.658115119999966,
+              "t": 170.49876358312514,
+              "r": 314.38008112,
+              "b": 144.35541958312518,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              72,
+              179
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3220",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 214,
+            "bbox": {
+              "l": 27.254121119999954,
+              "t": 143.86888878312533,
+              "r": 313.89403712,
+              "b": 130.91150958312517,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              58
+            ]
+          },
+          {
+            "page_no": 214,
+            "bbox": {
+              "l": 17.160023119999984,
+              "t": 130.560497343125,
+              "r": 313.88747112,
+              "b": 91.07240358312538,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              59,
+              202
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3221",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 214,
+            "bbox": {
+              "l": 27.231687119999947,
+              "t": 90.84782310312505,
+              "r": 313.8738771199999,
+              "b": 77.14747558312524,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              70
+            ]
+          },
+          {
+            "page_no": 214,
+            "bbox": {
+              "l": 17.143679119999895,
+              "t": 76.50923294312508,
+              "r": 314.35555711999984,
+              "b": 50.55405558312543,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              71,
+              216
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "for  Chapter  9"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,385 @@
+{
+  "chunk_id": 258,
+  "text": "This  is  the  friend-winning  ad  we  looked  at  in  our  last  chap­ ter. IYe  indicated  each  major  block  of  copy, in  sequence,  by  a letter  of  the  alphabet;  and  each  of  the  shift  points  b\\-  a  number.\nI am using  as  examples all direct-promise headlines. The promise  in  this headline  is almost  universal (A): that  vou can make  anybody  like  YOU.  (See  page  208.)\nInstead  of  intensifying  the  promise  immediately,  however,  as\nmany  other  ads  in  this  category  have  done,  this  copv  starts  out by  restating  the original  headline  promise (making  anybody like you becomes popularity) and by defining the previously  unrec­ ognized  fact  that  this  popularity  can  be  taught. (B).\nWhy was  this  done?  For  two  reasons:  (1)  because  this  novel, almost paradoxical redefinition iCan popularity be purchased?) established  an  immediate  point  of  difference  between  this  book and the dozens of similar titles that had come before it always  a  critical  problem.  And  (2>  because  this  ad's  subject  was a  teacher,  and  the  ad's  whole  believabilitv  rested  upon  the  fact that so many  large and respected corporations had paid this man  so  much  money  to  reach these techniques to their  em­ ployees.\nThis  is  established  by  the  ads  first  shift  point  and  first  tran­ sitional  sentence  (1). This  has  hern proved  by  .  , .  leads directlv into  the  first  documentation  block (.'·.  in  which  the  corporations are  named.\nThus  we  have  the  developing  pattern  of  the  ad  as:\n- Promise\n- Definition\n- Documentation . . .\nRight  up  to  the  next  transition  sentence  (2),  which  brings  in the  first  detailed  promise  block  iD).  and  which  then  echoes  again the  documentation  (E)  and  price  comparison.\nNow,  after  a  brief  transitional  promise (F), the  ad  defines again  the  importance  of  the  over-all  promise (G), backs  it  up with  a  third  restatement  of  the  documentation (H), and  then states directly the price  comparison and  monev-back  guaran­ tee (I).\nThen,  with  the  classic  transition  (3),  it  goes  on  to  devote  the rest of  the ad to a detailed cataloguing  of  the  promise (f). A recitation  of  promises  that  are  far  stronger  now-because  of  the preparation of  definition  and  documentation that has been  laid for  them,  than  they  would  have  ever  been  had  thev  simply  been put  at  the  beginning  of  the  ad  without  such  preparation.\nIO",
+  "enriched_text": "Sample  Ad  #1\nThis  is  the  friend-winning  ad  we  looked  at  in  our  last  chap­ ter. IYe  indicated  each  major  block  of  copy, in  sequence,  by  a letter  of  the  alphabet;  and  each  of  the  shift  points  b\\-  a  number.\nI am using  as  examples all direct-promise headlines. The promise  in  this headline  is almost  universal (A): that  vou can make  anybody  like  YOU.  (See  page  208.)\nInstead  of  intensifying  the  promise  immediately,  however,  as\nmany  other  ads  in  this  category  have  done,  this  copv  starts  out by  restating  the original  headline  promise (making  anybody like you becomes popularity) and by defining the previously  unrec­ ognized  fact  that  this  popularity  can  be  taught. (B).\nWhy was  this  done?  For  two  reasons:  (1)  because  this  novel, almost paradoxical redefinition iCan popularity be purchased?) established  an  immediate  point  of  difference  between  this  book and the dozens of similar titles that had come before it always  a  critical  problem.  And  (2>  because  this  ad's  subject  was a  teacher,  and  the  ad's  whole  believabilitv  rested  upon  the  fact that so many  large and respected corporations had paid this man  so  much  money  to  reach these techniques to their  em­ ployees.\nThis  is  established  by  the  ads  first  shift  point  and  first  tran­ sitional  sentence  (1). This  has  hern proved  by  .  , .  leads directlv into  the  first  documentation  block (.'·.  in  which  the  corporations are  named.\nThus  we  have  the  developing  pattern  of  the  ad  as:\n- Promise\n- Definition\n- Documentation . . .\nRight  up  to  the  next  transition  sentence  (2),  which  brings  in the  first  detailed  promise  block  iD).  and  which  then  echoes  again the  documentation  (E)  and  price  comparison.\nNow,  after  a  brief  transitional  promise (F), the  ad  defines again  the  importance  of  the  over-all  promise (G), backs  it  up with  a  third  restatement  of  the  documentation (H), and  then states directly the price  comparison and  monev-back  guaran­ tee (I).\nThen,  with  the  classic  transition  (3),  it  goes  on  to  devote  the rest of  the ad to a detailed cataloguing  of  the  promise (f). A recitation  of  promises  that  are  far  stronger  now-because  of  the preparation of  definition  and  documentation that has been  laid for  them,  than  they  would  have  ever  been  had  thev  simply  been put  at  the  beginning  of  the  ad  without  such  preparation.\nIO",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2081",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 218,
+            "bbox": {
+              "l": 165.12,
+              "t": 283.78998291015625,
+              "r": 475.7750700000002,
+              "b": 246.94998291015634,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              222
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2082",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 218,
+            "bbox": {
+              "l": 164.64,
+              "t": 241.54998291015636,
+              "r": 475.8137100000004,
+              "b": 204.70998291015633,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              171
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2083",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 218,
+            "bbox": {
+              "l": 187.2,
+              "t": 199.06998291015634,
+              "r": 475.3820700000001,
+              "b": 190.06998291015634,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              67
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2086",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 219,
+            "bbox": {
+              "l": 164.64,
+              "t": 672.5899829101563,
+              "r": 476.2124999999999,
+              "b": 621.8299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              267
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2087",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 219,
+            "bbox": {
+              "l": 162.0,
+              "t": 615.4699829101563,
+              "r": 475.28889000000004,
+              "b": 495.34998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              542
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2088",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 219,
+            "bbox": {
+              "l": 161.28,
+              "t": 488.5099829101563,
+              "r": 473.21343000000013,
+              "b": 439.1899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              238
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2089",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 219,
+            "bbox": {
+              "l": 182.88,
+              "t": 432.10998291015625,
+              "r": 430.0176599999999,
+              "b": 423.10998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              58
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2090",
+        "parent": {
+          "cref": "#/groups/63"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 219,
+            "bbox": {
+              "l": 182.88,
+              "t": 418.4299829101563,
+              "r": 221.80481999999995,
+              "b": 409.4299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2091",
+        "parent": {
+          "cref": "#/groups/63"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 219,
+            "bbox": {
+              "l": 182.88,
+              "t": 404.02998291015626,
+              "r": 230.31287999999986,
+              "b": 395.02998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2092",
+        "parent": {
+          "cref": "#/groups/63"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 219,
+            "bbox": {
+              "l": 182.64,
+              "t": 389.6299829101563,
+              "r": 274.13778,
+              "b": 380.6299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              19
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2093",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 219,
+            "bbox": {
+              "l": 159.6,
+              "t": 374.7499829101563,
+              "r": 470.76026999999993,
+              "b": 338.3899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              196
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2094",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 219,
+            "bbox": {
+              "l": 158.16,
+              "t": 332.5099829101563,
+              "r": 470.10320999999965,
+              "b": 269.7499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              275
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2095",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 219,
+            "bbox": {
+              "l": 156.48,
+              "t": 261.7099829101562,
+              "r": 468.8424000000002,
+              "b": 183.1099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              420
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2096",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 220,
+            "bbox": {
+              "l": 176.64,
+              "t": 300.92538046875,
+              "r": 183.79767600000002,
+              "b": 296.02288046875,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Sample  Ad  #1"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

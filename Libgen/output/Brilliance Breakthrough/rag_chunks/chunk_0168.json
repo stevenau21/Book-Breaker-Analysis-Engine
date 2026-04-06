@@ -1,0 +1,695 @@
+{
+  "chunk_id": 168,
+  "text": "S O  LET US  now  take  one  last  review.  And  then  go  on  to  our final  step  in  the  process  from  grammar  to  communication.\nBoth  grammar  and  communication  are  concerned  with  one goal:  To  transfer  your  thoughts  into  other  people's  minds.\nWhat  you  wish  to transfer, however, is not  just a single thought,  but  complete  flows  of  thought.  Thought-flows  as  complicated,  for  example,  as a  novel, or  a  business  report.\nTo  accomplish  this  transfer,  you  divide  that  flow  of  thought into  several  different,  but  overlapping  steps.\nFirst, as  we  have  seen,  you  compose  each  individual  sen- tence.\nThen  you  link  each  pair  of  sentences  together.\nAnd  then  (but  actually  at  the  same  time)  you  take  your  core ideas  -  the  ideas  you  really  want  your  reader  to  understand  and  you  develop  each  one  of  them  in  the  stream  of sentences.\nThis  is  the  process of elaboration. And  we  shall  spend  this chapter  studying  it.\nHere  is  how  it  works:\nWe  will  assume  that  you  introduce  your  reader  to  your  first core  idea  in your  first  sentence.  Let's  start  with  the  simplest possible  example,  and  the  one  we  know  best:  Harry.\nThere  are  thus  three  motives.  I  have  italicized  the  Con- nectors  that  tie  them  in  to  the  core  idea.\nAs  you  can  see,  all  of  them  are  reasons-why.  In  the  first two  images,  the  Connector because  shows  this  reason-why relationship  to  your  reader. In the  third  image, it is  implied  by  the  Connector and, and  sentence-structure  expectation.\n3. But  the  use  of  and  in  the  third  image  also  performs  another  task  for  us  here. It  also  signals  the  reader  that  you are through  giving  her the reasons why  you  hit  Harry. That  you  are  through  with  this  second  core  idea.\nThus,  she  knows  that  you  are  now  ready  to  pass  on  to your  next  core  idea.\n- 4, And  you  do  this  in  the  next  sentence:  I  hit  him  till  he fell\n- down.\nHere,  you  repeat  your  first core idea, hit, which  is an action.  Then  you  transfer  it to a  second  action,  fell.  And you  bridge  the  two  actions  by  the Connector,  till.\nThus,  in  this  sentence,  you  have  switched  from  the  mo- tives  for  an  action  to  the  continuation  of  that  action.  You are  now  leading  your  reader  into a straight narrative  sequence,  showing  her  what  happened  next.\nThis  narrative  sequence  is  then  continued  in  the  next two  sentences:\n'And  then  he  begged  me  to stop.  And  then  I  walked away.'",
+  "enriched_text": "How  to  Develop Your  Flow  of  Thought From  Sentence  to  Sentence\nS O  LET US  now  take  one  last  review.  And  then  go  on  to  our final  step  in  the  process  from  grammar  to  communication.\nBoth  grammar  and  communication  are  concerned  with  one goal:  To  transfer  your  thoughts  into  other  people's  minds.\nWhat  you  wish  to transfer, however, is not  just a single thought,  but  complete  flows  of  thought.  Thought-flows  as  complicated,  for  example,  as a  novel, or  a  business  report.\nTo  accomplish  this  transfer,  you  divide  that  flow  of  thought into  several  different,  but  overlapping  steps.\nFirst, as  we  have  seen,  you  compose  each  individual  sen- tence.\nThen  you  link  each  pair  of  sentences  together.\nAnd  then  (but  actually  at  the  same  time)  you  take  your  core ideas  -  the  ideas  you  really  want  your  reader  to  understand  and  you  develop  each  one  of  them  in  the  stream  of sentences.\nThis  is  the  process of elaboration. And  we  shall  spend  this chapter  studying  it.\nHere  is  how  it  works:\nWe  will  assume  that  you  introduce  your  reader  to  your  first core  idea  in your  first  sentence.  Let's  start  with  the  simplest possible  example,  and  the  one  we  know  best:  Harry.\nThere  are  thus  three  motives.  I  have  italicized  the  Con- nectors  that  tie  them  in  to  the  core  idea.\nAs  you  can  see,  all  of  them  are  reasons-why.  In  the  first two  images,  the  Connector because  shows  this  reason-why relationship  to  your  reader. In the  third  image, it is  implied  by  the  Connector and, and  sentence-structure  expectation.\n3. But  the  use  of  and  in  the  third  image  also  performs  another  task  for  us  here. It  also  signals  the  reader  that  you are through  giving  her the reasons why  you  hit  Harry. That  you  are  through  with  this  second  core  idea.\nThus,  she  knows  that  you  are  now  ready  to  pass  on  to your  next  core  idea.\n- 4, And  you  do  this  in  the  next  sentence:  I  hit  him  till  he fell\n- down.\nHere,  you  repeat  your  first core idea, hit, which  is an action.  Then  you  transfer  it to a  second  action,  fell.  And you  bridge  the  two  actions  by  the Connector,  till.\nThus,  in  this  sentence,  you  have  switched  from  the  mo- tives  for  an  action  to  the  continuation  of  that  action.  You are  now  leading  your  reader  into a straight narrative  sequence,  showing  her  what  happened  next.\nThis  narrative  sequence  is  then  continued  in  the  next two  sentences:\n'And  then  he  begged  me  to stop.  And  then  I  walked away.'",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/3225",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 216,
+            "bbox": {
+              "l": 56.95999511999994,
+              "t": 306.159975583125,
+              "r": 372.5601151199998,
+              "b": 279.3609755831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              135
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3226",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 216,
+            "bbox": {
+              "l": 68.95999511999993,
+              "t": 278.8009755831251,
+              "r": 372.0799951199999,
+              "b": 265.33697558312514,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              60
+            ]
+          },
+          {
+            "page_no": 216,
+            "bbox": {
+              "l": 56.71999511999993,
+              "t": 264.3999755831251,
+              "r": 355.7611251199999,
+              "b": 250.96197558312514,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              61,
+              127
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3227",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 216,
+            "bbox": {
+              "l": 68.95999512,
+              "t": 249.99897558312512,
+              "r": 372.08044512000004,
+              "b": 236.55397558312512,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              60
+            ]
+          },
+          {
+            "page_no": 216,
+            "bbox": {
+              "l": 56.959995119999995,
+              "t": 235.59897558312508,
+              "r": 372.08004511999997,
+              "b": 208.24797558312514,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              61,
+              192
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3228",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 216,
+            "bbox": {
+              "l": 68.47999511999996,
+              "t": 207.28197558312513,
+              "r": 372.5601551199997,
+              "b": 193.8549755831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              69
+            ]
+          },
+          {
+            "page_no": 216,
+            "bbox": {
+              "l": 56.47999511999993,
+              "t": 192.8819755831251,
+              "r": 282.31986512,
+              "b": 179.44797558312507,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              70,
+              121
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3229",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 216,
+            "bbox": {
+              "l": 68.95999511999992,
+              "t": 178.48097558312503,
+              "r": 371.60084512,
+              "b": 165.02397558312498,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              64
+            ]
+          },
+          {
+            "page_no": 216,
+            "bbox": {
+              "l": 56.4809951199999,
+              "t": 165.04197558312495,
+              "r": 86.72120511999992,
+              "b": 152.02897558312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              65,
+              71
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3230",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 216,
+            "bbox": {
+              "l": 68.4809951199999,
+              "t": 151.12197558312494,
+              "r": 305.8405951199998,
+              "b": 137.71997558312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              53
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3231",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 216,
+            "bbox": {
+              "l": 68.4809951199999,
+              "t": 136.72097558312493,
+              "r": 372.08069512,
+              "b": 123.25897558312494,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              70
+            ]
+          },
+          {
+            "page_no": 216,
+            "bbox": {
+              "l": 56.240995119999894,
+              "t": 122.80197558312489,
+              "r": 372.08099511999995,
+              "b": 94.98597558312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              71,
+              212
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3232",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 216,
+            "bbox": {
+              "l": 68.00099511999986,
+              "t": 94.48097558312497,
+              "r": 371.59999512,
+              "b": 80.56597558312467,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              66
+            ]
+          },
+          {
+            "page_no": 216,
+            "bbox": {
+              "l": 55.99999511999986,
+              "t": 80.5599755831247,
+              "r": 154.87975511999988,
+              "b": 67.11197558312472,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              67,
+              89
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3233",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 216,
+            "bbox": {
+              "l": 68.47999511999984,
+              "t": 66.1609755831247,
+              "r": 177.9199251199999,
+              "b": 53.14797558312466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              25
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3234",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 216,
+            "bbox": {
+              "l": 67.99999511999985,
+              "t": 51.2809755831247,
+              "r": 371.6017351199998,
+              "b": 37.81897558312471,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              69
+            ]
+          },
+          {
+            "page_no": 216,
+            "bbox": {
+              "l": 55.75899511999982,
+              "t": 37.84097558312476,
+              "r": 371.60209512000006,
+              "b": 10.275975583125046,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              70,
+              201
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3237",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 217,
+            "bbox": {
+              "l": 104.69399512,
+              "t": 539.5139018831251,
+              "r": 381.68317111999994,
+              "b": 525.946975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              65
+            ]
+          },
+          {
+            "page_no": 217,
+            "bbox": {
+              "l": 93.17731512000002,
+              "t": 525.583409983125,
+              "r": 296.9647431199999,
+              "b": 512.263887583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              66,
+              116
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3238",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 217,
+            "bbox": {
+              "l": 105.18071712000004,
+              "t": 511.707719343125,
+              "r": 382.6475171200001,
+              "b": 498.58683958312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              68
+            ]
+          },
+          {
+            "page_no": 217,
+            "bbox": {
+              "l": 92.71799311999997,
+              "t": 497.37866996312493,
+              "r": 382.6514851199999,
+              "b": 442.424685583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              69,
+              262
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3239",
+        "parent": {
+          "cref": "#/groups/394"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 217,
+            "bbox": {
+              "l": 80.71975111999998,
+              "t": 441.14351894312495,
+              "r": 382.67047511999994,
+              "b": 385.30352758312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              253
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3240",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 217,
+            "bbox": {
+              "l": 92.25890911999997,
+              "t": 384.7242449231249,
+              "r": 383.1642751199999,
+              "b": 357.4644315831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              87
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3241",
+        "parent": {
+          "cref": "#/groups/395"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 217,
+            "bbox": {
+              "l": 80.26270711999996,
+              "t": 356.6661439831249,
+              "r": 383.1699211200001,
+              "b": 343.5413835831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              75
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3242",
+        "parent": {
+          "cref": "#/groups/395"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 217,
+            "bbox": {
+              "l": 92.74658511999999,
+              "t": 342.6974149831248,
+              "r": 121.33231112,
+              "b": 329.6272955831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3243",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 217,
+            "bbox": {
+              "l": 92.27902511999994,
+              "t": 328.7232475831249,
+              "r": 383.18362112,
+              "b": 286.906189583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              185
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3244",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 217,
+            "bbox": {
+              "l": 104.28286511999997,
+              "t": 285.63589958312497,
+              "r": 383.18978111999996,
+              "b": 272.510139583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              63
+            ]
+          },
+          {
+            "page_no": 217,
+            "bbox": {
+              "l": 92.76662512000004,
+              "t": 271.2348091831248,
+              "r": 383.67338512000003,
+              "b": 229.78795158312488,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              64,
+              240
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3245",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 217,
+            "bbox": {
+              "l": 92.78594112000009,
+              "t": 228.99766328312484,
+              "r": 383.68490912000016,
+              "b": 201.95085558312485,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              77
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3246",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 217,
+            "bbox": {
+              "l": 105.2658251200001,
+              "t": 201.18457378312496,
+              "r": 383.6957851200002,
+              "b": 188.03176758312492,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              58
+            ]
+          },
+          {
+            "page_no": 217,
+            "bbox": {
+              "l": 92.7915811200001,
+              "t": 185.71135830312483,
+              "r": 127.6159651200001,
+              "b": 173.6297575831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              59,
+              65
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How  to  Develop Your  Flow  of  Thought From  Sentence  to  Sentence"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

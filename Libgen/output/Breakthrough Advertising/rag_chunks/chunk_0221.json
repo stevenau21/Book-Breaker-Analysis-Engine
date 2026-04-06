@@ -1,0 +1,177 @@
+{
+  "chunk_id": 221,
+  "text": "Just soak  the clothes in  the  ereamv  Rinso  sudsand  the  dirt  and  stains  float  off.  Rinse-and  the  wash  is spotless.\nEven  the  most  soiled  parts  need  onlv  a  gentle  rub  be­ tween  the  fingers  to  make  them  snowv.  Thus  clothes  last longer,  for  there's  no  hard  rubbing  against  a  board.\nNotice,  first  of  all,  that  this  mechanism-the  suds  that  float off  dirt-is sold just  as  hard as  the  whiteness  storv  it  is  brought in  to  prove. The  first rule of  mechanism  copv  is  that  it  is not\nscientific  discourse.  You  must  never  allow  it  to  become  dull,  or merelv  factual.  You  must  load  it  with  promise,  load  it  with  emo­ tion. Every  word  in  good  copy-including  mechanism  copysells.  Only  in  these  paragraphs,  the  copy  is  selling  a  secondary claim  (dirt  floating  off)  that  proves  the  primary  claim  (a  whiter wash).  But  still-it  sells.\nSecondly, of  course, you'll immediately  notice how  simple the  mechanism  is  in  this  1926  copy,  as  compared  with  the  same field  today.  In  those  days  it  was  enough  to  mention  the  facts  that the suds floated off  the  dirt;  the  reader  accepted,  as  an  evident truth, the  fact  that  they  would  do  so.\nToday, of  course, in our  much  more  sophisticated  and  ex­ ploited  market,  she  would  no  longer  do  so.  Todav vou  would  need far  more  mechanism.  You  would  have  to  explain  more,  promise' deeper,  perhaps  even  invent  a  miracle  ingredient  to  do  the  work for  vou.",
+  "enriched_text": "Stage  Two:  Describe  the  Mechanism\nJust soak  the clothes in  the  ereamv  Rinso  sudsand  the  dirt  and  stains  float  off.  Rinse-and  the  wash  is spotless.\nEven  the  most  soiled  parts  need  onlv  a  gentle  rub  be­ tween  the  fingers  to  make  them  snowv.  Thus  clothes  last longer,  for  there's  no  hard  rubbing  against  a  board.\nNotice,  first  of  all,  that  this  mechanism-the  suds  that  float off  dirt-is sold just  as  hard as  the  whiteness  storv  it  is  brought in  to  prove. The  first rule of  mechanism  copv  is  that  it  is not\nscientific  discourse.  You  must  never  allow  it  to  become  dull,  or merelv  factual.  You  must  load  it  with  promise,  load  it  with  emo­ tion. Every  word  in  good  copy-including  mechanism  copysells.  Only  in  these  paragraphs,  the  copy  is  selling  a  secondary claim  (dirt  floating  off)  that  proves  the  primary  claim  (a  whiter wash).  But  still-it  sells.\nSecondly, of  course, you'll immediately  notice how  simple the  mechanism  is  in  this  1926  copy,  as  compared  with  the  same field  today.  In  those  days  it  was  enough  to  mention  the  facts  that the suds floated off  the  dirt;  the  reader  accepted,  as  an  evident truth, the  fact  that  they  would  do  so.\nToday, of  course, in our  much  more  sophisticated  and  ex­ ploited  market,  she  would  no  longer  do  so.  Todav vou  would  need far  more  mechanism.  You  would  have  to  explain  more,  promise' deeper,  perhaps  even  invent  a  miracle  ingredient  to  do  the  work for  vou.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1733",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 182,
+            "bbox": {
+              "l": 167.52,
+              "t": 315.4699829101562,
+              "r": 430.54974,
+              "b": 282.4699829101562,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              127
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1734",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 182,
+            "bbox": {
+              "l": 167.28,
+              "t": 278.9899829101563,
+              "r": 430.37448,
+              "b": 245.9899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              189
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1735",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 182,
+            "bbox": {
+              "l": 143.28,
+              "t": 234.82998291015633,
+              "r": 454.37352000000027,
+              "b": 197.50998291015628,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              219
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1737",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 183,
+            "bbox": {
+              "l": 158.16,
+              "t": 682.9099829101564,
+              "r": 469.8142499999998,
+              "b": 604.3099829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              391
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1738",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 183,
+            "bbox": {
+              "l": 158.16,
+              "t": 597.9499829101563,
+              "r": 469.3243499999996,
+              "b": 533.2699829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              331
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1739",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 183,
+            "bbox": {
+              "l": 157.92,
+              "t": 527.1499829101564,
+              "r": 468.95919000000026,
+              "b": 462.46998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              290
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Stage  Two:  Describe  the  Mechanism"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

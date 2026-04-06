@@ -1,0 +1,177 @@
+{
+  "chunk_id": 263,
+  "text": "And finally, we  have  a  beauty  book.  Here,  the  main  promiseheadline (B) is  preceded  by  the  critical authority-reference (A) which:  first,  sets  it  apart  from  the  other  similar  products  it  must erase  from  the  prospects mind: and  second, brings  in  immedi­ ately  the  key  persuader  of  its  author. (See  page  220.)\n(C)  block,  while  promise  copy,  also  serves  the  simultaneous purpose  of being  a  momentum-builder-a  technique  we  will  dis­ cuss  in  a  moment.\n- Using  the  different  type  faces  and sizes as  transitional ele­ ments, the  copy  then introduces its crucial concentration  copy (D),  in  which  it  redefines  what  the  woman  can  now  expect  from her  appearance,  and  in  which  it  outdates  other  approaches  to  giv­ ing  this fulfillment  to her.\nAfter (1) Because ...  comes the first promise-elaboration block.\n- But  there  is  no  piling  up  of claim  upon  claim  here.  There  is too  much  ingrained  skepticism  in  this  prospect-too  much  aware­ ness  of  other,  previous  claims  that  have  disappointed  her  in  the past.  This  skepticism  must  be  anticipated,  and  answered.  This  is done,  first  (F) by  agreeing  with  it,  and  then  (G)  bv  shifting  the entire story  onto the doctor for twelve  paragraphs-bv  far  the longest  reference  to  authority  of  any  of  our  four  sample  ads.\nThen  a  transition (2) back  to  promise (H), which  fills  out the  rest  of  the  ad.",
+  "enriched_text": "Sample  Ad  #4\nAnd finally, we  have  a  beauty  book.  Here,  the  main  promiseheadline (B) is  preceded  by  the  critical authority-reference (A) which:  first,  sets  it  apart  from  the  other  similar  products  it  must erase  from  the  prospects mind: and  second, brings  in  immedi­ ately  the  key  persuader  of  its  author. (See  page  220.)\n(C)  block,  while  promise  copy,  also  serves  the  simultaneous purpose  of being  a  momentum-builder-a  technique  we  will  dis­ cuss  in  a  moment.\n- Using  the  different  type  faces  and sizes as  transitional ele­ ments, the  copy  then introduces its crucial concentration  copy (D),  in  which  it  redefines  what  the  woman  can  now  expect  from her  appearance,  and  in  which  it  outdates  other  approaches  to  giv­ ing  this fulfillment  to her.\nAfter (1) Because ...  comes the first promise-elaboration block.\n- But  there  is  no  piling  up  of claim  upon  claim  here.  There  is too  much  ingrained  skepticism  in  this  prospect-too  much  aware­ ness  of  other,  previous  claims  that  have  disappointed  her  in  the past.  This  skepticism  must  be  anticipated,  and  answered.  This  is done,  first  (F) by  agreeing  with  it,  and  then  (G)  bv  shifting  the entire story  onto the doctor for twelve  paragraphs-bv  far  the longest  reference  to  authority  of  any  of  our  four  sample  ads.\nThen  a  transition (2) back  to  promise (H), which  fills  out the  rest  of  the  ad.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2121",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 223,
+            "bbox": {
+              "l": 168.0,
+              "t": 488.9899829101563,
+              "r": 479.7606000000003,
+              "b": 424.3099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              343
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2122",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 223,
+            "bbox": {
+              "l": 167.04,
+              "t": 417.9499829101563,
+              "r": 478.50164999999987,
+              "b": 383.5099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              156
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2123",
+        "parent": {
+          "cref": "#/groups/64"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 223,
+            "bbox": {
+              "l": 165.36,
+              "t": 374.9899829101563,
+              "r": 477.4946699999999,
+              "b": 312.2299829101562,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              313
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2124",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 223,
+            "bbox": {
+              "l": 164.88,
+              "t": 304.18998291015623,
+              "r": 475.80041999999946,
+              "b": 284.4359829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              65
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2125",
+        "parent": {
+          "cref": "#/groups/65"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 223,
+            "bbox": {
+              "l": 162.48,
+              "t": 276.1099829101563,
+              "r": 475.1376900000002,
+              "b": 183.58998291015632,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              506
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2129",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 226,
+            "bbox": {
+              "l": 159.36,
+              "t": 685.3099829101564,
+              "r": 470.21367000000043,
+              "b": 662.6299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              88
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Sample  Ad  #4"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

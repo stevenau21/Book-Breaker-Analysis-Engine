@@ -1,0 +1,47 @@
+{
+  "chunk_id": 25,
+  "text": "Let  me  repeat.  This  mass  desire must  already  be  there. It must  already  exist.  You  cannot  create  it.  and  vou  cannot  fight  it. But you can-and must-direct it, channel it.  focus it onto your particular product.",
+  "enriched_text": "PARTI THE BASIC STRATEGY OF  PERSUASION\nLet  me  repeat.  This  mass  desire must  already  be  there. It must  already  exist.  You  cannot  create  it.  and  vou  cannot  fight  it. But you can-and must-direct it, channel it.  focus it onto your particular product.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/182",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 20,
+            "bbox": {
+              "l": 181.68,
+              "t": 404.9899829101563,
+              "r": 494.21253000000024,
+              "b": 355.66998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              227
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "PARTI THE BASIC STRATEGY OF  PERSUASION"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

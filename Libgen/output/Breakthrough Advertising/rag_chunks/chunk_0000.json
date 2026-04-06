@@ -1,0 +1,229 @@
+{
+  "chunk_id": 0,
+  "text": "Welcome  to  the  most  sought  after direct  marketing  masterpiece.  This  book  was  recently  selling  for over  $900  dollars  used-so  I  decided  to  re-issue  it.  It  is  a  real privilege  to  bring  Gene  Schwartz's  advertising  wisdom  back  into print.  We  built  a  wonderful  business  based  on  his  wisdom.\nHe  was  a  special  delight  and  a  treat  to  know-Gene  was 6'2\"  and  reminded  me  of Gary  Cooper  in The  Fountainhead. But Gene  had  much  more  charm  and  wit  and  a  fabulous,  unforget­ table  smile.\nExciting  sight-watching  the  multi-talented  genius's  fingers flying  over  the  keyboard  creating  another  brilliant  ad.  And  then he'd  sit  back with  that  great  smile,  read  it  over  and  enjoy  it  more and  more.\nGene  wrote  advertising  copy  lor  the  best  direct  marketers in  America.  And  then  he  published  a  book  in  1964  titled Hoxc to  Double  Your  Child's  Grades  in  School, following  up  with How to  Double  Your  Power  to  Learn and  then Breakthrough  Adver­ tising in  1966.\nHe  was  very  clever-he  exchanged  his  copywriting  for  ac­ cess  to  mailing  list  names  and  promoted  his  own  books  to  them! But  then  Gene  had  a  stroke  in  1978  and  he  had  trouble typing  . . . for  it  affected  his right side. But  he  worked  and\nworked  until he became  quite  proficient typing  with just his left hand.\nMy  big  idea-Retain  Gene  as  a  business  consultant  instead of  a  copywriter  to  guarantee  him  a  regular  income.  He  became very  important  to  us  in  that  new  role. l i e  helped  very  much  in the creation of  the Bottom  Line/Personal concept  and  of  our  ed­ itorial  style.  Awesome.\nThen  there  was  Gene  III,  the  scientist, always  reading  the leading-edge  science  books  and  belonging  to  a  very  sophisticated group  that  met  weekly  to  discuss the implications  of  those sci­ entific  advances  on  society.",
+  "enriched_text": "FOREWORD\nWelcome  to  the  most  sought  after direct  marketing  masterpiece.  This  book  was  recently  selling  for over  $900  dollars  used-so  I  decided  to  re-issue  it.  It  is  a  real privilege  to  bring  Gene  Schwartz's  advertising  wisdom  back  into print.  We  built  a  wonderful  business  based  on  his  wisdom.\nHe  was  a  special  delight  and  a  treat  to  know-Gene  was 6'2\"  and  reminded  me  of Gary  Cooper  in The  Fountainhead. But Gene  had  much  more  charm  and  wit  and  a  fabulous,  unforget­ table  smile.\nExciting  sight-watching  the  multi-talented  genius's  fingers flying  over  the  keyboard  creating  another  brilliant  ad.  And  then he'd  sit  back with  that  great  smile,  read  it  over  and  enjoy  it  more and  more.\nGene  wrote  advertising  copy  lor  the  best  direct  marketers in  America.  And  then  he  published  a  book  in  1964  titled Hoxc to  Double  Your  Child's  Grades  in  School, following  up  with How to  Double  Your  Power  to  Learn and  then Breakthrough  Adver­ tising in  1966.\nHe  was  very  clever-he  exchanged  his  copywriting  for  ac­ cess  to  mailing  list  names  and  promoted  his  own  books  to  them! But  then  Gene  had  a  stroke  in  1978  and  he  had  trouble typing  . . . for  it  affected  his right side. But  he  worked  and\nworked  until he became  quite  proficient typing  with just his left hand.\nMy  big  idea-Retain  Gene  as  a  business  consultant  instead of  a  copywriter  to  guarantee  him  a  regular  income.  He  became very  important  to  us  in  that  new  role. l i e  helped  very  much  in the creation of  the Bottom  Line/Personal concept  and  of  our  ed­ itorial  style.  Awesome.\nThen  there  was  Gene  III,  the  scientist, always  reading  the leading-edge  science  books  and  belonging  to  a  very  sophisticated group  that  met  weekly  to  discuss the implications  of  those sci­ entific  advances  on  society.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 2,
+            "bbox": {
+              "l": 131.76,
+              "t": 497.35298291015624,
+              "r": 443.72187000000025,
+              "b": 430.8129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              326
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 2,
+            "bbox": {
+              "l": 131.76,
+              "t": 426.3129829101563,
+              "r": 443.34014999999977,
+              "b": 373.9329829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              214
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 2,
+            "bbox": {
+              "l": 131.76,
+              "t": 369.1929829101563,
+              "r": 443.2619700000001,
+              "b": 316.8129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              229
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 2,
+            "bbox": {
+              "l": 131.28,
+              "t": 312.5529829101563,
+              "r": 443.02437000000026,
+              "b": 246.01298291015632,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              290
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/5",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 2,
+            "bbox": {
+              "l": 131.28,
+              "t": 241.75298291015633,
+              "r": 443.13042000000013,
+              "b": 189.37298291015622,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              272
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/9",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 3,
+            "bbox": {
+              "l": 142.8,
+              "t": 678.3499829101563,
+              "r": 454.2599400000002,
+              "b": 658.3099829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              75
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/10",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 3,
+            "bbox": {
+              "l": 141.12,
+              "t": 649.0699829101563,
+              "r": 453.40461000000033,
+              "b": 587.2699829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              307
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/11",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 3,
+            "bbox": {
+              "l": 139.92,
+              "t": 578.9899829101563,
+              "r": 451.8014100000004,
+              "b": 529.6699829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              242
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "FOREWORD"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

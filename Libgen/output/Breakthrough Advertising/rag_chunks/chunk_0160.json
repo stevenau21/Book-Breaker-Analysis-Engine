@@ -1,0 +1,99 @@
+{
+  "chunk_id": 160,
+  "text": "There  is  no  direct  claim  made  in  the  advertisement.  No  ver­ balization  to  be  passed  on  by  the  conscious,  rational  mind.  No test  situation  called  for  where  the  prospect  must  prove  that  the role  is  valid.  Acceptance  is  easy  painless,  non-demanding.\nThis  is  not  true  of a  performance  claim,  which  must  be  jus­ tified  in  terms  of  concrete  results  to  our  friends. Nor  is  it  true of  an  achievement  role,  which  must  stand  up  to  the  harsh  reality of  our  position  in  everyday  life.  This  superb  ease-of-acceptance, this  consolation-without-cost  feature  of  the  character  role  is  its\ngreat  ^trgrigth,  and  the  reason  why  it  should  be  used  to  supple­ ment  the  verbal  claims  in  every  ad.",
+  "enriched_text": "1.  Character  Roles\nThere  is  no  direct  claim  made  in  the  advertisement.  No  ver­ balization  to  be  passed  on  by  the  conscious,  rational  mind.  No test  situation  called  for  where  the  prospect  must  prove  that  the role  is  valid.  Acceptance  is  easy  painless,  non-demanding.\nThis  is  not  true  of a  performance  claim,  which  must  be  jus­ tified  in  terms  of  concrete  results  to  our  friends. Nor  is  it  true of  an  achievement  role,  which  must  stand  up  to  the  harsh  reality of  our  position  in  everyday  life.  This  superb  ease-of-acceptance, this  consolation-without-cost  feature  of  the  character  role  is  its\ngreat  ^trgrigth,  and  the  reason  why  it  should  be  used  to  supple­ ment  the  verbal  claims  in  every  ad.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1185",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 126,
+            "bbox": {
+              "l": 148.56,
+              "t": 318.7929829101563,
+              "r": 460.28511,
+              "b": 266.4129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              283
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1186",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 126,
+            "bbox": {
+              "l": 146.88,
+              "t": 261.6729829101563,
+              "r": 459.0356099999999,
+              "b": 195.13298291015633,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              372
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1189",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 159.12,
+              "t": 685.5129829101563,
+              "r": 467.9445599999997,
+              "b": 661.4529829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              117
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "1.  Character  Roles"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

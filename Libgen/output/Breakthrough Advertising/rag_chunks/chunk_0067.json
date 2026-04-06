@@ -1,0 +1,47 @@
+{
+  "chunk_id": 67,
+  "text": "Problem:  To  broaden  the  market  for  home  correspondence courses,  beyond  that  possible  with  a  direct  statement  of  the  im­ mediate  result-learning  or  skill. An  attempt  must  be  made  to direct  the  prospect's  mind  away  from  effort,  to  reward.  The  so­ lution:",
+  "enriched_text": "Projecting  the  Result  of  an  Accomplishment  to  Attract People  Who  Would  Be  Frightened  Away  by  the  Work Implied  to  Achieve  It\nProblem:  To  broaden  the  market  for  home  correspondence courses,  beyond  that  possible  with  a  direct  statement  of  the  im­ mediate  result-learning  or  skill. An  attempt  must  be  made  to direct  the  prospect's  mind  away  from  effort,  to  reward.  The  so­ lution:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/496",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 50,
+            "bbox": {
+              "l": 161.76,
+              "t": 484.66998291015625,
+              "r": 473.88197999999994,
+              "b": 421.90998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              287
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Projecting  the  Result  of  an  Accomplishment  to  Attract People  Who  Would  Be  Frightened  Away  by  the  Work Implied  to  Achieve  It"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

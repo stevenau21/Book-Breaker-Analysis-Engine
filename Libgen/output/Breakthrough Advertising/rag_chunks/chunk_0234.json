@@ -1,0 +1,47 @@
+{
+  "chunk_id": 234,
+  "text": "I have  purposely  chosen  extreme  examples  to  illustrate  each mechanism.  These  copy  blocks  are  longer  than  Concentration need  logically  be.  The  same  effect  may  be  boiled  down  into  two or  three  sentences,  or  even  a  single  phrase,  as  in  this  classic headline:",
+  "enriched_text": "One  Final  Word  on  Concentration\nI have  purposely  chosen  extreme  examples  to  illustrate  each mechanism.  These  copy  blocks  are  longer  than  Concentration need  logically  be.  The  same  effect  may  be  boiled  down  into  two or  three  sentences,  or  even  a  single  phrase,  as  in  this  classic headline:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1878",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 196,
+            "bbox": {
+              "l": 160.56,
+              "t": 651.4329829101563,
+              "r": 472.2836999999998,
+              "b": 585.8529829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              291
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "One  Final  Word  on  Concentration"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

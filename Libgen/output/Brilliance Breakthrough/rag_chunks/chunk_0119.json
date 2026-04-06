@@ -1,0 +1,645 @@
+{
+  "chunk_id": 119,
+  "text": "Your  introductory  sentence here will  probably  start  with a word  that identifies the time or  place in  which  the incident occurred.  And  then  the  other  sentences  will follow  on  an  ac- tion-by-action  basis.\n24. 'So, right  now,  write a  stream  of  six  sentences, telling your reader  something  that  happened  to you in all the detail  she  needs  to  see  it  vividly:\n25. Now  let's  check  again.  Start  at  the  beginning, and  ask yourself:\nCan  the  reader  see  each  image  the  moment  he  reads it?  Do  some  images  block  others?  (If  they  do,  put  them  in their  own  sentences.)\nIs  there  enough  detail  in  each  sentence? (If  not, add  it. And  if  the addition  overloads the sentence, break  it up into  two  sentences.)\n26. Does each sentence have the right internal Connec- tors?  Does  it  have  the  right  between-sentence  Connec- tors?.  List  them  here:\nFirst  sentence:\nSecond  sentence:\nThird  sentence:\nFourth  sentence:\nFifth  sentence:\nSixth  sentence:\nDoes  each  sentence  occur in  the  proper  time  sequence?  Does one  sentence  logically  develop  out  of  the sentence  in  front  ot it? Could  you number  each  sentence, and have  your  readet agree  with  your  numbering?\nIf all these questions check out, fine. If, however, you've\n:\noverloaded  or  overcomplicated  any  sentence,  simplify  it  according  to  the  rules  we'll  review  below.\nWe  could  go  on,  of  course,  with  these  sentence-stream  exercises.  We could do  explanation streams, and  reason-why streams,  and  persuasion  streams,  and  documentation  streams, and  ali the  rest.\nBut we'll get good  practice  in these in Chapter  10. And  I think  we've  proven,  in  these  two  examples,  that  you  can  now string  sentences  together  simply  enough  to  be  understood  at first  glance,\nTo simplify  an overloaded  sentence, or a stream of  overloaded  sentences,  you  use  the  same  three  rules  we  listed  above, plus  one  more.\nSo, tight  now,  let's  move  on, and  prove  our  second  point: That  you also  have  the  tools  at  your  command,  right  now,  to simplity  overloaded sentences  when  you  encounter  them.\nYou  remember  these  three  rules,  of  course. They  are:\n28. Putinall  the they  need  to  make  the  relations between  them  perfectly  clear.\n27. Break  up  overloaded  and  overlong  sentences, to  keep them .\n29. And  make  sure  that  they're  placed  in order.",
+  "enriched_text": "Exercises  and  Applications for  Chapter  6\nYour  introductory  sentence here will  probably  start  with a word  that identifies the time or  place in  which  the incident occurred.  And  then  the  other  sentences  will follow  on  an  ac- tion-by-action  basis.\n24. 'So, right  now,  write a  stream  of  six  sentences, telling your reader  something  that  happened  to you in all the detail  she  needs  to  see  it  vividly:\n25. Now  let's  check  again.  Start  at  the  beginning, and  ask yourself:\nCan  the  reader  see  each  image  the  moment  he  reads it?  Do  some  images  block  others?  (If  they  do,  put  them  in their  own  sentences.)\nIs  there  enough  detail  in  each  sentence? (If  not, add  it. And  if  the addition  overloads the sentence, break  it up into  two  sentences.)\n26. Does each sentence have the right internal Connec- tors?  Does  it  have  the  right  between-sentence  Connec- tors?.  List  them  here:\nFirst  sentence:\nSecond  sentence:\nThird  sentence:\nFourth  sentence:\nFifth  sentence:\nSixth  sentence:\nDoes  each  sentence  occur in  the  proper  time  sequence?  Does one  sentence  logically  develop  out  of  the sentence  in  front  ot it? Could  you number  each  sentence, and have  your  readet agree  with  your  numbering?\nIf all these questions check out, fine. If, however, you've\n:\noverloaded  or  overcomplicated  any  sentence,  simplify  it  according  to  the  rules  we'll  review  below.\nWe  could  go  on,  of  course,  with  these  sentence-stream  exercises.  We could do  explanation streams, and  reason-why streams,  and  persuasion  streams,  and  documentation  streams, and  ali the  rest.\nBut we'll get good  practice  in these in Chapter  10. And  I think  we've  proven,  in  these  two  examples,  that  you  can  now string  sentences  together  simply  enough  to  be  understood  at first  glance,\nTo simplify  an overloaded  sentence, or a stream of  overloaded  sentences,  you  use  the  same  three  rules  we  listed  above, plus  one  more.\nSo, tight  now,  let's  move  on, and  prove  our  second  point: That  you also  have  the  tools  at  your  command,  right  now,  to simplity  overloaded sentences  when  you  encounter  them.\nYou  remember  these  three  rules,  of  course. They  are:\n28. Putinall  the they  need  to  make  the  relations between  them  perfectly  clear.\n27. Break  up  overloaded  and  overlong  sentences, to  keep them .\n29. And  make  sure  that  they're  placed  in order.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2199",
+        "parent": {
+          "cref": "#/groups/279"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 151,
+            "bbox": {
+              "l": 49.46903200000004,
+              "t": 536.456143423125,
+              "r": 348.77613200000013,
+              "b": 476.977223583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              221
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2200",
+        "parent": {
+          "cref": "#/groups/280"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 151,
+            "bbox": {
+              "l": 55.72626800000002,
+              "t": 480.9554847031251,
+              "r": 349.2850739999999,
+              "b": 436.66242558312507,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              166
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2201",
+        "parent": {
+          "cref": "#/groups/281"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 151,
+            "bbox": {
+              "l": 57.100000000000016,
+              "t": 336.239975583125,
+              "r": 350.2154200000001,
+              "b": 303.471275583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              76
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2202",
+        "parent": {
+          "cref": "#/groups/279"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 151,
+            "bbox": {
+              "l": 74.89538000000005,
+              "t": 307.64350678312513,
+              "r": 350.70988,
+              "b": 263.1456155831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              151
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2203",
+        "parent": {
+          "cref": "#/groups/279"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 151,
+            "bbox": {
+              "l": 75.36919999999999,
+              "t": 267.8434979831252,
+              "r": 350.72344,
+              "b": 222.1000955831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              148
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2204",
+        "parent": {
+          "cref": "#/groups/282"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 151,
+            "bbox": {
+              "l": 58.59568000000004,
+              "t": 226.2431699831252,
+              "r": 350.74071999999995,
+              "b": 181.04959558312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              141
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2205",
+        "parent": {
+          "cref": "#/groups/279"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 151,
+            "bbox": {
+              "l": 76.39452000000007,
+              "t": 179.8168275831253,
+              "r": 146.94472000000005,
+              "b": 167.36821558312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2206",
+        "parent": {
+          "cref": "#/groups/279"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 151,
+            "bbox": {
+              "l": 77.3004400000001,
+              "t": 169.49540358312532,
+              "r": 161.84586000000016,
+              "b": 153.68305558312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              17
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2207",
+        "parent": {
+          "cref": "#/groups/279"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 151,
+            "bbox": {
+              "l": 76.3850200000001,
+              "t": 154.15362758312506,
+              "r": 152.72010000000014,
+              "b": 140.48167558312508,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2208",
+        "parent": {
+          "cref": "#/groups/279"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 151,
+            "bbox": {
+              "l": 76.8295400000001,
+              "t": 142.2859315831251,
+              "r": 158.9650800000001,
+              "b": 126.55779558312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              17
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2209",
+        "parent": {
+          "cref": "#/groups/279"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 151,
+            "bbox": {
+              "l": 76.8742800000001,
+              "t": 126.57601158312485,
+              "r": 148.8891000000001,
+              "b": 113.11751558312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2210",
+        "parent": {
+          "cref": "#/groups/279"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 151,
+            "bbox": {
+              "l": 77.8392000000001,
+              "t": 112.91160758312515,
+              "r": 151.29304000000005,
+              "b": 99.43533558312515,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2211",
+        "parent": {
+          "cref": "#/groups/279"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 151,
+            "bbox": {
+              "l": 53.82836000000012,
+              "t": 104.71465558312502,
+              "r": 352.2226600000002,
+              "b": 43.978195583124716,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              230
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2212",
+        "parent": {
+          "cref": "#/groups/279"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 151,
+            "bbox": {
+              "l": 66.33836000000004,
+              "t": 49.518900383125015,
+              "r": 351.7551800000001,
+              "b": 31.020055583124872,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              59
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2213",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 151,
+            "bbox": {
+              "l": 374.2932,
+              "t": 184.71773678312502,
+              "r": 375.23348000000004,
+              "b": 173.69233558312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2215",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 152,
+            "bbox": {
+              "l": 24.07952011999998,
+              "t": 535.599975583125,
+              "r": 322.0991551199998,
+              "b": 505.76673858312506,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              111
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2216",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 152,
+            "bbox": {
+              "l": 22.16082012000021,
+              "t": 507.471075583125,
+              "r": 321.5939001200001,
+              "b": 453.694564583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              210
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2217",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 152,
+            "bbox": {
+              "l": 20.243020120000264,
+              "t": 452.4563005831251,
+              "r": 320.1328801200002,
+              "b": 398.08265058312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              214
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2218",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 152,
+            "bbox": {
+              "l": 17.84512012000033,
+              "t": 357.42817558312504,
+              "r": 315.35979012000035,
+              "b": 317.173086583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              148
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2219",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 152,
+            "bbox": {
+              "l": 19.283620120000297,
+              "t": 399.48085058312506,
+              "r": 316.82632512000043,
+              "b": 351.92734908312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              195
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2220",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 152,
+            "bbox": {
+              "l": 27.450345120000335,
+              "t": 316.85775058312504,
+              "r": 284.63149512000024,
+              "b": 298.1535605831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              59
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2221",
+        "parent": {
+          "cref": "#/groups/283"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 152,
+            "bbox": {
+              "l": 21.691020120000385,
+              "t": 277.044150583125,
+              "r": 312.98902012000053,
+              "b": 246.9997175831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              87
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2222",
+        "parent": {
+          "cref": "#/groups/283"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 152,
+            "bbox": {
+              "l": 22.16914512000034,
+              "t": 303.413300583125,
+              "r": 313.92192012000044,
+              "b": 272.44312558312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              68
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2223",
+        "parent": {
+          "cref": "#/groups/283"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 152,
+            "bbox": {
+              "l": 20.73164512000039,
+              "t": 250.39647558312492,
+              "r": 310.1113951200002,
+              "b": 229.76386933312477,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              53
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Exercises  and  Applications for  Chapter  6"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

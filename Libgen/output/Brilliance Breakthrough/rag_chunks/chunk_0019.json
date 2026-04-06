@@ -1,0 +1,387 @@
+{
+  "chunk_id": 19,
+  "text": "You.  have  now  finished  Chapter 1. In it, you have  learned certain definitions, and  the  rules  that  put  them  to  work.\nI  would  suggest  that  you  turn  to  them  now,  and  do  the  exercises  and  applications  given  there  for  Chapter  1.\nT  assume,  however,  that  you  will  want  more  practice  immediately in  proving  that  they  do work. Therefore, I  have  put some exercises and  applications of  these  rules at the end  of each  chapter.\nThen  go on to Chapter  2.  And  go  through  the  remaining chapters  of  the  book  in  the  same  way.\nThe  answers  to  these  exercises  are  given  in  each  chapter  of the book. if  you  have any  questions,  just  go back and  forth from  exercise  to  the  chapter.\nSome  other  examples  are: also... although... still... instead...  and  so  on.\nThese, then, are some  of  the main kinds of  Connecting Words  available  to  you.  There  are  a few  others. But  they  are mainly  used  between  sentences, rather  than  inside  them.  So we  will  meet  them  later,  when  we  want  to  put  them  to  work, small,  and  almost  invisible.  We  usually  notice  them  only  when they  are linked up  with  a  Picture  Word, and  therefore  form part  of  its  overall  image.\nAs  you  can  see,  most  of  these  Connecting  Words  are  quite\nYet  they  perform  a vital  role for  us, because  they  let  us  ar-\nThis,  once  again,  is  the  goal  of  communication:  to  have  other people  understand  our  thoughts.  Now  we  have  examined  both the  tools  we  have  to  do  this  --  our  Picture  Words  and  our  Connecting  Words.\nrange  our  Picture  Words  in  the  precise  order  we  need, to allow  other  people  to  understand  them.\nAnd  we  have seen how  to put  these two kinds of  words together, to produce  that  larger  unit of  thought  we  call the sentence.\nNow let's go  one  step  further,  and  learn  a  few  working  rules that  make  every  one of  these  sentences  as  easily  understood as  possible.",
+  "enriched_text": "A  SPECIAL  NOTE\nYou.  have  now  finished  Chapter 1. In it, you have  learned certain definitions, and  the  rules  that  put  them  to  work.\nI  would  suggest  that  you  turn  to  them  now,  and  do  the  exercises  and  applications  given  there  for  Chapter  1.\nT  assume,  however,  that  you  will  want  more  practice  immediately in  proving  that  they  do work. Therefore, I  have  put some exercises and  applications of  these  rules at the end  of each  chapter.\nThen  go on to Chapter  2.  And  go  through  the  remaining chapters  of  the  book  in  the  same  way.\nThe  answers  to  these  exercises  are  given  in  each  chapter  of the book. if  you  have any  questions,  just  go back and  forth from  exercise  to  the  chapter.\nSome  other  examples  are: also... although... still... instead...  and  so  on.\nThese, then, are some  of  the main kinds of  Connecting Words  available  to  you.  There  are  a few  others. But  they  are mainly  used  between  sentences, rather  than  inside  them.  So we  will  meet  them  later,  when  we  want  to  put  them  to  work, small,  and  almost  invisible.  We  usually  notice  them  only  when they  are linked up  with  a  Picture  Word, and  therefore  form part  of  its  overall  image.\nAs  you  can  see,  most  of  these  Connecting  Words  are  quite\nYet  they  perform  a vital  role for  us, because  they  let  us  ar-\nThis,  once  again,  is  the  goal  of  communication:  to  have  other people  understand  our  thoughts.  Now  we  have  examined  both the  tools  we  have  to  do  this  --  our  Picture  Words  and  our  Connecting  Words.\nrange  our  Picture  Words  in  the  precise  order  we  need, to allow  other  people  to  understand  them.\nAnd  we  have seen how  to put  these two kinds of  words together, to produce  that  larger  unit of  thought  we  call the sentence.\nNow let's go  one  step  further,  and  learn  a  few  working  rules that  make  every  one of  these  sentences  as  easily  understood as  possible.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/425",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 28,
+            "bbox": {
+              "l": 44.65812512000004,
+              "t": 400.27600198312507,
+              "r": 350.9653401199998,
+              "b": 370.90542058312496,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              127
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/426",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 28,
+            "bbox": {
+              "l": 44.673940120000076,
+              "t": 317.2176055831249,
+              "r": 350.5013301199999,
+              "b": 288.34043558312493,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              126
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/427",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 28,
+            "bbox": {
+              "l": 44.6641351200001,
+              "t": 372.43293598312505,
+              "r": 351.93563012000004,
+              "b": 315.222080583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              210
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/428",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 28,
+            "bbox": {
+              "l": 44.67873512000005,
+              "t": 288.82874758312516,
+              "r": 351.46669011999995,
+              "b": 260.9807755831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              105
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/429",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 28,
+            "bbox": {
+              "l": 44.44952512000017,
+              "t": 261.7820836331249,
+              "r": 351.47413512,
+              "b": 219.22058558312494,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              169
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/432",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 29,
+            "bbox": {
+              "l": 79.92360799999997,
+              "t": 526.479975583125,
+              "r": 384.83524000000006,
+              "b": 498.870110623125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              81
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/433",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 29,
+            "bbox": {
+              "l": 78.97495999999973,
+              "t": 496.638823583125,
+              "r": 384.58312799999976,
+              "b": 442.02131190312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              263
+            ]
+          },
+          {
+            "page_no": 29,
+            "bbox": {
+              "l": 78.02443199999969,
+              "t": 429.74998358312496,
+              "r": 383.8930679999996,
+              "b": 388.127055343125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              264,
+              431
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/434",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 29,
+            "bbox": {
+              "l": 90.4984239999997,
+              "t": 443.4347115831249,
+              "r": 383.89086799999967,
+              "b": 427.86539142312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              66
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/435",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 29,
+            "bbox": {
+              "l": 89.54891199999972,
+              "t": 387.749743583125,
+              "r": 382.9434399999997,
+              "b": 372.17340630312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              70
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/436",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 29,
+            "bbox": {
+              "l": 76.60355999999977,
+              "t": 346.228831583125,
+              "r": 382.9560359999997,
+              "b": 290.570250463125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              227
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/437",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 29,
+            "bbox": {
+              "l": 77.55160799999969,
+              "t": 374.30685558312496,
+              "r": 382.47179999999963,
+              "b": 345.513965023125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              109
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/438",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 29,
+            "bbox": {
+              "l": 76.13527999999974,
+              "t": 289.828639583125,
+              "r": 381.5288879999997,
+              "b": 249.0843691831248,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              134
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/439",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 29,
+            "bbox": {
+              "l": 87.66124799999967,
+              "t": 248.54793558312502,
+              "r": 381.0537679999998,
+              "b": 233.2006290231251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              69
+            ]
+          },
+          {
+            "page_no": 29,
+            "bbox": {
+              "l": 75.18572799999981,
+              "t": 234.62603158312498,
+              "r": 381.0587539999996,
+              "b": 207.3506723031249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              70,
+              151
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "A  SPECIAL  NOTE"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

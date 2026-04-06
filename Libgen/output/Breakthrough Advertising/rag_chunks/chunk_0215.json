@@ -1,0 +1,307 @@
+{
+  "chunk_id": 215,
+  "text": "As  we  have  observed  repeatedlv, good advertising copy exists  simultaneously in two different places.\nPart  of  that  copy  is  words  on  a  page.  Or  sounds  carried  by radio waves.  Or pictures  and sounds  coming out of a television set.\nBut the  other part of that copy-the  crucial part-takes  place in  your  prospect's  brain.  It  is  the  series  of reactions-planned  re­ actions  and  anticipated  reactions-that  your  copy  causes  in  his mind  and  his  emotions.\nActually,  when  your  prospect  reads  your  copy,  he  is  engag­ ing  in  a  silent  dialogue  with  you.  You  are  feeding  him  ideas  and images  and  emotions,  in  a  planned  pattern;  and  he  is  feeding back  to  you reactions to  these  ideas  and  images  and  emotions.\nYou  hope-you  plan-that  these  reactions  will  be  favorable.\nThat  they  will  be controlled reactions. That  he  will see the  im­ ages  you  are  projecting.  That  he  will  understand  and  agree  with the  ideas  that  you  are  advocating.  That  he  will  share  the  emo­ tions  you  are  suggesting  he  feel,  and  even  embellish  and  inten­ sify  them.\nBut  also, at  the  same  moment,  vou  must  be  aware  of  the fact  that-included  among  these  reactions-are  also  a  number  of inevitable  anticipations,  or  demands,  or  questions  on  his  part.  And you  must  answer  these  questions  or  vour  copv  will  fail.\nWhat  are  these  demands  he  is  going  to  make  from  time  to time  on  your  copy?  Basically  they  fall  into  three  classes:\n1.  Demands  for  more  information, more  image, more  de­ sire.  You  have  whetted  his  appetite;  now  you've  got  to  satisfy  it. He  is  saying  to  vou:  \"Tell  me  more.\"\n2.  Demands  for  proof.  He  knows  he  wants  it;  now  he  wants to  know  that  it's  true.  He  is  telling  you:  \"Oh  veah?  Who  savs  so?\"\n3.  Demands  for  a  mechanism.  He  knows  he  wants  the  end result;  now  he  wants  to  know  how  you're  going  to  give  it  to  him. He  is  saying:  \"How  does  it  work?\"",
+  "enriched_text": "How  to  Verbally  Prove  That  Your Product  Does  What  You  Claim\nAs  we  have  observed  repeatedlv, good advertising copy exists  simultaneously in two different places.\nPart  of  that  copy  is  words  on  a  page.  Or  sounds  carried  by radio waves.  Or pictures  and sounds  coming out of a television set.\nBut the  other part of that copy-the  crucial part-takes  place in  your  prospect's  brain.  It  is  the  series  of reactions-planned  re­ actions  and  anticipated  reactions-that  your  copy  causes  in  his mind  and  his  emotions.\nActually,  when  your  prospect  reads  your  copy,  he  is  engag­ ing  in  a  silent  dialogue  with  you.  You  are  feeding  him  ideas  and images  and  emotions,  in  a  planned  pattern;  and  he  is  feeding back  to  you reactions to  these  ideas  and  images  and  emotions.\nYou  hope-you  plan-that  these  reactions  will  be  favorable.\nThat  they  will  be controlled reactions. That  he  will see the  im­ ages  you  are  projecting.  That  he  will  understand  and  agree  with the  ideas  that  you  are  advocating.  That  he  will  share  the  emo­ tions  you  are  suggesting  he  feel,  and  even  embellish  and  inten­ sify  them.\nBut  also, at  the  same  moment,  vou  must  be  aware  of  the fact  that-included  among  these  reactions-are  also  a  number  of inevitable  anticipations,  or  demands,  or  questions  on  his  part.  And you  must  answer  these  questions  or  vour  copv  will  fail.\nWhat  are  these  demands  he  is  going  to  make  from  time  to time  on  your  copy?  Basically  they  fall  into  three  classes:\n1.  Demands  for  more  information, more  image, more  de­ sire.  You  have  whetted  his  appetite;  now  you've  got  to  satisfy  it. He  is  saying  to  vou:  \"Tell  me  more.\"\n2.  Demands  for  proof.  He  knows  he  wants  it;  now  he  wants to  know  that  it's  true.  He  is  telling  you:  \"Oh  veah?  Who  savs  so?\"\n3.  Demands  for  a  mechanism.  He  knows  he  wants  the  end result;  now  he  wants  to  know  how  you're  going  to  give  it  to  him. He  is  saying:  \"How  does  it  work?\"",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1680",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 178,
+            "bbox": {
+              "l": 155.76,
+              "t": 369.6729829101563,
+              "r": 467.18627999999967,
+              "b": 346.0929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              105
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1681",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 178,
+            "bbox": {
+              "l": 155.52,
+              "t": 342.3129829101563,
+              "r": 467.42547000000036,
+              "b": 318.73298291015635,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              141
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1682",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 178,
+            "bbox": {
+              "l": 154.8,
+              "t": 314.23298291015635,
+              "r": 466.71761999999984,
+              "b": 263.2929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              237
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1683",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 178,
+            "bbox": {
+              "l": 153.84,
+              "t": 257.59298291015625,
+              "r": 465.89238000000023,
+              "b": 205.21298291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              285
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1684",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 178,
+            "bbox": {
+              "l": 175.68,
+              "t": 200.95298291015627,
+              "r": 465.2559899999995,
+              "b": 191.0529829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              64
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1687",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 179,
+            "bbox": {
+              "l": 158.88,
+              "t": 686.2699829101564,
+              "r": 469.8141,
+              "b": 621.5899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              304
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1688",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 179,
+            "bbox": {
+              "l": 157.68,
+              "t": 615.2299829101563,
+              "r": 469.80183,
+              "b": 564.4699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              276
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1689",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 179,
+            "bbox": {
+              "l": 157.92,
+              "t": 558.3499829101563,
+              "r": 469.36073999999996,
+              "b": 535.4299829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              134
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1690",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 179,
+            "bbox": {
+              "l": 157.68,
+              "t": 530.2699829101564,
+              "r": 468.53505000000007,
+              "b": 493.4299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              181
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1691",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 179,
+            "bbox": {
+              "l": 156.96,
+              "t": 488.02998291015626,
+              "r": 468.71099999999996,
+              "b": 465.10998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              147
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1692",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 179,
+            "bbox": {
+              "l": 156.96,
+              "t": 459.46998291015626,
+              "r": 467.81703000000016,
+              "b": 422.6299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              181
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How  to  Verbally  Prove  That  Your Product  Does  What  You  Claim"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

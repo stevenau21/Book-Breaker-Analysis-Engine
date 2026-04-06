@@ -1,0 +1,47 @@
+{
+  "chunk_id": 52,
+  "text": "Problem: to  expand  the  market  for  home  correspondence courses beyond  that  obtained  by  \"Earn  more  money\"  and  \"Gain more  skill\"  headlines.  The  solution:",
+  "enriched_text": "Giving  Words  to  a  Hidden  Dream\nProblem: to  expand  the  market  for  home  correspondence courses beyond  that  obtained  by  \"Earn  more  money\"  and  \"Gain more  skill\"  headlines.  The  solution:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/389",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 42,
+            "bbox": {
+              "l": 173.52,
+              "t": 232.39298291015632,
+              "r": 485.6786099999998,
+              "b": 196.57298291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              168
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Giving  Words  to  a  Hidden  Dream"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

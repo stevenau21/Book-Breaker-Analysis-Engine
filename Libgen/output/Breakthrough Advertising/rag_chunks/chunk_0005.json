@@ -1,0 +1,307 @@
+{
+  "chunk_id": 5,
+  "text": "Not one  single  thing has  changed in  that  regard  since  I  wrote this  book.  Nor  will  it  ever  alter  in  the  slightest.\nSo  this  book  is not about  building  better  mousetraps.  It  is, however,  about  building  larger  mice,  and  then  building  terrify­ ing  fear  of  them  in  your  customers. In  other  words,  it  is  about helping  to  shape  the  largest  and  strongest  market  possible,  and then  intensifying  that  market's  reaction  to  its  basic  need  or  prob­ lem,  and  to  the  \"exclusive\"  solution  vou  have  to  offer  it.\nAsk Rodale  Press-for whom  I  sold  over twentv million  dol­ lars of  a single book, The Practical Encyclopedia of  Natural Healing.\nAsk  the  publisher  of  this  book.  Boardroom  Reports,  Inc.who  started  out  with  $3,500  in  total  working  capital,  and  who will  probably  do  more  than  25  million  dollars  in  gross  volume next year,  with  I  am  proud  to  say  at  least  a  little  bit  of assistance from  me.\nAsk the  seventeen  businesses  I've  started  or  helped  start.  .  . (Twenty-five  percent  of just one of  them  was  sold  for  close  to  a million  dollars  in  one  dav.)\nThese  principles  work.  They  discover  markets.  Thev  build markets.  They  intensify  markets.  Thev  revitalize  markets.  They perform,  in  sum,  the  invaluable  function  of giving  you  customers for  the  products  you  want  or  have  to  sell.\nAnd that's  what we  all  need,  isn't  it?  Customers.  This,  there­ fore,  is  a  book  full  of  customers-for your  products.\nIt  is  really  nothing  else.  Just  customers,  by  the  millions.\nEighteen  years  have  passed.  Three  lifetimes.  They've  been good years,  and good  lives.  I  hadn't  read  the  book  since  then,  but\nPREFACE 1A some  hidden  part  of me  had  remembered it,  and  I  think it's  worth your  reading  now. If vou  agree  with  me,  whv  not  write  and  tell  me  so.  I  have several  millionaires,  and  multimillionaires,  to  my  credit  now.  I'd like  to  make  the  next  one  YOU. Please  help  me.\nGene  Schwartz",
+  "enriched_text": "PREFACE TO THE BOARDROOM  EDITION\nNot one  single  thing has  changed in  that  regard  since  I  wrote this  book.  Nor  will  it  ever  alter  in  the  slightest.\nSo  this  book  is not about  building  better  mousetraps.  It  is, however,  about  building  larger  mice,  and  then  building  terrify­ ing  fear  of  them  in  your  customers. In  other  words,  it  is  about helping  to  shape  the  largest  and  strongest  market  possible,  and then  intensifying  that  market's  reaction  to  its  basic  need  or  prob­ lem,  and  to  the  \"exclusive\"  solution  vou  have  to  offer  it.\nAsk Rodale  Press-for whom  I  sold  over twentv million  dol­ lars of  a single book, The Practical Encyclopedia of  Natural Healing.\nAsk  the  publisher  of  this  book.  Boardroom  Reports,  Inc.who  started  out  with  $3,500  in  total  working  capital,  and  who will  probably  do  more  than  25  million  dollars  in  gross  volume next year,  with  I  am  proud  to  say  at  least  a  little  bit  of assistance from  me.\nAsk the  seventeen  businesses  I've  started  or  helped  start.  .  . (Twenty-five  percent  of just one of  them  was  sold  for  close  to  a million  dollars  in  one  dav.)\nThese  principles  work.  They  discover  markets.  Thev  build markets.  They  intensify  markets.  Thev  revitalize  markets.  They perform,  in  sum,  the  invaluable  function  of giving  you  customers for  the  products  you  want  or  have  to  sell.\nAnd that's  what we  all  need,  isn't  it?  Customers.  This,  there­ fore,  is  a  book  full  of  customers-for your  products.\nIt  is  really  nothing  else.  Just  customers,  by  the  millions.\nEighteen  years  have  passed.  Three  lifetimes.  They've  been good years,  and good  lives.  I  hadn't  read  the  book  since  then,  but\nPREFACE 1A some  hidden  part  of me  had  remembered it,  and  I  think it's  worth your  reading  now. If vou  agree  with  me,  whv  not  write  and  tell  me  so.  I  have several  millionaires,  and  multimillionaires,  to  my  credit  now.  I'd like  to  make  the  next  one  YOU. Please  help  me.\nGene  Schwartz",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/37",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 7,
+            "bbox": {
+              "l": 172.56,
+              "t": 555.6729829101563,
+              "r": 484.47719999999975,
+              "b": 531.8529829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              130
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/38",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 7,
+            "bbox": {
+              "l": 171.6,
+              "t": 527.5929829101564,
+              "r": 483.9881399999998,
+              "b": 448.0929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              435
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/39",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 7,
+            "bbox": {
+              "l": 171.12,
+              "t": 442.6329829101563,
+              "r": 482.68926,
+              "b": 404.89298291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              134
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/40",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 7,
+            "bbox": {
+              "l": 170.4,
+              "t": 400.15298291015625,
+              "r": 482.6241000000005,
+              "b": 335.5329829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              298
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/41",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 7,
+            "bbox": {
+              "l": 170.16,
+              "t": 329.11298291015623,
+              "r": 481.8155699999999,
+              "b": 291.85298291015624,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              178
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/42",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 7,
+            "bbox": {
+              "l": 169.2,
+              "t": 286.3929829101562,
+              "r": 481.5884100000002,
+              "b": 235.45298291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              257
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/43",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 7,
+            "bbox": {
+              "l": 168.96,
+              "t": 229.99298291015634,
+              "r": 477.78657000000015,
+              "b": 206.1729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              130
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/44",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 7,
+            "bbox": {
+              "l": 191.04,
+              "t": 201.9129829101563,
+              "r": 463.57611000000014,
+              "b": 192.01298291015632,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              68
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/45",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 7,
+            "bbox": {
+              "l": 168.24,
+              "t": 187.51298291015632,
+              "r": 479.9007899999997,
+              "b": 163.69298291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              141
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/46",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 8,
+            "bbox": {
+              "l": 133.2,
+              "t": 674.4386329101562,
+              "r": 445.35819000000015,
+              "b": 574.0929829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              305
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/47",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 8,
+            "bbox": {
+              "l": 371.52,
+              "t": 558.7929829101563,
+              "r": 445.9363199999999,
+              "b": 548.8929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              14
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "PREFACE TO THE BOARDROOM  EDITION"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

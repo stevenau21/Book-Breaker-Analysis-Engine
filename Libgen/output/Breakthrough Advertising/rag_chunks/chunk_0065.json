@@ -1,0 +1,47 @@
+{
+  "chunk_id": 65,
+  "text": "Problem:  To  increase  the  sales  of  a  mouthwash,  not  only  on a  germ  theme  (which  could  be  immediately  accepted),  but  on the  more  universal  social-offense  theme,  which  would  be  rejected in  its  direct  form.  The  idea  of  bad  breath  was  too  insulting  to  be taken  by  the  public  \"straight.\"  The  solution:",
+  "enriched_text": "Projecting  the  Result  of  a  Problem  in  Such  a  Way  That  It Will  Be  Identified  With  by  People  Who  Would  Reject  a Direct  Statement  of  the  Problem  Itself\nProblem:  To  increase  the  sales  of  a  mouthwash,  not  only  on a  germ  theme  (which  could  be  immediately  accepted),  but  on the  more  universal  social-offense  theme,  which  would  be  rejected in  its  direct  form.  The  idea  of  bad  breath  was  too  insulting  to  be taken  by  the  public  \"straight.\"  The  solution:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/485",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 49,
+            "bbox": {
+              "l": 150.72,
+              "t": 395.8699829101563,
+              "r": 462.1199699999998,
+              "b": 329.2699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              341
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Projecting  the  Result  of  a  Problem  in  Such  a  Way  That  It Will  Be  Identified  With  by  People  Who  Would  Reject  a Direct  Statement  of  the  Problem  Itself"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

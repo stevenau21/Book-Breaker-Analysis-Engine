@@ -1,0 +1,125 @@
+{
+  "chunk_id": 134,
+  "text": "7. But not only celebrities and  ordinary people can be used to reaffirm the product benefits. Experts in the fcld -profession­ als -the sophisticated, the discriminating, the blase can be called on to register  their  reactions. There  is nothing  so  astounding  as the  astonishment  of  experts.  Here  the  elements  of  surprise,  com­ petition and  discovery  all  combine  to sharpen the image  even more.  This  example  is  taken  from  the  rose  ad  mentioned  above:\n.  .  .  Just  picture  the  scene  as  these  college  horticul­ turists  began  this  amazing  flowering  test  of roses.  For  here gathered  in  a  test  field  were  all  the  highh -praised  queens of rosedom .  .  . floribundas, hybrid teas, polvanthas, patented  roses  and  rose  blends  that  today  sell  lor  as  high as  $3.75 for a single plant.  Row upon row of roses  .  .  . prize­ winners  in  international  competition  .  .  .  the  best  the  world has  to  offer.  .  .  AND  THEN,  NEARLY  WILD  STARTED TO  BLOOM!\nJust  picture  the  astonishment  on  these  experts'  faces when  in  the  first  month  alone,  Nearly  Wild  produced  over 15  times  more  blossoms  than  the  average  of all  other  roses combined;  how  in  July  alone  it  produces  an  average  of 50 new  roses  a  day,  more  than  7  times  as  many  blossoms  as the  second  leading  rose!  How  in  August  it  produced  21 times more  roses than  its nearest  competitor; and  then went on. . . .\nIs  it  anv wonder  that  a  famous  rose  expert  upon  view­ ing  the  results  of  this  test,  exclaimed:  \"Why,  it's  like  hav­ ing  a  complete  rose  garden  of  20  plants-all  on  a  single bush!\"  Or whv another  rose  expert,  shaking his  head  in  dis­ belief, stated: \"If  we  ever  released  these  flowering  figures to  the  public,  they'd  never  believe  it.  And  if  they  did  be­ lieve  it,  we  couldn't  produce  Nearly Wild  rose  plants  to  fill the  demand  in  the  next  25  vears!\".  .  .  .",
+  "enriched_text": "Show  Experts  Approving\n7. But not only celebrities and  ordinary people can be used to reaffirm the product benefits. Experts in the fcld -profession­ als -the sophisticated, the discriminating, the blase can be called on to register  their  reactions. There  is nothing  so  astounding  as the  astonishment  of  experts.  Here  the  elements  of  surprise,  com­ petition and  discovery  all  combine  to sharpen the image  even more.  This  example  is  taken  from  the  rose  ad  mentioned  above:\n.  .  .  Just  picture  the  scene  as  these  college  horticul­ turists  began  this  amazing  flowering  test  of roses.  For  here gathered  in  a  test  field  were  all  the  highh -praised  queens of rosedom .  .  . floribundas, hybrid teas, polvanthas, patented  roses  and  rose  blends  that  today  sell  lor  as  high as  $3.75 for a single plant.  Row upon row of roses  .  .  . prize­ winners  in  international  competition  .  .  .  the  best  the  world has  to  offer.  .  .  AND  THEN,  NEARLY  WILD  STARTED TO  BLOOM!\nJust  picture  the  astonishment  on  these  experts'  faces when  in  the  first  month  alone,  Nearly  Wild  produced  over 15  times  more  blossoms  than  the  average  of all  other  roses combined;  how  in  July  alone  it  produces  an  average  of 50 new  roses  a  day,  more  than  7  times  as  many  blossoms  as the  second  leading  rose!  How  in  August  it  produced  21 times more  roses than  its nearest  competitor; and  then went on. . . .\nIs  it  anv wonder  that  a  famous  rose  expert  upon  view­ ing  the  results  of  this  test,  exclaimed:  \"Why,  it's  like  hav­ ing  a  complete  rose  garden  of  20  plants-all  on  a  single bush!\"  Or whv another  rose  expert,  shaking his  head  in  dis­ belief, stated: \"If  we  ever  released  these  flowering  figures to  the  public,  they'd  never  believe  it.  And  if  they  did  be­ lieve  it,  we  couldn't  produce  Nearly Wild  rose  plants  to  fill the  demand  in  the  next  25  vears!\".  .  .  .",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/986",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 104,
+            "bbox": {
+              "l": 156.0,
+              "t": 501.22998291015625,
+              "r": 467.70290999999986,
+              "b": 408.70998291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              479
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/987",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 104,
+            "bbox": {
+              "l": 178.8,
+              "t": 396.8299829101563,
+              "r": 442.91981999999996,
+              "b": 291.82998291015633,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              538
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/988",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 104,
+            "bbox": {
+              "l": 177.36,
+              "t": 287.3899829101563,
+              "r": 441.85898999999995,
+              "b": 196.06998291015634,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              463
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/991",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 105,
+            "bbox": {
+              "l": 170.88,
+              "t": 691.5499829101564,
+              "r": 434.43425999999994,
+              "b": 598.5499829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              526
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Show  Experts  Approving"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

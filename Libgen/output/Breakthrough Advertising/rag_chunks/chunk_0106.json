@@ -1,0 +1,229 @@
+{
+  "chunk_id": 106,
+  "text": "For  purposes  of  simplicity,  we  have  dealt  with  advertising strategy  as  though  it  always  consisted  of  writing  a  single  adrather  than  a  continuous  campaign.  By  limiting  ourselves  in  this way,  we  have  been  able  to  deal  with  each  of the  phases  of such a  campaign  as  though  it  were  a  separate  and  distinct  problem, requiring  a  separate  and  distinct  advertisement  to  solve  it. In doing  this,  we  have  emphasized  that  a  breakthrough  can  occur at  any  stage  of a  campaign;  and  that the  same  breakthrough  tech­ niques  can  be  used  to  produce  the  germ  idea  for  the  entire  cam­ paign  that  follows.\nIn  reality,  however,  the  copy writer  usually works  on  a  given product,  or in  a  given  market  area,  for long periods  of time.  Dur­ ing  that  time  he  will  write  many  ads  on  this  same  subject.  And during  that  time  he  will  engage  in  a  kind  of discourse with  his market,  in  which  he  feeds  that  market  ideas,  and  it  feeds  back to  him  reactions  to  those  ideas.\nDuring this  massive  conversation,  if he  is  sensitive,  the  copy\nwriter  will  pick  up  a  continuous  flow  of  the  most  vital  informa­ tion.  Some  of this  information  will  be  actual  trends  and  prefer­ ences,  which  can  be  immediately  translated  into  new  ads. But much  more  of  it  will  be  in  negative  form-failures,  roadblocks, limitations  to  the  response  from  his  ads.  And  only  the  statistical measurements of these limitations will be shown-not their causes. The  copywriter  will  want  to  know  why  they  occur.  And  in  ask­ ing  whv,  he  will  give  birth  to  questions  like  these:\nWhat  causes  one  woman  to  make  most  of  her  clothes  at home,  and  another  woman  to  use  her  sewing  machine  only  for minor  repairs?\nHow  can  we  convince  more  people  that  it's safe to  buy through  mail  order?\nWhy will  men  instantlv buy an  automatic  potato  peeler-and women  send  it  right  back  to  the  store  again?\nThese  are  research  questions.  They  deal  with  psychological dimensions.  The  copv  writer  discovers  them,  and  passes  them along to  his  MR people to be  phrased,  tested  and answered.  Thus is  born  a  new  idea,  a  new  theme,  and  a  new  headline,  perhaps even  a  new  campaign.",
+  "enriched_text": "On  Motivation  Research  and  Its Relation  to  the  Copy  Writer\nFor  purposes  of  simplicity,  we  have  dealt  with  advertising strategy  as  though  it  always  consisted  of  writing  a  single  adrather  than  a  continuous  campaign.  By  limiting  ourselves  in  this way,  we  have  been  able  to  deal  with  each  of the  phases  of such a  campaign  as  though  it  were  a  separate  and  distinct  problem, requiring  a  separate  and  distinct  advertisement  to  solve  it. In doing  this,  we  have  emphasized  that  a  breakthrough  can  occur at  any  stage  of a  campaign;  and  that the  same  breakthrough  tech­ niques  can  be  used  to  produce  the  germ  idea  for  the  entire  cam­ paign  that  follows.\nIn  reality,  however,  the  copy writer  usually works  on  a  given product,  or in  a  given  market  area,  for long periods  of time.  Dur­ ing  that  time  he  will  write  many  ads  on  this  same  subject.  And during  that  time  he  will  engage  in  a  kind  of discourse with  his market,  in  which  he  feeds  that  market  ideas,  and  it  feeds  back to  him  reactions  to  those  ideas.\nDuring this  massive  conversation,  if he  is  sensitive,  the  copy\nwriter  will  pick  up  a  continuous  flow  of  the  most  vital  informa­ tion.  Some  of this  information  will  be  actual  trends  and  prefer­ ences,  which  can  be  immediately  translated  into  new  ads. But much  more  of  it  will  be  in  negative  form-failures,  roadblocks, limitations  to  the  response  from  his  ads.  And  only  the  statistical measurements of these limitations will be shown-not their causes. The  copywriter  will  want  to  know  why  they  occur.  And  in  ask­ ing  whv,  he  will  give  birth  to  questions  like  these:\nWhat  causes  one  woman  to  make  most  of  her  clothes  at home,  and  another  woman  to  use  her  sewing  machine  only  for minor  repairs?\nHow  can  we  convince  more  people  that  it's safe to  buy through  mail  order?\nWhy will  men  instantlv buy an  automatic  potato  peeler-and women  send  it  right  back  to  the  store  again?\nThese  are  research  questions.  They  deal  with  psychological dimensions.  The  copv  writer  discovers  them,  and  passes  them along to  his  MR people to be  phrased,  tested  and answered.  Thus is  born  a  new  idea,  a  new  theme,  and  a  new  headline,  perhaps even  a  new  campaign.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/776",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 78,
+            "bbox": {
+              "l": 149.04,
+              "t": 433.9929829101563,
+              "r": 462.52788,
+              "b": 298.8129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              671
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/777",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 78,
+            "bbox": {
+              "l": 148.08,
+              "t": 292.1529829101562,
+              "r": 460.21626000000003,
+              "b": 213.85298291015624,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              405
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/778",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 78,
+            "bbox": {
+              "l": 170.16,
+              "t": 207.6729829101563,
+              "r": 459.75183000000004,
+              "b": 197.77298291015632,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              69
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/781",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 79,
+            "bbox": {
+              "l": 152.64,
+              "t": 690.7929829101563,
+              "r": 464.4611399999995,
+              "b": 581.7729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              567
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/782",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 79,
+            "bbox": {
+              "l": 153.12,
+              "t": 577.5129829101563,
+              "r": 464.6541899999999,
+              "b": 539.2929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              147
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/783",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 79,
+            "bbox": {
+              "l": 153.36,
+              "t": 535.0329829101563,
+              "r": 465.0258900000001,
+              "b": 510.9729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              83
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/784",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 79,
+            "bbox": {
+              "l": 153.12,
+              "t": 506.71298291015626,
+              "r": 464.6914199999996,
+              "b": 482.6529829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              115
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/785",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 79,
+            "bbox": {
+              "l": 153.6,
+              "t": 478.39298291015626,
+              "r": 464.93834999999973,
+              "b": 411.8529829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              300
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "On  Motivation  Research  and  Its Relation  to  the  Copy  Writer"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

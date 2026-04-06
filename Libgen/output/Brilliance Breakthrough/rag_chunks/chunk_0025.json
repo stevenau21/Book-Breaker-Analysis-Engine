@@ -1,0 +1,489 @@
+{
+  "chunk_id": 25,
+  "text": "These  are  the  Connectors  we  use  when  we  talk  about movement  forward  in  time.  Something  happens,  and  then something  else  happens  after  it.  We  show  our  reader  that these  two  events  are  connected  in  time,  one  after  the  other by  and...  or  then...  or  both, and  then.\nThey  are  probably  two  of  the most  useful, and  therefore  most  widely  used  words  in  our  language. So  let's  put them  to  work  right  now.\n(And  is  also  used  as  a  space  Connector,  of  course.  When it  is  so  used,  it  means  one  thing  is  added  to  another.  Just as  when  it  is  used  as  a  time  Connector,  it  means  that  one event  is  added  to  another.)\nFirst  write  a  sentence  using  and  as  a  space  Connector. This  sentence  does  not  have  to  start  with  and:\nnee\n57. Now  write  a  sentence  using  and  as a  time  Connector. Make  it  connect  two  events, rather  than  two  objects:\n58. Now  waite  a  sentence  using  then  as  a  time  Connector.\n59. Nowwrite  two  sentences,  and  use  then  to  connect  them. Use  then  as  the  first  word  of  the  second  sentence:\n60. You  see  at  once,  of  course,  that  hen  makes  a  marvelous way  to  tie  one  sentence  into  the  one  before  it. It  is  a  per- fect  link  between  sentences, as  well  as  within  them.  We will  come  back  to  this  fact  quite  often.\nNow write  a  sentence  using  and  ther  as  a  time  Connector.\n- 61.. Now wtite  two  sentences  usingand  then  as  a  time  Con- nector.  Start  the  second  sentence  with  And  then:\n62. So,  when  we  move  our  thoughts  forward  through  time, we  use  as  our  most  common  Connectors and  and then. They  show  that  something  happened,  and  then  that  some- thing  else  happened  after  it.\n63. But  there  are  other  ways  of  connecting  events  besides their  simple  order  in  time.  They  may also  be  connected, for  example,  by  cause-and-effect.\nAnd  there  is  a  whole  group  of  Connecting  Words  that\n40\nexpress  these  cause-and-effect  relationships.  Let's  examine  them  now:\nNow  you  write  a  because  sentence  here:\nThe  first  is because. We've  already  used  it  to  express  a cause-and-effect  relationship  in  this  sentence: 'Because  I could  stand  it  no  longer,  I  hit  Harry  yesterday.'",
+  "enriched_text": "Exercises  and  Applications for  Chapter  2\nThese  are  the  Connectors  we  use  when  we  talk  about movement  forward  in  time.  Something  happens,  and  then something  else  happens  after  it.  We  show  our  reader  that these  two  events  are  connected  in  time,  one  after  the  other by  and...  or  then...  or  both, and  then.\nThey  are  probably  two  of  the most  useful, and  therefore  most  widely  used  words  in  our  language. So  let's  put them  to  work  right  now.\n(And  is  also  used  as  a  space  Connector,  of  course.  When it  is  so  used,  it  means  one  thing  is  added  to  another.  Just as  when  it  is  used  as  a  time  Connector,  it  means  that  one event  is  added  to  another.)\nFirst  write  a  sentence  using  and  as  a  space  Connector. This  sentence  does  not  have  to  start  with  and:\nnee\n57. Now  write  a  sentence  using  and  as a  time  Connector. Make  it  connect  two  events, rather  than  two  objects:\n58. Now  waite  a  sentence  using  then  as  a  time  Connector.\n59. Nowwrite  two  sentences,  and  use  then  to  connect  them. Use  then  as  the  first  word  of  the  second  sentence:\n60. You  see  at  once,  of  course,  that  hen  makes  a  marvelous way  to  tie  one  sentence  into  the  one  before  it. It  is  a  per- fect  link  between  sentences, as  well  as  within  them.  We will  come  back  to  this  fact  quite  often.\nNow write  a  sentence  using  and  ther  as  a  time  Connector.\n- 61.. Now wtite  two  sentences  usingand  then  as  a  time  Con- nector.  Start  the  second  sentence  with  And  then:\n62. So,  when  we  move  our  thoughts  forward  through  time, we  use  as  our  most  common  Connectors and  and then. They  show  that  something  happened,  and  then  that  some- thing  else  happened  after  it.\n63. But  there  are  other  ways  of  connecting  events  besides their  simple  order  in  time.  They  may also  be  connected, for  example,  by  cause-and-effect.\nAnd  there  is  a  whole  group  of  Connecting  Words  that\n40\nexpress  these  cause-and-effect  relationships.  Let's  examine  them  now:\nNow  you  write  a  because  sentence  here:\nThe  first  is because. We've  already  used  it  to  express  a cause-and-effect  relationship  in  this  sentence: 'Because  I could  stand  it  no  longer,  I  hit  Harry  yesterday.'",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/577",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 39,
+            "bbox": {
+              "l": 99.51750000000013,
+              "t": 208.04484558312475,
+              "r": 382.8654700000002,
+              "b": 138.9457855831247,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              302
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/578",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 39,
+            "bbox": {
+              "l": 97.09870000000022,
+              "t": 84.59968558312448,
+              "r": 379.96965000000034,
+              "b": 42.65271308312458,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              152
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/579",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 39,
+            "bbox": {
+              "l": 98.54884000000023,
+              "t": 139.0818355831246,
+              "r": 380.93831000000023,
+              "b": 84.08857158312446,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              239
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/580",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 39,
+            "bbox": {
+              "l": 96.61486000000025,
+              "t": 42.31823558312453,
+              "r": 378.5122000000004,
+              "b": 14.19736858312433,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              118
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/582",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 40,
+            "bbox": {
+              "l": 1.2777751200000023,
+              "t": 595.604031963125,
+              "r": 210.55999512,
+              "b": 589.598031963125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/584",
+        "parent": {
+          "cref": "#/groups/99"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 40,
+            "bbox": {
+              "l": 41.66399512,
+              "t": 507.079975583125,
+              "r": 344.23999512,
+              "b": 468.346695583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              123
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/585",
+        "parent": {
+          "cref": "#/groups/100"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 40,
+            "bbox": {
+              "l": 42.16399512000002,
+              "t": 437.239975583125,
+              "r": 343.75999512,
+              "b": 412.427975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              65
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/586",
+        "parent": {
+          "cref": "#/groups/101"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 40,
+            "bbox": {
+              "l": 41.69999512000001,
+              "t": 381.79997558312505,
+              "r": 343.75999512,
+              "b": 343.31531958312496,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              125
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/587",
+        "parent": {
+          "cref": "#/groups/102"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 40,
+            "bbox": {
+              "l": 42.175995120000024,
+              "t": 312.679975583125,
+              "r": 343.27999512,
+              "b": 246.58562358312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              253
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/588",
+        "parent": {
+          "cref": "#/groups/98"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 40,
+            "bbox": {
+              "l": 70.96360711999998,
+              "t": 248.58727910312479,
+              "r": 322.1769471199997,
+              "b": 232.66360758312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              65
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/589",
+        "parent": {
+          "cref": "#/groups/103"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 40,
+            "bbox": {
+              "l": 42.68299512000003,
+              "t": 202.039975583125,
+              "r": 343.27999512,
+              "b": 163.78937058312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              121
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/590",
+        "parent": {
+          "cref": "#/groups/104"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 40,
+            "bbox": {
+              "l": 43.20199512000002,
+              "t": 132.67997558312499,
+              "r": 343.27999512,
+              "b": 68.0201915831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              218
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/591",
+        "parent": {
+          "cref": "#/groups/105"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 40,
+            "bbox": {
+              "l": 43.18018911999997,
+              "t": 68.70701286312544,
+              "r": 342.7854011199999,
+              "b": 27.459631583124974,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              166
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/592",
+        "parent": {
+          "cref": "#/groups/98"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 40,
+            "bbox": {
+              "l": 71.00405112000007,
+              "t": 27.214292543124657,
+              "r": 343.24764512,
+              "b": 13.294325583124873,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              60
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/594",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 41,
+            "bbox": {
+              "l": 75.11964,
+              "t": 597.3999755831251,
+              "r": 395.52,
+              "b": 548.744975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/595",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 41,
+            "bbox": {
+              "l": 96.72067199999996,
+              "t": 527.199975583125,
+              "r": 378.1536399999999,
+              "b": 498.88210758312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              76
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/596",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 41,
+            "bbox": {
+              "l": 106.802784,
+              "t": 456.81920758312503,
+              "r": 302.74781599999983,
+              "b": 439.80727062312496,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              44
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/597",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 41,
+            "bbox": {
+              "l": 95.75940799999998,
+              "t": 499.591695583125,
+              "r": 378.1545719999999,
+              "b": 452.99536566312514,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              186
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Exercises  and  Applications for  Chapter  2"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

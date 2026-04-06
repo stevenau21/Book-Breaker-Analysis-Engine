@@ -1,0 +1,203 @@
+{
+  "chunk_id": 173,
+  "text": "I  must  insert  a  warning  here.  Although  these  identification  images  are  immensely  powerful  when  used  correctly,  there  arc also  strict  rules  and  limits  to  their  use.  And,  if they  are  used  in­ correctly,  they  can  be  disastrous.\nMany  campaigns  have  collapsed  because  they  have  asked their  market  to  identify  themselves  with  an unbelievable image. For  example,  the  deodorant-soap  campaign  of  several  vears  ago that  used  an  elite,  society  image  to  sell  the  mass  market.  The men  and  women  who  composed  the  market  could  not  make  the jump  between  themselves  and  the  characters  pictured  in  the  ad. And  they  not  only  refused  to  believe  the  suggested  identification. but  the  disbelief  spread  to  the  performance  claims  themselves. and  killed  the  sales.\nThe  key  to  avoiding  such  mistakes,  of  course,  is  the  struc­ ture  of the  word, unbelievable. What makes an image-or a claim, or  an  idea-believable  or  not  believable?  We  shall  discuss  this question  thoroughly  in  the  next  few  chapters.  However,  in  rela­ tion  to  image-building,  the  answer  lies  in  two  points:\n1. What  do  people  already  believe  about  the  personality  of your  product? Do  they  believe,  today,  that  it  has  the  character traits that  you  say  it  has?  And-if  they  do-can  they  identify themselves,  their  lives,  their  present  position  in  society,  or  their next  step  up  in  society  with  these  traits?\nIf  the  answer  to  both  these  questions  is  Yes,  then  you  can\nuse  the  image  exactly  as  you've  conceived  it.  If,  however,  either one  of the  answers  is  No,  then  vou  must  move  on  to  the  second step:\n2. What other primary image do I have to use as a believability-bridge  to  connect  what  my  prospect  already  believes with  what  I  want  him  to  believe  when  he  finishes  my  ad? If  he doesn't  believe  that  mv  product  has  those desirable character traits,  then  I  have  to  start  with  what  he  already  believes.  I  have to  use  these  images  as  a  base,  and  build  up  to  my  desired  over­ all  image,  as  we  discussed  before.",
+  "enriched_text": "On  the  Limits  to  the  Images  Your Prospects  Will  Identify  With\nI  must  insert  a  warning  here.  Although  these  identification  images  are  immensely  powerful  when  used  correctly,  there  arc also  strict  rules  and  limits  to  their  use.  And,  if they  are  used  in­ correctly,  they  can  be  disastrous.\nMany  campaigns  have  collapsed  because  they  have  asked their  market  to  identify  themselves  with  an unbelievable image. For  example,  the  deodorant-soap  campaign  of  several  vears  ago that  used  an  elite,  society  image  to  sell  the  mass  market.  The men  and  women  who  composed  the  market  could  not  make  the jump  between  themselves  and  the  characters  pictured  in  the  ad. And  they  not  only  refused  to  believe  the  suggested  identification. but  the  disbelief  spread  to  the  performance  claims  themselves. and  killed  the  sales.\nThe  key  to  avoiding  such  mistakes,  of  course,  is  the  struc­ ture  of the  word, unbelievable. What makes an image-or a claim, or  an  idea-believable  or  not  believable?  We  shall  discuss  this question  thoroughly  in  the  next  few  chapters.  However,  in  rela­ tion  to  image-building,  the  answer  lies  in  two  points:\n1. What  do  people  already  believe  about  the  personality  of your  product? Do  they  believe,  today,  that  it  has  the  character traits that  you  say  it  has?  And-if  they  do-can  they  identify themselves,  their  lives,  their  present  position  in  society,  or  their next  step  up  in  society  with  these  traits?\nIf  the  answer  to  both  these  questions  is  Yes,  then  you  can\nuse  the  image  exactly  as  you've  conceived  it.  If,  however,  either one  of the  answers  is  No,  then  vou  must  move  on  to  the  second step:\n2. What other primary image do I have to use as a believability-bridge  to  connect  what  my  prospect  already  believes with  what  I  want  him  to  believe  when  he  finishes  my  ad? If  he doesn't  believe  that  mv  product  has  those desirable character traits,  then  I  have  to  start  with  what  he  already  believes.  I  have to  use  these  images  as  a  base,  and  build  up  to  my  desired  over­ all  image,  as  we  discussed  before.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1286",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 138,
+            "bbox": {
+              "l": 163.44,
+              "t": 544.6329829101563,
+              "r": 475.1512499999995,
+              "b": 494.4129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              257
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1287",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 138,
+            "bbox": {
+              "l": 161.04,
+              "t": 488.2329829101563,
+              "r": 474.2885699999998,
+              "b": 366.9729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              585
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1288",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 138,
+            "bbox": {
+              "l": 160.08,
+              "t": 360.5529829101563,
+              "r": 471.9857099999998,
+              "b": 294.97298291015636,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              343
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1289",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 138,
+            "bbox": {
+              "l": 158.88,
+              "t": 289.99298291015634,
+              "r": 471.0308100000002,
+              "b": 225.37298291015622,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              337
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1290",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 138,
+            "bbox": {
+              "l": 180.72,
+              "t": 219.6729829101563,
+              "r": 469.57230000000015,
+              "b": 209.77298291015632,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              69
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1293",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 139,
+            "bbox": {
+              "l": 170.4,
+              "t": 685.9929829101563,
+              "r": 481.7302499999998,
+              "b": 647.7729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              155
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1294",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 139,
+            "bbox": {
+              "l": 170.16,
+              "t": 643.2729829101563,
+              "r": 481.83915,
+              "b": 548.4129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              460
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "On  the  Limits  to  the  Images  Your Prospects  Will  Identify  With"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "chunk_id": 224,
+  "text": "Let me point out the difference between this logical. carefully-prepared  introduction  to  the  price  slash,  and  a  simple. bare  announcement  of that  slash.  Here,  the  copy  writer  not  onlv emphasizes bargain over  and over again, but brings in qualiti/ as  a  counter-desire  time  after  time. He  thus  uses  a  mechanism within a  mechanism: (1) the  unseasonable  weather  causing  (2 1 the  factory  to  become  overstocked  resulting  in  the  primary  markdown-to  build  belief  upon  belief.\nHere  the  copv starts with  the  mechanism,  and  onlv  goes  into the  bargain  claims six  paragraphs  later. Again, he  has  taken the Creative  Gamble:  in  this  case,  that  he  could  hold  the  reader's  in­ terest  for  those  six  paragraphs. And.  because  of  this  gamble,  lie reaps  ten  times  the  believabilitv  for  even word  he  said  about  the bargain-value  of  his  offer  from that  point  on.",
+  "enriched_text": "On  the  Importance  of  Mechanism  When  You  Want to  Convince  Your  Reader  That  You're Giving  Him  a  Bargain\nLet me point out the difference between this logical. carefully-prepared  introduction  to  the  price  slash,  and  a  simple. bare  announcement  of that  slash.  Here,  the  copy  writer  not  onlv emphasizes bargain over  and over again, but brings in qualiti/ as  a  counter-desire  time  after  time. He  thus  uses  a  mechanism within a  mechanism: (1) the  unseasonable  weather  causing  (2 1 the  factory  to  become  overstocked  resulting  in  the  primary  markdown-to  build  belief  upon  belief.\nHere  the  copv starts with  the  mechanism,  and  onlv  goes  into the  bargain  claims six  paragraphs  later. Again, he  has  taken the Creative  Gamble:  in  this  case,  that  he  could  hold  the  reader's  in­ terest  for  those  six  paragraphs. And.  because  of  this  gamble,  lie reaps  ten  times  the  believabilitv  for  even word  he  said  about  the bargain-value  of  his  offer  from that  point  on.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1768",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 185,
+            "bbox": {
+              "l": 155.04,
+              "t": 301.06998291015634,
+              "r": 467.09607000000005,
+              "b": 194.6299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              512
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1771",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 186,
+            "bbox": {
+              "l": 159.6,
+              "t": 685.7899829101564,
+              "r": 470.80299000000014,
+              "b": 605.9899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              420
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "On  the  Importance  of  Mechanism  When  You  Want to  Convince  Your  Reader  That  You're Giving  Him  a  Bargain"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

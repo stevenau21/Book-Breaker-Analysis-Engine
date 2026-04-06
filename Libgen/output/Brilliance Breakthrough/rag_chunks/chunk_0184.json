@@ -1,0 +1,335 @@
+{
+  "chunk_id": 184,
+  "text": "As YOU'VE  SEEN,  this  book  is  not  about  what  you  think, but  how  you  say  what  you  think.  Because  sometimes,  how  you say  something  is  as  important  as  what  you  say.\n'T  think that this country is running  downhill, and things are getting  worse  every  day.'\nLet  me  give  you  an example.  Let's  say  that  you, like  most people, are  dissatisfied  with  the  way  things are going  in  this country  recently. And  let's say  that  you  want  to express  this feeling  - in  either  a  social  conversation,  or  a  business  conference,  or  even  a  speech  in  front  of  a  group  of  people.  So  you're going  to  put  words  together,  to  express  this  feeling.  But  how are  you  going  to  put  those  words  together?  Are  you  going  to say  it  ina  straight,  bland,  completely  forgettable  way,  like  this:\nThis  expresses  the  thought  all  right. But  it does  it  in  such  a\nSo  how  do  you  do  it  in  a  way  that  makes  this  perfectly  true, way  that  you  sound  like  everybody  else  . . .  that  your  audience will  yawn  when  you  say  it .. .and  they'll  forget  it  one  minute later.\nbut  rather  common  thought  seem  brand-new  again?  That  gives it  punch?  That  not  only  informs  your  audiences  of  what  you think,  but  gives  them  a  smile  as  well?\nsomething  like  this:\nWell,  you  take  the  same  basic  thought,  and  you  rephrase  it lot of  progress during  my lifetime, but I'm\n'There has been a afraid  it's  headed  in  the  wrong  direction.'\nSee  the  difference?  Both  sentences  express  the  same  thought. But  the first  is  predictable  and  flat  as  a  pancake . . . while  the second  sentence  takes  you  by  surprise,  amuses  as  well  as  informs  you, and  makes  the  thought  stick.  In  fact,  it's  quotable, Other  people  will  pick  it  up, remember  it,  and  use  it  on  their friends. And  they  may  very  well  tell  them  that  it  comes from you,  just  as  I'm  now  informing  you  that  it  actually  comes  from Ogden  Nash.\nAll right. You'll agree  to all this, I'm  sure. Of  course  you'd rather express  yourself  like  this.  But  how  do  you  do it? Until now, the only  people  who could express themselves  that memorably  were  writers, artists, and other natural-born 'phrase-makers.'  And  all  the rest of us could do was copy them.",
+  "enriched_text": "Say  it  Well!\nAs YOU'VE  SEEN,  this  book  is  not  about  what  you  think, but  how  you  say  what  you  think.  Because  sometimes,  how  you say  something  is  as  important  as  what  you  say.\n'T  think that this country is running  downhill, and things are getting  worse  every  day.'\nLet  me  give  you  an example.  Let's  say  that  you, like  most people, are  dissatisfied  with  the  way  things are going  in  this country  recently. And  let's say  that  you  want  to express  this feeling  - in  either  a  social  conversation,  or  a  business  conference,  or  even  a  speech  in  front  of  a  group  of  people.  So  you're going  to  put  words  together,  to  express  this  feeling.  But  how are  you  going  to  put  those  words  together?  Are  you  going  to say  it  ina  straight,  bland,  completely  forgettable  way,  like  this:\nThis  expresses  the  thought  all  right. But  it does  it  in  such  a\nSo  how  do  you  do  it  in  a  way  that  makes  this  perfectly  true, way  that  you  sound  like  everybody  else  . . .  that  your  audience will  yawn  when  you  say  it .. .and  they'll  forget  it  one  minute later.\nbut  rather  common  thought  seem  brand-new  again?  That  gives it  punch?  That  not  only  informs  your  audiences  of  what  you think,  but  gives  them  a  smile  as  well?\nsomething  like  this:\nWell,  you  take  the  same  basic  thought,  and  you  rephrase  it lot of  progress during  my lifetime, but I'm\n'There has been a afraid  it's  headed  in  the  wrong  direction.'\nSee  the  difference?  Both  sentences  express  the  same  thought. But  the first  is  predictable  and  flat  as  a  pancake . . . while  the second  sentence  takes  you  by  surprise,  amuses  as  well  as  informs  you, and  makes  the  thought  stick.  In  fact,  it's  quotable, Other  people  will  pick  it  up, remember  it,  and  use  it  on  their friends. And  they  may  very  well  tell  them  that  it  comes from you,  just  as  I'm  now  informing  you  that  it  actually  comes  from Ogden  Nash.\nAll right. You'll agree  to all this, I'm  sure. Of  course  you'd rather express  yourself  like  this.  But  how  do  you  do it? Until now, the only  people  who could express themselves  that memorably  were  writers, artists, and other natural-born 'phrase-makers.'  And  all  the rest of us could do was copy them.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/3598",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 240,
+            "bbox": {
+              "l": 53.41899512000001,
+              "t": 380.2016999831251,
+              "r": 379.80058512,
+              "b": 335.63053058312494,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              187
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3599",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 240,
+            "bbox": {
+              "l": 66.68517512000003,
+              "t": 226.147088183125,
+              "r": 382.26599012,
+              "b": 194.25212058312502,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              93
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3600",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 240,
+            "bbox": {
+              "l": 65.67153011999996,
+              "t": 338.9618733331249,
+              "r": 381.7745901199999,
+              "b": 222.57650058312498,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              573
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3601",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 240,
+            "bbox": {
+              "l": 79.17306012000002,
+              "t": 197.59188178312502,
+              "r": 382.28046512,
+              "b": 180.57732058312502,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              72
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3602",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 240,
+            "bbox": {
+              "l": 80.63888512000003,
+              "t": 141.1975535831249,
+              "r": 382.30431511999996,
+              "b": 123.93156058312502,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              73
+            ]
+          },
+          {
+            "page_no": 240,
+            "bbox": {
+              "l": 67.17860512000001,
+              "t": 183.4217928331251,
+              "r": 382.77100512,
+              "b": 138.086265583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              74,
+              227
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3603",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 240,
+            "bbox": {
+              "l": 67.68343512000004,
+              "t": 127.27594488312485,
+              "r": 383.2808251200001,
+              "b": 81.4411655831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              181
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3604",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 240,
+            "bbox": {
+              "l": 68.67315512000008,
+              "t": 67.81480698312453,
+              "r": 169.44048512000006,
+              "b": 53.11818558312484,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              22
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3605",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 240,
+            "bbox": {
+              "l": 80.18767512,
+              "t": 84.54197628312477,
+              "r": 383.7824701200001,
+              "b": 67.52610558312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              68
+            ]
+          },
+          {
+            "page_no": 240,
+            "bbox": {
+              "l": 174.76866012000008,
+              "t": 56.44995998312493,
+              "r": 384.26944512000017,
+              "b": 40.33938558312491,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              69,
+              114
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3606",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 240,
+            "bbox": {
+              "l": 69.16601512000008,
+              "t": 53.27875648312488,
+              "r": 268.82310512,
+              "b": 24.795205583124925,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              67
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3610",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 241,
+            "bbox": {
+              "l": 53.44892799999995,
+              "t": 515.226475903125,
+              "r": 351.14489600000013,
+              "b": 404.022429583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              517
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3611",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 241,
+            "bbox": {
+              "l": 53.94753999999991,
+              "t": 310.41707934312495,
+              "r": 351.6272259999999,
+              "b": 227.3751595831248,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              320
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Say  it  Well!"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

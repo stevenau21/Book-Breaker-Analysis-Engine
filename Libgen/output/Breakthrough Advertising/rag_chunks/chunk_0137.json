@@ -1,0 +1,125 @@
+{
+  "chunk_id": 137,
+  "text": "- is  FILTH!  The  Firing  Point  of  that  plug-the  most  im­ portant  single  point  in  vour  car-will  be  choked,  strangled and  fouled  with  BLACK,  FILTHY  CARBON!  Carbon  that robs  vour  car  of as  much  as  20  vital  horsepower  everytime vour  engine  fires!\n- Now,  wipe  that  filth  awav  and  look  at  the  Firing  Point itself.  This  is  the  POWER  POINT  of your  car .  .  .  the  pinhead  of  electricitv  that  turns  raw  gas  into  300  horsepower of driving  energy!  And  what  is  the  condition  of that  point? CORRODED-PITTED-SCARRED--AND WORN! Hardlv  able  to  deliver  half  the  spark  that  it  should!  Wast­ ing  gas-wasting  monev  evervtime  vou  put  vour  foot  down on  the  gas  pedal!\n- Yes! You pay $2,000-83.000-84.000 for your car. And' a  single  99c  part  robs  vou  of  the  real  power  and  enjovment  of  that  car.\nAT LAST! A PLUG SO SMART THAT IT  THINKS\"! Now  look  at  the  new  plug-the  re\\ olutionarv  Power Flash  plug  that  I'll  send  vou-for  exactlv  the  same  price that  you're  paving  today.",
+  "enriched_text": "Picture  the  Black  Side,  Too\n- is  FILTH!  The  Firing  Point  of  that  plug-the  most  im­ portant  single  point  in  vour  car-will  be  choked,  strangled and  fouled  with  BLACK,  FILTHY  CARBON!  Carbon  that robs  vour  car  of as  much  as  20  vital  horsepower  everytime vour  engine  fires!\n- Now,  wipe  that  filth  awav  and  look  at  the  Firing  Point itself.  This  is  the  POWER  POINT  of your  car .  .  .  the  pinhead  of  electricitv  that  turns  raw  gas  into  300  horsepower of driving  energy!  And  what  is  the  condition  of that  point? CORRODED-PITTED-SCARRED--AND WORN! Hardlv  able  to  deliver  half  the  spark  that  it  should!  Wast­ ing  gas-wasting  monev  evervtime  vou  put  vour  foot  down on  the  gas  pedal!\n- Yes! You pay $2,000-83.000-84.000 for your car. And' a  single  99c  part  robs  vou  of  the  real  power  and  enjovment  of  that  car.\nAT LAST! A PLUG SO SMART THAT IT  THINKS\"! Now  look  at  the  new  plug-the  re\\ olutionarv  Power Flash  plug  that  I'll  send  vou-for  exactlv  the  same  price that  you're  paving  today.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1010",
+        "parent": {
+          "cref": "#/groups/37"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 107,
+            "bbox": {
+              "l": 170.64,
+              "t": 689.8699829101563,
+              "r": 434.20671,
+              "b": 632.8699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              273
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1011",
+        "parent": {
+          "cref": "#/groups/37"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 107,
+            "bbox": {
+              "l": 170.88,
+              "t": 628.9099829101564,
+              "r": 434.4011700000001,
+              "b": 535.9099829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              457
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1012",
+        "parent": {
+          "cref": "#/groups/37"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 107,
+            "bbox": {
+              "l": 170.88,
+              "t": 532.1899829101563,
+              "r": 436.80053999999933,
+              "b": 499.1899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              138
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1013",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 107,
+            "bbox": {
+              "l": 170.64,
+              "t": 496.1899829101563,
+              "r": 434.37504000000035,
+              "b": 450.70998291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              194
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Picture  the  Black  Side,  Too"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

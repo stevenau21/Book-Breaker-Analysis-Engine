@@ -1,0 +1,255 @@
+{
+  "chunk_id": 255,
+  "text": "- Weave  together your  promise,  vour  logic,  vonr  emotion,  vour image.  Pack  vour  sentences  full  of every  one  of them.  Make  them blend  into  each other, till  its  almost  impossible  to  pull out  the individual threads of the rich pattern of conviction and  desire vou're  weaving.\n- For  example,  go  back  to  the  fire  injector  ad  in  Chapter 12. and  see  how  promise  is  interwoven  in  even sentence  of  the  believabilitv  copy  where  the  injectors  are  being  contrasted  with  the old-fashioned  plugs. In  these  two  sentences,  for  instance:\n- \"With ordinary  spark  plugs you are using, or  should  he using premium  gas (disadvantage)  which  costs  from  4  to  8  cents  more than  ordinary  gas  (disadvantage),  and  despite  this  (disadvantage you're getting inefficient (disadvantage), wasteful (disadvantage 1 gas  consumption (disadvantage).\"\n- Ill  this  first  sentence,  which  is  part  of  a  logical  sequence  of­ fered  as  proof  of  superiority  through  comparison  of  performance characteristics, the copv writer has managed to insert six disadvantage-images for  the reader  to  remember  the  next  time he  considers  buying  ordinary  plugs.\n- Now  the copv  writer goes on to his contrasting  sentence about  the injectors:\n- \"Willi fire injectors regular gas (promise ) will give i/ou up to 8 miles more  per  gallon (promise), up to 31 more  horsepower (promise), plus easier starting (promise) in all weather (prom­ ise).\"\n- Five  promises  in this  second  sentence. The  packing  in of image  upon  image  to  build  an  overwhelming  effect.\n- Or,  as  an  even  more  complicated  example,  involving  the  in­ terweaving  of  almost  everv  copv element  in  the  book,  let's  look at  this  sentence:\n- \"And, most important, (a  mood-builder,  indicating  the  value to  the  reader  of  the  promises  which are  about  to  follow) these experts (reference to authority  to build believabilitv) liave dis­ covered (more believabilitv through the use of the scientific idiom) that  i/ou  do  not  have  to  he  a  handyman (the  core-promise 1",
+  "enriched_text": "Interweaving -How  to  Blend  Emotion,  Image  and Logic  Into  the  Same  Sentence\n- Weave  together your  promise,  vour  logic,  vonr  emotion,  vour image.  Pack  vour  sentences  full  of every  one  of them.  Make  them blend  into  each other, till  its  almost  impossible  to  pull out  the individual threads of the rich pattern of conviction and  desire vou're  weaving.\n- For  example,  go  back  to  the  fire  injector  ad  in  Chapter 12. and  see  how  promise  is  interwoven  in  even sentence  of  the  believabilitv  copy  where  the  injectors  are  being  contrasted  with  the old-fashioned  plugs. In  these  two  sentences,  for  instance:\n- \"With ordinary  spark  plugs you are using, or  should  he using premium  gas (disadvantage)  which  costs  from  4  to  8  cents  more than  ordinary  gas  (disadvantage),  and  despite  this  (disadvantage you're getting inefficient (disadvantage), wasteful (disadvantage 1 gas  consumption (disadvantage).\"\n- Ill  this  first  sentence,  which  is  part  of  a  logical  sequence  of­ fered  as  proof  of  superiority  through  comparison  of  performance characteristics, the copv writer has managed to insert six disadvantage-images for  the reader  to  remember  the  next  time he  considers  buying  ordinary  plugs.\n- Now  the copv  writer goes on to his contrasting  sentence about  the injectors:\n- \"Willi fire injectors regular gas (promise ) will give i/ou up to 8 miles more  per  gallon (promise), up to 31 more  horsepower (promise), plus easier starting (promise) in all weather (prom­ ise).\"\n- Five  promises  in this  second  sentence. The  packing  in of image  upon  image  to  build  an  overwhelming  effect.\n- Or,  as  an  even  more  complicated  example,  involving  the  in­ terweaving  of  almost  everv  copv element  in  the  book,  let's  look at  this  sentence:\n- \"And, most important, (a  mood-builder,  indicating  the  value to  the  reader  of  the  promises  which are  about  to  follow) these experts (reference to authority  to build believabilitv) liave dis­ covered (more believabilitv through the use of the scientific idiom) that  i/ou  do  not  have  to  he  a  handyman (the  core-promise 1",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2056",
+        "parent": {
+          "cref": "#/groups/61"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 216,
+            "bbox": {
+              "l": 163.92,
+              "t": 681.2299829101563,
+              "r": 475.0818000000005,
+              "b": 615.5899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              295
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2057",
+        "parent": {
+          "cref": "#/groups/61"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 216,
+            "bbox": {
+              "l": 164.16,
+              "t": 610.4299829101564,
+              "r": 475.01393999999993,
+              "b": 558.9499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              280
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2058",
+        "parent": {
+          "cref": "#/groups/61"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 216,
+            "bbox": {
+              "l": 163.44,
+              "t": 553.5499829101564,
+              "r": 474.59403000000003,
+              "b": 487.90998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              309
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2059",
+        "parent": {
+          "cref": "#/groups/61"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 216,
+            "bbox": {
+              "l": 163.68,
+              "t": 482.7499829101563,
+              "r": 474.6027899999997,
+              "b": 417.10998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              313
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2060",
+        "parent": {
+          "cref": "#/groups/61"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 216,
+            "bbox": {
+              "l": 163.68,
+              "t": 411.9499829101563,
+              "r": 474.36168,
+              "b": 388.78998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              80
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2061",
+        "parent": {
+          "cref": "#/groups/61"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 216,
+            "bbox": {
+              "l": 163.44,
+              "t": 383.3899829101563,
+              "r": 474.39800999999983,
+              "b": 331.90998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              199
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2062",
+        "parent": {
+          "cref": "#/groups/61"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 216,
+            "bbox": {
+              "l": 163.2,
+              "t": 326.7499829101563,
+              "r": 474.0272100000003,
+              "b": 303.5899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              119
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2063",
+        "parent": {
+          "cref": "#/groups/61"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 216,
+            "bbox": {
+              "l": 163.2,
+              "t": 298.42998291015624,
+              "r": 473.5352999999996,
+              "b": 261.1099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              160
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2064",
+        "parent": {
+          "cref": "#/groups/61"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 216,
+            "bbox": {
+              "l": 162.48,
+              "t": 255.94998291015634,
+              "r": 473.6716499999999,
+              "b": 190.30998291015635,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              340
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Interweaving -How  to  Blend  Emotion,  Image  and Logic  Into  the  Same  Sentence"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,515 @@
+{
+  "chunk_id": 8,
+  "text": "For  each exercise, either fill in the blank line or circle the correct  word  or  phrase.\n- 1, There  are  only  two  definitions  in  this  book  that  you  re- ally  have  to  remember.  The first of  them  is  for a  Picture Word.  It  is  really  quite  simple.  I'd  like  you  to  fill  in  the  key word  in  it  right  now:\nA  Picture Word  is a word  that carries a built-in within  it.\n2. There  are  all  kinds  of  pictures,  of  course,  that  these  Pic~ ture  Words  can  show  us. For  example, |  there are  Picture Words  that  show us  things. In Chapter  1,  I listed eight things  that  Picture  Wor ds can show  us.  the  ere  are  thou~ sands  more.  Would  you  list  five more  below:\n- 3, Some  of  the  things  Picture  Words  can  show  us  are, of course, people. So  please list  five  different  Picture  Word names  of  people  here:\n- 4, Now  list  five  new Picture  Words  that  show us actions: (Make  sure  that  at  least  two  of  them are action  Picture Words  that  have  more  than  one  syllable each.)\n5. Now  list  five  new  Picture  Words  that  show  us  colors:\n6. Now  lst  five  new  Picture  Words  that  show  us  size:\n:\n7. Now  list  five  new  Picture  Words  that  show  us  details of  the  things  you  have  listed  in  2  above.\n8. Nowlist  five  new  Picture  Words  that  show  us  details  of actions, The  actions  you  have  listed  in  4  above.\n9. Nowlist  five  new  Picture  Words  that  show  us  details  of people.  The  people  you  have  listed  in  3  above,\n10. Now  list  five  new  Picture  Words  that  show  us  details  of colors, The  colors  you  have  listed  in  5  above.  (How  about a  bright  blue - or  a  yummy  yellow.)\n11. Now  list  five  new  Picture  Words  that  show  us  details  of details  (like  adazzlingly  bright  blue -  or  asurprisingly  tall boy):\n12. Now  list  five  new  Picture  Words  that  show  us  feelings:\n13. Now list  five  new  Picture  Words  that  show  us judgments:\n14. Now  list  five  new  Picture  Words  that  show  us  ideas:\n- Would  you  say  that  Picture  Words  that  show  feelings could  have  other  Picture  Words  with  them  that  show  de- tails  of  these  feelings?  (Yes/No).\n16. If  your  answer  is  Yes,  then  list  five  new  Picture  Words that  show  us  the  details  of  the  feelings  you  have  written in 12 above:",
+  "enriched_text": "Exercises  and  Applications for  Chapter  1\nFor  each exercise, either fill in the blank line or circle the correct  word  or  phrase.\n- 1, There  are  only  two  definitions  in  this  book  that  you  re- ally  have  to  remember.  The first of  them  is  for a  Picture Word.  It  is  really  quite  simple.  I'd  like  you  to  fill  in  the  key word  in  it  right  now:\nA  Picture Word  is a word  that carries a built-in within  it.\n2. There  are  all  kinds  of  pictures,  of  course,  that  these  Pic~ ture  Words  can  show  us. For  example, |  there are  Picture Words  that  show us  things. In Chapter  1,  I listed eight things  that  Picture  Wor ds can show  us.  the  ere  are  thou~ sands  more.  Would  you  list  five more  below:\n- 3, Some  of  the  things  Picture  Words  can  show  us  are, of course, people. So  please list  five  different  Picture  Word names  of  people  here:\n- 4, Now  list  five  new Picture  Words  that  show us actions: (Make  sure  that  at  least  two  of  them are action  Picture Words  that  have  more  than  one  syllable each.)\n5. Now  list  five  new  Picture  Words  that  show  us  colors:\n6. Now  lst  five  new  Picture  Words  that  show  us  size:\n:\n7. Now  list  five  new  Picture  Words  that  show  us  details of  the  things  you  have  listed  in  2  above.\n8. Nowlist  five  new  Picture  Words  that  show  us  details  of actions, The  actions  you  have  listed  in  4  above.\n9. Nowlist  five  new  Picture  Words  that  show  us  details  of people.  The  people  you  have  listed  in  3  above,\n10. Now  list  five  new  Picture  Words  that  show  us  details  of colors, The  colors  you  have  listed  in  5  above.  (How  about a  bright  blue - or  a  yummy  yellow.)\n11. Now  list  five  new  Picture  Words  that  show  us  details  of details  (like  adazzlingly  bright  blue -  or  asurprisingly  tall boy):\n12. Now  list  five  new  Picture  Words  that  show  us  feelings:\n13. Now list  five  new  Picture  Words  that  show  us judgments:\n14. Now  list  five  new  Picture  Words  that  show  us  ideas:\n- Would  you  say  that  Picture  Words  that  show  feelings could  have  other  Picture  Words  with  them  that  show  de- tails  of  these  feelings?  (Yes/No).\n16. If  your  answer  is  Yes,  then  list  five  new  Picture  Words that  show  us  the  details  of  the  feelings  you  have  written in 12 above:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/247",
+        "parent": {
+          "cref": "#/groups/5"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 14,
+            "bbox": {
+              "l": 38.87695011999996,
+              "t": 490.61971130312503,
+              "r": 344.72804612,
+              "b": 460.900677583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              90
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/248",
+        "parent": {
+          "cref": "#/groups/6"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 14,
+            "bbox": {
+              "l": 50.88289611999997,
+              "t": 463.00708598312497,
+              "r": 345.2350471199999,
+              "b": 406.18909858312486,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              239
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/249",
+        "parent": {
+          "cref": "#/groups/5"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 14,
+            "bbox": {
+              "l": 72.99130411999992,
+              "t": 407.14991219312486,
+              "r": 344.76957811999966,
+              "b": 379.6332335831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              63
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/250",
+        "parent": {
+          "cref": "#/groups/7"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 14,
+            "bbox": {
+              "l": 49.48509911999985,
+              "t": 379.7359459831248,
+              "r": 344.32097211999974,
+              "b": 308.74734258312463,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              313
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/251",
+        "parent": {
+          "cref": "#/groups/8"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 14,
+            "bbox": {
+              "l": 48.974995120000024,
+              "t": 276.719975583125,
+              "r": 344.2462401200001,
+              "b": 207.71697558312502,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              153
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/252",
+        "parent": {
+          "cref": "#/groups/9"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 14,
+            "bbox": {
+              "l": 48.504995120000025,
+              "t": 193.919975583125,
+              "r": 343.75999512,
+              "b": 142.90891558312507,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              178
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/253",
+        "parent": {
+          "cref": "#/groups/10"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 14,
+            "bbox": {
+              "l": 48.05799512000003,
+              "t": 111.11997558312498,
+              "r": 343.27999512,
+              "b": 88.66897558312507,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              64
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/254",
+        "parent": {
+          "cref": "#/groups/11"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 14,
+            "bbox": {
+              "l": 48.079995120000035,
+              "t": 56.15997558312495,
+              "r": 343.27999512,
+              "b": 15.236975583124945,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              61
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/255",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 14,
+            "bbox": {
+              "l": 350.14599511999995,
+              "t": 564.584136383125,
+              "r": 353.85618511999996,
+              "b": 553.5371355831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/258",
+        "parent": {
+          "cref": "#/groups/13"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 15,
+            "bbox": {
+              "l": 86.879846,
+              "t": 529.759975583125,
+              "r": 378.90372000000013,
+              "b": 501.99750434312506,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              114
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/259",
+        "parent": {
+          "cref": "#/groups/14"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 15,
+            "bbox": {
+              "l": 84.959805,
+              "t": 470.43997558312503,
+              "r": 379.66790999999995,
+              "b": 432.26092213312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              122
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/260",
+        "parent": {
+          "cref": "#/groups/15"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 15,
+            "bbox": {
+              "l": 83.03980500000002,
+              "t": 401.31997558312503,
+              "r": 377.98676,
+              "b": 362.192367133125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              121
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/261",
+        "parent": {
+          "cref": "#/groups/16"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 15,
+            "bbox": {
+              "l": 75.83977900000002,
+              "t": 330.999975583125,
+              "r": 376.58376000000004,
+              "b": 279.1348881131251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              177
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/262",
+        "parent": {
+          "cref": "#/groups/17"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 15,
+            "bbox": {
+              "l": 73.91979200000003,
+              "t": 247.479975583125,
+              "r": 374.40590999999995,
+              "b": 177.23597558312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              144
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/263",
+        "parent": {
+          "cref": "#/groups/18"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 15,
+            "bbox": {
+              "l": 71.99979200000003,
+              "t": 163.719975583125,
+              "r": 371.03999999999996,
+              "b": 138.6247307831252,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              67
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/264",
+        "parent": {
+          "cref": "#/groups/19"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 15,
+            "bbox": {
+              "l": 70.55981800000004,
+              "t": 108.27997558312501,
+              "r": 369.6000000000001,
+              "b": 83.53341654312442,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              66
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/265",
+        "parent": {
+          "cref": "#/groups/20"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 15,
+            "bbox": {
+              "l": 69.11983500000005,
+              "t": 52.83997558312501,
+              "r": 368.16,
+              "b": 11.155975583124928,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              64
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/268",
+        "parent": {
+          "cref": "#/groups/22"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 16,
+            "bbox": {
+              "l": 71.11999512000003,
+              "t": 525.479975583125,
+              "r": 353.8408751200001,
+              "b": 486.10797558312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              162
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/269",
+        "parent": {
+          "cref": "#/groups/23"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 16,
+            "bbox": {
+              "l": 53.60199512000003,
+              "t": 485.33397558312504,
+              "r": 353.8500351199998,
+              "b": 426.59797558312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              150
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Exercises  and  Applications for  Chapter  1"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

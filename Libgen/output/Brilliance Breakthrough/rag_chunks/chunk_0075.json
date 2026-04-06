@@ -1,0 +1,463 @@
+{
+  "chunk_id": 75,
+  "text": "22. Which  takes  care  of our  female  friends.  Now,  how  about animals,  things,  and  ideas?  We  can  catty  forwardeach  one of  those  by  the  condensing  Connector  it.\nWrite  your  first  sentence,  and  then  your  second  using it as  the actor, here:\n23. Now,  if  the  animal,  thing, or  idea  is  acted  upon  in that second  sentence,  we  still  use  the  same  condensing  Con- nector,  it.  In  this  case,  for  some  obscure  reason,  it  doesn't chanee. ee se\nHow  To  Link  Your  Sentences  Together 101\n24. And,  to  show  possession,  we  use  its.  Write  your  its  sen- tence  here: .\n25. I  know  this  is all  perfectly  simple, and  that  you  know all of it already. But that's the beautiful part of it: Our language  has  already  taught  us,  automatically,  99%  of what we  need  to  know  to  communicate  correctly.\n26. To  show  that they  have  been  acted  upon, we  use, of course, them. So  write  a  them  sentence  here:\nSo write another  it sentence  -  but  this time  with if acted  upon  -  here:\nAll  we  have  to  do  is  make  ourselves  a little  more  aware of  these  tools,  which  we've  already  used  every  day  of  our lives. And  then  we  can  put  them  to  work  again, with  far greater  control.\nLet's go on  to  the  plural  condensing  Connectors. The ones  that  allow  us  to  carry  forward  the  image of more  than  one  person,  place,  thing,  animal,  idea,  or  what have  you.\nThe first of  them  is they. It is  used as the actor  of  the second  sentence.\nSo  write  your  first  sentence,  and  then  your  second  sen- tence  using  they, here:\n102 THE  BRILLIANCE  BREAKTHROUGH\n- 27, To  show  possession,  we  use  their,  or  theirs.  You  already know  where  each  goes.  So  write  a  their  or  theirs  sentence here:\n28. We  can  also  point  out  our  plural  Picture  Words  in  our second  sentence.  In  this  case,  we  use  these. (For  example: 'T like pickles and  malted milkshakes.  But these are the worst  foods  in the  world  for  me.')\nSo  write  your these  sentence  here:\n- 29, Or,  we  can  use those.  Write  your  those  sentence  here:",
+  "enriched_text": "For  example:\n22. Which  takes  care  of our  female  friends.  Now,  how  about animals,  things,  and  ideas?  We  can  catty  forwardeach  one of  those  by  the  condensing  Connector  it.\nWrite  your  first  sentence,  and  then  your  second  using it as  the actor, here:\n23. Now,  if  the  animal,  thing, or  idea  is  acted  upon  in that second  sentence,  we  still  use  the  same  condensing  Con- nector,  it.  In  this  case,  for  some  obscure  reason,  it  doesn't chanee. ee se\nHow  To  Link  Your  Sentences  Together 101\n24. And,  to  show  possession,  we  use  its.  Write  your  its  sen- tence  here: .\n25. I  know  this  is all  perfectly  simple, and  that  you  know all of it already. But that's the beautiful part of it: Our language  has  already  taught  us,  automatically,  99%  of what we  need  to  know  to  communicate  correctly.\n26. To  show  that they  have  been  acted  upon, we  use, of course, them. So  write  a  them  sentence  here:\nSo write another  it sentence  -  but  this time  with if acted  upon  -  here:\nAll  we  have  to  do  is  make  ourselves  a little  more  aware of  these  tools,  which  we've  already  used  every  day  of  our lives. And  then  we  can  put  them  to  work  again, with  far greater  control.\nLet's go on  to  the  plural  condensing  Connectors. The ones  that  allow  us  to  carry  forward  the  image of more  than  one  person,  place,  thing,  animal,  idea,  or  what have  you.\nThe first of  them  is they. It is  used as the actor  of  the second  sentence.\nSo  write  your  first  sentence,  and  then  your  second  sen- tence  using  they, here:\n102 THE  BRILLIANCE  BREAKTHROUGH\n- 27, To  show  possession,  we  use  their,  or  theirs.  You  already know  where  each  goes.  So  write  a  their  or  theirs  sentence here:\n28. We  can  also  point  out  our  plural  Picture  Words  in  our second  sentence.  In  this  case,  we  use  these. (For  example: 'T like pickles and  malted milkshakes.  But these are the worst  foods  in the  world  for  me.')\nSo  write  your these  sentence  here:\n- 29, Or,  we  can  use those.  Write  your  those  sentence  here:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1464",
+        "parent": {
+          "cref": "#/groups/205"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 101,
+            "bbox": {
+              "l": 55.60800000000003,
+              "t": 188.67997558312499,
+              "r": 348.803092,
+              "b": 135.22278358312514,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              178
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1465",
+        "parent": {
+          "cref": "#/groups/199"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 101,
+            "bbox": {
+              "l": 74.39232000000005,
+              "t": 140.10101878312514,
+              "r": 349.92,
+              "b": 92.99597558312496,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              85
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1466",
+        "parent": {
+          "cref": "#/groups/206"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 101,
+            "bbox": {
+              "l": 57.50200000000004,
+              "t": 79.719975583125,
+              "r": 350.97569400000003,
+              "b": 13.288577583125289,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              218
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1467",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 102,
+            "bbox": {
+              "l": 9.643995120000005,
+              "t": 590.2799755831251,
+              "r": 358.15999511999996,
+              "b": 542.507975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              44
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1468",
+        "parent": {
+          "cref": "#/groups/208"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 102,
+            "bbox": {
+              "l": 13.665995120000009,
+              "t": 455.879975583125,
+              "r": 306.84019512000003,
+              "b": 429.469969583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              85
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1469",
+        "parent": {
+          "cref": "#/groups/209"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 102,
+            "bbox": {
+              "l": 13.075995120000016,
+              "t": 397.67997558312504,
+              "r": 307.27999511999997,
+              "b": 334.0278388931248,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              240
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1470",
+        "parent": {
+          "cref": "#/groups/210"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 102,
+            "bbox": {
+              "l": 12.079755120000032,
+              "t": 138.479975583125,
+              "r": 304.4700851200001,
+              "b": 101.83622938312487,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              111
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1471",
+        "parent": {
+          "cref": "#/groups/207"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 102,
+            "bbox": {
+              "l": 31.75710712,
+              "t": 522.0399755831249,
+              "r": 308.28399512000004,
+              "b": 480.11697558312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              79
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1472",
+        "parent": {
+          "cref": "#/groups/207"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 102,
+            "bbox": {
+              "l": 28.85447212000001,
+              "t": 333.0024145831251,
+              "r": 305.85942911999996,
+              "b": 280.4341985831252,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              216
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1473",
+        "parent": {
+          "cref": "#/groups/207"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 102,
+            "bbox": {
+              "l": 28.364589120000023,
+              "t": 279.5229645831252,
+              "r": 305.85030912,
+              "b": 225.47417358312532,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              192
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1474",
+        "parent": {
+          "cref": "#/groups/207"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 102,
+            "bbox": {
+              "l": 28.358940120000096,
+              "t": 224.04238558312534,
+              "r": 304.4006221200001,
+              "b": 198.44586888312557,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              80
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1475",
+        "parent": {
+          "cref": "#/groups/207"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 102,
+            "bbox": {
+              "l": 27.870860120000064,
+              "t": 197.68071458312534,
+              "r": 304.87999512,
+              "b": 152.51697558312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              90
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1476",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 103,
+            "bbox": {
+              "l": 50.768,
+              "t": 586.6399755831251,
+              "r": 396.23994000000005,
+              "b": 540.823975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              33
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1477",
+        "parent": {
+          "cref": "#/groups/212"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 103,
+            "bbox": {
+              "l": 56.56800000000001,
+              "t": 529.2618568631251,
+              "r": 350.0295920000001,
+              "b": 466.67697558312506,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              143
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1478",
+        "parent": {
+          "cref": "#/groups/213"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 103,
+            "bbox": {
+              "l": 57.10000000000001,
+              "t": 452.39997558312507,
+              "r": 350.47337999999996,
+              "b": 385.771335583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              233
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1479",
+        "parent": {
+          "cref": "#/groups/211"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 103,
+            "bbox": {
+              "l": 87.34175999999994,
+              "t": 388.23457638312493,
+              "r": 251.77971999999994,
+              "b": 372.322375583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              38
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1480",
+        "parent": {
+          "cref": "#/groups/214"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 103,
+            "bbox": {
+              "l": 58.067000000000014,
+              "t": 342.239975583125,
+              "r": 351.84000000000003,
+              "b": 317.388975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              65
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "For  example:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

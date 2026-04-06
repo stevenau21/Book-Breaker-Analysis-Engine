@@ -1,0 +1,73 @@
+{
+  "chunk_id": 28,
+  "text": "Mass  Instinct. The  desire  of women  to  be  attractive,  or  men to  be  virile,  or  men  and  women  both  to  keep  their  health. In this  case,  the  instinct  never  fades-the  desire  never changes.  The copy  writer's  problem  here  is  not  to  pick  out  the  trend-it  is there  for  everyone  to  see.  His  job  is  to  distinguish  his  product from  the  others  that  were  there  before  it-to  create  a  fresh  ap­ peal-to  build  a  stronger  believabilitv-to  shift  desire  from  the fulfillment  offered  by  one product  to that offered  bv  another. How this  is  done,  we  shall  see  in  a  moment.\nA mass  technological  problem. Bad  television  reception,  or corroding  automobile  mufflers,  or  the  time  it  takes  for  aspirin  to bring  relief. Until  the  problem  is  finallv  solved,  the  customers will  buy  and  try-buy  and  try  again.  And  here  the  copy  writer has  the  same  problem-to  offer  the  same  claim  of  relief  as  his competitors,  but  offer  it  in  a  new  way.",
+  "enriched_text": "1.  Permanent  Forces\nMass  Instinct. The  desire  of women  to  be  attractive,  or  men to  be  virile,  or  men  and  women  both  to  keep  their  health. In this  case,  the  instinct  never  fades-the  desire  never changes.  The copy  writer's  problem  here  is  not  to  pick  out  the  trend-it  is there  for  everyone  to  see.  His  job  is  to  distinguish  his  product from  the  others  that  were  there  before  it-to  create  a  fresh  ap­ peal-to  build  a  stronger  believabilitv-to  shift  desire  from  the fulfillment  offered  by  one product  to that offered  bv  another. How this  is  done,  we  shall  see  in  a  moment.\nA mass  technological  problem. Bad  television  reception,  or corroding  automobile  mufflers,  or  the  time  it  takes  for  aspirin  to bring  relief. Until  the  problem  is  finallv  solved,  the  customers will  buy  and  try-buy  and  try  again.  And  here  the  copy  writer has  the  same  problem-to  offer  the  same  claim  of  relief  as  his competitors,  but  offer  it  in  a  new  way.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/196",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 22,
+            "bbox": {
+              "l": 199.44,
+              "t": 590.4729829101564,
+              "r": 511.59971999999993,
+              "b": 469.2129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              630
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/197",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 22,
+            "bbox": {
+              "l": 198.72,
+              "t": 462.79298291015624,
+              "r": 511.0630499999998,
+              "b": 383.2929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              405
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "1.  Permanent  Forces"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

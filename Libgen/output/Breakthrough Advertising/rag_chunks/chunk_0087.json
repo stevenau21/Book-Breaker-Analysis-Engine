@@ -1,0 +1,73 @@
+{
+  "chunk_id": 87,
+  "text": "Used  successfully by thousands  of phvsicians!  Lose  as many  pounds  as  you  like  without  diets,  without  exercise, without  giving  up  the  kinds  of food  vou  love  to  eat!\nIn  both  these  ads-and  all  others  like  them-the  promise  it­ self  is  subordinated  to  the  mechanism  which  accomplishes  that promise.  This  mechanism  is  featured  in  the  headline.  When  ads such  as  these  are  successful,  you  are  dealing  with  a  market  that is  in  its  Third  Stage  of  Sophistication.",
+  "enriched_text": "\"FIRST  WONDER  DRUG FOR  REDUCING!\"\nUsed  successfully by thousands  of phvsicians!  Lose  as many  pounds  as  you  like  without  diets,  without  exercise, without  giving  up  the  kinds  of food  vou  love  to  eat!\nIn  both  these  ads-and  all  others  like  them-the  promise  it­ self  is  subordinated  to  the  mechanism  which  accomplishes  that promise.  This  mechanism  is  featured  in  the  headline.  When  ads such  as  these  are  successful,  you  are  dealing  with  a  market  that is  in  its  Third  Stage  of  Sophistication.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/591",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 60,
+            "bbox": {
+              "l": 185.04,
+              "t": 642.3129829101563,
+              "r": 449.02083000000033,
+              "b": 608.8929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              184
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/592",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 60,
+            "bbox": {
+              "l": 160.8,
+              "t": 597.4329829101563,
+              "r": 472.54208999999963,
+              "b": 530.8929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              331
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "\"FIRST  WONDER  DRUG FOR  REDUCING!\""
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

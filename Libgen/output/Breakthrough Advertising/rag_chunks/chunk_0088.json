@@ -1,0 +1,47 @@
+{
+  "chunk_id": 88,
+  "text": "But  you  are  still  in  a  competitive  market,  and  such  ads  give only  a  temporary advantage.  Such  ads,  presenting  a  new promise, begin  a  new  trend.  Within  a  few  months,  the  Third  Stage  of  So­ phistication  passes  into  a  Fourth  Stage-a  new  stage  of  elabora­ tion  and  enlargement.  But  this  time,  the  elaboration  is  concen­ trated  on  the  mechanism,  rather  than  on  the  promise-like  this:",
+  "enriched_text": "The  Fourth  Stage\nBut  you  are  still  in  a  competitive  market,  and  such  ads  give only  a  temporary advantage.  Such  ads,  presenting  a  new promise, begin  a  new  trend.  Within  a  few  months,  the  Third  Stage  of  So­ phistication  passes  into  a  Fourth  Stage-a  new  stage  of  elabora­ tion  and  enlargement.  But  this  time,  the  elaboration  is  concen­ trated  on  the  mechanism,  rather  than  on  the  promise-like  this:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/594",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 60,
+            "bbox": {
+              "l": 160.08,
+              "t": 483.91298291015624,
+              "r": 471.9966299999997,
+              "b": 404.4129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              435
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The  Fourth  Stage"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

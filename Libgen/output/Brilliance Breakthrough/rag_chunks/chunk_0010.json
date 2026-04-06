@@ -1,0 +1,307 @@
+{
+  "chunk_id": 10,
+  "text": "- 97, We  will, of  course, come  back  to  Picture  Words, and their  shifting  meanings,  over  and  over  again  in  this  book. But  right  now,  we  should  take  a  closer  look  at  our  second kind  of  word  the  Connecting  Word.\nA  Picture  Word  is  a  Picture  Word  because  it  has  a  builtin  picture  in  it.  But  a  Connecting  Word  has  no  built-in in it.\n28. Therefore,  when  you  say  a  Connecting  Word  by  itself, you  don't  see  anything  at  all.  This  is  because  unless  you put  it  in  a  sentence,  unless  you  join  it  up  with  a  Picture Ward,  it  gives  you  no at all.\n29. What  does  it  do, then?  The answer  is contained  in  its name.  A  Connecting  Word  shows  how  the  Picture  Words. to  each  other.\n30. A  Connecting  Word  is  a  word  that  shows  us the between  our  Picture  Words.\n31. In  the  next  chapter,  we'll  go  over  the  different  kinds  of Connecting Words  that  we  have  available.  And  we'll  practice  putting  them:  in  between  our  Picture  Words  to  show exactly  how  these  Picture  Words  relate  to  each  other.\nRight  now,  however,  we  need  only  a  brief  summary  of what  you've  learned  in  this  chapter.  You've  learned,  first of all, that  there  are  only main  kinds  of  words.\n32. The  first  main  kind  of  word  has  a  built-in  picture,  and is  therefore  called  a Word.\n33. The  second  main  kind  of  word  shows  the  relations,  or connections,  between  these  Picture  Words,  and  is  therefore called a Word.\n34. That's  ali  the  kinds  of  words  we  need  to  build  ail  the  sentences  in  the  world.  Two  kinds  of  words: Words, and Words.\nNow  go  on  to  Chapter  2, and  we'll  see  our  first  step  in  putting them  together  to  tell  other  people  our  thoughts.",
+  "enriched_text": "Exercises  and  Applications for  Chapter  1\n- 97, We  will, of  course, come  back  to  Picture  Words, and their  shifting  meanings,  over  and  over  again  in  this  book. But  right  now,  we  should  take  a  closer  look  at  our  second kind  of  word  the  Connecting  Word.\nA  Picture  Word  is  a  Picture  Word  because  it  has  a  builtin  picture  in  it.  But  a  Connecting  Word  has  no  built-in in it.\n28. Therefore,  when  you  say  a  Connecting  Word  by  itself, you  don't  see  anything  at  all.  This  is  because  unless  you put  it  in  a  sentence,  unless  you  join  it  up  with  a  Picture Ward,  it  gives  you  no at all.\n29. What  does  it  do, then?  The answer  is contained  in  its name.  A  Connecting  Word  shows  how  the  Picture  Words. to  each  other.\n30. A  Connecting  Word  is  a  word  that  shows  us the between  our  Picture  Words.\n31. In  the  next  chapter,  we'll  go  over  the  different  kinds  of Connecting Words  that  we  have  available.  And  we'll  practice  putting  them:  in  between  our  Picture  Words  to  show exactly  how  these  Picture  Words  relate  to  each  other.\nRight  now,  however,  we  need  only  a  brief  summary  of what  you've  learned  in  this  chapter.  You've  learned,  first of all, that  there  are  only main  kinds  of  words.\n32. The  first  main  kind  of  word  has  a  built-in  picture,  and is  therefore  called  a Word.\n33. The  second  main  kind  of  word  shows  the  relations,  or connections,  between  these  Picture  Words,  and  is  therefore called a Word.\n34. That's  ali  the  kinds  of  words  we  need  to  build  ail  the  sentences  in  the  world.  Two  kinds  of  words: Words, and Words.\nNow  go  on  to  Chapter  2, and  we'll  see  our  first  step  in  putting them  together  to  tell  other  people  our  thoughts.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/288",
+        "parent": {
+          "cref": "#/groups/35"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 18,
+            "bbox": {
+              "l": 47.555995120000006,
+              "t": 524.005755743125,
+              "r": 349.0450791199999,
+              "b": 470.506539583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              237
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/289",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 18,
+            "bbox": {
+              "l": 64.35778312000011,
+              "t": 470.4100527831249,
+              "r": 348.57320712,
+              "b": 429.467419583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              138
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/290",
+        "parent": {
+          "cref": "#/groups/36"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 18,
+            "bbox": {
+              "l": 46.5997071200001,
+              "t": 428.1034699831251,
+              "r": 348.09730312000005,
+              "b": 373.545187583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              237
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/291",
+        "parent": {
+          "cref": "#/groups/36"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 18,
+            "bbox": {
+              "l": 46.13157512000012,
+              "t": 371.3736155831251,
+              "r": 351.46126912000005,
+              "b": 332.027291583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              142
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/292",
+        "parent": {
+          "cref": "#/groups/36"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 18,
+            "bbox": {
+              "l": 46.13069512000017,
+              "t": 331.094959583125,
+              "r": 347.62165112000014,
+              "b": 305.144863583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              87
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/293",
+        "parent": {
+          "cref": "#/groups/36"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 18,
+            "bbox": {
+              "l": 45.64809112000016,
+              "t": 304.25642830312506,
+              "r": 348.10019512000014,
+              "b": 249.9402395831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              260
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/294",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 18,
+            "bbox": {
+              "l": 62.45295512000017,
+              "t": 249.5436603031252,
+              "r": 347.6270351200002,
+              "b": 208.1835075831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              182
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/295",
+        "parent": {
+          "cref": "#/groups/37"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 18,
+            "bbox": {
+              "l": 45.177047120000154,
+              "t": 207.35801222312517,
+              "r": 347.6337551200001,
+              "b": 180.61732358312508,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              100
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/296",
+        "parent": {
+          "cref": "#/groups/37"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 18,
+            "bbox": {
+              "l": 45.18540312000019,
+              "t": 178.71366358312508,
+              "r": 347.15715912000024,
+              "b": 138.66595158312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              146
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/297",
+        "parent": {
+          "cref": "#/groups/37"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 18,
+            "bbox": {
+              "l": 45.1855991200002,
+              "t": 138.68902710312506,
+              "r": 346.2031791200003,
+              "b": 97.53806358312511,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              139
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/298",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 18,
+            "bbox": {
+              "l": 38.94838312000013,
+              "t": 97.35181558312502,
+              "r": 346.20299912000013,
+              "b": 69.9014211831252,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              131
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Exercises  and  Applications for  Chapter  1"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

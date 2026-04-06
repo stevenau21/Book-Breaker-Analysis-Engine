@@ -1,0 +1,125 @@
+{
+  "chunk_id": 18,
+  "text": "This is  all  of  the  new  grammar  in  a  nutshell.  We  take  two kinds  of  words,  We  learn  the  best  ways  to  put  them  together. And  then  we  use  them  to  tell  other  people  our  thoughts.\nof  this  book  is  just  about  how  we  do  this.  About  how  we  take these  two  building  blocks --these  two  kinds  of words -and use  them  to  write  novels,  and  poetry,  and  textbooks,  and  business  reports.  Or  sing  songs.  Or  speak  out  at  a  business  conference  or  a  town  meeting. Or  gossip over  a  fence.  Or  whisper marvelous  little  lies  into  a  soft  and  willing  ear.\nEverything  else  follows  from  this  simple  procedure.  The  rest\nHere  is  how  we  start...",
+  "enriched_text": "How  to  Put  These Two  Word-Parts  Together to  Write  a  Single  Sentence\nThis is  all  of  the  new  grammar  in  a  nutshell.  We  take  two kinds  of  words,  We  learn  the  best  ways  to  put  them  together. And  then  we  use  them  to  tell  other  people  our  thoughts.\nof  this  book  is  just  about  how  we  do  this.  About  how  we  take these  two  building  blocks --these  two  kinds  of words -and use  them  to  write  novels,  and  poetry,  and  textbooks,  and  business  reports.  Or  sing  songs.  Or  speak  out  at  a  business  conference  or  a  town  meeting. Or  gossip over  a  fence.  Or  whisper marvelous  little  lies  into  a  soft  and  willing  ear.\nEverything  else  follows  from  this  simple  procedure.  The  rest\nHere  is  how  we  start...",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/418",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 27,
+            "bbox": {
+              "l": 66.54645000000004,
+              "t": 154.71143558312502,
+              "r": 371.4571060000001,
+              "b": 111.9138037831247,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              206
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/419",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 27,
+            "bbox": {
+              "l": 64.58601999999983,
+              "t": 99.75364258312459,
+              "r": 370.470816,
+              "b": 16.09778678312489,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              408
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/420",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 27,
+            "bbox": {
+              "l": 78.06053500000002,
+              "t": 113.42927258312488,
+              "r": 370.95839299999994,
+              "b": 98.1476144831247,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              68
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/423",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 28,
+            "bbox": {
+              "l": 56.67599512000001,
+              "t": 522.0828668631251,
+              "r": 177.44285912000004,
+              "b": 510.58897558312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              27
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How  to  Put  These Two  Word-Parts  Together to  Write  a  Single  Sentence"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

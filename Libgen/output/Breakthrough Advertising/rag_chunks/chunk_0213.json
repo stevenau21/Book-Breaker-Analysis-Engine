@@ -1,0 +1,255 @@
+{
+  "chunk_id": 213,
+  "text": "\"30  or  40  dollars  .  . .\"  (Notice  that  he  repeats  the  hand-made price twice. First he gives it to  vou per  plug; and  then jor  the entire set. Thus the new  comparative price is reinforced; you practically  wince  at  the $40  figure  since  vou  want  the  plugs  by this  time.  And  you're  going  to  feel  pretty  good  when  he  brings in  the  now-lower  figure  in  the  next  paragraph.)\n\"pet the price down  so  low  . .  .\" (Here  is the magic  word, \"low\";  now  legitimatized  in  your  exes  by  the  description  of  the hand-made  set  in  the  phrases  that  preceded  it.)\n\"that these injectors would pay  for themselves 12 times in one year  of  driving.  . .\" (Not only  value, but reward. Not only low-priced,  but  gas-saving.  And  again,  the  comparison  to  a  higher figure-this  time  the  money  you'll  save  on  gas.)\n\"astonishing  proposition  .  .  .\" (Now  the  price  becomes  so  low that the mere  statement  of  it may  cause  you surprise. It  may sound  slightlv  cornv  as  we  dissect  it  here,  but  it  is  incredibly  ef­ fective  in  the  context  of  the ad. And  most  of  it-perhaps  all  of it-is  never  consciously  noticed  by  the  prospect. He  simply  re­ alizes  that  he  feels  that  a  bargain  is  being  offered  to  him.)\n\"If  you will check your car's performance. . .  and tell your\nfriends  and  neighbors  about them  .  . .\"  (The  introduction  of a con­ dition-an  action  you  must  perform-in  order  to  get  the  nowlow  price.  Used  before  in  the  last  chapter  in  a  different  context: here  we  see  how  the  same  device  works  again  to  substantiate. with  equal  power,  the  feeling  of value.)\n\"prepared  to  do .  . .\"  (Again  the  connotation  of  favor,  of  al­ lowance,  of  discount.)\n\"You  can  have .  .  .\" (Not,  \"You  can  buy.\"  He  is  letting  vou have the  plugs  at  the  low  price.  Again,  he  is  doing  vou  a  favor. You  are  getting  a  bargain.)\n\"only $1.49 each . . .\" (The classic modifier. The tenth bargainphrase  in  these  two  paragraphs.)",
+  "enriched_text": "3. Price  Reduction\n\"30  or  40  dollars  .  . .\"  (Notice  that  he  repeats  the  hand-made price twice. First he gives it to  vou per  plug; and  then jor  the entire set. Thus the new  comparative price is reinforced; you practically  wince  at  the $40  figure  since  vou  want  the  plugs  by this  time.  And  you're  going  to  feel  pretty  good  when  he  brings in  the  now-lower  figure  in  the  next  paragraph.)\n\"pet the price down  so  low  . .  .\" (Here  is the magic  word, \"low\";  now  legitimatized  in  your  exes  by  the  description  of  the hand-made  set  in  the  phrases  that  preceded  it.)\n\"that these injectors would pay  for themselves 12 times in one year  of  driving.  . .\" (Not only  value, but reward. Not only low-priced,  but  gas-saving.  And  again,  the  comparison  to  a  higher figure-this  time  the  money  you'll  save  on  gas.)\n\"astonishing  proposition  .  .  .\" (Now  the  price  becomes  so  low that the mere  statement  of  it may  cause  you surprise. It  may sound  slightlv  cornv  as  we  dissect  it  here,  but  it  is  incredibly  ef­ fective  in  the  context  of  the ad. And  most  of  it-perhaps  all  of it-is  never  consciously  noticed  by  the  prospect. He  simply  re­ alizes  that  he  feels  that  a  bargain  is  being  offered  to  him.)\n\"If  you will check your car's performance. . .  and tell your\nfriends  and  neighbors  about them  .  . .\"  (The  introduction  of a con­ dition-an  action  you  must  perform-in  order  to  get  the  nowlow  price.  Used  before  in  the  last  chapter  in  a  different  context: here  we  see  how  the  same  device  works  again  to  substantiate. with  equal  power,  the  feeling  of value.)\n\"prepared  to  do .  . .\"  (Again  the  connotation  of  favor,  of  al­ lowance,  of  discount.)\n\"You  can  have .  .  .\" (Not,  \"You  can  buy.\"  He  is  letting  vou have the  plugs  at  the  low  price.  Again,  he  is  doing  vou  a  favor. You  are  getting  a  bargain.)\n\"only $1.49 each . . .\" (The classic modifier. The tenth bargainphrase  in  these  two  paragraphs.)",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1664",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 176,
+            "bbox": {
+              "l": 148.56,
+              "t": 478.1899829101563,
+              "r": 460.21736999999996,
+              "b": 398.3899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              408
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1665",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 176,
+            "bbox": {
+              "l": 149.28,
+              "t": 393.22998291015625,
+              "r": 460.4439299999996,
+              "b": 355.90998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              193
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1666",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 176,
+            "bbox": {
+              "l": 149.04,
+              "t": 350.7499829101563,
+              "r": 461.1761100000004,
+              "b": 299.2699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              257
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1667",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 176,
+            "bbox": {
+              "l": 149.76,
+              "t": 294.1099829101563,
+              "r": 461.4159600000001,
+              "b": 214.30998291015635,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              436
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1668",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 176,
+            "bbox": {
+              "l": 173.04,
+              "t": 209.14998291015627,
+              "r": 461.67746999999997,
+              "b": 200.14998291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              62
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1670",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 177,
+            "bbox": {
+              "l": 160.8,
+              "t": 689.8329829101564,
+              "r": 474.5080500000001,
+              "b": 624.2529829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              336
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1671",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 177,
+            "bbox": {
+              "l": 162.48,
+              "t": 618.7929829101563,
+              "r": 471.06132,
+              "b": 594.9729829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              97
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1672",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 177,
+            "bbox": {
+              "l": 161.76,
+              "t": 590.7129829101564,
+              "r": 473.40903,
+              "b": 553.4529829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              179
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1673",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 177,
+            "bbox": {
+              "l": 161.28,
+              "t": 547.7529829101563,
+              "r": 470.34528,
+              "b": 524.8929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              100
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "3. Price  Reduction"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

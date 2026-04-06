@@ -1,0 +1,99 @@
+{
+  "chunk_id": 218,
+  "text": "You  ma}'  now  take  advantage  of  their  investment  bv  simply naming the mechanism, and going on to beat  them with your price  or  other  features.\nFor  instance, in the conventional camera  ad, to back  the\nheadline  claim,  all  that  you'd  have  to  do  is  name  your  mechanisms,  like  this:",
+  "enriched_text": "Stage  One:  Name  the  Mechanism\nYou  ma}'  now  take  advantage  of  their  investment  bv  simply naming the mechanism, and going on to beat  them with your price  or  other  features.\nFor  instance, in the conventional camera  ad, to back  the\nheadline  claim,  all  that  you'd  have  to  do  is  name  your  mechanisms,  like  this:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1706",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 180,
+            "bbox": {
+              "l": 144.24,
+              "t": 250.42998291015624,
+              "r": 456.13358999999997,
+              "b": 214.06998291015634,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              153
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1707",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 180,
+            "bbox": {
+              "l": 166.56,
+              "t": 207.94998291015634,
+              "r": 455.40140999999977,
+              "b": 198.94998291015634,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              59
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1710",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 181,
+            "bbox": {
+              "l": 162.0,
+              "t": 687.1929829101563,
+              "r": 470.8166399999999,
+              "b": 664.3329829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              90
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Stage  One:  Name  the  Mechanism"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "chunk_id": 84,
+  "text": "Read  the  Astonishing  Experience  of  New  York  Food Expert  with the  Famous  Eat-and-Redtice  Plan.\nIn  Third-Stage  ads,  however,  this  arrangement  is  completely reversed. By  this  time,  the  basic  claim  has  become  well-known to  almost  all  its  prospects-perhaps  even  too  well-known.  There­ fore,  this  shorthand  can  be  applied  to  the  claim  itself.  What  was before a  five  to  ten  word  headline describing nothing  but the basic  claim-\"I  AM  61  POUNDS  LIGHTER\"-Hintcan  he  com­ municated in a single word in a headline devoted to explaining how  this claim is accomplished. For instance:\n\"FLOATS  FAT  RIGHT OUT  OF  YOUR  BODY!\"",
+  "enriched_text": "\"I  AM  61  POUNDS  LIGHTER .  .  .  NEVER  A  HUNGRY  MINUTE.'\nRead  the  Astonishing  Experience  of  New  York  Food Expert  with the  Famous  Eat-and-Redtice  Plan.\nIn  Third-Stage  ads,  however,  this  arrangement  is  completely reversed. By  this  time,  the  basic  claim  has  become  well-known to  almost  all  its  prospects-perhaps  even  too  well-known.  There­ fore,  this  shorthand  can  be  applied  to  the  claim  itself.  What  was before a  five  to  ten  word  headline describing nothing  but the basic  claim-\"I  AM  61  POUNDS  LIGHTER\"-Hintcan  he  com­ municated in a single word in a headline devoted to explaining how  this claim is accomplished. For instance:\n\"FLOATS  FAT  RIGHT OUT  OF  YOUR  BODY!\"",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/580",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 59,
+            "bbox": {
+              "l": 174.72,
+              "t": 649.0699829101563,
+              "r": 437.3274299999998,
+              "b": 627.5899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              104
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/581",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 59,
+            "bbox": {
+              "l": 150.72,
+              "t": 615.7099829101563,
+              "r": 462.13739999999996,
+              "b": 507.58998291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              523
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/582",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 59,
+            "bbox": {
+              "l": 247.92,
+              "t": 495.70998291015627,
+              "r": 365.7478200000001,
+              "b": 472.3099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              41
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "\"I  AM  61  POUNDS  LIGHTER .  .  .  NEVER  A  HUNGRY  MINUTE.'"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

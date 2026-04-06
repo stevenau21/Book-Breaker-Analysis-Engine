@@ -1,0 +1,437 @@
+{
+  "chunk_id": 110,
+  "text": "two-part  sentences  effectively.  It  is  based  on  the  fact  that any  one  of  these  signal-words  (for  example,  1  if)  sets  up  a question  in  your  reader's  mind. _ That question is  this:  What  will  the  second  part  of  the\nWhich  leads  us  to  the  second  rule for  handling  these\nsentence  be? (If  I  do this, what  will  you  do?)  Therefore, your  reader  can't  make  sense  of  the  first  part  of  your  sentence  till  she  knows  the  second  part.\nTherefore,  she  rushes  throu gh  the  first  part  to  discover the  second.  And  therefore,  you  should  make  that first  part as  short  as  possible, so  the  whole  sentence  becomes  as  simple as  possible.\nYou  have  seen  how  we  did  this  in  the  example  above. We  removed  all  the  detail  we  could  from  the  first  part  of the sentence  -  the If  part of  the  sentence. In this way, we  reduced  this  first,  introductory  part  to  as  short  and  as simple  an  image  as  possible.\nSo  our  two  rules  so  far  are:\nThus,  by  so  doing,  we  got  the  reader  through  that  part of  the  sentence  as  fast  as  possible.  And  therefore  got  him into  the  second  part,  the  payoff  part  of  the  sentence,  soon enough  so  he  wouldn't  forget  the  first.\nDon't  let  one  dependent  image  block  another.  And Keep  the first  part  as  short  as  possible, Now  there's  one  last  rule:\nSo  you  must  make  sure  that  they  have  an  extra  Connector within  them, to  tie  them  in  to  your  overall  sentence flow.\nDependent  sentences  are fairly  self-contained,  They  concentrate  on  relationships  within  the  sentence  itself,  And  therefore are not  too  concerned  with relationships with the sentences  before  and  after  them.\nHere's how we  did  this  in  the  example  above:\nThe  Connector,  still,  ties  the  two-part  sentence  into  the rest  of  your  thought  flow.  Just  as  every  sentence  you  write must  be  tied  into  that  flow.\n'Go  down  the  street.  Turn  the  corner.  Wait  fifteen  minutes.  If  you  still  don't  get  the  go-ahead  signal,  then  come back  here...'\nThese,  then,  are  our  sentence-structure  simplifications: The  normal  sentence  structure. The  expanded  sentence  structure. The  repetition  of key  words  in  the  expanded  sentence  struclure,  And  the  dependent  sentence  structure.\n142 THE  BRILLIANCE  BREAKTHROUGH\nBach  one  of  them  can  be  used  to  make  your  thoughts",
+  "enriched_text": "4. Dependent  Sentence  Structure.\ntwo-part  sentences  effectively.  It  is  based  on  the  fact  that any  one  of  these  signal-words  (for  example,  1  if)  sets  up  a question  in  your  reader's  mind. _ That question is  this:  What  will  the  second  part  of  the\nWhich  leads  us  to  the  second  rule for  handling  these\nsentence  be? (If  I  do this, what  will  you  do?)  Therefore, your  reader  can't  make  sense  of  the  first  part  of  your  sentence  till  she  knows  the  second  part.\nTherefore,  she  rushes  throu gh  the  first  part  to  discover the  second.  And  therefore,  you  should  make  that first  part as  short  as  possible, so  the  whole  sentence  becomes  as  simple as  possible.\nYou  have  seen  how  we  did  this  in  the  example  above. We  removed  all  the  detail  we  could  from  the  first  part  of the sentence  -  the If  part of  the  sentence. In this way, we  reduced  this  first,  introductory  part  to  as  short  and  as simple  an  image  as  possible.\nSo  our  two  rules  so  far  are:\nThus,  by  so  doing,  we  got  the  reader  through  that  part of  the  sentence  as  fast  as  possible.  And  therefore  got  him into  the  second  part,  the  payoff  part  of  the  sentence,  soon enough  so  he  wouldn't  forget  the  first.\nDon't  let  one  dependent  image  block  another.  And Keep  the first  part  as  short  as  possible, Now  there's  one  last  rule:\nSo  you  must  make  sure  that  they  have  an  extra  Connector within  them, to  tie  them  in  to  your  overall  sentence flow.\nDependent  sentences  are fairly  self-contained,  They  concentrate  on  relationships  within  the  sentence  itself,  And  therefore are not  too  concerned  with relationships with the sentences  before  and  after  them.\nHere's how we  did  this  in  the  example  above:\nThe  Connector,  still,  ties  the  two-part  sentence  into  the rest  of  your  thought  flow.  Just  as  every  sentence  you  write must  be  tied  into  that  flow.\n'Go  down  the  street.  Turn  the  corner.  Wait  fifteen  minutes.  If  you  still  don't  get  the  go-ahead  signal,  then  come back  here...'\nThese,  then,  are  our  sentence-structure  simplifications: The  normal  sentence  structure. The  expanded  sentence  structure. The  repetition  of key  words  in  the  expanded  sentence  struclure,  And  the  dependent  sentence  structure.\n142 THE  BRILLIANCE  BREAKTHROUGH\nBach  one  of  them  can  be  used  to  make  your  thoughts",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2049",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 141,
+            "bbox": {
+              "l": 105.84818000000034,
+              "t": 90.11065198312485,
+              "r": 381.1164520000002,
+              "b": 31.015683583125224,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              242
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2050",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 141,
+            "bbox": {
+              "l": 117.37787200000025,
+              "t": 102.73354550312541,
+              "r": 380.6134840000005,
+              "b": 85.26425358312531,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              60
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2053",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 142,
+            "bbox": {
+              "l": 74.94730112000008,
+              "t": 533.588975583125,
+              "r": 351.7622845999999,
+              "b": 490.58460374312506,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              177
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2054",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 142,
+            "bbox": {
+              "l": 72.5269831200001,
+              "t": 493.27740158312497,
+              "r": 351.2888015200001,
+              "b": 439.4358525831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              217
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2055",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 142,
+            "bbox": {
+              "l": 70.10359412000005,
+              "t": 439.335656583125,
+              "r": 349.3506083200001,
+              "b": 368.39036918312513,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              295
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2056",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 142,
+            "bbox": {
+              "l": 78.71401212000015,
+              "t": 317.2554515831249,
+              "r": 208.9902869200001,
+              "b": 300.2455451831248,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              34
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2057",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 142,
+            "bbox": {
+              "l": 67.68212912000013,
+              "t": 370.958620583125,
+              "r": 345.97005152,
+              "b": 312.677546293125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              249
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2058",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 142,
+            "bbox": {
+              "l": 76.77906012000012,
+              "t": 304.0612885831249,
+              "r": 304.71374616,
+              "b": 260.14681146312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              134
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2059",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 142,
+            "bbox": {
+              "l": 62.351132120000145,
+              "t": 208.77111858312497,
+              "r": 340.14387612000013,
+              "b": 174.99234006312474,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              132
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2060",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 142,
+            "bbox": {
+              "l": 63.32134612000016,
+              "t": 262.5141365831249,
+              "r": 341.1243568800002,
+              "b": 205.22013904312502,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              225
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2061",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 142,
+            "bbox": {
+              "l": 69.30772412000012,
+              "t": 182.02100658312486,
+              "r": 295.98911212,
+              "b": 162.274106583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              50
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2062",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 142,
+            "bbox": {
+              "l": 58.95608612000009,
+              "t": 127.43956858312498,
+              "r": 335.79720492000007,
+              "b": 84.24737734312464,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              169
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2063",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 142,
+            "bbox": {
+              "l": 60.410704120000084,
+              "t": 168.98198458312498,
+              "r": 337.28769997000006,
+              "b": 127.16578671312487,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              147
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2064",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 142,
+            "bbox": {
+              "l": 57.014363120000176,
+              "t": 86.37434158312487,
+              "r": 334.29860687,
+              "b": 28.22565958312532,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              246
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2065",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 143,
+            "bbox": {
+              "l": 43.44700000000001,
+              "t": 586.999975583125,
+              "r": 396.48008,
+              "b": 538.188986583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              33
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2066",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 143,
+            "bbox": {
+              "l": 78.505,
+              "t": 528.702113633125,
+              "r": 341.41596676999984,
+              "b": 506.506988583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              60
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "4. Dependent  Sentence  Structure."
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

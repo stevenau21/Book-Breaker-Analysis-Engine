@@ -1,0 +1,99 @@
+{
+  "chunk_id": 213,
+  "text": "One  caution,  however.  Alliteration  works,  where  rhyming doesn't, because  alliteration isn't noticed. So don't pile  it  on  so  much  that  your  reader  looks  only  at  the  first letter  of  each  word  in  your  sentence.  Write nothing  that has  the  same  structure  as  Peter  Piper  picked  a  peck  of pickled peppers.\nBuild  sentences  of  7's.  Build  sentences  of s's.  Build  sentences  of  @'s,  Turn  your  writing  into  a  symphony.\nWhat's  the  cure?  Put  one  or  two  nonalliterative  words in  between  each  alliterative  word.  Keep  it  subtle.",
+  "enriched_text": "Other  Sentence strenetheners\nOne  caution,  however.  Alliteration  works,  where  rhyming doesn't, because  alliteration isn't noticed. So don't pile  it  on  so  much  that  your  reader  looks  only  at  the  first letter  of  each  word  in  your  sentence.  Write nothing  that has  the  same  structure  as  Peter  Piper  picked  a  peck  of pickled peppers.\nBuild  sentences  of  7's.  Build  sentences  of s's.  Build  sentences  of  @'s,  Turn  your  writing  into  a  symphony.\nWhat's  the  cure?  Put  one  or  two  nonalliterative  words in  between  each  alliterative  word.  Keep  it  subtle.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/4103",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 281,
+            "bbox": {
+              "l": 44.72751299999994,
+              "t": 289.56415758312517,
+              "r": 322.3964929999998,
+              "b": 205.11046259312496,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              335
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4104",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 281,
+            "bbox": {
+              "l": 46.62514399999992,
+              "t": 315.9289585831252,
+              "r": 322.39018399999986,
+              "b": 287.37348728312514,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              122
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4105",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 281,
+            "bbox": {
+              "l": 44.25446199999996,
+              "t": 206.94984458312507,
+              "r": 320.4932189999998,
+              "b": 178.75732026312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              119
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Other  Sentence strenetheners"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

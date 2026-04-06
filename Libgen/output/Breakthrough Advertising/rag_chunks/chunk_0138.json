@@ -1,0 +1,99 @@
+{
+  "chunk_id": 138,
+  "text": "- Here  is  a  plug  that  has  not  onlv  ONE  firing  pointbut hundreds of potential firing points!  That actuallv ELIM­ INATES  THAT  DEADLY CARBON-burns  it up-throws it awav-KEEPS ITSELF SPARKLING CLEAN ON EVERY  SINGLE  STROKE!  The  full,  blazing  horsepower that  was  there  when  vour  car  was  brand-new,  is  still  there as  much  as  30.000  miles  later.\n- But  that's  just  the  beginning!  This  plug  actually  gives vou  the  full  firing  power  vou  need  for  everv  driving  con­ dition-smooth, dependable power for city stop-and-go driving-effortless  horsepower  for  the  parkway-blazing  re­ serve  power  for  super  speeds.  .  .  .\n- And  that's  still  just  the  beginning!  Best  of  all.  this  is one  of  the  toughest, strongest, longest-lasting  plugs ever made.  You  could  actuallv  pound  it  against  a  concrete  wall with  a  hammer  without  even  denting  it-and  this  amazing plug  would  still  fire  clean  and  hot  with  30,000  miles!  Yes! These  fantastic  plugs  give  vou  such  consistent,  long-lasting service  that  we  can  afford  to  make  one  of the  most  amaz­ ing  guarantees  vou  have  ever  heard.  .  .  .",
+  "enriched_text": "Picture  the  Black  Side,  Too\n- Here  is  a  plug  that  has  not  onlv  ONE  firing  pointbut hundreds of potential firing points!  That actuallv ELIM­ INATES  THAT  DEADLY CARBON-burns  it up-throws it awav-KEEPS ITSELF SPARKLING CLEAN ON EVERY  SINGLE  STROKE!  The  full,  blazing  horsepower that  was  there  when  vour  car  was  brand-new,  is  still  there as  much  as  30.000  miles  later.\n- But  that's  just  the  beginning!  This  plug  actually  gives vou  the  full  firing  power  vou  need  for  everv  driving  con­ dition-smooth, dependable power for city stop-and-go driving-effortless  horsepower  for  the  parkway-blazing  re­ serve  power  for  super  speeds.  .  .  .\n- And  that's  still  just  the  beginning!  Best  of  all.  this  is one  of  the  toughest, strongest, longest-lasting  plugs ever made.  You  could  actuallv  pound  it  against  a  concrete  wall with  a  hammer  without  even  denting  it-and  this  amazing plug  would  still  fire  clean  and  hot  with  30,000  miles!  Yes! These  fantastic  plugs  give  vou  such  consistent,  long-lasting service  that  we  can  afford  to  make  one  of the  most  amaz­ ing  guarantees  vou  have  ever  heard.  .  .  .",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1014",
+        "parent": {
+          "cref": "#/groups/38"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 107,
+            "bbox": {
+              "l": 170.64,
+              "t": 447.22998291015625,
+              "r": 433.9343100000003,
+              "b": 366.22998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              369
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1015",
+        "parent": {
+          "cref": "#/groups/38"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 107,
+            "bbox": {
+              "l": 170.4,
+              "t": 362.02998291015626,
+              "r": 434.08295999999996,
+              "b": 305.02998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              290
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1016",
+        "parent": {
+          "cref": "#/groups/38"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 107,
+            "bbox": {
+              "l": 170.16,
+              "t": 301.78998291015625,
+              "r": 434.13501,
+              "b": 208.78998291015637,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              515
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Picture  the  Black  Side,  Too"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

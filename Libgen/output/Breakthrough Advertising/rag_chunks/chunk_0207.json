@@ -1,0 +1,255 @@
+{
+  "chunk_id": 207,
+  "text": "By \"making  this  comparison, the copy  relates the intricate, technical  working  of a  television  set  to  something  as  commonplace and  familiar  as  the  running  nose  that  warns  you  of  an  approach­ ing  cold.  Because  of  this  comparison,  some  of  the  mystery  of the set  is  explained  away;  and  the  owner  gains  a  new  feeling  of  con­ fidence  in  dealing  with  it  himself,  as  something  he  understands.\nAnd, at the same time, this comparison distinguishes  be­ tween  the relatively rare major  breakdowns, and  the far  more frequent  minor  maladjustments,  which  he  can  now  treat  himself as  easily  as  he'd  take  a  cold  tablet  to  stop  his  running  nose.\n2.  'By continuously describing  these minor maladjustments as  ' warning  signals\"  and  \"symptoms\"  rather  than  \"breakdowns\" or  \"repairs.\" This makes  them sound  easily  corrected-before real trouble,  which  might  require  technical  skill  and  complicated  tools, can  develop  out  of  them.\n3.  And  finally,  by stating  outright that these minor  adjust­ ments  can  be  corrected  by  \"making  a  few  minor  adjustments,  on the  outside  controls  of  your  set.\"\nTherefore,  \"repairs\"  are  redefined  as  \"adjustments.\"  Troubles on  the  TV  screen  are redefined  as ' warning  signals\"  or  \"symp-\ntoms.\" And \"repair calls\" or \"breakdowns\" are carefully segregated into  the  least-likely-to-occur  5%  of all  possible  TV  troubles.\nTherefore,  with  this  redefinition  in  mind-with  this  reorgan­ ization  of facts  accomplished  by the  copythere  is  no  longer any reason  for  the  average  set  owner  not  to  make  his  oivn  minor  ad­ justments, rather  than  pay  a  repairman  to  make  them  for  him.\nThe  objective  has  been  accomplished.  The  ad  can  now  go on  to  specifically  state  how  much  monev  the  owner  will  save  by making  these  adjustments-and  where  he  can  buv  the  book  that tells  him  how.\nIn  exactly  the  same  way,  whenever  there  is  a  process  which is  difficult.  .  .  whenever  there  is  a  product  which  is  hard  to  use, or  difficult  to  apply-the  copywriters  first  task  is  to  simplify  that application  in  his  prospect's  mind.",
+  "enriched_text": "1. Simplification\nBy \"making  this  comparison, the copy  relates the intricate, technical  working  of a  television  set  to  something  as  commonplace and  familiar  as  the  running  nose  that  warns  you  of  an  approach­ ing  cold.  Because  of  this  comparison,  some  of  the  mystery  of the set  is  explained  away;  and  the  owner  gains  a  new  feeling  of  con­ fidence  in  dealing  with  it  himself,  as  something  he  understands.\nAnd, at the same time, this comparison distinguishes  be­ tween  the relatively rare major  breakdowns, and  the far  more frequent  minor  maladjustments,  which  he  can  now  treat  himself as  easily  as  he'd  take  a  cold  tablet  to  stop  his  running  nose.\n2.  'By continuously describing  these minor maladjustments as  ' warning  signals\"  and  \"symptoms\"  rather  than  \"breakdowns\" or  \"repairs.\" This makes  them sound  easily  corrected-before real trouble,  which  might  require  technical  skill  and  complicated  tools, can  develop  out  of  them.\n3.  And  finally,  by stating  outright that these minor  adjust­ ments  can  be  corrected  by  \"making  a  few  minor  adjustments,  on the  outside  controls  of  your  set.\"\nTherefore,  \"repairs\"  are  redefined  as  \"adjustments.\"  Troubles on  the  TV  screen  are redefined  as ' warning  signals\"  or  \"symp-\ntoms.\" And \"repair calls\" or \"breakdowns\" are carefully segregated into  the  least-likely-to-occur  5%  of all  possible  TV  troubles.\nTherefore,  with  this  redefinition  in  mind-with  this  reorgan­ ization  of facts  accomplished  by the  copythere  is  no  longer any reason  for  the  average  set  owner  not  to  make  his  oivn  minor  ad­ justments, rather  than  pay  a  repairman  to  make  them  for  him.\nThe  objective  has  been  accomplished.  The  ad  can  now  go on  to  specifically  state  how  much  monev  the  owner  will  save  by making  these  adjustments-and  where  he  can  buv  the  book  that tells  him  how.\nIn  exactly  the  same  way,  whenever  there  is  a  process  which is  difficult.  .  .  whenever  there  is  a  product  which  is  hard  to  use, or  difficult  to  apply-the  copywriters  first  task  is  to  simplify  that application  in  his  prospect's  mind.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1595",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 170,
+            "bbox": {
+              "l": 160.56,
+              "t": 474.8299829101563,
+              "r": 472.44294,
+              "b": 395.02998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              437
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1596",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 170,
+            "bbox": {
+              "l": 162.24,
+              "t": 389.8699829101563,
+              "r": 473.54337000000015,
+              "b": 338.3899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              267
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1597",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 170,
+            "bbox": {
+              "l": 163.68,
+              "t": 333.22998291015625,
+              "r": 475.0492799999994,
+              "b": 267.5899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              302
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1598",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 170,
+            "bbox": {
+              "l": 164.88,
+              "t": 261.7099829101562,
+              "r": 475.8023700000004,
+              "b": 222.94998291015634,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              177
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1599",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 170,
+            "bbox": {
+              "l": 165.6,
+              "t": 217.54998291015636,
+              "r": 476.34137999999996,
+              "b": 194.14998291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              138
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1602",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 171,
+            "bbox": {
+              "l": 164.4,
+              "t": 686.2329829101564,
+              "r": 475.96926000000013,
+              "b": 662.6529829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              136
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1603",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 171,
+            "bbox": {
+              "l": 160.56,
+              "t": 657.4329829101563,
+              "r": 474.8528400000002,
+              "b": 606.4929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              284
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1604",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 171,
+            "bbox": {
+              "l": 162.0,
+              "t": 601.2729829101563,
+              "r": 474.44132999999977,
+              "b": 550.3329829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              223
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1605",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 171,
+            "bbox": {
+              "l": 160.8,
+              "t": 544.3929829101563,
+              "r": 472.7105399999997,
+              "b": 494.1729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              268
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "1. Simplification"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

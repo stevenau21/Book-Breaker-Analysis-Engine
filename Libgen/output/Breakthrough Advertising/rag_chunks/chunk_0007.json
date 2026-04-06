@@ -1,0 +1,165 @@
+{
+  "chunk_id": 7,
+  "text": "If you  expect  a  scholarly  tome  on advertising,  stop  here. I  am  a  mail  order  copy writer  who  makes  his  living  by pro­ ducing  results-in  carefully-measured  dollars  of profit-from  the written  word. My income-my standard of living-depends  bluntly and  di­ rectly  upon  my  ability  to  sell.  And  I  have  no  salesmen  to  help me; no  store-reputation  to  help  me: no  point-of-purchase  re­ minders,  no  discounts,  no  friendly  sales  clerks  to  give  mv  prod­ ucts  a  push. I  sell,  or  do  not  sell,  on  the  basis  of one  tool  alone-my  ad Therefore,  I  have  done  a  great  deal  of thinking  and  experiment­ ing  with  these  ads.  And,  since  I  have  had  the  good  fortune  to own  my  own  mail  order  firms  for  the  last  eleven  years,  I  have had  far  greater  freedom  than  most  copy  writers  to  put  mv  ideas to  a  conclusive  test  and  to  see  whether  or  not  they  really  work. I  believe,  as  do  many  other  advertising  men,  that  mail  order\nis  the  greatest  copy  writing  school  in  the  world.  In  mail  order\nfor  reasons  which  I'll  reveal  later  in  this  book,  YOU  learn  tech­ niques  and  approaches  to  copy-especially new-product  and  newslant  copy-that  you  learn  in  no  other  branch  of  this  business.\nSome  of these  techniques  I  have  never  seen  discussed  in  anv other  article  or  book  on  copv writing-and  I  think  I've  read  most of them.  I  have  explained  these  techniques  in  detail  in  the  hope that  they will  prove  as  profitable  to  other  eopv  writers  as  they've been  for  me.\nCan  they  be  used  by  non-mail-order  eopv  writers  as  well? Most  assuredly.  J.  K.  Lasker  once  said  that  mail  order  makes  a copy  writer,  but  his  real  pav-off  comes  when  he  applies  his  mail order techniques  to  general  advertising.  I  think  that  B.B.D.  &  O., Ted  Bates,  Ogilvy,  Young  &  Rubicam  and  a  dozen  other  agencies prove  this  every  day.",
+  "enriched_text": "Creativity  Can  Be  Made  to  Order If  You  Follow  This  Simple  Rule\nIf you  expect  a  scholarly  tome  on advertising,  stop  here. I  am  a  mail  order  copy writer  who  makes  his  living  by pro­ ducing  results-in  carefully-measured  dollars  of profit-from  the written  word. My income-my standard of living-depends  bluntly and  di­ rectly  upon  my  ability  to  sell.  And  I  have  no  salesmen  to  help me; no  store-reputation  to  help  me: no  point-of-purchase  re­ minders,  no  discounts,  no  friendly  sales  clerks  to  give  mv  prod­ ucts  a  push. I  sell,  or  do  not  sell,  on  the  basis  of one  tool  alone-my  ad Therefore,  I  have  done  a  great  deal  of thinking  and  experiment­ ing  with  these  ads.  And,  since  I  have  had  the  good  fortune  to own  my  own  mail  order  firms  for  the  last  eleven  years,  I  have had  far  greater  freedom  than  most  copy  writers  to  put  mv  ideas to  a  conclusive  test  and  to  see  whether  or  not  they  really  work. I  believe,  as  do  many  other  advertising  men,  that  mail  order\nis  the  greatest  copy  writing  school  in  the  world.  In  mail  order\nfor  reasons  which  I'll  reveal  later  in  this  book,  YOU  learn  tech­ niques  and  approaches  to  copy-especially new-product  and  newslant  copy-that  you  learn  in  no  other  branch  of  this  business.\nSome  of these  techniques  I  have  never  seen  discussed  in  anv other  article  or  book  on  copv writing-and  I  think  I've  read  most of them.  I  have  explained  these  techniques  in  detail  in  the  hope that  they will  prove  as  profitable  to  other  eopv  writers  as  they've been  for  me.\nCan  they  be  used  by  non-mail-order  eopv  writers  as  well? Most  assuredly.  J.  K.  Lasker  once  said  that  mail  order  makes  a copy  writer,  but  his  real  pav-off  comes  when  he  applies  his  mail order techniques  to  general  advertising.  I  think  that  B.B.D.  &  O., Ted  Bates,  Ogilvy,  Young  &  Rubicam  and  a  dozen  other  agencies prove  this  every  day.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/52",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 9,
+            "bbox": {
+              "l": 306.72,
+              "t": 425.83298291015626,
+              "r": 467.42076,
+              "b": 415.9329829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              38
+            ]
+          },
+          {
+            "page_no": 9,
+            "bbox": {
+              "l": 150.96,
+              "t": 415.27298291015626,
+              "r": 466.7191499999997,
+              "b": 184.09298291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              39,
+              1023
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/53",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 9,
+            "bbox": {
+              "l": 150.24,
+              "t": 179.59298291015625,
+              "r": 459.8545800000004,
+              "b": 169.69298291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              74
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/56",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 10,
+            "bbox": {
+              "l": 124.32,
+              "t": 672.5529829101563,
+              "r": 433.38512999999983,
+              "b": 634.3329829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              215
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/57",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 10,
+            "bbox": {
+              "l": 124.08,
+              "t": 629.8329829101564,
+              "r": 436.2724200000002,
+              "b": 563.2929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              311
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/58",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 10,
+            "bbox": {
+              "l": 123.84,
+              "t": 559.0329829101563,
+              "r": 436.3695899999997,
+              "b": 478.3329829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              388
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Creativity  Can  Be  Made  to  Order If  You  Follow  This  Simple  Rule"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,593 @@
+{
+  "chunk_id": 96,
+  "text": "Of  course,  we the first  place.  The  whole goal of  this  book is to get  you  to write  simple,  understandable  sentences  from  the  very  start.\n2. Connecting  these  new sentence-units together  with all the Connecting  Words,  and  all  the  reinforcing  Picture  Words,  they need.\ndon't  want  to  write  overloaded  sentences  in\nBut  there  is always  a  tendency,  in  all  of  us, to try  to  crowd too  mutch  into  our  sentences.  We  do  it  without  noticing  it.\nthink  we should  pause  now, and examine that  'Overload Point,'  so  we can  help  to  avoid  it  in  the future.\nAnd  we  do  it  at  one  point  in  our  sentences  especially.  And\nAs  you  have  seen  in  the  example  above,  there  is  a  tendency\nWe  overload  a  Picture  Word  when  we  try  to  make  it  part  of  two\n+n  all  of  us  to  overload  certain  Picture  Words.  The  rule  for  detecting  this  overloading  is  simple:\nword-pictures  at  once.\n'They  all  stood  fascinated  forming  a  wall  around  the  bucket where  the  drops  of  water  were  producing\nJust  look  at  the  original  sentence  again:\nripples that  would move  from  the  center  to  the  edge  one after  another.'\nLet's  see  how  each  one  of  them,  in  its  turn, causes  this  feeling  of  breathlessness:\nHere  I  have  italicized  the  two  overloaded  Picture  Words  for you. Can  you  detect  the  feeling  of  'breathlessness'  they give the  sentence?  A  feeling  of  somehow  running  too  far  without stopping, and exhausting  both your own  breath  and  your listener's  mind?\nThe  first  of  them, bucket, is  used  here as part  of  two word: pictures: Forming  a  wall around  the  bucket... and (the bucket)\n'\nwhere  the  drops  of  water  were  producing  ripples.\nAnd  so, we've  stopped  the  sentence  at  the  end  of  the  first word-picture.  And  then  repeated  In  the  bucket  to  start  our  new thought.\nBut  it  can't  do  both  of  these  jobs  at  once.  The  shift  from  one word-picture  to  another  is  just  too  fast,  and  too  poorly  marked out by  Connectors  for the reader  to be comfortable  with it. Thus,  the  breathlessness.\nAnd  so  we  have:\n'But ripples is the second overloaded  Picture  Word. In the original  version,  it  is  used  as  part  of  these  two  word-pictures: Where  the  drops  of water  were  producing  ripples...  and  (ripples) that  would  move from  the  center  to  the  edge  one  after  another.  And therefore,  our  second  point  of  misunderstanding  occurs.",
+  "enriched_text": "And\nOf  course,  we the first  place.  The  whole goal of  this  book is to get  you  to write  simple,  understandable  sentences  from  the  very  start.\n2. Connecting  these  new sentence-units together  with all the Connecting  Words,  and  all  the  reinforcing  Picture  Words,  they need.\ndon't  want  to  write  overloaded  sentences  in\nBut  there  is always  a  tendency,  in  all  of  us, to try  to  crowd too  mutch  into  our  sentences.  We  do  it  without  noticing  it.\nthink  we should  pause  now, and examine that  'Overload Point,'  so  we can  help  to  avoid  it  in  the future.\nAnd  we  do  it  at  one  point  in  our  sentences  especially.  And\nAs  you  have  seen  in  the  example  above,  there  is  a  tendency\nWe  overload  a  Picture  Word  when  we  try  to  make  it  part  of  two\n+n  all  of  us  to  overload  certain  Picture  Words.  The  rule  for  detecting  this  overloading  is  simple:\nword-pictures  at  once.\n'They  all  stood  fascinated  forming  a  wall  around  the  bucket where  the  drops  of  water  were  producing\nJust  look  at  the  original  sentence  again:\nripples that  would move  from  the  center  to  the  edge  one after  another.'\nLet's  see  how  each  one  of  them,  in  its  turn, causes  this  feeling  of  breathlessness:\nHere  I  have  italicized  the  two  overloaded  Picture  Words  for you. Can  you  detect  the  feeling  of  'breathlessness'  they give the  sentence?  A  feeling  of  somehow  running  too  far  without stopping, and exhausting  both your own  breath  and  your listener's  mind?\nThe  first  of  them, bucket, is  used  here as part  of  two word: pictures: Forming  a  wall around  the  bucket... and (the bucket)\n'\nwhere  the  drops  of  water  were  producing  ripples.\nAnd  so, we've  stopped  the  sentence  at  the  end  of  the  first word-picture.  And  then  repeated  In  the  bucket  to  start  our  new thought.\nBut  it  can't  do  both  of  these  jobs  at  once.  The  shift  from  one word-picture  to  another  is  just  too  fast,  and  too  poorly  marked out by  Connectors  for the reader  to be comfortable  with it. Thus,  the  breathlessness.\nAnd  so  we  have:\n'But ripples is the second overloaded  Picture  Word. In the original  version,  it  is  used  as  part  of  these  two  word-pictures: Where  the  drops  of water  were  producing  ripples...  and  (ripples) that  would  move from  the  center  to  the  edge  one  after  another.  And therefore,  our  second  point  of  misunderstanding  occurs.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1798",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 55.62521700000044,
+              "t": 375.69842962312504,
+              "r": 354.4381900000005,
+              "b": 333.388284583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              151
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1799",
+        "parent": {
+          "cref": "#/groups/263"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 66.87570900000036,
+              "t": 422.6710389031251,
+              "r": 353.9383750000004,
+              "b": 374.697218583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              139
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1800",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 139.65087100000045,
+              "t": 380.917501973125,
+              "r": 354.4331440000005,
+              "b": 362.721629583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              49
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1801",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 56.38609600000061,
+              "t": 341.518772323125,
+              "r": 354.9293140000005,
+              "b": 306.73709558312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              141
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1802",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 57.32802900000061,
+              "t": 300.532667783125,
+              "r": 355.4240680000004,
+              "b": 265.679889583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              115
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1803",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 68.63583200000059,
+              "t": 312.50980842312504,
+              "r": 355.4321850000006,
+              "b": 293.29674558312513,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              69
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1804",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 70.09369900000065,
+              "t": 272.7863993431251,
+              "r": 356.3974870000009,
+              "b": 252.48169158312493,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              69
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1805",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 71.55454400000063,
+              "t": 231.71541022312493,
+              "r": 356.89868600000057,
+              "b": 211.184318583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              74
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1806",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 58.3054900000007,
+              "t": 260.10327838312486,
+              "r": 355.9273580000006,
+              "b": 224.62375958312492,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              114
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1807",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 59.31788000000059,
+              "t": 212.65462962312506,
+              "r": 161.22516100000064,
+              "b": 197.63436758312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              24
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1808",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 60.02439400000052,
+              "t": 192.60809771312506,
+              "r": 357.87848300000053,
+              "b": 157.154665583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              114
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1809",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 71.32562200000062,
+              "t": 202.1845510231252,
+              "r": 263.99149200000056,
+              "b": 184.773492583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              47
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1810",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 61.01972300000055,
+              "t": 178.93173290312512,
+              "r": 357.88287800000046,
+              "b": 143.47116658312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              80
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1811",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 62.98144500000057,
+              "t": 82.53544284312432,
+              "r": 358.8847140000005,
+              "b": 48.63031458312457,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              96
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1812",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 60.79072100000057,
+              "t": 152.0353913431248,
+              "r": 358.87363900000065,
+              "b": 75.76294958312474,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              282
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1813",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 63.44690300000063,
+              "t": 57.80141158312415,
+              "r": 359.8862510000008,
+              "b": 21.018440583124402,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              134
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1814",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 54.51299600000059,
+              "t": 209.523902583125,
+              "r": 55.5813440000006,
+              "b": 197.49102258312496,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1817",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 128,
+            "bbox": {
+              "l": 21.439839120000006,
+              "t": 533.1599755831251,
+              "r": 240.25471511999996,
+              "b": 518.305412223125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              55
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1818",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 128,
+            "bbox": {
+              "l": 20.012870120000017,
+              "t": 465.5154495831249,
+              "r": 319.48663512,
+              "b": 423.42535634312486,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              150
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1819",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 128,
+            "bbox": {
+              "l": 20.488015120000014,
+              "t": 519.520972583125,
+              "r": 320.4382931199998,
+              "b": 464.4734746631247,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              241
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1820",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 128,
+            "bbox": {
+              "l": 30.096972120000025,
+              "t": 423.2707145831249,
+              "r": 109.95519412000004,
+              "b": 409.9428787431249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              18
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1821",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 128,
+            "bbox": {
+              "l": 17.63402212000002,
+              "t": 369.02580658312485,
+              "r": 316.62019312,
+              "b": 299.11878366312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              348
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "And"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "chunk_id": 144,
+  "text": "First of  all, this Self-Propelled Fish Lure  frees  vou forever from the filthy task of  digging for  worms and crawlers,  catching  frogs,  or  paying  500  to  $1  for  a  bucket of minnows  that  die  on  you  before  vou  can  even  get  them in  the  boat!  It  frees  you  forever  from  paving  $3,  84  or  even 85  for  a  fancy,  \"dead-as-a-duck\"  lure  that  onlv  works  when\nvou  tow  it-that  could  never  actually  swim  under  its  own vou! power  behind v It  frees  vou  forever  from  long,  torturous  hours  of  care­ ful  work,  tving  your  own  flies  and  lures,  because  you  just couldn't  buy  anything,  anywhere,  that  would  reach  out  beond  vour  farthest  casts,  and  pull  in  the  fish  for  you!\ns It  means  that  tomorrow .  .  . you  can  go  out  in  fresh  or jalt  water .  .  .  and  haul  in  the -eye-poppers  with  a  lure  that actuallv  drives  them  into  a  frenzy  with  its  crippled  min­ now  action  and  its  dying  bee  sound!  It  means  that  you  can weigh down vour boat with bigmouthed bass,  small mouthed bass,  cat-fish,  dog-fish  .  .  . wherever  you  drop  a  line!\nIt  means  that  you  can  fish  better-novice  or  p r o sound  asleep  at  the  bottom  of  your  boat-than  most  fish­ ermen  sweating  and  casting  till  their  arms  ache  with  ordi­ nary,  \"dead-as-a-duck\"  lures!\nAnd  it  means  that  you'll  have  the  time  of your  lifenot  only  amazing  your  friends and  family  with  the  hauls vou  drag  home  behind  you-but  just  watching  your  fish­ erman  friends'  faces,  the  first  time  they  see  this  incredible SELF-PROPELLED  FISH  LURE  in  action!  Their  eves will  almost  pop  out  of their  heads!.  .  .  .",
+  "enriched_text": "ALL  IN  ONE!\nFirst of  all, this Self-Propelled Fish Lure  frees  vou forever from the filthy task of  digging for  worms and crawlers,  catching  frogs,  or  paying  500  to  $1  for  a  bucket of minnows  that  die  on  you  before  vou  can  even  get  them in  the  boat!  It  frees  you  forever  from  paving  $3,  84  or  even 85  for  a  fancy,  \"dead-as-a-duck\"  lure  that  onlv  works  when\nvou  tow  it-that  could  never  actually  swim  under  its  own vou! power  behind v It  frees  vou  forever  from  long,  torturous  hours  of  care­ ful  work,  tving  your  own  flies  and  lures,  because  you  just couldn't  buy  anything,  anywhere,  that  would  reach  out  beond  vour  farthest  casts,  and  pull  in  the  fish  for  you!\ns It  means  that  tomorrow .  .  . you  can  go  out  in  fresh  or jalt  water .  .  .  and  haul  in  the -eye-poppers  with  a  lure  that actuallv  drives  them  into  a  frenzy  with  its  crippled  min­ now  action  and  its  dying  bee  sound!  It  means  that  you  can weigh down vour boat with bigmouthed bass,  small mouthed bass,  cat-fish,  dog-fish  .  .  . wherever  you  drop  a  line!\nIt  means  that  you  can  fish  better-novice  or  p r o sound  asleep  at  the  bottom  of  your  boat-than  most  fish­ ermen  sweating  and  casting  till  their  arms  ache  with  ordi­ nary,  \"dead-as-a-duck\"  lures!\nAnd  it  means  that  you'll  have  the  time  of your  lifenot  only  amazing  your  friends and  family  with  the  hauls vou  drag  home  behind  you-but  just  watching  your  fish­ erman  friends'  faces,  the  first  time  they  see  this  incredible SELF-PROPELLED  FISH  LURE  in  action!  Their  eves will  almost  pop  out  of their  heads!.  .  .  .",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1062",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 112,
+            "bbox": {
+              "l": 185.52,
+              "t": 251.6299829101563,
+              "r": 449.08556999999985,
+              "b": 182.6299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              388
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1065",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 113,
+            "bbox": {
+              "l": 166.08,
+              "t": 685.3099829101564,
+              "r": 429.00815999999975,
+              "b": 659.9899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              83
+            ]
+          },
+          {
+            "page_no": 113,
+            "bbox": {
+              "l": 166.8,
+              "t": 659.8699829101563,
+              "r": 429.89448000000016,
+              "b": 610.0699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              84,
+              349
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1066",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 113,
+            "bbox": {
+              "l": 167.52,
+              "t": 611.8699829101563,
+              "r": 431.08175999999986,
+              "b": 542.8699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              402
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1067",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 113,
+            "bbox": {
+              "l": 168.48,
+              "t": 539.6299829101563,
+              "r": 429.50201999999996,
+              "b": 494.6299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              222
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1068",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 113,
+            "bbox": {
+              "l": 168.96,
+              "t": 491.3899829101563,
+              "r": 432.66303000000033,
+              "b": 422.3899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              360
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "ALL  IN  ONE!"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

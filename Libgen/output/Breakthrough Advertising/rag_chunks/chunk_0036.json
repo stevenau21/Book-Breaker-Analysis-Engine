@@ -1,0 +1,47 @@
+{
+  "chunk_id": 36,
+  "text": "The  answer  to  question  1  gives  von  the  nation-wide  force that  creates  your  market.  The  answer  to  questions  2  and  3  gives you  the  location  of that  market  in  relation  to  vour  product.  Your strategy  for  exploiting  or  overcoming  the  answers  to  these  last two  questions  will  give  you  the  content  of  vour  headline.  Let's first  re-define  the  job  we  are  going  to  ask  our  headline  to  do, and  then  see  how  each  of these  last  two  questions  tells  us  what that  headline  should-and  should  not-saw",
+  "enriched_text": "How  to  Channel  Mass  Desire Onto  Your  Particular  Product\nThe  answer  to  question  1  gives  von  the  nation-wide  force that  creates  your  market.  The  answer  to  questions  2  and  3  gives you  the  location  of that  market  in  relation  to  vour  product.  Your strategy  for  exploiting  or  overcoming  the  answers  to  these  last two  questions  will  give  you  the  content  of  vour  headline.  Let's first  re-define  the  job  we  are  going  to  ask  our  headline  to  do, and  then  see  how  each  of these  last  two  questions  tells  us  what that  headline  should-and  should  not-saw",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/263",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 30,
+            "bbox": {
+              "l": 218.16,
+              "t": 520.1529829101563,
+              "r": 530.3191800000002,
+              "b": 412.8129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              558
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How  to  Channel  Mass  Desire Onto  Your  Particular  Product"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

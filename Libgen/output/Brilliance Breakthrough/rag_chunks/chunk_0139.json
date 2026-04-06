@@ -1,0 +1,491 @@
+{
+  "chunk_id": 139,
+  "text": "Now  let's  see  how  they're  used. Let's start  with both.  And see  how  we  insert  it  within  a  sentence  to  signal  our  reader,  in advance,  that  we  are  going  to  extend  that  sentence  by  an  image  or  two.\nHere's  a  typical  example:\n'lam  both  offended  at  the  bluntness  of  your  offer,  and  vastly intrigued  by  the  scope  of  its  imagination.'\nHere,  both  signals  your  reader,  when  he  is  only  three  words into the sentence, that  this sentence  will have two  images within  it.\nThus,  your  reader  expects  these  two  images.  She  is  prepared for  them.  And  she  reads  the  first  image  with  the  thought  in mind  that  the  second  one  will  follow  it  immediately,  to  complete  the  sentence-idea.\n7. Sobothisyour first  Connector usedasasentence-length- ener.  Now  you  use  it.  Write  your  both  sentence  here:\nNot  only  is  used  the  same  way.  Here  is  an  example:\n'I  wish,  not  only  to  follow  you  as  my  leader  for  the  rest of  my  life, but, if  necessary,  to  give  that  life  in  the  service of  your  cause.'\nAgain,  a  Connector-signalis used  here,  to  tell  yourreader that  the  first  image  in  this  sentence  will  express  only  part of  the  total  thought.\nThus,  again,  yourreader is  prepared for the  double  image tofollow.  And  heis  comfortable when  he  encounters them.\n8. So  write  your  not  only  sentence  here:\nOnce  is  also  used  the  sarne  way.  For  example:\n9. Again, a  forward-signal. One  that  will  be of  value to you.  So  put  it  to  work  here,  in  your  own  once  sentence:\n'Now,  once  you  understand  that  this  girl  is  desperately in  need  of  love,  you  can  then  see  quite  clearly  why  she continues  to  take  such  abuse  from  Arthur.'\nNotice  that  all  of  these  forward-signaling  Connectors are  first  cousins  of the  dependent  Connectors  we  discussed in  Chapter  6.  They  dothesamekindofjobaswhen  .  ..  if... until...  ete.\nThe  use  of  them  therefore  gives  you  the  opportunity  to construct  understandable  two-part  sentences. (Or sentences  with  several  parts.)\nThey  do  this  by  signaling  your  reader  in  advance  that extra  images  are  coming.  And  they  also help  arrange  these images  in  logical  order,  so  that  they won't  block  each  other when  you  do  combine  them.",
+  "enriched_text": "Like  this:\nNow  let's  see  how  they're  used. Let's start  with both.  And see  how  we  insert  it  within  a  sentence  to  signal  our  reader,  in advance,  that  we  are  going  to  extend  that  sentence  by  an  image  or  two.\nHere's  a  typical  example:\n'lam  both  offended  at  the  bluntness  of  your  offer,  and  vastly intrigued  by  the  scope  of  its  imagination.'\nHere,  both  signals  your  reader,  when  he  is  only  three  words into the sentence, that  this sentence  will have two  images within  it.\nThus,  your  reader  expects  these  two  images.  She  is  prepared for  them.  And  she  reads  the  first  image  with  the  thought  in mind  that  the  second  one  will  follow  it  immediately,  to  complete  the  sentence-idea.\n7. Sobothisyour first  Connector usedasasentence-length- ener.  Now  you  use  it.  Write  your  both  sentence  here:\nNot  only  is  used  the  same  way.  Here  is  an  example:\n'I  wish,  not  only  to  follow  you  as  my  leader  for  the  rest of  my  life, but, if  necessary,  to  give  that  life  in  the  service of  your  cause.'\nAgain,  a  Connector-signalis used  here,  to  tell  yourreader that  the  first  image  in  this  sentence  will  express  only  part of  the  total  thought.\nThus,  again,  yourreader is  prepared for the  double  image tofollow.  And  heis  comfortable when  he  encounters them.\n8. So  write  your  not  only  sentence  here:\nOnce  is  also  used  the  sarne  way.  For  example:\n9. Again, a  forward-signal. One  that  will  be of  value to you.  So  put  it  to  work  here,  in  your  own  once  sentence:\n'Now,  once  you  understand  that  this  girl  is  desperately in  need  of  love,  you  can  then  see  quite  clearly  why  she continues  to  take  such  abuse  from  Arthur.'\nNotice  that  all  of  these  forward-signaling  Connectors are  first  cousins  of the  dependent  Connectors  we  discussed in  Chapter  6.  They  dothesamekindofjobaswhen  .  ..  if... until...  ete.\nThe  use  of  them  therefore  gives  you  the  opportunity  to construct  understandable  two-part  sentences. (Or sentences  with  several  parts.)\nThey  do  this  by  signaling  your  reader  in  advance  that extra  images  are  coming.  And  they  also help  arrange  these images  in  logical  order,  so  that  they won't  block  each  other when  you  do  combine  them.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2596",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 176,
+            "bbox": {
+              "l": 56.57496112000025,
+              "t": 271.1159895831251,
+              "r": 372.4619171200003,
+              "b": 215.32561758312517,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              225
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2597",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 176,
+            "bbox": {
+              "l": 68.56815512000026,
+              "t": 214.4727755831251,
+              "r": 196.51446312000027,
+              "b": 201.3299355231252,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              28
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2598",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 176,
+            "bbox": {
+              "l": 56.07447312000024,
+              "t": 199.5517735831251,
+              "r": 372.9070291200002,
+              "b": 172.6091667031249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              121
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2599",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 176,
+            "bbox": {
+              "l": 68.06866912000025,
+              "t": 172.2306055831251,
+              "r": 371.9395051200004,
+              "b": 158.594915903125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              69
+            ]
+          },
+          {
+            "page_no": 176,
+            "bbox": {
+              "l": 55.57446312000027,
+              "t": 156.83552158312511,
+              "r": 371.9260951200003,
+              "b": 130.91132206312506,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              70,
+              143
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2600",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 176,
+            "bbox": {
+              "l": 55.56030312000032,
+              "t": 129.98643958312505,
+              "r": 371.9140491200002,
+              "b": 101.96474776312493,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              139
+            ]
+          },
+          {
+            "page_no": 176,
+            "bbox": {
+              "l": 55.06865712000038,
+              "t": 101.67230958312496,
+              "r": 371.4214791200004,
+              "b": 74.47002668312507,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              140,
+              235
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2601",
+        "parent": {
+          "cref": "#/groups/326"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 176,
+            "bbox": {
+              "l": 68.02089512000036,
+              "t": 73.34330558312479,
+              "r": 370.9290631200007,
+              "b": 45.3228217031251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              118
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2604",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 177,
+            "bbox": {
+              "l": 89.039922,
+              "t": 549.519975583125,
+              "r": 349.52358,
+              "b": 534.944542103125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              60
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2605",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 177,
+            "bbox": {
+              "l": 76.78183999999997,
+              "t": 535.840073583125,
+              "r": 366.31805399999996,
+              "b": 494.74454310312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              161
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2606",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 177,
+            "bbox": {
+              "l": 75.80137000000006,
+              "t": 494.319453583125,
+              "r": 365.81901000000016,
+              "b": 452.283739103125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              159
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2607",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 177,
+            "bbox": {
+              "l": 75.30843200000008,
+              "t": 451.59791758312497,
+              "r": 364.83817000000005,
+              "b": 422.4305237431249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              122
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2608",
+        "parent": {
+          "cref": "#/groups/327"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 177,
+            "bbox": {
+              "l": 63.30163000000009,
+              "t": 423.28785558312495,
+              "r": 275.06530000000015,
+              "b": 408.766733463125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              46
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2609",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 177,
+            "bbox": {
+              "l": 87.59989600000002,
+              "t": 366.879975583125,
+              "r": 317.8715200000001,
+              "b": 352.02563542312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              53
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2610",
+        "parent": {
+          "cref": "#/groups/328"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 177,
+            "bbox": {
+              "l": 62.418096000000006,
+              "t": 310.22779158312505,
+              "r": 363.9737499999999,
+              "b": 280.87852598312514,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              128
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2611",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 177,
+            "bbox": {
+              "l": 74.40837600000005,
+              "t": 352.718951583125,
+              "r": 364.9169920000003,
+              "b": 309.9374527031249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              179
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2612",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 177,
+            "bbox": {
+              "l": 73.43218399999995,
+              "t": 238.95997558312501,
+              "r": 363.47370000000006,
+              "b": 183.38664318312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              202
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2613",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 177,
+            "bbox": {
+              "l": 72.46236800000003,
+              "t": 182.55704758312498,
+              "r": 362.98169999999993,
+              "b": 140.34818326312507,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              149
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2614",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 177,
+            "bbox": {
+              "l": 71.488944,
+              "t": 140.075255583125,
+              "r": 362.48973600000016,
+              "b": 83.45368790312489,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              228
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Like  this:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "chunk_id": 161,
+  "text": "These are the status roles . . . class roles . . . position roles that are  created  by  every  society  on  earth,  and  offered  to  the  men and  women  who  can  earn  them.  In  a  civilization  as  complex  as ours,  there  are  literally  hundreds  of  them-usually  expressed  bv nouns,  with  the  nouns  serving  as  titles.\nFor  example,  for  men,  there  are-\"Executive\" .  .  . \"Home Owner\" . . . \"$20,000-a-year-Man\" . . . \"Five  Handicap\" . . . \"ManOn-His-Way-Up\" . . . \"Block Chairman\" . . . and dozens more, em­ bracing  every  activity  of  our  lives.\nFor women, the primary achievement role to be won is \"Wife,\" and from then on-\"Fashion Setter\" . . . \"Career Woman\" . . . \"Good Mother\" . . . \"Civic  Leader\" . . . \"Power-Behind-the-Throne\" . . . \"Patron  of  the  Arts\" .  .  . and  on,  and  on.\nThe  list,  for  both  men  and  women,  is  endless.  Each  of these roles  is  an  achievement  to  be  won,  and  held, and -most  of all -displayed.\nHere  display  is  vital-because  none  of  these  achievements is  obvious.  Quite  the  opposite,  they  are  immaterial  and  invisi­ ble-mere  titles,  roles,  bundles  of privilege.  They  do  exist-thev are  real-and  once  they  are  gained,  thev  have  great  potential  to alter  our  lives. But  that  potential must  first  be  translated  into physical  symbols  of  success,  for  everyone  around  us  to  see.\nAnd  the  easiest  and  most  universally  acknowledged  symbols of success  in  America  today  are  the  products  we  can  buy. Prod­ ucts  that  are  purchased -not  by any  stretch of  the  imagination for  their  physical function  alone -but for  the  definition they give us  as  their possessors.  In  America  today  we  are  known -not  only by  the  company  we  keep -but  by  the  products  we  own.\nThe  most  obvious  example  is  the  newly-wed  woman.  Her first  act  in  her  new  role  as  \"Wife\"  is  to  receive  a  physical  gift,\nwhich  has  absolutely  no  function  other  than  to  define  her-the wedding ring in which  she is  married.  Weeks  before  this,  she  has literally  been  shedding  closets-full  of  clothes-clothes  that  still fitted  her  physically,  but  not  socially-in  order  to  replace  them with  a  new  material  personality,  her  trousseau.",
+  "enriched_text": "2.  Achievement  Roles\nThese are the status roles . . . class roles . . . position roles that are  created  by  every  society  on  earth,  and  offered  to  the  men and  women  who  can  earn  them.  In  a  civilization  as  complex  as ours,  there  are  literally  hundreds  of  them-usually  expressed  bv nouns,  with  the  nouns  serving  as  titles.\nFor  example,  for  men,  there  are-\"Executive\" .  .  . \"Home Owner\" . . . \"$20,000-a-year-Man\" . . . \"Five  Handicap\" . . . \"ManOn-His-Way-Up\" . . . \"Block Chairman\" . . . and dozens more, em­ bracing  every  activity  of  our  lives.\nFor women, the primary achievement role to be won is \"Wife,\" and from then on-\"Fashion Setter\" . . . \"Career Woman\" . . . \"Good Mother\" . . . \"Civic  Leader\" . . . \"Power-Behind-the-Throne\" . . . \"Patron  of  the  Arts\" .  .  . and  on,  and  on.\nThe  list,  for  both  men  and  women,  is  endless.  Each  of these roles  is  an  achievement  to  be  won,  and  held, and -most  of all -displayed.\nHere  display  is  vital-because  none  of  these  achievements is  obvious.  Quite  the  opposite,  they  are  immaterial  and  invisi­ ble-mere  titles,  roles,  bundles  of privilege.  They  do  exist-thev are  real-and  once  they  are  gained,  thev  have  great  potential  to alter  our  lives. But  that  potential must  first  be  translated  into physical  symbols  of  success,  for  everyone  around  us  to  see.\nAnd  the  easiest  and  most  universally  acknowledged  symbols of success  in  America  today  are  the  products  we  can  buy. Prod­ ucts  that  are  purchased -not  by any  stretch of  the  imagination for  their  physical function  alone -but for  the  definition they give us  as  their possessors.  In  America  today  we  are  known -not  only by  the  company  we  keep -but  by  the  products  we  own.\nThe  most  obvious  example  is  the  newly-wed  woman.  Her first  act  in  her  new  role  as  \"Wife\"  is  to  receive  a  physical  gift,\nwhich  has  absolutely  no  function  other  than  to  define  her-the wedding ring in which  she is  married.  Weeks  before  this,  she  has literally  been  shedding  closets-full  of  clothes-clothes  that  still fitted  her  physically,  but  not  socially-in  order  to  replace  them with  a  new  material  personality,  her  trousseau.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1191",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 158.64,
+              "t": 614.4729829101564,
+              "r": 470.5919699999997,
+              "b": 547.9329829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              334
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1192",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 158.4,
+              "t": 543.6729829101563,
+              "r": 470.07819000000063,
+              "b": 491.2929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              236
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1193",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 158.4,
+              "t": 487.03298291015625,
+              "r": 470.46089999999987,
+              "b": 434.6529829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              246
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1194",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 157.68,
+              "t": 430.39298291015626,
+              "r": 469.66646999999995,
+              "b": 392.1729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              152
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1195",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 157.68,
+              "t": 387.6729829101563,
+              "r": 469.6313999999997,
+              "b": 306.97298291015636,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              425
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1196",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 155.28,
+              "t": 302.71298291015626,
+              "r": 469.1801399999999,
+              "b": 222.01298291015632,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              413
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1197",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 127,
+            "bbox": {
+              "l": 157.44,
+              "t": 217.75298291015633,
+              "r": 468.73379999999946,
+              "b": 193.69298291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              140
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1199",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 128,
+            "bbox": {
+              "l": 162.72,
+              "t": 681.9129829101563,
+              "r": 475.1147699999996,
+              "b": 615.3729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              344
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "2.  Achievement  Roles"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "chunk_id": 170,
+  "text": "Let's  start  with  piston  rings,  and  assume  that  a  new  tvpe  of piston  ring  has  just  been  developed,  that  lasts  longer  and  there­ fore  saves  oil  and  gas.  Our  body  copy,  of  course,  develops  this saving  theme.  We  have  exploited  the  functional  advantages  of the  product  as  far  as  possible. We  are  now  ready  to  reinforce these benefits by expanding  the  product's social  and  character appeals.\nWe start  by  taking  inventory.  We  have  a  prodiret-piston rings. It  has  only  a  few primary  images -mechanical,  precisionmade,  unseen.  Nothing  exciting  here.  It  also  has  a primary  sit­ uation -replacement,  and  always  by  a  mechanic,  and  usually  onlv when  there's  trouble.\nThese  primary  images  are  either  neutral  or  negative. But they're  all we  have  to work with.  They,  and they alone,  must form the  foundation,  must  set  the  direction,  for  every  other  appeal  we bring  into  the  over-all  image  we  are  constructing.\nSo  we  know  that  we  must  deal  with  the  act  of replacement, and  that  the  replacement  must  be  done  by  a  mechanic.  These are  our  limitationsbut once  we  observe  them,  we  turn  them  into the starting point  for the true emotional message ice want  to broadcast  through our  ad. We  take  each of  these  primary ele­ ments, and  glamorize, dramatize  and  emotionalize them  to the brink.\nThe  car  itself-what  kind  of car  shall  it  be?  Certainly  not  a beat-up  family  sedan.  Why  not  a  Mercedes  SL-300-a  $12,000 sports  car  with  its  distinctive  grill-work  sides,  and  all  the  emo­ tional  extras  of  power, speed,  skill-in-handling,  plus  sophistica­ tion,  success  and  downright  excitement.\nNow the garage-what should it look like? A sports-car shop, of  course. Neat,  clean,  precise.  With  high-power  equipment gleaming  chrome  and  steel-hanging  on  the  walls,  ready  on  the shelves,  being installed on  other sports  models  in  the  background.\nThe  mechanic  is  not young,  not  old,  simply mature. Rugged,\nknowledgeable,  precise.  He's  sure  of  what  he's  doing-there  isn't a  wasted  motion  or  a  wasted  tool  anywhere  about  him.",
+  "enriched_text": "How  to  Build  New  Images  Into  Your  Product\nLet's  start  with  piston  rings,  and  assume  that  a  new  tvpe  of piston  ring  has  just  been  developed,  that  lasts  longer  and  there­ fore  saves  oil  and  gas.  Our  body  copy,  of  course,  develops  this saving  theme.  We  have  exploited  the  functional  advantages  of the  product  as  far  as  possible. We  are  now  ready  to  reinforce these benefits by expanding  the  product's social  and  character appeals.\nWe start  by  taking  inventory.  We  have  a  prodiret-piston rings. It  has  only  a  few primary  images -mechanical,  precisionmade,  unseen.  Nothing  exciting  here.  It  also  has  a primary  sit­ uation -replacement,  and  always  by  a  mechanic,  and  usually  onlv when  there's  trouble.\nThese  primary  images  are  either  neutral  or  negative. But they're  all we  have  to work with.  They,  and they alone,  must form the  foundation,  must  set  the  direction,  for  every  other  appeal  we bring  into  the  over-all  image  we  are  constructing.\nSo  we  know  that  we  must  deal  with  the  act  of replacement, and  that  the  replacement  must  be  done  by  a  mechanic.  These are  our  limitationsbut once  we  observe  them,  we  turn  them  into the starting point  for the true emotional message ice want  to broadcast  through our  ad. We  take  each of  these  primary ele­ ments, and  glamorize, dramatize  and  emotionalize them  to the brink.\nThe  car  itself-what  kind  of car  shall  it  be?  Certainly  not  a beat-up  family  sedan.  Why  not  a  Mercedes  SL-300-a  $12,000 sports  car  with  its  distinctive  grill-work  sides,  and  all  the  emo­ tional  extras  of  power, speed,  skill-in-handling,  plus  sophistica­ tion,  success  and  downright  excitement.\nNow the garage-what should it look like? A sports-car shop, of  course. Neat,  clean,  precise.  With  high-power  equipment gleaming  chrome  and  steel-hanging  on  the  walls,  ready  on  the shelves,  being installed on  other sports  models  in  the  background.\nThe  mechanic  is  not young,  not  old,  simply mature. Rugged,\nknowledgeable,  precise.  He's  sure  of  what  he's  doing-there  isn't a  wasted  motion  or  a  wasted  tool  anywhere  about  him.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1268",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 136,
+            "bbox": {
+              "l": 164.16,
+              "t": 650.7129829101564,
+              "r": 476.81288999999987,
+              "b": 558.7329829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              439
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1269",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 136,
+            "bbox": {
+              "l": 163.2,
+              "t": 551.3529829101564,
+              "r": 475.3393799999999,
+              "b": 486.7329829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              299
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1270",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 136,
+            "bbox": {
+              "l": 162.72,
+              "t": 481.03298291015625,
+              "r": 474.3001799999999,
+              "b": 429.3729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              269
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1271",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 136,
+            "bbox": {
+              "l": 160.8,
+              "t": 424.39298291015626,
+              "r": 473.4399899999998,
+              "b": 330.9729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              411
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1272",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 136,
+            "bbox": {
+              "l": 160.08,
+              "t": 325.2729829101563,
+              "r": 472.18472999999983,
+              "b": 259.6929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              330
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1273",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 136,
+            "bbox": {
+              "l": 159.36,
+              "t": 254.23298291015635,
+              "r": 471.02517000000006,
+              "b": 202.33298291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              267
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1274",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 136,
+            "bbox": {
+              "l": 180.96,
+              "t": 198.07298291015627,
+              "r": 470.0647500000001,
+              "b": 188.1729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              64
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1277",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 137,
+            "bbox": {
+              "l": 151.92,
+              "t": 679.9929829101563,
+              "r": 463.2611400000003,
+              "b": 656.1729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              134
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How  to  Build  New  Images  Into  Your  Product"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

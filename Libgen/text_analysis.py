@@ -18,9 +18,7 @@ nltk.download('stopwords', quiet=True)
 nltk.download('punkt', quiet=True)
 nltk.download('punkt_tab', quiet=True)
 nltk.download('averaged_perceptron_tagger', quiet=True)
-nltk.download('averaged_perceptron_tagger_eng', quiet=True)
 nltk.download('maxent_ne_chunker', quiet=True)
-nltk.download('maxent_ne_chunker_eng', quiet=True)
 nltk.download('words', quiet=True)
 
 # Load stop words

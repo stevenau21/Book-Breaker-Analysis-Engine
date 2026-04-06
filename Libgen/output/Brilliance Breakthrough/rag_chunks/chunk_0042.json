@@ -1,0 +1,359 @@
+{
+  "chunk_id": 42,
+  "text": "You  have  -~  on  that  subject,  in  that  area  -  common  minds. You  think  alike.  And  that  is  what  communication  is  all  about.\nSo, when  you speak  or write, you first turn the  images  in your  own  head  into  words.  And  when  the  other  person  listens to  or  reads  those  words,  her  mind  takes  them,  pauses  to  transiate  them  into  an  equivalent  image,  and  then  passes  on  to  the next  words  you  are  ready  to  feed  her.\nThis,  for example, is the  reason  you  pause  after  you  have\nNow,  the  mind  of  your  reader  (or  your  listener)  has  certain problems  in  the  translation  process  we  call  understanding.  And the more you simplify these problems, the more  easily  you will  be  understood.\nsaid 'Yesterday, I hit  Harry.' This is to allow  her  to see the image  that  these  four  words convey.  Then, and  only  then, is she  ready  for  you to go on.\nThe  two  basic  problems  are  these:\n1, As we've seen, your readers mind  can  retain only  a\nshe can't  compress  it into images.  She  can't  see  what  you're saying, and  if  she can't  see  it, she can't  understand  it.\nWhat  is the only thing she can do? Read the sentence through  the  first  time,  and  admit  that  she  doesn't  understand it.  And  then  read  it  through  again,  so  that -this  time  -  she can  hang  all  the  details  on  the  central  action.\nShe  has  misunderstood  you  the  first  time. She  tries  to  correct  that  misunderstanding  the  second  time.  What  she  probably  understands  after  that  second  time  is  the  central  action, plus  one  or  two  of  the  details.  But,  because  so  many  words  are thrown  at  her  so  fast, she  will  probably  forget  some  of  those details.\nHow  can  you overcome  that  first  problem? The  answer  is now  obvious. Cut  down the  number  of  words in this sentence. Take  out  some  of  them, and  put  them  in  the  next  sentences that  follow.  We'll  see  how  in  a  moment,\nThe second problem  is this: In order  to have  your  reader form  a  visual]  image  from  your  words,  the  word  image  you  give him  must  be complete. And  it  must  be  complete  within  ten words  or  less.\nWhy  must  it be complete  within at  most  ten  words? Because  his  mind  can't  remember  more  than  ten  words  before  it creates such an  image. So,  you  have  to  complete  that  image before  that  limit.",
+  "enriched_text": "How  to  Build Understanding  into Every  Sentence  You  Use\nYou  have  -~  on  that  subject,  in  that  area  -  common  minds. You  think  alike.  And  that  is  what  communication  is  all  about.\nSo, when  you speak  or write, you first turn the  images  in your  own  head  into  words.  And  when  the  other  person  listens to  or  reads  those  words,  her  mind  takes  them,  pauses  to  transiate  them  into  an  equivalent  image,  and  then  passes  on  to  the next  words  you  are  ready  to  feed  her.\nThis,  for example, is the  reason  you  pause  after  you  have\nNow,  the  mind  of  your  reader  (or  your  listener)  has  certain problems  in  the  translation  process  we  call  understanding.  And the more you simplify these problems, the more  easily  you will  be  understood.\nsaid 'Yesterday, I hit  Harry.' This is to allow  her  to see the image  that  these  four  words convey.  Then, and  only  then, is she  ready  for  you to go on.\nThe  two  basic  problems  are  these:\n1, As we've seen, your readers mind  can  retain only  a\nshe can't  compress  it into images.  She  can't  see  what  you're saying, and  if  she can't  see  it, she can't  understand  it.\nWhat  is the only thing she can do? Read the sentence through  the  first  time,  and  admit  that  she  doesn't  understand it.  And  then  read  it  through  again,  so  that -this  time  -  she can  hang  all  the  details  on  the  central  action.\nShe  has  misunderstood  you  the  first  time. She  tries  to  correct  that  misunderstanding  the  second  time.  What  she  probably  understands  after  that  second  time  is  the  central  action, plus  one  or  two  of  the  details.  But,  because  so  many  words  are thrown  at  her  so  fast, she  will  probably  forget  some  of  those details.\nHow  can  you overcome  that  first  problem? The  answer  is now  obvious. Cut  down the  number  of  words in this sentence. Take  out  some  of  them, and  put  them  in  the  next  sentences that  follow.  We'll  see  how  in  a  moment,\nThe second problem  is this: In order  to have  your  reader form  a  visual]  image  from  your  words,  the  word  image  you  give him  must  be complete. And  it  must  be  complete  within  ten words  or  less.\nWhy  must  it be complete  within at  most  ten  words? Because  his  mind  can't  remember  more  than  ten  words  before  it creates such an  image. So,  you  have  to  complete  that  image before  that  limit.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/933",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 64,
+            "bbox": {
+              "l": 10.217427119999996,
+              "t": 259.8593080631248,
+              "r": 308.1409871199998,
+              "b": 233.62775158312496,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              140
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/934",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 64,
+            "bbox": {
+              "l": 10.192741119999969,
+              "t": 232.75214558312484,
+              "r": 308.12673312000004,
+              "b": 166.08006758312467,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              321
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/935",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 64,
+            "bbox": {
+              "l": 20.266777119999947,
+              "t": 165.48557230312497,
+              "r": 307.14213912,
+              "b": 152.16587078312494,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              64
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/936",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 64,
+            "bbox": {
+              "l": 8.694765119999897,
+              "t": 112.23704758312476,
+              "r": 306.6418591199997,
+              "b": 58.92364318312525,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              222
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/937",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 64,
+            "bbox": {
+              "l": 9.680253119999925,
+              "t": 153.68738382312478,
+              "r": 307.14071312,
+              "b": 111.1828175831248,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              163
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/938",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 64,
+            "bbox": {
+              "l": 19.248813119999898,
+              "t": 58.95621758312484,
+              "r": 182.77591511999995,
+              "b": 44.06480880312472,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              38
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/939",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "footnote",
+        "prov": [
+          {
+            "page_no": 64,
+            "bbox": {
+              "l": 19.7301111199999,
+              "t": 43.115854303124934,
+              "r": 306.6059311199999,
+              "b": 29.326231583124923,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              56
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/942",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 65,
+            "bbox": {
+              "l": 13.722275120000074,
+              "t": 521.052066503125,
+              "r": 311.12366811999993,
+              "b": 497.12387466312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              131
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/943",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 65,
+            "bbox": {
+              "l": 13.22834612000014,
+              "t": 494.166823503125,
+              "r": 311.1264791200001,
+              "b": 440.0278755831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              252
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/944",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 65,
+            "bbox": {
+              "l": 7.699697120000071,
+              "t": 439.0033982831251,
+              "r": 310.14828212,
+              "b": 358.8945505831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              359
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/945",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 65,
+            "bbox": {
+              "l": 11.769866120000067,
+              "t": 358.90074467312525,
+              "r": 309.17549612000005,
+              "b": 304.18326858312514,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              241
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/946",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 65,
+            "bbox": {
+              "l": 11.283429120000076,
+              "t": 303.307429183125,
+              "r": 309.16683811999997,
+              "b": 250.66032758312508,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              215
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/947",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 65,
+            "bbox": {
+              "l": 11.271992120000078,
+              "t": 249.46988158312507,
+              "r": 308.67548012,
+              "b": 196.86552750312535,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              214
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How  to  Build Understanding  into Every  Sentence  You  Use"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

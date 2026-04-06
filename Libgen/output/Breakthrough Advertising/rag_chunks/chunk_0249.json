@@ -1,0 +1,333 @@
+{
+  "chunk_id": 249,
+  "text": "Here,  at  this  point,  the  reader  is  searching  for  an  answer. Here  the  exact  same  proof which  might  be  merely  dull  statistics if it were presented earlier, suddenly takes on a sharpened dramabecause  the  reader  now  is fully  aware  of  its  importance, and  is ready  to  explore  every  word.\nAgain,  I  must  repeat  that  the  main  problem  with  documen­ tation  is  that  it  is  inherently  dull.  Your  job,  therefore,  is  to  add excitement  to  it.  You  have  to  stage  it.  You  have  to  develop  a drama,  in  your  readers  mind,  into  which  your  documentation  en­ ters  as  the  hero. In  which  statistics  suddenly  become  charged with  emotionbecause  you've  made  them  the  solution  to  what­ ever  stands  between your reader  and  the satisfactions that he craves.\nI  could  go  on,  and  give  examples  of the  interaction  of proof and  each  of  the  remaining  mechanisms,  but  I  think  you  would gain  far  more  bv  doing  it  yourself. Instead,  let  me  sum  up  by saying  this:\nDocumentation  is  any  sort  of  proof-statistics,  facts,  tests, etc.-that  your  product  works.\nMechanization on  the  other  hand  (in  case  there  may  be  a confusion  in  your  mind)  is  the  verbal  and  logical  demonstration, and  thus  also  proof,  that  vour  product  works. Mechanization does not  necessarily  have  to  incorporate  any  outside  documentation  at all  to  prove  its  point-it  does  this  on  the  strength  of its  logic  and its  structure  alone.\nVerification -which  is  different  from  both  of  them-is  the process  of arranging your  documentation within your copy so  that it  gains  the  greatest  immediate  acceptance  from  your  reader,  and has  the  greatest  emotional  effect  on  him.\nThus,  I  would  suggest  that  you  stop  thinking  of placing  your\nz\nu\nu\ndocumentation  only  in  the  headline  of  vour  ad, or  in the  sub­ head,  or  in  a  separate  box  labelled.  \"Here's Proof.\"\nI  would  suggest  instead  that  you  start  thinking  of  documen­ tation  as  one  more  element  (along  with  promises,  belief-words. momentum-builders,  image-sharpeners,  emotion-definers,  and  all the rest  which we'll explore  before  we  finish)  to  be  interwoven together,  side  by side-so  that,  combined,  thev give  vou  far greater emotional  power  and  believabilitv  than anv  one of  them could separately.",
+  "enriched_text": "Verification-How  to  Offer  Authorities  and  Proof\nHere,  at  this  point,  the  reader  is  searching  for  an  answer. Here  the  exact  same  proof which  might  be  merely  dull  statistics if it were presented earlier, suddenly takes on a sharpened dramabecause  the  reader  now  is fully  aware  of  its  importance, and  is ready  to  explore  every  word.\nAgain,  I  must  repeat  that  the  main  problem  with  documen­ tation  is  that  it  is  inherently  dull.  Your  job,  therefore,  is  to  add excitement  to  it.  You  have  to  stage  it.  You  have  to  develop  a drama,  in  your  readers  mind,  into  which  your  documentation  en­ ters  as  the  hero. In  which  statistics  suddenly  become  charged with  emotionbecause  you've  made  them  the  solution  to  what­ ever  stands  between your reader  and  the satisfactions that he craves.\nI  could  go  on,  and  give  examples  of the  interaction  of proof and  each  of  the  remaining  mechanisms,  but  I  think  you  would gain  far  more  bv  doing  it  yourself. Instead,  let  me  sum  up  by saying  this:\nDocumentation  is  any  sort  of  proof-statistics,  facts,  tests, etc.-that  your  product  works.\nMechanization on  the  other  hand  (in  case  there  may  be  a confusion  in  your  mind)  is  the  verbal  and  logical  demonstration, and  thus  also  proof,  that  vour  product  works. Mechanization does not  necessarily  have  to  incorporate  any  outside  documentation  at all  to  prove  its  point-it  does  this  on  the  strength  of its  logic  and its  structure  alone.\nVerification -which  is  different  from  both  of  them-is  the process  of arranging your  documentation within your copy so  that it  gains  the  greatest  immediate  acceptance  from  your  reader,  and has  the  greatest  emotional  effect  on  him.\nThus,  I  would  suggest  that  you  stop  thinking  of placing  your\nz\nu\nu\ndocumentation  only  in  the  headline  of  vour  ad, or  in the  sub­ head,  or  in  a  separate  box  labelled.  \"Here's Proof.\"\nI  would  suggest  instead  that  you  start  thinking  of  documen­ tation  as  one  more  element  (along  with  promises,  belief-words. momentum-builders,  image-sharpeners,  emotion-definers,  and  all the rest  which we'll explore  before  we  finish)  to  be  interwoven together,  side  by side-so  that,  combined,  thev give  vou  far greater emotional  power  and  believabilitv  than anv  one of  them could separately.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2004",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 211,
+            "bbox": {
+              "l": 162.0,
+              "t": 607.2729829101563,
+              "r": 473.74944000000005,
+              "b": 540.7329829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              313
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2005",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 211,
+            "bbox": {
+              "l": 162.72,
+              "t": 536.4729829101564,
+              "r": 474.7134,
+              "b": 427.45298291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              503
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2006",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 211,
+            "bbox": {
+              "l": 163.92,
+              "t": 422.71298291015626,
+              "r": 475.5813300000004,
+              "b": 368.89298291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              226
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2007",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 211,
+            "bbox": {
+              "l": 164.4,
+              "t": 363.6729829101563,
+              "r": 475.58970000000005,
+              "b": 338.4129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              100
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2008",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 211,
+            "bbox": {
+              "l": 164.64,
+              "t": 333.6729829101563,
+              "r": 475.9791599999998,
+              "b": 251.77298291015632,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              387
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2009",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 211,
+            "bbox": {
+              "l": 164.88,
+              "t": 247.75298291015633,
+              "r": 476.45124,
+              "b": 196.09298291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              254
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2010",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 211,
+            "bbox": {
+              "l": 187.2,
+              "t": 192.07298291015627,
+              "r": 476.8957800000001,
+              "b": 182.1729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              69
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2012",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 212,
+            "bbox": {
+              "l": 163.44,
+              "t": 698.6786329101562,
+              "r": 165.439998,
+              "b": 694.5836329101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2013",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 212,
+            "bbox": {
+              "l": 167.945688,
+              "t": 698.6786329101562,
+              "r": 170.197938,
+              "b": 694.5836329101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2014",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 212,
+            "bbox": {
+              "l": 172.70362799999998,
+              "t": 698.6786329101562,
+              "r": 174.95587799999998,
+              "b": 694.5836329101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2015",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 212,
+            "bbox": {
+              "l": 162.96,
+              "t": 680.0299829101564,
+              "r": 471.74438999999967,
+              "b": 656.8699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              130
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2016",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 212,
+            "bbox": {
+              "l": 162.24,
+              "t": 651.2299829101563,
+              "r": 473.8156199999997,
+              "b": 558.7099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              431
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Verification-How  to  Offer  Authorities  and  Proof"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,359 @@
+{
+  "chunk_id": 117,
+  "text": "13. You  want  these  sentences  to  start  at  the  beginning,  and end  at the end. So that  if  you  had  to  number  these  sentences, you could (logically/arbitrarily)  number  them 1,..2...3...4...and so on,  right to the end.\n15. This  means  that  you  would  want  to  be  able  to  number these steps, and  have  your  reader  agree  with  that  numbering. Because  the  process  of  numbering  is  one  way  of checking  whether  or  not  your  thoughts  are  in order.\n14. Let's  say,  for  example,  that  you  are  telling  someone  how to to do  something.  You  are  trying  to  show  him how  to do  it  step  by  step.  You  would  naturally  want  these  steps to occur  in order.\n16. So  we  now  have three rules  for  simplicity.  Keep  your sentences . Use  all the _ you  need  to tell  your  reader  the  relationship  between  them.  And  place those  sentences  in order.\nWe  can't do it, of  course, by asking  you  to  write a simple sentence.  Because  you  never  write  just  one  sentence  at  a  time.\nThat's  our  theory,  Now  let's  put  it  to  work.\nSo  we're  going  to  ask  you  to  write  a  stream  of  sentences, a short  discourse.  Like  everyone  else,  you're  an  expert  at  something, You know  how  to do  something  better  than  anyone else,\n_ ltmay  be  baking  a  cake. Or  building  a  model  plane.  Or  fixNg  a  broken  window.  Or  a  hundred  other  things.\nInany  case,  you  know  how  to  do  it,  You  know  how  to  do  it  well. And  I want you to  show  someone  else how todo  it  here.\n148 THE  BRILLIANCE  BREAKTHROUGH\nHere's  how  you're going  to  do this: You're  going  to  break that  job  down  into  steps.  You're  going  to  write  a  separate  sen- tence  for  each  step.  And  you're  going  to  relate  each  sentence to  the  next  with  the  proper  Connectors.\nYou  don't  have  to  write  the  full  set  of  instructions  here.  That would  take  too  long.  So  let's  just  take  the  first  five  steps.\nRemember,  break  the  job  down  into  such  simple  steps  that each  one  of  them  can  be  stated  in  a  single  sentence.  It  doesn't matter  how  many  steps  you  use.  What  does  matter  is  that  each step be simple enough  to  be  understood  the  moment  your reader  sees  it.",
+  "enriched_text": "Exercises  and  Applications for  Chapter  6\n13. You  want  these  sentences  to  start  at  the  beginning,  and end  at the end. So that  if  you  had  to  number  these  sentences, you could (logically/arbitrarily)  number  them 1,..2...3...4...and so on,  right to the end.\n15. This  means  that  you  would  want  to  be  able  to  number these steps, and  have  your  reader  agree  with  that  numbering. Because  the  process  of  numbering  is  one  way  of checking  whether  or  not  your  thoughts  are  in order.\n14. Let's  say,  for  example,  that  you  are  telling  someone  how to to do  something.  You  are  trying  to  show  him how  to do  it  step  by  step.  You  would  naturally  want  these  steps to occur  in order.\n16. So  we  now  have three rules  for  simplicity.  Keep  your sentences . Use  all the _ you  need  to tell  your  reader  the  relationship  between  them.  And  place those  sentences  in order.\nWe  can't do it, of  course, by asking  you  to  write a simple sentence.  Because  you  never  write  just  one  sentence  at  a  time.\nThat's  our  theory,  Now  let's  put  it  to  work.\nSo  we're  going  to  ask  you  to  write  a  stream  of  sentences, a short  discourse.  Like  everyone  else,  you're  an  expert  at  something, You know  how  to do  something  better  than  anyone else,\n_ ltmay  be  baking  a  cake. Or  building  a  model  plane.  Or  fixNg  a  broken  window.  Or  a  hundred  other  things.\nInany  case,  you  know  how  to  do  it,  You  know  how  to  do  it  well. And  I want you to  show  someone  else how todo  it  here.\n148 THE  BRILLIANCE  BREAKTHROUGH\nHere's  how  you're going  to  do this: You're  going  to  break that  job  down  into  steps.  You're  going  to  write  a  separate  sen- tence  for  each  step.  And  you're  going  to  relate  each  sentence to  the  next  with  the  proper  Connectors.\nYou  don't  have  to  write  the  full  set  of  instructions  here.  That would  take  too  long.  So  let's  just  take  the  first  five  steps.\nRemember,  break  the  job  down  into  such  simple  steps  that each  one  of  them  can  be  stated  in  a  single  sentence.  It  doesn't matter  how  many  steps  you  use.  What  does  matter  is  that  each step be simple enough  to  be  understood  the  moment  your reader  sees  it.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2161",
+        "parent": {
+          "cref": "#/groups/269"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 148,
+            "bbox": {
+              "l": 18.60111411999991,
+              "t": 394.61521758312495,
+              "r": 311.4586381199998,
+              "b": 338.12186138312507,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              232
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2162",
+        "parent": {
+          "cref": "#/groups/269"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 148,
+            "bbox": {
+              "l": 16.232505119999825,
+              "t": 287.5893175831249,
+              "r": 308.6304481199998,
+              "b": 219.5545918631251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              247
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2163",
+        "parent": {
+          "cref": "#/groups/269"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 148,
+            "bbox": {
+              "l": 17.17567311999992,
+              "t": 341.60132858312494,
+              "r": 310.0535501199999,
+              "b": 285.9110255431248,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              218
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2164",
+        "parent": {
+          "cref": "#/groups/269"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 148,
+            "bbox": {
+              "l": 14.813809119999796,
+              "t": 219.41304458312493,
+              "r": 306.7304621199998,
+              "b": 162.65129446312488,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              198
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2165",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 148,
+            "bbox": {
+              "l": 7.6406371199998,
+              "t": 151.96136658312486,
+              "r": 304.11842511999976,
+              "b": 119.73402482312468,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              136
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2166",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 148,
+            "bbox": {
+              "l": 18.192615119999733,
+              "t": 165.40431358312492,
+              "r": 225.61585511999982,
+              "b": 148.70957642312487,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              52
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2167",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 148,
+            "bbox": {
+              "l": 6.694505119999776,
+              "t": 125.31743858312484,
+              "r": 303.4050151199998,
+              "b": 74.27906160312511,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              207
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2168",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 148,
+            "bbox": {
+              "l": 5.748716119999838,
+              "t": 72.26250258312496,
+              "r": 301.50673811999985,
+              "b": 39.463469303125066,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              123
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2169",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 148,
+            "bbox": {
+              "l": 4.798203119999785,
+              "t": 45.41952958312504,
+              "r": 300.5836911199997,
+              "b": 11.303593123124983,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              136
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2170",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 149,
+            "bbox": {
+              "l": 41.76200000000001,
+              "t": 579.2799755831251,
+              "r": 396.23998000000006,
+              "b": 528.974975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              33
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2171",
+        "parent": {
+          "cref": "#/groups/270"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 149,
+            "bbox": {
+              "l": 40.754000000000005,
+              "t": 514.3705071031251,
+              "r": 340.13532500000014,
+              "b": 455.626975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              257
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2172",
+        "parent": {
+          "cref": "#/groups/270"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 149,
+            "bbox": {
+              "l": 40.776,
+              "t": 457.94681158312494,
+              "r": 340.39220399999994,
+              "b": 428.747975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              147
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2173",
+        "parent": {
+          "cref": "#/groups/270"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 149,
+            "bbox": {
+              "l": 40.764499999999906,
+              "t": 431.12794578312497,
+              "r": 340.6197079999998,
+              "b": 359.851809583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              292
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Exercises  and  Applications for  Chapter  6"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

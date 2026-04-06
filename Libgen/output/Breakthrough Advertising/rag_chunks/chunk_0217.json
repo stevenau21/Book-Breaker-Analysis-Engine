@@ -1,0 +1,151 @@
+{
+  "chunk_id": 217,
+  "text": "This  is  the  vital  question: \"Hoiv  does  it  work 0 \" Your  prospect is  asking  you  here  to  give  him  a  mechanism.  He  likes  what  vou promise-he  wants  what  vou  promise-but  he  has to be con­ vinced  that  your  product  can  aetuallv  give  it  to  him.\nYou  have  to  demonstrate  vour  product,  in  words, logically, so  that  he  can  understand  exactly  HOW  it  gives  him  the  end  re­ sult  you  promise.\nSince  the  beginning  of  advertising,  of  course,  the  eopv  that furnishes this information-that provides this mechanism-has been  called  \"Reason  YVhv\"  copv.  Claude  Hopkins  was  its  master. But  there  have  been  few  great  selling  ads  of  anv  period  that  do not  use  it  to  convince  their  prospect  that  their  product  actually works.\nIn  fact,  the  basic  question  vou must  ask  yourself,  about  this device,  when  you  sit  down  to  write  a piece  of copy,  is  not,  \"Should I  use  it?\"  Or  \"Should  I  build  a  mechanism  into  this  copv?\"  But simply: \"How much?\"\nHow  much  mechanism  does  this  copv  need?  This,  of course, depends-as  so  many  other  things  in  vour  cop}'-on  the  State  of Awareness  of  your  prospect. Is  he  familiar  with  the  mechanism by  which  this  product  works?  Does  he  accept  it?  If  so,  then  this part  of  your  job is done  for  vou. Other  advertisers  have spent their  money  to  make  this  mechanism  familiar  to  vour  prospect.",
+  "enriched_text": "Verbal  Proof\nThis  is  the  vital  question: \"Hoiv  does  it  work 0 \" Your  prospect is  asking  you  here  to  give  him  a  mechanism.  He  likes  what  vou promise-he  wants  what  vou  promise-but  he  has to be con­ vinced  that  your  product  can  aetuallv  give  it  to  him.\nYou  have  to  demonstrate  vour  product,  in  words, logically, so  that  he  can  understand  exactly  HOW  it  gives  him  the  end  re­ sult  you  promise.\nSince  the  beginning  of  advertising,  of  course,  the  eopv  that furnishes this information-that provides this mechanism-has been  called  \"Reason  YVhv\"  copv.  Claude  Hopkins  was  its  master. But  there  have  been  few  great  selling  ads  of  anv  period  that  do not  use  it  to  convince  their  prospect  that  their  product  actually works.\nIn  fact,  the  basic  question  vou must  ask  yourself,  about  this device,  when  you  sit  down  to  write  a piece  of copy,  is  not,  \"Should I  use  it?\"  Or  \"Should  I  build  a  mechanism  into  this  copv?\"  But simply: \"How much?\"\nHow  much  mechanism  does  this  copv  need?  This,  of course, depends-as  so  many  other  things  in  vour  cop}'-on  the  State  of Awareness  of  your  prospect. Is  he  familiar  with  the  mechanism by  which  this  product  works?  Does  he  accept  it?  If  so,  then  this part  of  your  job is done  for  vou. Other  advertisers  have spent their  money  to  make  this  mechanism  familiar  to  vour  prospect.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1700",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 180,
+            "bbox": {
+              "l": 146.4,
+              "t": 620.7294829101563,
+              "r": 457.9732500000002,
+              "b": 567.1099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              271
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1701",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 180,
+            "bbox": {
+              "l": 146.64,
+              "t": 561.7099829101563,
+              "r": 457.52691000000027,
+              "b": 524.3899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              160
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1702",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 180,
+            "bbox": {
+              "l": 145.44,
+              "t": 519.2299829101563,
+              "r": 457.3813500000002,
+              "b": 439.4299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              360
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1703",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 180,
+            "bbox": {
+              "l": 145.68,
+              "t": 434.2699829101563,
+              "r": 456.90081,
+              "b": 382.78998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              244
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1704",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 180,
+            "bbox": {
+              "l": 144.96,
+              "t": 377.6299829101563,
+              "r": 456.5726999999999,
+              "b": 297.82998291015633,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              424
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Verbal  Proof"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

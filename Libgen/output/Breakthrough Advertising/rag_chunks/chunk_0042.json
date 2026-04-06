@@ -1,0 +1,99 @@
+{
+  "chunk_id": 42,
+  "text": "\"Which  Twin  Has  the  Toni?\" \"Hair  Coloring  So  Natural  Only  Her  Hairdresser Knows  For  Sure-Miss  Clairol.\"\nSENSORY SHARPEN I \\ 0 :\n\"Tastes  like  you  just  picked  it-Dole.\" \"The  skin  YOU  love  to  touch-Woodbury\"",
+  "enriched_text": "EXAMPLE:\n\"Which  Twin  Has  the  Toni?\" \"Hair  Coloring  So  Natural  Only  Her  Hairdresser Knows  For  Sure-Miss  Clairol.\"\nSENSORY SHARPEN I \\ 0 :\n\"Tastes  like  you  just  picked  it-Dole.\" \"The  skin  YOU  love  to  touch-Woodbury\"",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/304",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 34,
+            "bbox": {
+              "l": 245.28,
+              "t": 660.8299829101563,
+              "r": 490.81587000000025,
+              "b": 623.5099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              116
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/305",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 34,
+            "bbox": {
+              "l": 331.92,
+              "t": 605.2609829101563,
+              "r": 424.22859000000017,
+              "b": 598.9609829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              23
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/306",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 34,
+            "bbox": {
+              "l": 266.64,
+              "t": 586.4299829101564,
+              "r": 456.7081199999998,
+              "b": 563.0299829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              86
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "EXAMPLE:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

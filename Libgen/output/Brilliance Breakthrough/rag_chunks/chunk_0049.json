@@ -1,0 +1,515 @@
+{
+  "chunk_id": 49,
+  "text": "- '1. Tocompose  a  sentence,  you first  combine  Picture  Words and  Connecting  Words  into  complete  images.\n2. You  make  each  image  complete  in  as few  words  as  possible.  And  you  don't  let  one  word-picture  interrupt  another.\n3. If your  sentence  has  two  or  more  images  in  it,  you  must link  them  together  with  a  Connector.  And  that  Connector  should  be  as  close  to  the  front  of  the  second  image  as possible.\nThese  three  rules  tell  you  how  to  write  a  clear,  understandable  sentence.  With  them,  you  have  learned  as  much  as  all  the years of the old grammar  could  teach  you. And  you  have learned  it  more  easily, and  better.\nNOTE:  To  introduce  you to  images,  and  how  to construct and connect them, I have assumed  that  each  image  should include an actor and  an action, or an  identification (is, was, are, like, etc.).\nAnd  now you  are  about  to  go  beyond  anything  the  old  grammar  ever  dreamed  of.  You  are  about  to  see  how  to  link  these sentences  together,  to  give  your  listener  that  clear,  logical,  constantly  developing  stream  of  thought  that  we  call  discourse,  or argument, or  literature. .\nThis  is,  however,  by  no  means  a  necessary  rule. It's  simply easier  to look  at  images  that  way  first.  And  it  makes  the  images  as  large  as  possible.\nTcould  have,  however,  made  the  images  smaller  by  not  having  each of  them  include an action or  an  identification. Any one  of  them  could  have had, for  example, simply  a  separate\n72\n|\n\\\nIn  that  case,  this  sentence  --~  I  decided  to  do  it  because  Iwas  at my  wit's  end, and  to  hit  him  no  matter  what  the  consequences  would  have  four  images  instead  of  three.  They  would  be:\nimage  of  two  or  more  words.\n1. I  decided  to  do  it\n3. and  to  hit  hin\n2. because  Iwas  at  my  wit's  end,\n4. no  matter  what  the  consequences.\nSo  there  is  no  hard  and  fixed  rule  that  tells  you  how  to  measure the number  of  words  in an individual image. No  more than there is such a rule that tells  you how  to measure the number  of  words  in  an  individual  sentence,\nImage  4, therefore,  would  have  the  Connecting  Words no matter  what. .",
+  "enriched_text": "How  to  Build Understanding  into Every  Sentence  You  Use\n- '1. Tocompose  a  sentence,  you first  combine  Picture  Words and  Connecting  Words  into  complete  images.\n2. You  make  each  image  complete  in  as few  words  as  possible.  And  you  don't  let  one  word-picture  interrupt  another.\n3. If your  sentence  has  two  or  more  images  in  it,  you  must link  them  together  with  a  Connector.  And  that  Connector  should  be  as  close  to  the  front  of  the  second  image  as possible.\nThese  three  rules  tell  you  how  to  write  a  clear,  understandable  sentence.  With  them,  you  have  learned  as  much  as  all  the years of the old grammar  could  teach  you. And  you  have learned  it  more  easily, and  better.\nNOTE:  To  introduce  you to  images,  and  how  to construct and connect them, I have assumed  that  each  image  should include an actor and  an action, or an  identification (is, was, are, like, etc.).\nAnd  now you  are  about  to  go  beyond  anything  the  old  grammar  ever  dreamed  of.  You  are  about  to  see  how  to  link  these sentences  together,  to  give  your  listener  that  clear,  logical,  constantly  developing  stream  of  thought  that  we  call  discourse,  or argument, or  literature. .\nThis  is,  however,  by  no  means  a  necessary  rule. It's  simply easier  to look  at  images  that  way  first.  And  it  makes  the  images  as  large  as  possible.\nTcould  have,  however,  made  the  images  smaller  by  not  having  each of  them  include an action or  an  identification. Any one  of  them  could  have had, for  example, simply  a  separate\n72\n|\n\\\nIn  that  case,  this  sentence  --~  I  decided  to  do  it  because  Iwas  at my  wit's  end, and  to  hit  him  no  matter  what  the  consequences  would  have  four  images  instead  of  three.  They  would  be:\nimage  of  two  or  more  words.\n1. I  decided  to  do  it\n3. and  to  hit  hin\n2. because  Iwas  at  my  wit's  end,\n4. no  matter  what  the  consequences.\nSo  there  is  no  hard  and  fixed  rule  that  tells  you  how  to  measure the number  of  words  in an individual image. No  more than there is such a rule that tells  you how  to measure the number  of  words  in  an  individual  sentence,\nImage  4, therefore,  would  have  the  Connecting  Words no matter  what. .",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1071",
+        "parent": {
+          "cref": "#/groups/166"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 72,
+            "bbox": {
+              "l": 24.822812120000034,
+              "t": 403.55251158312507,
+              "r": 301.18288612,
+              "b": 376.8699700231252,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              111
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1072",
+        "parent": {
+          "cref": "#/groups/166"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 72,
+            "bbox": {
+              "l": 30.109173120000033,
+              "t": 376.4317415831251,
+              "r": 300.71919412000005,
+              "b": 337.0718288631251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              131
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1073",
+        "parent": {
+          "cref": "#/groups/166"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 72,
+            "bbox": {
+              "l": 29.635408120000054,
+              "t": 337.34875858312495,
+              "r": 300.72221912,
+              "b": 283.1960091831247,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              209
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1074",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 72,
+            "bbox": {
+              "l": 17.166507119999924,
+              "t": 282.10492558312495,
+              "r": 316.0866611199998,
+              "b": 228.30507094312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              241
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1075",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 72,
+            "bbox": {
+              "l": 15.270790120000058,
+              "t": 161.90454458312496,
+              "r": 314.6719851200001,
+              "b": 107.60848106312494,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              204
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1076",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 72,
+            "bbox": {
+              "l": 16.217671120000016,
+              "t": 229.104439583125,
+              "r": 315.61212512000003,
+              "b": 159.49341912312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              313
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1077",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 72,
+            "bbox": {
+              "l": 14.795674120000081,
+              "t": 106.89970258312485,
+              "r": 314.19550211999996,
+              "b": 66.18815428312439,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              170
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1078",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 72,
+            "bbox": {
+              "l": 13.845100120000088,
+              "t": 66.33665658312441,
+              "r": 312.52717512000004,
+              "b": 23.389991663124306,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              196
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1080",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 73,
+            "bbox": {
+              "l": 46.799760000000006,
+              "t": 584.879975583125,
+              "r": 396.00012000000004,
+              "b": 543.7079755831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1081",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 73,
+            "bbox": {
+              "l": 324.0,
+              "t": 532.799975583125,
+              "r": 324.95993999999996,
+              "b": 523.790975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1082",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 73,
+            "bbox": {
+              "l": 324.96,
+              "t": 525.599975583125,
+              "r": 327.84,
+              "b": 516.590975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1083",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 73,
+            "bbox": {
+              "l": 44.63640399999992,
+              "t": 509.39733458312503,
+              "r": 344.8858069999999,
+              "b": 465.2039682631249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              216
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1084",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 73,
+            "bbox": {
+              "l": 45.839796000000014,
+              "t": 523.319975583125,
+              "r": 187.90384000000003,
+              "b": 508.896358303125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              32
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1085",
+        "parent": {
+          "cref": "#/groups/167"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 73,
+            "bbox": {
+              "l": 55.913552999999986,
+              "t": 468.3538905831249,
+              "r": 154.53384799999998,
+              "b": 454.43174854312485,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              25
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1086",
+        "parent": {
+          "cref": "#/groups/167"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 73,
+            "bbox": {
+              "l": 54.472269999999966,
+              "t": 441.47161858312495,
+              "r": 143.01138,
+              "b": 427.6158263431249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1087",
+        "parent": {
+          "cref": "#/groups/167"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 73,
+            "bbox": {
+              "l": 54.952835,
+              "t": 454.9123345831249,
+              "r": 215.7419489999999,
+              "b": 439.60022638312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              37
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1088",
+        "parent": {
+          "cref": "#/groups/167"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 73,
+            "bbox": {
+              "l": 53.99144799999999,
+              "t": 427.30969858312494,
+              "r": 228.70223900000002,
+              "b": 412.22205510312506,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              39
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1089",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 73,
+            "bbox": {
+              "l": 39.34342999999997,
+              "t": 386.74533958312486,
+              "r": 340.5560989999998,
+              "b": 329.7923679831246,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              244
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1090",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 73,
+            "bbox": {
+              "l": 41.267900999999895,
+              "t": 414.10805058312496,
+              "r": 341.9975889999999,
+              "b": 383.11597658312496,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              76
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How  to  Build Understanding  into Every  Sentence  You  Use"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

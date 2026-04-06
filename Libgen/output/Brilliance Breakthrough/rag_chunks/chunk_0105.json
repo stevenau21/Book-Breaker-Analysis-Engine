@@ -1,0 +1,229 @@
+{
+  "chunk_id": 105,
+  "text": "I  hit  Harry.  And He  is a  bastard.\nThis is simply  the  conventional  sentence form  -  the form  in  which  we  all  prefer  to  receive  our  information.  It consists  ofan  actor.  . .  then  an  action  or  identification  . .  . and  then  usually  the  person  or  thing  acted  upon  or  made identical, Its  two  main  forms  are:\nThe  more  closely  you follow  this  normal  sentence  stmicture,  the  easier  it  is  for  your  reader  to  absorb  your  thoughtflow. But, as we have  just seen, there are two  ways to violate  it  that  automatically  cause  difficulty  for  your  reader.\nAnd  second,  you  can condense  it. Omit  necessary details from  it.\nFirst,  you  can  overload  it.  Squeeze  foo  many  details  into it.\nWe  have  seen  how  to  correct  both  these  violations.  You will  have  much  more  practice  in  doing  this  in  the exercises  that  follow. ,\nHowever,  the  point  J  wish  to  make  here  is  this: Normal sentence  structure  is  the  easiest  way  for  your  reader  to  absorb your  thoughts. Therefore, most  of  your  sentences  in any discourse  should  be  packaged  in  this  form.\nHow  To  Write  Simply",
+  "enriched_text": "1. Normal  Sentence  Structure.\nI  hit  Harry.  And He  is a  bastard.\nThis is simply  the  conventional  sentence form  -  the form  in  which  we  all  prefer  to  receive  our  information.  It consists  ofan  actor.  . .  then  an  action  or  identification  . .  . and  then  usually  the  person  or  thing  acted  upon  or  made identical, Its  two  main  forms  are:\nThe  more  closely  you follow  this  normal  sentence  stmicture,  the  easier  it  is  for  your  reader  to  absorb  your  thoughtflow. But, as we have  just seen, there are two  ways to violate  it  that  automatically  cause  difficulty  for  your  reader.\nAnd  second,  you  can condense  it. Omit  necessary details from  it.\nFirst,  you  can  overload  it.  Squeeze  foo  many  details  into it.\nWe  have  seen  how  to  correct  both  these  violations.  You will  have  much  more  practice  in  doing  this  in  the exercises  that  follow. ,\nHowever,  the  point  J  wish  to  make  here  is  this: Normal sentence  structure  is  the  easiest  way  for  your  reader  to  absorb your  thoughts. Therefore, most  of  your  sentences  in any discourse  should  be  packaged  in  this  form.\nHow  To  Write  Simply",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1973",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 137,
+            "bbox": {
+              "l": 78.10261999999989,
+              "t": 243.58791846312482,
+              "r": 156.97902399999987,
+              "b": 214.55113158312486,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              38
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1974",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 137,
+            "bbox": {
+              "l": 65.6496599999999,
+              "t": 315.7040709431249,
+              "r": 342.09139599999975,
+              "b": 241.68257958312478,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              304
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1975",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 137,
+            "bbox": {
+              "l": 67.53284399999993,
+              "t": 220.57531638312474,
+              "r": 343.52469999999994,
+              "b": 160.29145158312485,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              261
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1976",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 137,
+            "bbox": {
+              "l": 68.96381199999996,
+              "t": 139.156610463125,
+              "r": 343.75812400000007,
+              "b": 106.27123958312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              70
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1977",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 137,
+            "bbox": {
+              "l": 68.54380799999997,
+              "t": 167.5279139831249,
+              "r": 344.0033879999999,
+              "b": 132.9237995831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              70
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1978",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 137,
+            "bbox": {
+              "l": 68.96061199999997,
+              "t": 112.24758230312494,
+              "r": 344.47482799999995,
+              "b": 65.69517158312499,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              149
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1979",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 137,
+            "bbox": {
+              "l": 69.914164,
+              "t": 72.67057030312515,
+              "r": 345.668932,
+              "b": 10.473623583125345,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              247
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1981",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 138,
+            "bbox": {
+              "l": 18.319841120000003,
+              "t": 588.5199755831251,
+              "r": 360.07999512000004,
+              "b": 541.308975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              22
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "1. Normal  Sentence  Structure."
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

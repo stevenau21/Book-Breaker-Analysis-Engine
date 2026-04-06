@@ -1,0 +1,125 @@
+{
+  "chunk_id": 219,
+  "text": "With  Electronic  Light  Setter. . . Push-Button  Zomar Lens . . . Magazine Load . . . Only $135.\nHere,  the  three  mechanisms  which  insure  the  perfect  pic­ tures  are  simply  named,  and  not  described  at  all.  The  prospect is  already  familiar  with  the  way  they  work  from  the  other  ads  he has  seen,  and  any  further  detailing  of their  nuts  and  bolts  would simply  bore  him.  Therefore,  you  name  them  in  as  bold  type  as possible,  and  go  on  to  compete  with  your  price.\nMost  catalog  copy  and  retail  copy  needs  to  assume  only  this abbreviated form.  It deals with products which are already known, and  whose mechanisms  are  already  understood  and  accepted. Therefore,  any  further  wordage  on  these  points  would  only  be wasted.\nBut now we come to that vast array of products whose  mech­ anism  cannot  simply  be  named.  Why?  For  two  basic  reasons:",
+  "enriched_text": "TAKE  FOOLPROOF  PHOTOS WITH  THE  XENOPHON  1750\nWith  Electronic  Light  Setter. . . Push-Button  Zomar Lens . . . Magazine Load . . . Only $135.\nHere,  the  three  mechanisms  which  insure  the  perfect  pic­ tures  are  simply  named,  and  not  described  at  all.  The  prospect is  already  familiar  with  the  way  they  work  from  the  other  ads  he has  seen,  and  any  further  detailing  of their  nuts  and  bolts  would simply  bore  him.  Therefore,  you  name  them  in  as  bold  type  as possible,  and  go  on  to  compete  with  your  price.\nMost  catalog  copy  and  retail  copy  needs  to  assume  only  this abbreviated form.  It deals with products which are already known, and  whose mechanisms  are  already  understood  and  accepted. Therefore,  any  further  wordage  on  these  points  would  only  be wasted.\nBut now we come to that vast array of products whose  mech­ anism  cannot  simply  be  named.  Why?  For  two  basic  reasons:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1712",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 181,
+            "bbox": {
+              "l": 185.28,
+              "t": 622.1529829101563,
+              "r": 448.8161999999999,
+              "b": 600.9729829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              97
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1713",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 181,
+            "bbox": {
+              "l": 159.36,
+              "t": 588.7929829101563,
+              "r": 471.89816999999994,
+              "b": 509.2929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              418
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1714",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 181,
+            "bbox": {
+              "l": 158.4,
+              "t": 504.3129829101563,
+              "r": 470.8623900000002,
+              "b": 438.7329829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              278
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1715",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 181,
+            "bbox": {
+              "l": 158.4,
+              "t": 433.03298291015625,
+              "r": 467.2264200000003,
+              "b": 409.45298291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              126
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "TAKE  FOOLPROOF  PHOTOS WITH  THE  XENOPHON  1750"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

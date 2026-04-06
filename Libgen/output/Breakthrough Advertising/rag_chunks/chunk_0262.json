@@ -1,0 +1,125 @@
+{
+  "chunk_id": 262,
+  "text": "Now  we  move  on  to  the  straight-promise  ad.  This  is  the rock-em,  sock-em  type,  dominated  by  promise  and  mechanismpromise,  which  gains  its  power  from  the  sheer  momentum  and relentlessness  of its  claims.  (See  page  216.)\nIt  again  starts  with  the  over-all  promise  (A),  which  it  im­ mediately  follows  up  with  a  second,  elaborating  promise  (B).\nThen  it moves  directly  into  its fundamental  definition (C), which  it  equates in a' single  phrase (then t/oti could-I) with a greatly  detailed  promise  (D),  and  then  follows  up  with  a  beauti­ fully  condensed  paragraph  which  consists  of  a  transition  in  (2)  to a  restatement  of  its  fundamental redefinition (E). and  out  again (3)  to  the  remainder  of  the  ad. (F>.  which  is  sheer  promise  and promise-mechanism  from  then  on.\nHere,  documentation  is  disregarded  entirely.  The  full  weight of the  sale  depends  on  the  power  and  momentum  of the  promisetrain.",
+  "enriched_text": "Sample  Ad #3\nNow  we  move  on  to  the  straight-promise  ad.  This  is  the rock-em,  sock-em  type,  dominated  by  promise  and  mechanismpromise,  which  gains  its  power  from  the  sheer  momentum  and relentlessness  of its  claims.  (See  page  216.)\nIt  again  starts  with  the  over-all  promise  (A),  which  it  im­ mediately  follows  up  with  a  second,  elaborating  promise  (B).\nThen  it moves  directly  into  its fundamental  definition (C), which  it  equates in a' single  phrase (then t/oti could-I) with a greatly  detailed  promise  (D),  and  then  follows  up  with  a  beauti­ fully  condensed  paragraph  which  consists  of  a  transition  in  (2)  to a  restatement  of  its  fundamental redefinition (E). and  out  again (3)  to  the  remainder  of  the  ad. (F>.  which  is  sheer  promise  and promise-mechanism  from  then  on.\nHere,  documentation  is  disregarded  entirely.  The  full  weight of the  sale  depends  on  the  power  and  momentum  of the  promisetrain.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2114",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 222,
+            "bbox": {
+              "l": 167.28,
+              "t": 274.1529829101562,
+              "r": 478.95903000000015,
+              "b": 222.49298291015634,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              247
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2115",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 222,
+            "bbox": {
+              "l": 167.28,
+              "t": 218.23298291015635,
+              "r": 475.6264200000001,
+              "b": 194.4129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              138
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2118",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 223,
+            "bbox": {
+              "l": 171.12,
+              "t": 672.5899829101563,
+              "r": 484.1697299999999,
+              "b": 581.5099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              465
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2119",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 223,
+            "bbox": {
+              "l": 170.64,
+              "t": 573.4699829101563,
+              "r": 481.97592,
+              "b": 539.9899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              143
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Sample  Ad #3"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

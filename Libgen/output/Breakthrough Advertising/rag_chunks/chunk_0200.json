@@ -1,0 +1,203 @@
+{
+  "chunk_id": 200,
+  "text": "Take, as  an  example, the  man  who hahitualhj refuses to  follow your  instructions. There  is  a  basic,  underlying  rea­ son for  this. Mr.  Given  shows  you  how  to find  that  reason and  then explains the means of  correcting  it.  The  whole solution can  be  surprisingly  easy once  you  hate  realized  the underlying  causes.  .  .  .\nOr,  for  a  book  on  learning  how  to  learn:\n```\n.  .  .  but simply by putting your LOCKED-UP LEARN­ ING  POWERS  to  work-todayas  easily  and  logically  as this. . . . ' \" '\n```\nAnd  so  on.  There  are  dozens  of  such  phrases  for  vou  to  use. Among  them  are:\n```\n\"This  has  been  proved  In/  thousands.  .  .  .\" \"Sound impossible? Not at all. It's actually as simple. . . .\"\n```\n```\n\"Here's whtj. . . .\" \"And,  most  important  of  all. is  the  fact that.  .  .  .\" \"Therefore . .  .\" \"This  was, without  a  doubt, the  most  thorough.  .  .  .\" \"Thev discovered -in  case  after  case -that.  .  .  .\"\n```\nThis,  again,  is  the  language  of  logic.  It  is  a  language  equally as  filled  with  emotion  as  the  language  of  desire.  Interwoven  into your  promises,  so  subtly  that  the  reader  never  even  notices  that it  is  there,  it  gives  vour  claims  the  invaluable  air  of  conviction.",
+  "enriched_text": "4. The  Language  of  Logic\nTake, as  an  example, the  man  who hahitualhj refuses to  follow your  instructions. There  is  a  basic,  underlying  rea­ son for  this. Mr.  Given  shows  you  how  to find  that  reason and  then explains the means of  correcting  it.  The  whole solution can  be  surprisingly  easy once  you  hate  realized  the underlying  causes.  .  .  .\nOr,  for  a  book  on  learning  how  to  learn:\n```\n.  .  .  but simply by putting your LOCKED-UP LEARN­ ING  POWERS  to  work-todayas  easily  and  logically  as this. . . . ' \" '\n```\nAnd  so  on.  There  are  dozens  of  such  phrases  for  vou  to  use. Among  them  are:\n```\n\"This  has  been  proved  In/  thousands.  .  .  .\" \"Sound impossible? Not at all. It's actually as simple. . . .\"\n```\n```\n\"Here's whtj. . . .\" \"And,  most  important  of  all. is  the  fact that.  .  .  .\" \"Therefore . .  .\" \"This  was, without  a  doubt, the  most  thorough.  .  .  .\" \"Thev discovered -in  case  after  case -that.  .  .  .\"\n```\nThis,  again,  is  the  language  of  logic.  It  is  a  language  equally as  filled  with  emotion  as  the  language  of  desire.  Interwoven  into your  promises,  so  subtly  that  the  reader  never  even  notices  that it  is  there,  it  gives  vour  claims  the  invaluable  air  of  conviction.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1513",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 162,
+            "bbox": {
+              "l": 179.52,
+              "t": 404.7499829101563,
+              "r": 443.70123000000007,
+              "b": 335.7499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              349
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1514",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 162,
+            "bbox": {
+              "l": 177.84,
+              "t": 323.3899829101563,
+              "r": 375.7756500000001,
+              "b": 314.3899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              48
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1515",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "code",
+        "prov": [
+          {
+            "page_no": 162,
+            "bbox": {
+              "l": 179.04,
+              "t": 303.4699829101562,
+              "r": 442.1630399999996,
+              "b": 271.90998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              128
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1516",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 162,
+            "bbox": {
+              "l": 154.56,
+              "t": 258.1099829101563,
+              "r": 465.66002999999984,
+              "b": 236.8699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              89
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1517",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "code",
+        "prov": [
+          {
+            "page_no": 162,
+            "bbox": {
+              "l": 177.6,
+              "t": 225.70998291015633,
+              "r": 441.20192999999995,
+              "b": 193.66998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              114
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1520",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "code",
+        "prov": [
+          {
+            "page_no": 163,
+            "bbox": {
+              "l": 204.48,
+              "t": 680.7499829101563,
+              "r": 441.1092300000002,
+              "b": 624.2299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              221
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1521",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 163,
+            "bbox": {
+              "l": 159.36,
+              "t": 609.9499829101563,
+              "r": 470.5590000000001,
+              "b": 558.4699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              304
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "4. The  Language  of  Logic"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

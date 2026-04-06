@@ -1,0 +1,99 @@
+{
+  "chunk_id": 87,
+  "text": "'Ladore  Doctor  Williams.  My second  father,  my  teacher, my  everything.'\nThe  pattern  here:  Name  something  or  someone  in  the first  sentence.  Identify  him  in  the  second  with  or  without an  identity  Connector.\nWrite  your  version  here:",
+  "enriched_text": "11. Set-Apart  Definition.  For  example:\n'Ladore  Doctor  Williams.  My second  father,  my  teacher, my  everything.'\nThe  pattern  here:  Name  something  or  someone  in  the first  sentence.  Identify  him  in  the  second  with  or  without an  identity  Connector.\nWrite  your  version  here:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1670",
+        "parent": {
+          "cref": "#/groups/255"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 118,
+            "bbox": {
+              "l": 36.78974312000007,
+              "t": 514.227566583125,
+              "r": 315.1460581200002,
+              "b": 486.70520642312493,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              77
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1671",
+        "parent": {
+          "cref": "#/groups/255"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 118,
+            "bbox": {
+              "l": 35.81302512000006,
+              "t": 486.105613583125,
+              "r": 314.6419191200001,
+              "b": 445.17304586312514,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              151
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1672",
+        "parent": {
+          "cref": "#/groups/255"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 118,
+            "bbox": {
+              "l": 45.408904120000074,
+              "t": 444.82704058312504,
+              "r": 313.75999512,
+              "b": 413.63697558312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              27
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "11. Set-Apart  Definition.  For  example:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

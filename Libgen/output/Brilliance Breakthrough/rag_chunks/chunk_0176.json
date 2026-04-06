@@ -1,0 +1,463 @@
+{
+  "chunk_id": 176,
+  "text": "'First,  take  the  book  in  your  hands,  and  open  the front  and  back  covers  till  they  are  parallel  with  the binding.\n'Then  take  the  last ten pages. And  bend  them out in the opposite  direction till they are parallel with  the  binding...'\nExplanation.  This  is  the  process  of  telling  someone  how something  works.  Itis,  in  essence,  a  series  of  causes.  This causes  this,  which  causes  this,  which  causes  this.  And  so on.\nAnd  so  on.  As  you  can  see,  instruction  is the  art of  visual  writing.  Your  images should be of  concrete detail. Your  reader  should  see  the  images  in  them  as  clearly  as  if you  were  drawing  her  a  series  of  sketches.\nIt  is  best  done  as  a  series  of  small,  simple,  logical  steps. The  same  rules  for  instruction  follow  here,  though  in  this case  you  are  talking  about  a  third  object  or  event,  instead of  your  reader. .\nHere  is  an  ordinary  example:\nAgain,  the  right  Connectors  are  essential.  If  your  reader doesn't  understand  the  relationships  between  the  steps, he  can't  understand  how  one  causes  the  other.\n'Here  is  how  a  camera  works:\n'On  the  inside  of  the  camera,  at  its  very  back,  is  a roll of  film.  This  film  changes  when  light  from  the lens hits it.  And, when  that  light hits it, it  reproduces the exact scene that the lens sees, right on the film.\n'First  of  all, it  has  a  lens.  A  lens  is  a  piece of  specially constructed  glass that lets light in from  the outside  world  to  the  inside  of  the  camera.\n'So  you  point  the  camera  at  a'scene  you  want  to\n10.\ncapture  - let  us  say,  the  face  of your  child.  And  then\nAnd  so  on.  Notice  how  important  the  Connectors  are.\nyou  let  the  light  from  that  scene  come  through  the lens  into  the  camera.  And  that  light  falls  on  the  film. And  the  film  changes.  And  you  have  the  face  of your child,  captured  forever  on  that  film...'\nNotice  how  important  repetition  of  the  main  elements  is. Notice  how  important  simplification  is,  and  the  breaking up  of  the  overall  process  into  the  smallest  possible  number  of  steps.\nNotice  also  how  explanation  incorporates  many  other elaboration  structures within  itself. It uses description, cause,  effect,  narrative  sequence,  example,  and  especially the  next  elaboration  structure:",
+  "enriched_text": "How  to  Develop Your  Flow  of  Thought From  Sentence  to  Sentence\n'First,  take  the  book  in  your  hands,  and  open  the front  and  back  covers  till  they  are  parallel  with  the binding.\n'Then  take  the  last ten pages. And  bend  them out in the opposite  direction till they are parallel with  the  binding...'\nExplanation.  This  is  the  process  of  telling  someone  how something  works.  Itis,  in  essence,  a  series  of  causes.  This causes  this,  which  causes  this,  which  causes  this.  And  so on.\nAnd  so  on.  As  you  can  see,  instruction  is the  art of  visual  writing.  Your  images should be of  concrete detail. Your  reader  should  see  the  images  in  them  as  clearly  as  if you  were  drawing  her  a  series  of  sketches.\nIt  is  best  done  as  a  series  of  small,  simple,  logical  steps. The  same  rules  for  instruction  follow  here,  though  in  this case  you  are  talking  about  a  third  object  or  event,  instead of  your  reader. .\nHere  is  an  ordinary  example:\nAgain,  the  right  Connectors  are  essential.  If  your  reader doesn't  understand  the  relationships  between  the  steps, he  can't  understand  how  one  causes  the  other.\n'Here  is  how  a  camera  works:\n'On  the  inside  of  the  camera,  at  its  very  back,  is  a roll of  film.  This  film  changes  when  light  from  the lens hits it.  And, when  that  light hits it, it  reproduces the exact scene that the lens sees, right on the film.\n'First  of  all, it  has  a  lens.  A  lens  is  a  piece of  specially constructed  glass that lets light in from  the outside  world  to  the  inside  of  the  camera.\n'So  you  point  the  camera  at  a'scene  you  want  to\n10.\ncapture  - let  us  say,  the  face  of your  child.  And  then\nAnd  so  on.  Notice  how  important  the  Connectors  are.\nyou  let  the  light  from  that  scene  come  through  the lens  into  the  camera.  And  that  light  falls  on  the  film. And  the  film  changes.  And  you  have  the  face  of your child,  captured  forever  on  that  film...'\nNotice  how  important  repetition  of  the  main  elements  is. Notice  how  important  simplification  is,  and  the  breaking up  of  the  overall  process  into  the  smallest  possible  number  of  steps.\nNotice  also  how  explanation  incorporates  many  other elaboration  structures within  itself. It uses description, cause,  effect,  narrative  sequence,  example,  and  especially the  next  elaboration  structure:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/3405",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 226,
+            "bbox": {
+              "l": 47.938985119999955,
+              "t": 497.1574959831251,
+              "r": 294.80814512,
+              "b": 453.4690755831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              130
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3406",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 226,
+            "bbox": {
+              "l": 47.44448511999985,
+              "t": 414.69854758312516,
+              "r": 294.5453151199999,
+              "b": 371.86490558312516,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              126
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3407",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 226,
+            "bbox": {
+              "l": 37.341205119999785,
+              "t": 319.63158838312506,
+              "r": 313.0018151199998,
+              "b": 262.1816255831252,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              203
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3408",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 226,
+            "bbox": {
+              "l": 36.869165119999785,
+              "t": 375.3904075831251,
+              "r": 313.00954511999976,
+              "b": 317.38571558312515,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              244
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3409",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 226,
+            "bbox": {
+              "l": 37.32558511999983,
+              "t": 265.09917278312525,
+              "r": 312.9825351199999,
+              "b": 208.65794558312518,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              229
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3410",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 226,
+            "bbox": {
+              "l": 48.82593511999978,
+              "t": 168.16030198312518,
+              "r": 188.87532511999967,
+              "b": 154.41197558312518,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              32
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3411",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 226,
+            "bbox": {
+              "l": 38.25884511999978,
+              "t": 211.107229183125,
+              "r": 313.45107511999964,
+              "b": 167.61573558312517,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              180
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3412",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 226,
+            "bbox": {
+              "l": 60.812955119999764,
+              "t": 155.71771028312526,
+              "r": 206.1523051199997,
+              "b": 140.72756558312523,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              33
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3413",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 226,
+            "bbox": {
+              "l": 49.26835511999977,
+              "t": 100.54077598312495,
+              "r": 296.12770511999975,
+              "b": 32.00117558312536,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              240
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3414",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 226,
+            "bbox": {
+              "l": 49.280755119999746,
+              "t": 143.29677808312528,
+              "r": 295.66817511999983,
+              "b": 99.92817558312527,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              169
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3415",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 226,
+            "bbox": {
+              "l": 61.73758511999975,
+              "t": 33.63710378312544,
+              "r": 296.12133511999974,
+              "b": 17.361475583125298,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              56
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3416",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 226,
+            "bbox": {
+              "l": 21.199995120000015,
+              "t": 315.207047583125,
+              "r": 34.16323992000002,
+              "b": 302.26801158312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3419",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 227,
+            "bbox": {
+              "l": 87.83987,
+              "t": 543.999975583125,
+              "r": 346.70220000000006,
+              "b": 528.399653583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              63
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3420",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 227,
+            "bbox": {
+              "l": 86.41130999999999,
+              "t": 472.951155583125,
+              "r": 363.51826000000005,
+              "b": 457.79044958312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              59
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3421",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 227,
+            "bbox": {
+              "l": 86.88658999999993,
+              "t": 529.839345583125,
+              "r": 346.22612,
+              "b": 472.000094583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              232
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3422",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 227,
+            "bbox": {
+              "l": 73.46022000000013,
+              "t": 459.027535583125,
+              "r": 364.0010300000002,
+              "b": 402.51714448312487,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              209
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3423",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 227,
+            "bbox": {
+              "l": 72.99260000000024,
+              "t": 402.147755583125,
+              "r": 363.5352,
+              "b": 345.27232748312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              218
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How  to  Develop Your  Flow  of  Thought From  Sentence  to  Sentence"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

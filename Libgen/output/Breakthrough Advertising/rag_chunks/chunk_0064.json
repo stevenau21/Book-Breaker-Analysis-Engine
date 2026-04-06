@@ -1,0 +1,99 @@
+{
+  "chunk_id": 64,
+  "text": "\"Have  vou  ever  heard  of  the  U.S.  School  of  Music?\" T ' I S K P Q\nA  few  of my  friends  nodded.  \"That's  a  correspondence school,  isn't  it' 3 \"  thev  exclaimed.\n\"Exactly,\" I replied. \"They have a new simplified method  that  can  teach  you  to  play  any  instrument  by  mail in  just  a  few  short  months.\" .  .  .",
+  "enriched_text": "THEY  LAUGHED  WHEN  I SAT  DOWN  AT  THE  PIANO. BUT  WHEN  I  STARTED  TO  PLAY!-\n\"Have  vou  ever  heard  of  the  U.S.  School  of  Music?\" T ' I S K P Q\nA  few  of my  friends  nodded.  \"That's  a  correspondence school,  isn't  it' 3 \"  thev  exclaimed.\n\"Exactly,\" I replied. \"They have a new simplified method  that  can  teach  you  to  play  any  instrument  by  mail in  just  a  few  short  months.\" .  .  .",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/481",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 49,
+            "bbox": {
+              "l": 171.84,
+              "t": 552.5899829101563,
+              "r": 435.1098899999999,
+              "b": 530.8443829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              73
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/482",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 49,
+            "bbox": {
+              "l": 172.32,
+              "t": 528.5899829101563,
+              "r": 435.0816000000002,
+              "b": 506.8699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              101
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/483",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 49,
+            "bbox": {
+              "l": 172.56,
+              "t": 503.6299829101563,
+              "r": 435.87128999999976,
+              "b": 469.1899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              158
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "THEY  LAUGHED  WHEN  I SAT  DOWN  AT  THE  PIANO. BUT  WHEN  I  STARTED  TO  PLAY!-"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

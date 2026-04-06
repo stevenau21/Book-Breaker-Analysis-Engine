@@ -1,0 +1,203 @@
+{
+  "chunk_id": 53,
+  "text": "The voung Lincoln, poring over borrowed school-books far  into  the  night-seeking  in  the  dim  light  of  bis  log  fire the  transforming  light  of knowledge-eager  to  grow-eager to  do .  .  . here  is  an  example  which  has  inspired  the  man who  strives  against  the  odds  of  circumstances  to  make  his place  in  the  world.\nTo-night, in cities and towns and villages .  .  . thousands of  men  will  drop  their  daily  labors  to  fight,  beneath  the lamp,  the  battle  that  Lincoln  fought.  .  .\nUp  from  the  mines,  down  from  the  masts  of  ships  .  .  . from  all  the  places  where  men  work,  they  will  go  home and  take  up  their  books  because  they  yearn  to  grow,  be­ cause thev seek higher training, greater skill, more re­ sponsibility . . .\nSome of them  are  men  who  work  in  one  field  whereas their talents  and desires  are  in  another.  Some  .  .  . are halted in  their progress  because  they do  not  understand  the  higher principles  of their  business  or  profession.  Some  left  school in  bovhood  because  poverty  made  it  necessary .  .  .\nFifty years  ago these  men  .  .  . would have had no place to  turn  for  the  courses  of  study  and  for  the  personal  guid­ ance  that  they  need.\nThirty  vears  ago  there  was  founded  a  school  to  help them-a school created for their needs  and circumstancesa  school  that goes  to  them no  matter  where  they  are-a school. . .\nCreated  in  response  to  a  need,  the  International  Cor­ respondence  Schools  have  developed  their  scope  and  use­ fulness  to  the  growth  of that  need .  .  .",
+  "enriched_text": "THE  UNIVERSITY  OF  THE  NIGHT\nThe voung Lincoln, poring over borrowed school-books far  into  the  night-seeking  in  the  dim  light  of  bis  log  fire the  transforming  light  of knowledge-eager  to  grow-eager to  do .  .  . here  is  an  example  which  has  inspired  the  man who  strives  against  the  odds  of  circumstances  to  make  his place  in  the  world.\nTo-night, in cities and towns and villages .  .  . thousands of  men  will  drop  their  daily  labors  to  fight,  beneath  the lamp,  the  battle  that  Lincoln  fought.  .  .\nUp  from  the  mines,  down  from  the  masts  of  ships  .  .  . from  all  the  places  where  men  work,  they  will  go  home and  take  up  their  books  because  they  yearn  to  grow,  be­ cause thev seek higher training, greater skill, more re­ sponsibility . . .\nSome of them  are  men  who  work  in  one  field  whereas their talents  and desires  are  in  another.  Some  .  .  . are halted in  their progress  because  they do  not  understand  the  higher principles  of their  business  or  profession.  Some  left  school in  bovhood  because  poverty  made  it  necessary .  .  .\nFifty years  ago these  men  .  .  . would have had no place to  turn  for  the  courses  of  study  and  for  the  personal  guid­ ance  that  they  need.\nThirty  vears  ago  there  was  founded  a  school  to  help them-a school created for their needs  and circumstancesa  school  that goes  to  them no  matter  where  they  are-a school. . .\nCreated  in  response  to  a  need,  the  International  Cor­ respondence  Schools  have  developed  their  scope  and  use­ fulness  to  the  growth  of that  need .  .  .",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/393",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 43,
+            "bbox": {
+              "l": 172.56,
+              "t": 668.5099829101563,
+              "r": 435.8534700000003,
+              "b": 598.3099829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              343
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/394",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 43,
+            "bbox": {
+              "l": 173.04,
+              "t": 595.0699829101563,
+              "r": 436.20279,
+              "b": 561.5899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              177
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/395",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 43,
+            "bbox": {
+              "l": 173.52,
+              "t": 558.3499829101563,
+              "r": 436.4461799999998,
+              "b": 500.3899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              271
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/396",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 43,
+            "bbox": {
+              "l": 173.76,
+              "t": 497.14998291015627,
+              "r": 437.0514899999997,
+              "b": 439.1899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              324
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/397",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 43,
+            "bbox": {
+              "l": 174.0,
+              "t": 435.9499829101563,
+              "r": 437.15730000000025,
+              "b": 402.46998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              155
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/398",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 43,
+            "bbox": {
+              "l": 174.24,
+              "t": 399.22998291015625,
+              "r": 437.96198999999984,
+              "b": 353.5099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              190
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/399",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 43,
+            "bbox": {
+              "l": 174.96,
+              "t": 350.2699829101563,
+              "r": 435.26763000000034,
+              "b": 316.78998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              172
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "THE  UNIVERSITY  OF  THE  NIGHT"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

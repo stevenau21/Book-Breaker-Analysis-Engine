@@ -1,0 +1,203 @@
+{
+  "chunk_id": 128,
+  "text": "4. But  there  is  still  more  room  to  expand  the  image  along these lines. Turn the demonstration into a test. Let your reader visualize himself  proving the performance of your product -gain­ ing its benefits immediately -in the most specific and dramatic way  possible. For  example,  in  this  ad,  selling  a  new  kind  of  spark plug:\n.  .  .  when  you  get  your  set  of SA  FIRE  L\\\"JECTORS, here  is  all  you  do.  If  you  have  an  automatic  transmission, make  a  note  of  how  fast  your  car  crawls  forward  when  it is  in  the  drive  position,  with  the  motor  idling.  If vou  have a  sports  car,  a  racing  car  or  boat,  make  a  note  of the  RPM's as  indicated  on  the  tachometer  when  the  engine  is  idling. If  you  have  regular  transmission,  put  your  car  in  low  gear on  a  level  road  and  notice  its  speed  with  the  motor  idling. Next .  .  .  screw your injectors right into the spark plug open­ ings ...\nNow,  if  you  have  an  automatic  transmission-put vour car  in  drive  and  let  your  engine  idle.  If vour  car  stood  still with  spark  plugs,  it  will  now  move  forward  at  from  4  to  6 miles  an  hour;  that  means  that  the  amount  of gas  that  just kept  your  engine  turning  over  will  now  carrv  vou  up  to  6 miles  at  no  cost  to  you.\nIf  you  have  a  racing  or  sports  car  or  a  boat  with  a tachometer,  your  RPM's  will  increase  up  to  200  more  at idling  and  up  to  300  more  at  high  speeds.\nIf you  have  regular transmission,  in  low  gear with  vour motor  idling  your  car  will  move  forward  4  to  6  miles  per hour faster.  In  other words,  no  matter what  vou  drive,  here is absolute proof that you can go further, faster and cheaper...\nOr,  as  another  example,  this  demonstration-test  from  an  ad selling  a  memory  course,  with  the  headline,  \"Give  Me  One  Eve­ ning  and  I'll  Give  vou  a  Push-Button  Memory\":\n.  .  .  Take  this  book  and  turn  to  page  39.  Read  eight short  pages-no  more.  And  then,  put  down  the  book.  Re­ view  in  vour  own  mind  the  one  simple  secret  I've  shown vou.  And  then-get  readv  to  test  your  new  AUTOMATIC memorv!",
+  "enriched_text": "Show  Him  How  to  Test  Your  Claims\n4. But  there  is  still  more  room  to  expand  the  image  along these lines. Turn the demonstration into a test. Let your reader visualize himself  proving the performance of your product -gain­ ing its benefits immediately -in the most specific and dramatic way  possible. For  example,  in  this  ad,  selling  a  new  kind  of  spark plug:\n.  .  .  when  you  get  your  set  of SA  FIRE  L\\\"JECTORS, here  is  all  you  do.  If  you  have  an  automatic  transmission, make  a  note  of  how  fast  your  car  crawls  forward  when  it is  in  the  drive  position,  with  the  motor  idling.  If vou  have a  sports  car,  a  racing  car  or  boat,  make  a  note  of the  RPM's as  indicated  on  the  tachometer  when  the  engine  is  idling. If  you  have  regular  transmission,  put  your  car  in  low  gear on  a  level  road  and  notice  its  speed  with  the  motor  idling. Next .  .  .  screw your injectors right into the spark plug open­ ings ...\nNow,  if  you  have  an  automatic  transmission-put vour car  in  drive  and  let  your  engine  idle.  If vour  car  stood  still with  spark  plugs,  it  will  now  move  forward  at  from  4  to  6 miles  an  hour;  that  means  that  the  amount  of gas  that  just kept  your  engine  turning  over  will  now  carrv  vou  up  to  6 miles  at  no  cost  to  you.\nIf  you  have  a  racing  or  sports  car  or  a  boat  with  a tachometer,  your  RPM's  will  increase  up  to  200  more  at idling  and  up  to  300  more  at  high  speeds.\nIf you  have  regular transmission,  in  low  gear with  vour motor  idling  your  car  will  move  forward  4  to  6  miles  per hour faster.  In  other words,  no  matter what  vou  drive,  here is absolute proof that you can go further, faster and cheaper...\nOr,  as  another  example,  this  demonstration-test  from  an  ad selling  a  memory  course,  with  the  headline,  \"Give  Me  One  Eve­ ning  and  I'll  Give  vou  a  Push-Button  Memory\":\n.  .  .  Take  this  book  and  turn  to  page  39.  Read  eight short  pages-no  more.  And  then,  put  down  the  book.  Re­ view  in  vour  own  mind  the  one  simple  secret  I've  shown vou.  And  then-get  readv  to  test  your  new  AUTOMATIC memorv!",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/949",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 100,
+            "bbox": {
+              "l": 153.36,
+              "t": 608.5099829101563,
+              "r": 465.3855300000004,
+              "b": 529.4759829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              346
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/950",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 100,
+            "bbox": {
+              "l": 176.16,
+              "t": 512.7499829101563,
+              "r": 440.95355999999975,
+              "b": 395.7499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              623
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/951",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 100,
+            "bbox": {
+              "l": 175.44,
+              "t": 391.0699829101563,
+              "r": 439.21392000000003,
+              "b": 323.2699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              368
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/952",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 100,
+            "bbox": {
+              "l": 174.96,
+              "t": 318.3499829101563,
+              "r": 438.33212999999984,
+              "b": 285.82998291015633,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              177
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/953",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 100,
+            "bbox": {
+              "l": 174.24,
+              "t": 281.6299829101563,
+              "r": 438.0139200000003,
+              "b": 225.58998291015632,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              261
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/956",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 101,
+            "bbox": {
+              "l": 138.24,
+              "t": 689.3899829101563,
+              "r": 449.3247599999997,
+              "b": 651.5899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              191
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/957",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 101,
+            "bbox": {
+              "l": 162.24,
+              "t": 643.3099829101564,
+              "r": 426.03792,
+              "b": 586.3099829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              259
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Show  Him  How  to  Test  Your  Claims"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

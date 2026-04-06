@@ -1,0 +1,229 @@
+{
+  "chunk_id": 158,
+  "text": "Usually  expressed  by  adjectives,  or  adjectives-turned-nouns. For instance-\"progressive\" . . . \"chic\" . . . \"charming\" . . . \"bril­ liant\" .  .  .  \"well-read.\"  They  are  a  part  of the  personality  of vour prospect.  They  belong  to  him.  His  task  is  to  pick  out  the  ones he  values  most,  and  to  develop  them.  And  then  to  turn  the  spot­ light  of  other  people's  attention  onto  them,  one  after  the  other.\nAttainment  of  these  character  roles-masterv  of  them-is not  enough.  Once  they  have  been  mastered,  thev  must  then  be acknowledged,  valued  and  admired,  or  thev  are  worthless.\nHere  again,  your  product  can  serve  your  prospect  in  three\ndistinct  ways-beyond  its  physical  satisfactions-in  this  constant search  for  self-definition.  First,  it  can  help  him  achieve  mastery of  his  chosen  character  roles-such  as  a  book  on  philosophy,  if he  wishes  to  be  thought  of  as  well-read.\nSecond,  it  can  help  simplify  condense  or  speed  up  this  mas­ tery-such  as  a  Speed-Reading  Course.\nAnd  third,  and  most  important,  it  can  serve  as  a  symbol  of that  mastery  to  invoke  the  acknowledgement  or  admiration  of his  friends-such  as  a  shelf to  house  both  books.\nYou  must  realize  that  every  one  of these  values  goes  far  bevond  the  physical  satisfactions  of  the  products  themselves.  They are  supra-functional,  and  therefore  add  an  extra incentive  for pur­ chase.\nThe  book  on  philosophy  might  not  have  been  purchased  if the  prospect  wished  onlv  to  satisfy  his  academic  curiosity,  and did  not  also  wish  to  enlighten  his  friends  in  conversation.  The Speed-Reading  Course  might  not  have  been  purchased  if  the prospect wished  only to  absorb  more  information  in  a  shorter pe­ riod  of time,  and  did  not  also  wish  to  use  that  information  to  get ahead in both his  business  and  social  life.  And  certainly the  book­ shelves  would  not  have  been  of the  same  fine  quality-,  finish  and luxury  if  the  prospect  had  onlv  wished  to  use  them  as  a  store­ house,  and  not  also  as  a  showpiece.",
+  "enriched_text": "1.  Character  Roles\nUsually  expressed  by  adjectives,  or  adjectives-turned-nouns. For instance-\"progressive\" . . . \"chic\" . . . \"charming\" . . . \"bril­ liant\" .  .  .  \"well-read.\"  They  are  a  part  of the  personality  of vour prospect.  They  belong  to  him.  His  task  is  to  pick  out  the  ones he  values  most,  and  to  develop  them.  And  then  to  turn  the  spot­ light  of  other  people's  attention  onto  them,  one  after  the  other.\nAttainment  of  these  character  roles-masterv  of  them-is not  enough.  Once  they  have  been  mastered,  thev  must  then  be acknowledged,  valued  and  admired,  or  thev  are  worthless.\nHere  again,  your  product  can  serve  your  prospect  in  three\ndistinct  ways-beyond  its  physical  satisfactions-in  this  constant search  for  self-definition.  First,  it  can  help  him  achieve  mastery of  his  chosen  character  roles-such  as  a  book  on  philosophy,  if he  wishes  to  be  thought  of  as  well-read.\nSecond,  it  can  help  simplify  condense  or  speed  up  this  mas­ tery-such  as  a  Speed-Reading  Course.\nAnd  third,  and  most  important,  it  can  serve  as  a  symbol  of that  mastery  to  invoke  the  acknowledgement  or  admiration  of his  friends-such  as  a  shelf to  house  both  books.\nYou  must  realize  that  every  one  of these  values  goes  far  bevond  the  physical  satisfactions  of  the  products  themselves.  They are  supra-functional,  and  therefore  add  an  extra incentive  for pur­ chase.\nThe  book  on  philosophy  might  not  have  been  purchased  if the  prospect  wished  onlv  to  satisfy  his  academic  curiosity,  and did  not  also  wish  to  enlighten  his  friends  in  conversation.  The Speed-Reading  Course  might  not  have  been  purchased  if  the prospect wished  only to  absorb  more  information  in  a  shorter pe­ riod  of time,  and  did  not  also  wish  to  use  that  information  to  get ahead in both his  business  and  social  life.  And  certainly the  book­ shelves  would  not  have  been  of the  same  fine  quality-,  finish  and luxury  if  the  prospect  had  onlv  wished  to  use  them  as  a  store­ house,  and  not  also  as  a  showpiece.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1168",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 124,
+            "bbox": {
+              "l": 146.16,
+              "t": 333.6729829101563,
+              "r": 458.77428000000043,
+              "b": 254.1729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              441
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1169",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 124,
+            "bbox": {
+              "l": 145.68,
+              "t": 249.19298291015627,
+              "r": 457.42311,
+              "b": 211.45298291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              194
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1170",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 124,
+            "bbox": {
+              "l": 167.52,
+              "t": 206.95298291015627,
+              "r": 456.87819,
+              "b": 197.0529829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              66
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1173",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 125,
+            "bbox": {
+              "l": 151.44,
+              "t": 688.8729829101563,
+              "r": 463.1082600000005,
+              "b": 637.2129829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              267
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1174",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 125,
+            "bbox": {
+              "l": 151.44,
+              "t": 631.9929829101563,
+              "r": 460.02246000000036,
+              "b": 608.1729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              110
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1175",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 125,
+            "bbox": {
+              "l": 151.44,
+              "t": 604.1529829101563,
+              "r": 462.64947,
+              "b": 566.4129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              193
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1176",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 125,
+            "bbox": {
+              "l": 151.2,
+              "t": 561.4329829101563,
+              "r": 463.10544000000027,
+              "b": 509.77298291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              223
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1177",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 125,
+            "bbox": {
+              "l": 151.2,
+              "t": 505.27298291015626,
+              "r": 462.7712400000001,
+              "b": 370.0929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              696
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "1.  Character  Roles"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

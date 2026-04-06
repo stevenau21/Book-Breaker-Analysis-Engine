@@ -1,0 +1,437 @@
+{
+  "chunk_id": 74,
+  "text": "14. The  first  is  the  ability  to  condense  part  of  the  preceding sentence.  And  the  second  is  the ability  to  condense  that entire  preceding  sentence  as  a  whole.\nHere  is  another  example  of  that  second  ability:\n'Twill  give  you  $100,000  down, and  $10,000  a  month  for six  months  thereafter. But  this  is  my final  offer.'\nWhat  is  the  condensing  Connector  used  in  the  second sentence? .\n15. Whatis  the  thought  it  condenses?\n16. Now,  what  are the condensing  Connectors  we  have available  to carry  thoughts  like  these  forward? Let's ex- amine  each  of  them  in  turn. .\nLet's  start  with  he.  When  you  talk  about  a  man  in  your first  sentence,  and  wish  to  carry  his  image  forward  in  sub- sequent sentences, the  first  condensing  Connector  you have  to  do  so  is  he,\nSo  write a  description of a friend  of  yours in the first sentence  here (Like, 'John is a  rugged, six-foot-two-inch- tall  Irishman, who  looks like he  was  carved  out  of  a  block  of granite.')  And  then  condense  that  image  into  the  actor  of your  second  sentence,  by  usinghe.  (Like,  'But  he  loves flow- \"ers,  and  grows  the  most  beautiful  orchids  I've  ever  seen,')\n17. Allright.  But  it  isn't  necessary,  of  course,  to  make  that condensation  the  actor  of  the  second  sentence.  It  can  ap- pear  anywhere  in  that  sentence  at  all.  And  if  it's  the  per- mon  acted  upon,  then  we  use  the  condensing  Connector im.\nSo  write  a  third  sentence  now,  using  him:\n18. And,  in  another  sentence,  if  you  want  to  show  posses- sion,  you  use  still  another  condensing  Connector, his. Write  a  fourth  sentence  here,  using  his:\n- So,  19. that exhausts our  male  condensing  Connectors. Now,  how  about  the  females?  You  know  all  of  them  too, of  course.  Ifa  female  is  going  to  be  the  actor  in  the  second sentence,  you  use  she. .\nWrite  your  first  sentence, and  then  your  second, she, sentence  here:\n20. Now,  if she's going  to  be acted  upon in that  second sentence,  we  use  her.  Write  your  her  sentence  here:\n21. Andifwe  want  to  show  possession,  we  write  hers.  Write\n- your  hers  sentence  here:",
+  "enriched_text": "For  example:\n14. The  first  is  the  ability  to  condense  part  of  the  preceding sentence.  And  the  second  is  the ability  to  condense  that entire  preceding  sentence  as  a  whole.\nHere  is  another  example  of  that  second  ability:\n'Twill  give  you  $100,000  down, and  $10,000  a  month  for six  months  thereafter. But  this  is  my final  offer.'\nWhat  is  the  condensing  Connector  used  in  the  second sentence? .\n15. Whatis  the  thought  it  condenses?\n16. Now,  what  are the condensing  Connectors  we  have available  to carry  thoughts  like  these  forward? Let's ex- amine  each  of  them  in  turn. .\nLet's  start  with  he.  When  you  talk  about  a  man  in  your first  sentence,  and  wish  to  carry  his  image  forward  in  sub- sequent sentences, the  first  condensing  Connector  you have  to  do  so  is  he,\nSo  write a  description of a friend  of  yours in the first sentence  here (Like, 'John is a  rugged, six-foot-two-inch- tall  Irishman, who  looks like he  was  carved  out  of  a  block  of granite.')  And  then  condense  that  image  into  the  actor  of your  second  sentence,  by  usinghe.  (Like,  'But  he  loves flow- \"ers,  and  grows  the  most  beautiful  orchids  I've  ever  seen,')\n17. Allright.  But  it  isn't  necessary,  of  course,  to  make  that condensation  the  actor  of  the  second  sentence.  It  can  ap- pear  anywhere  in  that  sentence  at  all.  And  if  it's  the  per- mon  acted  upon,  then  we  use  the  condensing  Connector im.\nSo  write  a  third  sentence  now,  using  him:\n18. And,  in  another  sentence,  if  you  want  to  show  posses- sion,  you  use  still  another  condensing  Connector, his. Write  a  fourth  sentence  here,  using  his:\n- So,  19. that exhausts our  male  condensing  Connectors. Now,  how  about  the  females?  You  know  all  of  them  too, of  course.  Ifa  female  is  going  to  be  the  actor  in  the  second sentence,  you  use  she. .\nWrite  your  first  sentence, and  then  your  second, she, sentence  here:\n20. Now,  if she's going  to  be acted  upon in that  second sentence,  we  use  her.  Write  your  her  sentence  here:\n21. Andifwe  want  to  show  possession,  we  write  hers.  Write\n- your  hers  sentence  here:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1447",
+        "parent": {
+          "cref": "#/groups/195"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 100,
+            "bbox": {
+              "l": 15.685760119999976,
+              "t": 512.752796583125,
+              "r": 309.21953411999976,
+              "b": 472.78823703312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              180
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1448",
+        "parent": {
+          "cref": "#/groups/194"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 100,
+            "bbox": {
+              "l": 42.10275911999983,
+              "t": 472.72633858312497,
+              "r": 269.87613311999974,
+              "b": 458.73657747312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              54
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1449",
+        "parent": {
+          "cref": "#/groups/194"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 100,
+            "bbox": {
+              "l": 30.594419119999806,
+              "t": 459.52584058312493,
+              "r": 308.2827891199998,
+              "b": 431.024219543125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              120
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1450",
+        "parent": {
+          "cref": "#/groups/194"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 100,
+            "bbox": {
+              "l": 30.123540119999813,
+              "t": 430.683242583125,
+              "r": 306.85159411999996,
+              "b": 404.459212983125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              71
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1451",
+        "parent": {
+          "cref": "#/groups/196"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 100,
+            "bbox": {
+              "l": 14.289798119999789,
+              "t": 402.791083583125,
+              "r": 207.50277111999978,
+              "b": 390.92888096312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              40
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1452",
+        "parent": {
+          "cref": "#/groups/197"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 100,
+            "bbox": {
+              "l": 13.279959120000019,
+              "t": 358.359975583125,
+              "r": 306.31999512,
+              "b": 309.4359883431249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              154
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1453",
+        "parent": {
+          "cref": "#/groups/194"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 100,
+            "bbox": {
+              "l": 28.17954012000005,
+              "t": 308.566370583125,
+              "r": 305.4164921200001,
+              "b": 255.2783685831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              219
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1454",
+        "parent": {
+          "cref": "#/groups/194"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 100,
+            "bbox": {
+              "l": 21.971917120000015,
+              "t": 254.28327958312514,
+              "r": 305.92029311999994,
+              "b": 172.68038718312545,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              398
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1455",
+        "parent": {
+          "cref": "#/groups/198"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 100,
+            "bbox": {
+              "l": 11.839891120000031,
+              "t": 140.87997558312497,
+              "r": 303.1999951200001,
+              "b": 66.96160278312482,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              273
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1456",
+        "parent": {
+          "cref": "#/groups/194"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 100,
+            "bbox": {
+              "l": 37.297051120000035,
+              "t": 64.92101558312481,
+              "r": 238.76131512000003,
+              "b": 50.419013983124955,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              48
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1458",
+        "parent": {
+          "cref": "#/groups/200"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 101,
+            "bbox": {
+              "l": 50.34000000000001,
+              "t": 523.196187583125,
+              "r": 343.28878,
+              "b": 477.231375583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              174
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1459",
+        "parent": {
+          "cref": "#/groups/201"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 101,
+            "bbox": {
+              "l": 68.628905,
+              "t": 448.359975583125,
+              "r": 344.6989019999998,
+              "b": 380.73345558312496,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              222
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1460",
+        "parent": {
+          "cref": "#/groups/199"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 101,
+            "bbox": {
+              "l": 69.56819499999992,
+              "t": 386.428785933125,
+              "r": 345.6,
+              "b": 337.79597558312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              75
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1461",
+        "parent": {
+          "cref": "#/groups/202"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 101,
+            "bbox": {
+              "l": 52.752000000000024,
+              "t": 324.759975583125,
+              "r": 346.40308799999997,
+              "b": 284.987295583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              120
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1462",
+        "parent": {
+          "cref": "#/groups/203"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 101,
+            "bbox": {
+              "l": 54.204000000000015,
+              "t": 255.63997558312502,
+              "r": 347.76,
+              "b": 230.50797558312502,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              65
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1463",
+        "parent": {
+          "cref": "#/groups/204"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 101,
+            "bbox": {
+              "l": 71.49067899999999,
+              "t": 228.8371245831251,
+              "r": 347.76,
+              "b": 201.23597558312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              27
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "For  example:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

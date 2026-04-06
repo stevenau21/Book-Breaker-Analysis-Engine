@@ -1,0 +1,437 @@
+{
+  "chunk_id": 65,
+  "text": "This  is  the  process  of  elaboration  -  of  giving  your  reader  (or listener)  more  and  more  information  about  a  core-image  as  she  goes-\nAll  this  information  could  have  never  been  loaded  into  one sentence.  Such  a  sentence  would  simply  have  been  incomprehensible.  So  the  main  thought  of  that  sentence  was  taken  out  of  it, and  spread  across  five additional sentences, where the  necessary information  could  be  fed  to the reader  step by  step, with  complete understanding.\nPE\nor  rere 89\nom  sentence  to  sentence. It  is  only  possible  through  the  use  of ese  condensing  Connectors.\nWe  will  spend  an  entire  chapter  on  elaboration  later  on.  But is  shows  you  now  the  enormous  communication power these arious  types  of  Connectors  immediately  give  you.\nSo  we  now  have  two  types  of  sentence  Connectors:  We  have onnecting  Words  that  serve  as  links  between  sentences.  And e  have  Connecting  Words  that  serve  as  condensers,  to  carry oughts  from  one  sentence  to  another.\nAnd  we  also  have  a  third, and  last,  type  of  sentence  Conector, which  is not  a  word  at all. This  type  of  Connector  is ade  up of  all  those  punctuation  marks,  and  sentence  strucres,  that  tell  our  reader  how  any  two  sentences fit  together.\nFor  example,  there  are  two  punctuation  marks  that  can  serve s  sentence  Connectors.  They  are:\nThe  full colon. (For  example, throughout  this  book, i  have sed  this  full-colon  structure:  For  example:)\nOr,  to  give  another  example,  from  earlier  in  this  book:\n'So  we  can  combine  both  problems  of understanding  -  and  their utions  -  into  this  simple  rule:\n'Always try to make  each image  complete,  and  do  it in  as  few ords  as  possible.'\nNotice,  in  both  these  examples,  that  the full  colon  works as n identity  Connector. It tells  your  reader  immediately  that e  sentence  that  follows  it  is identical  with  the  sentence, or rase,  that  preceded  it.\nThus,  in  the  second  example,  the  full  colon  told  your  reader at 'this simple rule'  was identical  with 'Always try to  make ch  image  complete  . . .'  etc.\nIn  fact,  what you  are  doing  with  this full  colon  is  signali  ing our  reader,  in  advance,  that your  next  sentence is  going to  be ual  to  part  of  your  first.  Thus,  the  full  colon  serves  the  same nction,  between  sentences,  as  the  identity  Connecting  Words uch  as is  or  are)  serve  within  each  sentence.",
+  "enriched_text": "Or:\nThis  is  the  process  of  elaboration  -  of  giving  your  reader  (or listener)  more  and  more  information  about  a  core-image  as  she  goes-\nAll  this  information  could  have  never  been  loaded  into  one sentence.  Such  a  sentence  would  simply  have  been  incomprehensible.  So  the  main  thought  of  that  sentence  was  taken  out  of  it, and  spread  across  five additional sentences, where the  necessary information  could  be  fed  to the reader  step by  step, with  complete understanding.\nPE\nor  rere 89\nom  sentence  to  sentence. It  is  only  possible  through  the  use  of ese  condensing  Connectors.\nWe  will  spend  an  entire  chapter  on  elaboration  later  on.  But is  shows  you  now  the  enormous  communication power these arious  types  of  Connectors  immediately  give  you.\nSo  we  now  have  two  types  of  sentence  Connectors:  We  have onnecting  Words  that  serve  as  links  between  sentences.  And e  have  Connecting  Words  that  serve  as  condensers,  to  carry oughts  from  one  sentence  to  another.\nAnd  we  also  have  a  third, and  last,  type  of  sentence  Conector, which  is not  a  word  at all. This  type  of  Connector  is ade  up of  all  those  punctuation  marks,  and  sentence  strucres,  that  tell  our  reader  how  any  two  sentences fit  together.\nFor  example,  there  are  two  punctuation  marks  that  can  serve s  sentence  Connectors.  They  are:\nThe  full colon. (For  example, throughout  this  book, i  have sed  this  full-colon  structure:  For  example:)\nOr,  to  give  another  example,  from  earlier  in  this  book:\n'So  we  can  combine  both  problems  of understanding  -  and  their utions  -  into  this  simple  rule:\n'Always try to make  each image  complete,  and  do  it in  as  few ords  as  possible.'\nNotice,  in  both  these  examples,  that  the full  colon  works as n identity  Connector. It tells  your  reader  immediately  that e  sentence  that  follows  it  is identical  with  the  sentence, or rase,  that  preceded  it.\nThus,  in  the  second  example,  the  full  colon  told  your  reader at 'this simple rule'  was identical  with 'Always try to  make ch  image  complete  . . .'  etc.\nIn  fact,  what you  are  doing  with  this full  colon  is  signali  ing our  reader,  in  advance,  that your  next  sentence is  going to  be ual  to  part  of  your  first.  Thus,  the  full  colon  serves  the  same nction,  between  sentences,  as  the  identity  Connecting  Words uch  as is  or  are)  serve  within  each  sentence.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1305",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 89,
+            "bbox": {
+              "l": 36.03200000000004,
+              "t": 47.14078034312524,
+              "r": 337.9599080000001,
+              "b": 15.706975583124972,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              151
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1306",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 89,
+            "bbox": {
+              "l": 35.65498099999988,
+              "t": 126.5714247031251,
+              "r": 334.63421599999987,
+              "b": 42.79547958312514,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              370
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1308",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 90,
+            "bbox": {
+              "l": 4.80199512,
+              "t": 600.890455583125,
+              "r": 15.442075120000002,
+              "b": 590.795975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1309",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 90,
+            "bbox": {
+              "l": 54.007995120000004,
+              "t": 601.199623583125,
+              "r": 297.67999512000006,
+              "b": 538.918975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1310",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 90,
+            "bbox": {
+              "l": 3.8045551200000216,
+              "t": 522.1841879631249,
+              "r": 296.7287911199999,
+              "b": 496.694617023125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              102
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1311",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 90,
+            "bbox": {
+              "l": 2.900759120000108,
+              "t": 496.44284958312494,
+              "r": 296.25508512,
+              "b": 456.127770123125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              187
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1312",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 90,
+            "bbox": {
+              "l": 3.0030631200000317,
+              "t": 456.0372575831251,
+              "r": 295.8024531200001,
+              "b": 400.69687086312507,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              243
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1313",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 90,
+            "bbox": {
+              "l": 2.9477191200001456,
+              "t": 400.34364898312515,
+              "r": 294.8561551200001,
+              "b": 346.6920449831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              270
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1314",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 90,
+            "bbox": {
+              "l": 1.4405011200001452,
+              "t": 346.6198133431249,
+              "r": 294.39229112000027,
+              "b": 319.56305670312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              105
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1315",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 90,
+            "bbox": {
+              "l": 3.0139371200002136,
+              "t": 320.71890818312505,
+              "r": 294.40283712000024,
+              "b": 292.44955696312496,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              113
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1316",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 90,
+            "bbox": {
+              "l": 7.535297120000218,
+              "t": 292.3988770231249,
+              "r": 270.8940391200002,
+              "b": 279.71218958312494,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              64
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1317",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 90,
+            "bbox": {
+              "l": 3.761397120000198,
+              "t": 278.4722962231249,
+              "r": 295.3816771200001,
+              "b": 252.85261612312502,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              107
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1318",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 90,
+            "bbox": {
+              "l": 3.1585471200001805,
+              "t": 251.57362158312492,
+              "r": 294.43058912000015,
+              "b": 225.00896078312496,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              88
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1319",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 90,
+            "bbox": {
+              "l": 1.7295931200001655,
+              "t": 224.8770034231248,
+              "r": 294.45233512000016,
+              "b": 170.86848958312487,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              230
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1320",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 90,
+            "bbox": {
+              "l": 2.7860191200001645,
+              "t": 170.59698800312464,
+              "r": 294.4689171200001,
+              "b": 129.68735558312488,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              168
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1321",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 90,
+            "bbox": {
+              "l": 2.902359120000159,
+              "t": 128.99396958312485,
+              "r": 294.47860512000017,
+              "b": 62.40969758312508,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              340
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Or:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

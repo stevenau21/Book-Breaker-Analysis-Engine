@@ -1,0 +1,229 @@
+{
+  "chunk_id": 30,
+  "text": "The  copy writer in  his work  uses  three  tools:  his  own  knowl­ edge  of people's  hopes,  dreams,  desires  and  emotions;  his  client's product;  and  the  advertising  message,  which  connects  the  two.\nThe  copy  writer  performs  his  work  in  three  stages.  In  gen­ eral,  thev  go  something  like  this:\n1. Choose  the  most  powerful  desire  that  can  possibly  he  ap­ plied  to your  product.\nEvery mass  desire  has  three  vital  dimensions.  The  first  is  ur­ gency,  intensity,  degree  of  demand  to  be  satisfied.  For  example, constant  arthritic  pains  compared  to  a  minor  headache.  The  sec­ ond  dimension  is  staving  power,  degree  of  repetition,  the  inabil­ ity  to  become  satiated.  For  example,  raw  hunger  compared  to  a craving  for  gourmet  foods.  And  the  third  dimension  is  scope-\nthe  number  of  people  who  share  this  desire.  For  example,  the number  of  men  willing  to  pay  $10  for  an  automotive  accessorv that  saves  gas-as  compared  to  those  willing  to  pav  the  same price  for  one  that  merely  prevents  future  repair  bills.\nEvery  product  appeals  to  two,  three  or  four  of  these  mass desires.  But  only  one  can  predominate;  onlv  one  can  reach  out through  your headline  to  your  customer.  Only  one  is  the  key that unlocks  the  maximum  economic power at  the particular time your advertisement  is  published. Your choice  among these  alternate  de­ sires  is  the  most  important  step  yon  will  take  in  writing  your  ad. If it  is  wrong,  nothing else  that you  do  in  the  ad will  matter.  This choice  is  embodied  in  your  headline.  It  is  for  this  reason  that  we spend  so  many  chapters  on  headlines  later  on.\nTo  sum  up  the  first  stage  then,  you  trv  to  choose  the  mass desire  that  gives you  the  most power in  all  three  dimensions.  You try to tap a single overwhelming desire  existing today in the hearts and  minds  of  millions  of people  who  are  actively  seeking  to  sat­ isfy  it  at  this  verv  moment.\n2. Acknowledge  that  desire -reinforce it -and/or  offer  the means  to  satisfy it -in a single statement in the headline of your ad.",
+  "enriched_text": "How  to  Channel  Mass  Desire Onto  Your  Particular  Product\nThe  copy writer in  his work  uses  three  tools:  his  own  knowl­ edge  of people's  hopes,  dreams,  desires  and  emotions;  his  client's product;  and  the  advertising  message,  which  connects  the  two.\nThe  copy  writer  performs  his  work  in  three  stages.  In  gen­ eral,  thev  go  something  like  this:\n1. Choose  the  most  powerful  desire  that  can  possibly  he  ap­ plied  to your  product.\nEvery mass  desire  has  three  vital  dimensions.  The  first  is  ur­ gency,  intensity,  degree  of  demand  to  be  satisfied.  For  example, constant  arthritic  pains  compared  to  a  minor  headache.  The  sec­ ond  dimension  is  staving  power,  degree  of  repetition,  the  inabil­ ity  to  become  satiated.  For  example,  raw  hunger  compared  to  a craving  for  gourmet  foods.  And  the  third  dimension  is  scope-\nthe  number  of  people  who  share  this  desire.  For  example,  the number  of  men  willing  to  pay  $10  for  an  automotive  accessorv that  saves  gas-as  compared  to  those  willing  to  pav  the  same price  for  one  that  merely  prevents  future  repair  bills.\nEvery  product  appeals  to  two,  three  or  four  of  these  mass desires.  But  only  one  can  predominate;  onlv  one  can  reach  out through  your headline  to  your  customer.  Only  one  is  the  key that unlocks  the  maximum  economic power at  the particular time your advertisement  is  published. Your choice  among these  alternate  de­ sires  is  the  most  important  step  yon  will  take  in  writing  your  ad. If it  is  wrong,  nothing else  that you  do  in  the  ad will  matter.  This choice  is  embodied  in  your  headline.  It  is  for  this  reason  that  we spend  so  many  chapters  on  headlines  later  on.\nTo  sum  up  the  first  stage  then,  you  trv  to  choose  the  mass desire  that  gives you  the  most power in  all  three  dimensions.  You try to tap a single overwhelming desire  existing today in the hearts and  minds  of  millions  of people  who  are  actively  seeking  to  sat­ isfy  it  at  this  verv  moment.\n2. Acknowledge  that  desire -reinforce it -and/or  offer  the means  to  satisfy it -in a single statement in the headline of your ad.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/205",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 23,
+            "bbox": {
+              "l": 136.08,
+              "t": 334.6329829101563,
+              "r": 447.58293,
+              "b": 296.4129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              213
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/206",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 23,
+            "bbox": {
+              "l": 136.32,
+              "t": 291.9129829101562,
+              "r": 444.90912000000026,
+              "b": 268.09298291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              108
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/207",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 23,
+            "bbox": {
+              "l": 135.84,
+              "t": 263.59298291015625,
+              "r": 444.3682799999999,
+              "b": 239.77298291015632,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              93
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/208",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 23,
+            "bbox": {
+              "l": 136.32,
+              "t": 235.75298291015633,
+              "r": 447.70568999999983,
+              "b": 156.25298291015633,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              435
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/210",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 24,
+            "bbox": {
+              "l": 203.28,
+              "t": 678.7929829101563,
+              "r": 515.7119699999998,
+              "b": 627.1329829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              275
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/211",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 24,
+            "bbox": {
+              "l": 201.84,
+              "t": 622.1529829101563,
+              "r": 514.7869200000002,
+              "b": 500.89298291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              641
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/212",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 24,
+            "bbox": {
+              "l": 201.12,
+              "t": 494.95298291015627,
+              "r": 513.34707,
+              "b": 429.3729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              323
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/213",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 24,
+            "bbox": {
+              "l": 200.16,
+              "t": 423.91298291015624,
+              "r": 512.1548399999999,
+              "b": 387.6129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              135
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How  to  Channel  Mass  Desire Onto  Your  Particular  Product"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

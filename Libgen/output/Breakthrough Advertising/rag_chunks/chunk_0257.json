@@ -1,0 +1,151 @@
+{
+  "chunk_id": 257,
+  "text": "In  other  words,  what  we  are  talking  about  now  is the  over­ all  structure  of your  ad. Not  a  sentence,  or  a  paragraph,  or  a  se­ quence: but the architecture of  the ad  as a ichole.\nEvery  ad  has  an  architecture,  as  I'm  sure  YOU  know.  This  is the  over-all  pattern  of the  ad,  including  when  and  where  and  how mam-  times  you  shift  from  one  t\\pe  of  copy  to  another.  It  is  the ability  to  recognize  these  shift  points,  and  to  change  when  YOU encounter  them  from-sa\\--promise  copy  to  mechanism  copy  to documentation  copy  to  promise  copy  again,  that  makes  vour  ad stick  together, or  fall  apart.\nThis  is  an  almost  impossible  skill  to  communicate,  since  it relies  so  much  on  the  feel  of  each  individual  situation.  However. I  can  show  it  to  YOU after it's  occurred,  in a  series  of  four  ads on  the  same  general  type  of product-books-and  how  each  dif­ fers  from  the  others  in  the  way  large  blocks  of  copy  elements  are blended  in  and  out  of  the  oyer-all  sell.\nAs  IYe  said  before,  I  use  mail  order  as  m\\  example  because mail order  is  the  longest  general  form  of  copy, because  it  usu­ ally sells the hardest, and  because the techniques I'm talking about  are  usually  outlined  most  clearly  in  this  type  of  copy.\nLet's  look  at  our  four  ads,  and  see  how  each  approaches  the basic  task  of  selling  a  similar  product  in  a  different  way  and  with a  different  blend  of  elements:",
+  "enriched_text": "Interweaving -How  to  Blend  Emotion,  Image  and Logic  Into  the  Same  Sentence\nIn  other  words,  what  we  are  talking  about  now  is the  over­ all  structure  of your  ad. Not  a  sentence,  or  a  paragraph,  or  a  se­ quence: but the architecture of  the ad  as a ichole.\nEvery  ad  has  an  architecture,  as  I'm  sure  YOU  know.  This  is the  over-all  pattern  of the  ad,  including  when  and  where  and  how mam-  times  you  shift  from  one  t\\pe  of  copy  to  another.  It  is  the ability  to  recognize  these  shift  points,  and  to  change  when  YOU encounter  them  from-sa\\--promise  copy  to  mechanism  copy  to documentation  copy  to  promise  copy  again,  that  makes  vour  ad stick  together, or  fall  apart.\nThis  is  an  almost  impossible  skill  to  communicate,  since  it relies  so  much  on  the  feel  of  each  individual  situation.  However. I  can  show  it  to  YOU after it's  occurred,  in a  series  of  four  ads on  the  same  general  type  of product-books-and  how  each  dif­ fers  from  the  others  in  the  way  large  blocks  of  copy  elements  are blended  in  and  out  of  the  oyer-all  sell.\nAs  IYe  said  before,  I  use  mail  order  as  m\\  example  because mail order  is  the  longest  general  form  of  copy, because  it  usu­ ally sells the hardest, and  because the techniques I'm talking about  are  usually  outlined  most  clearly  in  this  type  of  copy.\nLet's  look  at  our  four  ads,  and  see  how  each  approaches  the basic  task  of  selling  a  similar  product  in  a  different  way  and  with a  different  blend  of  elements:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2075",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 218,
+            "bbox": {
+              "l": 166.56,
+              "t": 651.9499829101563,
+              "r": 475.10736000000014,
+              "b": 615.1099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              200
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2076",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 218,
+            "bbox": {
+              "l": 166.56,
+              "t": 609.7099829101563,
+              "r": 477.3000900000001,
+              "b": 517.1899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              467
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2077",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 218,
+            "bbox": {
+              "l": 165.84,
+              "t": 510.58998291015627,
+              "r": 477.06912000000005,
+              "b": 431.9899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              415
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2078",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 218,
+            "bbox": {
+              "l": 165.84,
+              "t": 425.8699829101563,
+              "r": 476.65940999999987,
+              "b": 375.10998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              278
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2079",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 218,
+            "bbox": {
+              "l": 165.6,
+              "t": 368.5099829101563,
+              "r": 476.2832399999999,
+              "b": 331.66998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              185
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Interweaving -How  to  Blend  Emotion,  Image  and Logic  Into  the  Same  Sentence"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

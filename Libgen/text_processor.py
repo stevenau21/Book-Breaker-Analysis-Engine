@@ -8,11 +8,10 @@ from nltk.corpus import stopwords
 from wordcloud import WordCloud
 import matplotlib.pyplot as plt
 
-# Download required NLTK data
+# Download required NLTK data quietly
 import nltk
-nltk.download('stopwords')
-nltk.download('punkt')
-nltk.download('punkt_tab')
+for pkg in ['stopwords', 'punkt', 'punkt_tab']:
+    nltk.download(pkg, quiet=True)
 
 # Load the spaCy model (small English model)
 nlp = spacy.load('en_core_web_sm')
@@ -78,11 +77,40 @@ def process_text_to_sentences(file_path, book_folder):
     book_text = book_text.replace('\x00', '').replace('\0', '')
     book_text = ' '.join(book_text.split())
 
-    # Process the text with spaCy
-    doc = nlp(book_text)
+    # Process the text in chunks with spaCy to avoid OOM on very large books
+    # We use a 100k character chunk size which is safe for most machines
+    # spaCy has a max_length limit (usually 1,000,000). 
+    # Let's adjust doc.max_length and use nlp.pipe for efficiency.
+    nlp.max_length = max(len(book_text) + 100, 1000000)
+    
+    sentences = []
+    chunks = []
+    current_pos = 0
+    target_chunk_size = 100000
+    
+    while current_pos < len(book_text):
+        if len(book_text) - current_pos <= target_chunk_size:
+            chunks.append(book_text[current_pos:])
+            break
+        
+        # Find a safe break point (newline or space)
+        break_pos = current_pos + target_chunk_size
+        # Try to find a newline nearby to avoid splitting sentences in the middle
+        newline_pos = book_text.find('\n', break_pos - 1000, break_pos + 1000)
+        if newline_pos != -1:
+            break_pos = newline_pos + 1
+        else:
+            # Fallback to space
+            space_pos = book_text.find(' ', break_pos - 100, break_pos + 100)
+            if space_pos != -1:
+                break_pos = space_pos + 1
+        
+        chunks.append(book_text[current_pos:break_pos])
+        current_pos = break_pos
 
-    # Extract sentences using spaCy's sentence boundary detection
-    sentences = [sent.text.strip() for sent in doc.sents]
+    # Using nlp.pipe on a list of chunks is much more memory efficient
+    for doc in nlp.pipe(chunks, batch_size=1, n_process=1):
+        sentences.extend([sent.text.strip() for sent in doc.sents if sent.text.strip()])
 
     # Store sentences in a JSON format
     sentences_json = {'sentences': sentences}

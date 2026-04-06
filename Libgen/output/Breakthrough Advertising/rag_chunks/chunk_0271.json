@@ -1,0 +1,177 @@
+{
+  "chunk_id": 271,
+  "text": "Here  again, there are two types of  emotion-definers. The power words  (liberate .  .  . hold  spellbound .  .  . out-think .  .  . tower over .  .  .  outshine  completely),  which  build  a  subconscious  current of  potency  that  permeates  each individual  claim as it  occurs  in the  copy.  And  the  frankness,  man-to-man,  lets-let-our-hair-down tone-builders (this letter says  .  .  .  tied up inside vou .  .  .  like a sponge  .  .  .  stopped  cold)  that  say  silently  that  there's  no  nonsense here,  no  high-faluting  phrases-just  common-sense  which  can  be absorbed  bv  anvone.\nAnd, of  course, the machine-gun rhvthm. Short, choppy sentences.  Verb .  .  . verb . .  . verb.  Claim .  .  . claim .  .  . claim.  Pro-\npelling  the  reader  through  the  copy.  Piling  promise  upon  prom­ ise,  image  upon  image  in  an  attempt  to  overwhelm  him.\nNotice especially the vast difference between these two highly-successful  pieces  of  copy. Their  vocabulary,  the  type  of emotions  they  strive  to  arouse,  the  images  they  use,  the  models of speech  they borrow,  the  length  of sentence  and  paragraph,  the ratio  of  adjectives  to  nouns  and  verbs,  etc.\nWe could go on,  of course.  Go  back to the Volkswagen  copy, and  see  how  the  emotional  tone  of  sincerity  is  conveyed  by the absence of  adjectives,  in  all  the  places  you'd  ordinarily  expect  to find  them.  As  well  as  whimsey.  a  continuous  self-kidding,  which builds,  first,  a  sort  of  corporate  affection,  and  then  trust.\nTry  the  fire  injector  ad  again.  Notice  how  the  long,  rather clumsv  sentences  give  a  feeling  of  ingenuousness  and  reason  to the  copy  Try  to  read  them  out  loud.  You  can't.  They  don't  scan; they have no definable  rlrythm:  they don't look like a \"copy writer\" wrote  them  at  all.  And,  of  course,  there  is  the  same  straightfrom-the-shoulder  phraseology,  to  reinforce  this  feeling  of  hon­ est  appraisal.",
+  "enriched_text": "Mood-How  to  Pack  Your  Copy  With  Drama,  Excitement, Sincerity  or  Any  Other  Emotion  You  Wish\nHere  again, there are two types of  emotion-definers. The power words  (liberate .  .  . hold  spellbound .  .  . out-think .  .  . tower over .  .  .  outshine  completely),  which  build  a  subconscious  current of  potency  that  permeates  each individual  claim as it  occurs  in the  copy.  And  the  frankness,  man-to-man,  lets-let-our-hair-down tone-builders (this letter says  .  .  .  tied up inside vou .  .  .  like a sponge  .  .  .  stopped  cold)  that  say  silently  that  there's  no  nonsense here,  no  high-faluting  phrases-just  common-sense  which  can  be absorbed  bv  anvone.\nAnd, of  course, the machine-gun rhvthm. Short, choppy sentences.  Verb .  .  . verb . .  . verb.  Claim .  .  . claim .  .  . claim.  Pro-\npelling  the  reader  through  the  copy.  Piling  promise  upon  prom­ ise,  image  upon  image  in  an  attempt  to  overwhelm  him.\nNotice especially the vast difference between these two highly-successful  pieces  of  copy. Their  vocabulary,  the  type  of emotions  they  strive  to  arouse,  the  images  they  use,  the  models of speech  they borrow,  the  length  of sentence  and  paragraph,  the ratio  of  adjectives  to  nouns  and  verbs,  etc.\nWe could go on,  of course.  Go  back to the Volkswagen  copy, and  see  how  the  emotional  tone  of  sincerity  is  conveyed  by the absence of  adjectives,  in  all  the  places  you'd  ordinarily  expect  to find  them.  As  well  as  whimsey.  a  continuous  self-kidding,  which builds,  first,  a  sort  of  corporate  affection,  and  then  trust.\nTry  the  fire  injector  ad  again.  Notice  how  the  long,  rather clumsv  sentences  give  a  feeling  of  ingenuousness  and  reason  to the  copy  Try  to  read  them  out  loud.  You  can't.  They  don't  scan; they have no definable  rlrythm:  they don't look like a \"copy writer\" wrote  them  at  all.  And,  of  course,  there  is  the  same  straightfrom-the-shoulder  phraseology,  to  reinforce  this  feeling  of  hon­ est  appraisal.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2202",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 236,
+            "bbox": {
+              "l": 161.04,
+              "t": 346.66998291015625,
+              "r": 473.16579,
+              "b": 226.30998291015635,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              606
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2203",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 236,
+            "bbox": {
+              "l": 160.56,
+              "t": 219.94998291015634,
+              "r": 471.9759899999995,
+              "b": 196.78998291015637,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              139
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2206",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 237,
+            "bbox": {
+              "l": 150.0,
+              "t": 682.8729829101563,
+              "r": 458.8255500000003,
+              "b": 658.8129829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              134
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2207",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 237,
+            "bbox": {
+              "l": 150.48,
+              "t": 654.3129829101563,
+              "r": 462.1591499999998,
+              "b": 587.7729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              324
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2208",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 237,
+            "bbox": {
+              "l": 150.96,
+              "t": 583.5129829101563,
+              "r": 462.68229000000014,
+              "b": 516.9729829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              356
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2209",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 237,
+            "bbox": {
+              "l": 151.68,
+              "t": 512.7129829101563,
+              "r": 463.7383199999997,
+              "b": 417.8529829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              448
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Mood-How  to  Pack  Your  Copy  With  Drama,  Excitement, Sincerity  or  Any  Other  Emotion  You  Wish"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

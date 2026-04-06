@@ -1,0 +1,47 @@
+{
+  "chunk_id": 62,
+  "text": "Problem:  To  sell  music lessons  by correspondence  to  a greater audience  than  would  respond  to  a  direct  \"Plav  Real  Tunes  on  the Piano  in  Five  Davs\"  approach.  The  solution:",
+  "enriched_text": "Projecting  an  Ultimate  Triumph  That the  Prospect  Will  Identify  With\nProblem:  To  sell  music lessons  by correspondence  to  a greater audience  than  would  respond  to  a  direct  \"Plav  Real  Tunes  on  the Piano  in  Five  Davs\"  approach.  The  solution:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/464",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 48,
+            "bbox": {
+              "l": 153.12,
+              "t": 647.1499829101564,
+              "r": 463.9320899999997,
+              "b": 610.3099829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              192
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Projecting  an  Ultimate  Triumph  That the  Prospect  Will  Identify  With"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

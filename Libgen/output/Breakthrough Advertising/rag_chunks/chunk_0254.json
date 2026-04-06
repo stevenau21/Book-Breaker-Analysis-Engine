@@ -1,0 +1,203 @@
+{
+  "chunk_id": 254,
+  "text": "- conscious  awareness  of  them.  At  that  point,  what  was  mechani­ cal before  becomes intuitive now. But it's a new kind of  intu­ ition-far more, skillful and effective than you had before.\n- This  is  the  kind  of  intuition I'm  trying  to  build  in  vou. I'm trying  to  take  you  from  Creatix itv  #1 to  Creativity  #2.  Both  are intuitive states, where  you  write from the full depths of  vour emotions  as  well  as  your  mind,  and  when 1 vou  are  no  more  con­ scious  of  the  mechanisms  and  devices  that  vou  are  employing  to gain  your  effects,  than  you  are  of  the  movements  of vour  fingers on  the  typewriter  kevs.\n- But,  to  get  you  from State  #1 to  State  #2. 1  have  to  bring all  these  details  to  consciousness-and  make  vou  awkward  in  a new  and  more  effective  wav  than  vou  were  when  vou  first  learned to  write  copy-so  that  you  can  take  these  insights  and  techniques and  bury  them inside  your  own talent-so  that  vou can auto­ matically  employ  them,  without  thinking  about  them  at  all.  when vou  want  to  express most  powerfully  vour  ideas, vour  emotions and  vour  sales  philosophy.\n- This  whole  process  of  \"New Awkwardness  leading  to  NewAbility\"  is  seen  quite  clearly  in  the  very  simple  technique  of  In­ terweaving,  which  I  learned  from  a  brilliant  man  bv  the  name  of Walter  S.  Campbell.\n- Every  copy writer  should  read  Campbell's  book, Writing  NonFiction (The  Writer,  Inc.,  1961). In  the  next  chapter  I'll  list  other books  you  should  have. But  this is certainly  one  of  the  impor­ tant  ones  that  you  can  probably  master  in  a  weekend.\n- Campbell  is  talking  about  reporting  and  not  copy  writing, but  the structural principles are the  same. He  savs that  even in the most  factual  reporting, no sentence  can be effective if  it contains only the facts alone. It must also contain emotion, evaluation,  impact-if  those  facts  are  to  be  given  meaning  and importance  to  the reader.\n- The  same  is  true  for  every  sentence  you  write  of copy.  That sentence  should  contain  not  only  promise  .  .  .  not  only  image not  only  logic-but  as  much  of all  three as  possible.",
+  "enriched_text": "Interweaving -How  to  Blend  Emotion,  Image  and Logic  Into  the  Same  Sentence\n- conscious  awareness  of  them.  At  that  point,  what  was  mechani­ cal before  becomes intuitive now. But it's a new kind of  intu­ ition-far more, skillful and effective than you had before.\n- This  is  the  kind  of  intuition I'm  trying  to  build  in  vou. I'm trying  to  take  you  from  Creatix itv  #1 to  Creativity  #2.  Both  are intuitive states, where  you  write from the full depths of  vour emotions  as  well  as  your  mind,  and  when 1 vou  are  no  more  con­ scious  of  the  mechanisms  and  devices  that  vou  are  employing  to gain  your  effects,  than  you  are  of  the  movements  of vour  fingers on  the  typewriter  kevs.\n- But,  to  get  you  from State  #1 to  State  #2. 1  have  to  bring all  these  details  to  consciousness-and  make  vou  awkward  in  a new  and  more  effective  wav  than  vou  were  when  vou  first  learned to  write  copy-so  that  you  can  take  these  insights  and  techniques and  bury  them inside  your  own talent-so  that  vou can auto­ matically  employ  them,  without  thinking  about  them  at  all.  when vou  want  to  express most  powerfully  vour  ideas, vour  emotions and  vour  sales  philosophy.\n- This  whole  process  of  \"New Awkwardness  leading  to  NewAbility\"  is  seen  quite  clearly  in  the  very  simple  technique  of  In­ terweaving,  which  I  learned  from  a  brilliant  man  bv  the  name  of Walter  S.  Campbell.\n- Every  copy writer  should  read  Campbell's  book, Writing  NonFiction (The  Writer,  Inc.,  1961). In  the  next  chapter  I'll  list  other books  you  should  have. But  this is certainly  one  of  the  impor­ tant  ones  that  you  can  probably  master  in  a  weekend.\n- Campbell  is  talking  about  reporting  and  not  copy  writing, but  the structural principles are the  same. He  savs that  even in the most  factual  reporting, no sentence  can be effective if  it contains only the facts alone. It must also contain emotion, evaluation,  impact-if  those  facts  are  to  be  given  meaning  and importance  to  the reader.\n- The  same  is  true  for  every  sentence  you  write  of copy.  That sentence  should  contain  not  only  promise  .  .  .  not  only  image not  only  logic-but  as  much  of all  three as  possible.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2047",
+        "parent": {
+          "cref": "#/groups/60"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 215,
+            "bbox": {
+              "l": 160.32,
+              "t": 672.5899829101563,
+              "r": 468.86580000000026,
+              "b": 635.7499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              195
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2048",
+        "parent": {
+          "cref": "#/groups/60"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 215,
+            "bbox": {
+              "l": 159.36,
+              "t": 629.8699829101563,
+              "r": 470.76180000000016,
+              "b": 537.3499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              462
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2049",
+        "parent": {
+          "cref": "#/groups/60"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 215,
+            "bbox": {
+              "l": 158.16,
+              "t": 530.9899829101563,
+              "r": 470.18537999999995,
+              "b": 424.5499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              525
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2050",
+        "parent": {
+          "cref": "#/groups/60"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 215,
+            "bbox": {
+              "l": 157.2,
+              "t": 417.9499829101563,
+              "r": 468.5023799999998,
+              "b": 367.1899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              234
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2051",
+        "parent": {
+          "cref": "#/groups/60"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 215,
+            "bbox": {
+              "l": 156.96,
+              "t": 360.58998291015627,
+              "r": 468.01248000000044,
+              "b": 309.82998291015633,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              275
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2052",
+        "parent": {
+          "cref": "#/groups/60"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 215,
+            "bbox": {
+              "l": 156.0,
+              "t": 304.42998291015624,
+              "r": 467.3671800000002,
+              "b": 225.82998291015633,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              361
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2053",
+        "parent": {
+          "cref": "#/groups/60"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 215,
+            "bbox": {
+              "l": 155.52,
+              "t": 219.94998291015634,
+              "r": 466.37253,
+              "b": 182.6299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              202
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Interweaving -How  to  Blend  Emotion,  Image  and Logic  Into  the  Same  Sentence"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

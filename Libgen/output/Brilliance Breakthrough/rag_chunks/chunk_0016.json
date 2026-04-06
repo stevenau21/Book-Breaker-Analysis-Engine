@@ -1,0 +1,307 @@
+{
+  "chunk_id": 16,
+  "text": "Some  other  Connecting  Words  that  show  cause-and-effect are: since... if... as (example: As a result, I hit him)...  for (example:  I  hit  him  for  this  reason)... and  so  on.\nOther  Connecting  Words:  that  show  identity  are: am... are... was... were... has been... will be... and  so on. In fact,  about  a  third  of  all  sentences  we  use  are  built  around  just such identity Connectors. As we shall see, this is especially true when  we  instruct someone  else, or explain how  to do\nThen  there  are  Connecting  Words  that  tel]  your  listener  that the  pictures  in  your  sentence are identical. That  one  is a  substitute for  the  other.  For  example, if  you  wanted  to  tell  your listener  more  about  why  you  hit  Harry,  you  might  choose  the Connecting  Word  is.  And  then  restructure  your  sentence  like this: 'Harry  is  a  snake, so  I  hit  him  yesterday.'\nawe  2  LW\nThen  there  are  the  Connecting  Words  that  point  out  certain Picture  Words.  That  tell  your  listener  that  this  is  the  particular boy, of  woman,  or  ship  that  you're talking  about  in  this  sen~ tence. For  example,  you  could  choose the  Connecting  Word the to distinguish Harry  from all other snakes in the  world. And  come  up  with  this  sentence: 'Harry  is the  snake  I  hit  yesterday.'\nOther Words  are: that... this,.. these... those... and  so  on,\nConnecting  Words  that  point out specific  Picture\nIncidentally, these  pointer-Connectors  are  especially  fowerful  in  removing  confusion.  For  example,  sometimes  the  same Picture  Word  can  mean  either  a  thing  or  an  action  (such  as  the word sail  which  we  used  in a previous example).  Therefore, you have to tell  your listener whether  you're  using  it as an action, or as a  thing, in the particular  sentence  you  are  now communicating  to  him. You do this simply  by inserting a pointer-Connector  in  front  of  it (the  sail).  Immediately,  your listener  knows  it  is  a  thing.  And  you  have  eliminated  any  possible  confusion. .\nWords  tell  your  listener  the direction  in  which your  thoughtflow  is  about  to  go.\nThen  there  are  the  road-sign  Connectors.  These  Connecting\nSome  of  these  road-sign  Connectors  (like  and  and  then)  say,",
+  "enriched_text": "How  to  Put  These Two  Word-Parts  Together to  Write  a  Single  Sentence\nSome  other  Connecting  Words  that  show  cause-and-effect are: since... if... as (example: As a result, I hit him)...  for (example:  I  hit  him  for  this  reason)... and  so  on.\nOther  Connecting  Words:  that  show  identity  are: am... are... was... were... has been... will be... and  so on. In fact,  about  a  third  of  all  sentences  we  use  are  built  around  just such identity Connectors. As we shall see, this is especially true when  we  instruct someone  else, or explain how  to do\nThen  there  are  Connecting  Words  that  tel]  your  listener  that the  pictures  in  your  sentence are identical. That  one  is a  substitute for  the  other.  For  example, if  you  wanted  to  tell  your listener  more  about  why  you  hit  Harry,  you  might  choose  the Connecting  Word  is.  And  then  restructure  your  sentence  like this: 'Harry  is  a  snake, so  I  hit  him  yesterday.'\nawe  2  LW\nThen  there  are  the  Connecting  Words  that  point  out  certain Picture  Words.  That  tell  your  listener  that  this  is  the  particular boy, of  woman,  or  ship  that  you're talking  about  in  this  sen~ tence. For  example,  you  could  choose the  Connecting  Word the to distinguish Harry  from all other snakes in the  world. And  come  up  with  this  sentence: 'Harry  is the  snake  I  hit  yesterday.'\nOther Words  are: that... this,.. these... those... and  so  on,\nConnecting  Words  that  point out specific  Picture\nIncidentally, these  pointer-Connectors  are  especially  fowerful  in  removing  confusion.  For  example,  sometimes  the  same Picture  Word  can  mean  either  a  thing  or  an  action  (such  as  the word sail  which  we  used  in a previous example).  Therefore, you have to tell  your listener whether  you're  using  it as an action, or as a  thing, in the particular  sentence  you  are  now communicating  to  him. You do this simply  by inserting a pointer-Connector  in  front  of  it (the  sail).  Immediately,  your listener  knows  it  is  a  thing.  And  you  have  eliminated  any  possible  confusion. .\nWords  tell  your  listener  the direction  in  which your  thoughtflow  is  about  to  go.\nThen  there  are  the  road-sign  Connectors.  These  Connecting\nSome  of  these  road-sign  Connectors  (like  and  and  then)  say,",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/386",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 25,
+            "bbox": {
+              "l": 77.45500000000003,
+              "t": 209.70797558312495,
+              "r": 383.285105,
+              "b": 168.82704558312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              184
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/387",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 25,
+            "bbox": {
+              "l": 76.54276499999989,
+              "t": 86.88104118312503,
+              "r": 382.8651549999998,
+              "b": 16.907345583125107,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              320
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/388",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 25,
+            "bbox": {
+              "l": 75.55933999999988,
+              "t": 170.15075658312486,
+              "r": 382.8255199999999,
+              "b": 85.78692558312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              405
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/389",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 25,
+            "bbox": {
+              "l": 76.56000000000004,
+              "t": 13.51997558312496,
+              "r": 130.56000000000003,
+              "b": 8.514975583124965,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/392",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 26,
+            "bbox": {
+              "l": 37.40987612000001,
+              "t": 530.309834223125,
+              "r": 346.17581012,
+              "b": 431.385874583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              421
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/393",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 26,
+            "bbox": {
+              "l": 37.422529119999886,
+              "t": 430.470364983125,
+              "r": 316.4231301199999,
+              "b": 403.78502058312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              64
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/394",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 26,
+            "bbox": {
+              "l": 84.94541411999995,
+              "t": 432.4473645831251,
+              "r": 345.2217171199997,
+              "b": 418.44887958312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              52
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/395",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 26,
+            "bbox": {
+              "l": 36.93628411999985,
+              "t": 406.0248494831249,
+              "r": 345.2290781199998,
+              "b": 265.77791458312515,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              621
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/396",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 26,
+            "bbox": {
+              "l": 36.944510119999805,
+              "t": 253.53362491312504,
+              "r": 343.3140341199996,
+              "b": 224.49630058312522,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              91
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/397",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 26,
+            "bbox": {
+              "l": 48.47247711999981,
+              "t": 266.20566050312505,
+              "r": 344.75061311999957,
+              "b": 252.10017658312512,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              64
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/398",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 26,
+            "bbox": {
+              "l": 48.948864119999755,
+              "t": 225.16438463312522,
+              "r": 343.3204171199996,
+              "b": 211.05722058312523,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              68
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How  to  Put  These Two  Word-Parts  Together to  Write  a  Single  Sentence"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

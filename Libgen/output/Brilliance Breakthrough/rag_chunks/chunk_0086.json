@@ -1,0 +1,229 @@
+{
+  "chunk_id": 86,
+  "text": "This  pattern  is  a  variation  of  exercise  46  in  the  last  chapter.  But  there  we  dropped  the  actor  after  the  first  sentence. Here  we  keep  him  in  the  second  sentence.\nThe  pattern  here:  Take  a  complicated  action  (with  more than  two  parts). State  the  first  part  in  one  sentence.  And the  second  in  the  next  sentence.\nYou  can  do  it  either  way.  Write  your  version  here:\n10. Expanded-Repetition.  For  example:\nThe  pattern  here:  Ifa  point  in  the  first  sentence  is  impor tant enough,  repeat  it. But, this time, emphasize, comment,  or  expand  on  it.\n'They  gave  me  lessons  about  religion,  hygiene,  behavior,  sex.  Even  sex.'\nWrite  your  version  here:\nHow  To  Choose  The  Right  Length",
+  "enriched_text": "Exercises  and  Applications for  Chapter  5 :\nThis  pattern  is  a  variation  of  exercise  46  in  the  last  chapter.  But  there  we  dropped  the  actor  after  the  first  sentence. Here  we  keep  him  in  the  second  sentence.\nThe  pattern  here:  Take  a  complicated  action  (with  more than  two  parts). State  the  first  part  in  one  sentence.  And the  second  in  the  next  sentence.\nYou  can  do  it  either  way.  Write  your  version  here:\n10. Expanded-Repetition.  For  example:\nThe  pattern  here:  Ifa  point  in  the  first  sentence  is  impor tant enough,  repeat  it. But, this time, emphasize, comment,  or  expand  on  it.\n'They  gave  me  lessons  about  religion,  hygiene,  behavior,  sex.  Even  sex.'\nWrite  your  version  here:\nHow  To  Choose  The  Right  Length",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1660",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 117,
+            "bbox": {
+              "l": 72.96145200000011,
+              "t": 230.21200978312487,
+              "r": 347.9809600000001,
+              "b": 179.418438583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              189
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1661",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 117,
+            "bbox": {
+              "l": 71.54040000000002,
+              "t": 270.565535583125,
+              "r": 347.24027704,
+              "b": 219.48531658312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              168
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1662",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 117,
+            "bbox": {
+              "l": 85.01419200000014,
+              "t": 187.71012678312485,
+              "r": 329.03968432,
+              "b": 165.98660358312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              59
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1663",
+        "parent": {
+          "cref": "#/groups/254"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 117,
+            "bbox": {
+              "l": 58.09200000000003,
+              "t": 136.55997558312498,
+              "r": 255.36000000000004,
+              "b": 110.50798758312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              39
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1664",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 117,
+            "bbox": {
+              "l": 76.86706500000008,
+              "t": 93.34042242312489,
+              "r": 350.8227404400002,
+              "b": 43.32689358312507,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              151
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1665",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 117,
+            "bbox": {
+              "l": 76.33951500000002,
+              "t": 120.39560022312514,
+              "r": 350.33703024000016,
+              "b": 83.88007458312507,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              82
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1666",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 117,
+            "bbox": {
+              "l": 89.31401100000004,
+              "t": 42.37436658312515,
+              "r": 324.7200000000001,
+              "b": 18.836975583124968,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              27
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1668",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 118,
+            "bbox": {
+              "l": 15.199839120000004,
+              "t": 596.719975583125,
+              "r": 358.15997512,
+              "b": 548.267975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              35
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Exercises  and  Applications for  Chapter  5 :"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "chunk_id": 59,
+  "text": "Problem:  To  sell  a  do-it-yourself  book  on  television  repairs. Although  all  owners  of  TV  sets  were  the  potential  market,  only a  small  fraction  considered  themselves  interested  enough  or  ca­ pable  enough  to  respond  to  a  direct  promise  headline:  \"Save  up to  $100  a  year  on  your  TV  repairs!\"  Most  were  afraid  thev  could not  make  the repairs  themselves. Therefore, the market  must be  broadened  to  include  the  nonhandvmen  owners,  bv  exploit­ ing the existing  resentment  against  TV  senice contracts. The solution:",
+  "enriched_text": "Using  a  Common  Resentment  or  Unvoiced  Protest to  Capture  a  Far  Greater  Market  Than  the  Direct Statement  of  the Solution  of  That  Resentment Would  Produce\nProblem:  To  sell  a  do-it-yourself  book  on  television  repairs. Although  all  owners  of  TV  sets  were  the  potential  market,  only a  small  fraction  considered  themselves  interested  enough  or  ca­ pable  enough  to  respond  to  a  direct  promise  headline:  \"Save  up to  $100  a  year  on  your  TV  repairs!\"  Most  were  afraid  thev  could not  make  the repairs  themselves. Therefore, the market  must be  broadened  to  include  the  nonhandvmen  owners,  bv  exploit­ ing the existing  resentment  against  TV  senice contracts. The solution:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/439",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 46,
+            "bbox": {
+              "l": 141.84,
+              "t": 576.1099829101563,
+              "r": 453.97398000000004,
+              "b": 455.7499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              570
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Using  a  Common  Resentment  or  Unvoiced  Protest to  Capture  a  Far  Greater  Market  Than  the  Direct Statement  of  the Solution  of  That  Resentment Would  Produce"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

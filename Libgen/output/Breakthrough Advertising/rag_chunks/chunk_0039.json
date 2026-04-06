@@ -1,0 +1,125 @@
+{
+  "chunk_id": 39,
+  "text": "The  customer  knows  of your  product -knows  what  it  does -knows  he  wants  it. At  this  point,  he  just  hasn't  gotten  around  to buying  it  yet.  Your  headline-in  fact,  vour  entire  ad-need  state little  more  except  the  name  of your  product  and  a  bargain  price. For  example:\n\"Revere Zomar Lens, Electric Eve Camera-Formerly $149.50-Now  Only  $119.95.\"\nThe  remainder  of the  advertisement  can  summarize  quicklv the  most  desirable  selling  points.  Then  add  the  name  of a  store, or  a  coupon,  and  close.\nThis  is  the  typical  department  store, discount  store,  mail­ order-bargain-catalog  type  of  advertising. It  takes  advantage  of the  full  weight  of  all  the  advertising  that  has  been  done  on  the same  product  before  it.  Its  addition-its  news-is  the  price-or a  free  gift-or  instant  delivery-or  proximity  in  the  neighbor­ hood.  Its  prospect  is fully  aware -he  has  all  the  information  he needs.  Here  the  copy  writer  is  nothing  more  than  the  merchan­ dise  manager's  phrase-maker.  The  price  is  the  most  important part  of his  headline.  There  is  nothing  creative  about  his  job,  and he  should  receive  the  lowest  possible  scale  of pav.",
+  "enriched_text": "1.  The  Most  Aware\nThe  customer  knows  of your  product -knows  what  it  does -knows  he  wants  it. At  this  point,  he  just  hasn't  gotten  around  to buying  it  yet.  Your  headline-in  fact,  vour  entire  ad-need  state little  more  except  the  name  of your  product  and  a  bargain  price. For  example:\n\"Revere Zomar Lens, Electric Eve Camera-Formerly $149.50-Now  Only  $119.95.\"\nThe  remainder  of the  advertisement  can  summarize  quicklv the  most  desirable  selling  points.  Then  add  the  name  of a  store, or  a  coupon,  and  close.\nThis  is  the  typical  department  store, discount  store,  mail­ order-bargain-catalog  type  of  advertising. It  takes  advantage  of the  full  weight  of  all  the  advertising  that  has  been  done  on  the same  product  before  it.  Its  addition-its  news-is  the  price-or a  free  gift-or  instant  delivery-or  proximity  in  the  neighbor­ hood.  Its  prospect  is fully  aware -he  has  all  the  information  he needs.  Here  the  copy  writer  is  nothing  more  than  the  merchan­ dise  manager's  phrase-maker.  The  price  is  the  most  important part  of his  headline.  There  is  nothing  creative  about  his  job,  and he  should  receive  the  lowest  possible  scale  of pav.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/279",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 32,
+            "bbox": {
+              "l": 224.64,
+              "t": 548.2329829101564,
+              "r": 536.6078100000008,
+              "b": 481.6929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              301
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/280",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 32,
+            "bbox": {
+              "l": 224.88,
+              "t": 477.4329829101563,
+              "r": 536.5464599999998,
+              "b": 453.3729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              77
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/281",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 32,
+            "bbox": {
+              "l": 224.4,
+              "t": 449.1129829101563,
+              "r": 536.3539800000001,
+              "b": 410.89298291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              165
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/282",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 32,
+            "bbox": {
+              "l": 223.68,
+              "t": 406.6329829101563,
+              "r": 535.6965900000001,
+              "b": 269.2929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              705
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "1.  The  Most  Aware"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

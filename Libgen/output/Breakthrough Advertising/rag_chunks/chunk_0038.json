@@ -1,0 +1,99 @@
+{
+  "chunk_id": 38,
+  "text": "We  have  already  assumed  that  the  only  reader you  are  look­ ing  for  is  the  prospect  for  vour  product. That  means  that  he shares  a  defined  desire  with  thousands,  and  perhaps  even  mil­ lions,  of  other  people  all  over  America. But  how  much  aware  is that  prospect  of that  desire?  How  close  is  it  to  the  surface  of his consciousness?  Is  he  aware  only  that  a  problem  or  need  exists, or  is  he  aware  if they  can  be  satisfied?  And  if he  is  aware  that a  means  of satisfaction  exists,  does  he  realize  that  it  lies  in  your iiroup  of products, or  specifically in your  product  by  name,  or more  specifically  in  your  product  at  a  given  price?\nThe  answer  to  these  questions  will  help  you  determine  the State  of Awareness  of your  market-their  present  state  of knowl­ edge  about  your  product  and  the  satisfaction  that  your  product performs.  It  is  at  this  precise  point  of awareness  that  vour  head­ line  begins.\nIn  its  natural  development,  everv  market's  awareness  passes through  several  stages.  The  more  aware  your  market,  the  easier the  selling job,  the  less  vou need to  sav.  Let's  go  down  the  aware­ ness  scale  step  by  step.  We'll  start  at  the  Most  Aware-the  most mechanical  selling  job-and  proceed  to  more  and  more  difficult problems,  requiring  more  and  more  creative  solutions.",
+  "enriched_text": "What  Your  Prospect's  State  of Awareness  Demands  From  Your  Headline\nWe  have  already  assumed  that  the  only  reader you  are  look­ ing  for  is  the  prospect  for  vour  product. That  means  that  he shares  a  defined  desire  with  thousands,  and  perhaps  even  mil­ lions,  of  other  people  all  over  America. But  how  much  aware  is that  prospect  of that  desire?  How  close  is  it  to  the  surface  of his consciousness?  Is  he  aware  only  that  a  problem  or  need  exists, or  is  he  aware  if they  can  be  satisfied?  And  if he  is  aware  that a  means  of satisfaction  exists,  does  he  realize  that  it  lies  in  your iiroup  of products, or  specifically in your  product  by  name,  or more  specifically  in  your  product  at  a  given  price?\nThe  answer  to  these  questions  will  help  you  determine  the State  of Awareness  of your  market-their  present  state  of knowl­ edge  about  your  product  and  the  satisfaction  that  your  product performs.  It  is  at  this  precise  point  of awareness  that  vour  head­ line  begins.\nIn  its  natural  development,  everv  market's  awareness  passes through  several  stages.  The  more  aware  your  market,  the  easier the  selling job,  the  less  vou need to  sav.  Let's  go  down  the  aware­ ness  scale  step  by  step.  We'll  start  at  the  Most  Aware-the  most mechanical  selling  job-and  proceed  to  more  and  more  difficult problems,  requiring  more  and  more  creative  solutions.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/273",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 31,
+            "bbox": {
+              "l": 89.76,
+              "t": 392.2329829101563,
+              "r": 401.4366,
+              "b": 254.8929829101562,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              721
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/274",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 31,
+            "bbox": {
+              "l": 89.76,
+              "t": 250.63298291015633,
+              "r": 400.95776999999964,
+              "b": 185.0529829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              299
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/277",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 32,
+            "bbox": {
+              "l": 224.88,
+              "t": 675.9129829101563,
+              "r": 536.8961700000002,
+              "b": 595.2129829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              421
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "What  Your  Prospect's  State  of Awareness  Demands  From  Your  Headline"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

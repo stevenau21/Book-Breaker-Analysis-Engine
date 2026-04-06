@@ -1,0 +1,151 @@
+{
+  "chunk_id": 3,
+  "text": "As  you  mav  know,  all  of us-no  matter  what  official  designa­ tion  we  give  the  industry  we  do  business m-are  actually on  a deeper  level, in exactly the same  profession. We  are  all'simply creating or  exploiting markets  for our  products. When the market is  born,  our  business  is  simultaneously  given  birth.  When  it  grows so  does  our  share  of it.  When  it  is  mature,  our  sales  charts  develop heir  first  aches  and  pains.  And  at  that  point, if  we  can  develop  a fresh newmarket for that old product, it is exactly as if  we achieved  the  Faustian  dream,  and  enabled  that  product  to  drink from  the  proverbial  \"Fountain  of  Youth.\"\nWe  are  all  primarily  conceptual  midwives.  helping  give  birth  to new  markets  for  our  products.  All  the  other  functions\" we or  our business, perform-the manufacturing, distribution service hnancmg,  and  all  the  r e s t - a r e  simply  adjuncts  to  this  vital  central process.\nWe  are,  in  a  single  phrase,  \"Market-Makers.\"  We  sense  each new  market  in  its  turn.  We  test  and  evaluate  its  size  and  scope  We gauge  its true  potential  financial  strength, and  then  we  focus  all the  people,  all  the  money  and  all  the  desire  that  makes  it  up  on one  ultimate  object:  our  own  product.\nMost  of the  time,  the  market  exists  before  our  product,  and we  simply  tap  its  present  strength. But, m  this era  of  constant\nchange,  we  ourselves  mav  help  give  it  its  first  viable  financial form. We may  sense  that  people  want  computers  in  their  homes as  well  as  their  offices  . . .  or  want  to  walk  around  all  dav  with music  plugged  into  their  ears  .  .  . or  would  like  to  spend  three air-conditioned hours in a faraway galaxv, battling with light-swords against  evil  and  tyranny.",
+  "enriched_text": "PREFACE TO THE BOARDROOM  EDITION\nAs  you  mav  know,  all  of us-no  matter  what  official  designa­ tion  we  give  the  industry  we  do  business m-are  actually on  a deeper  level, in exactly the same  profession. We  are  all'simply creating or  exploiting markets  for our  products. When the market is  born,  our  business  is  simultaneously  given  birth.  When  it  grows so  does  our  share  of it.  When  it  is  mature,  our  sales  charts  develop heir  first  aches  and  pains.  And  at  that  point, if  we  can  develop  a fresh newmarket for that old product, it is exactly as if  we achieved  the  Faustian  dream,  and  enabled  that  product  to  drink from  the  proverbial  \"Fountain  of  Youth.\"\nWe  are  all  primarily  conceptual  midwives.  helping  give  birth  to new  markets  for  our  products.  All  the  other  functions\" we or  our business, perform-the manufacturing, distribution service hnancmg,  and  all  the  r e s t - a r e  simply  adjuncts  to  this  vital  central process.\nWe  are,  in  a  single  phrase,  \"Market-Makers.\"  We  sense  each new  market  in  its  turn.  We  test  and  evaluate  its  size  and  scope  We gauge  its true  potential  financial  strength, and  then  we  focus  all the  people,  all  the  money  and  all  the  desire  that  makes  it  up  on one  ultimate  object:  our  own  product.\nMost  of the  time,  the  market  exists  before  our  product,  and we  simply  tap  its  present  strength. But, m  this era  of  constant\nchange,  we  ourselves  mav  help  give  it  its  first  viable  financial form. We may  sense  that  people  want  computers  in  their  homes as  well  as  their  offices  . . .  or  want  to  walk  around  all  dav  with music  plugged  into  their  ears  .  .  . or  would  like  to  spend  three air-conditioned hours in a faraway galaxv, battling with light-swords against  evil  and  tyranny.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/23",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 5,
+            "bbox": {
+              "l": 200.88,
+              "t": 472.90998291015626,
+              "r": 515.3718299999997,
+              "b": 338.6299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              691
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/24",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 5,
+            "bbox": {
+              "l": 198.24,
+              "t": 332.02998291015626,
+              "r": 511.6021500000003,
+              "b": 271.18998291015623,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              298
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/25",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 5,
+            "bbox": {
+              "l": 196.32,
+              "t": 260.7499829101563,
+              "r": 509.1758400000001,
+              "b": 198.94998291015634,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              343
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/26",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 5,
+            "bbox": {
+              "l": 195.36,
+              "t": 190.42998291015624,
+              "r": 507.1622100000004,
+              "b": 167.7499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              140
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/29",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 6,
+            "bbox": {
+              "l": 147.36,
+              "t": 646.8729829101563,
+              "r": 459.17676000000006,
+              "b": 567.3729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              399
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "PREFACE TO THE BOARDROOM  EDITION"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,505 @@
+{
+  "chunk_id": 41,
+  "text": "good  reason:  One  image  can  be  memorized  as  easily  as four  or  six or  eight or  even ten words. So  instead of storing  ten separate facts  at  once  in  our  memory,  we  have  to  store  only  one.\nWhy  do  we  memorize  images  instead  of  words?  For  a  very\nThink  how  effective  this  mental  trick  is.  One  simple  transla-\nWe  see  what  people  tell us. Even  if  it's abstract, we see an tion  -~  from  words to images  -  and we cut the amount  of memory  work  needed  by  as  much  as  90%.\nabstract  image.  We  see  what  they  have  seen,  and  told  us  about. And  then, when  we  want  to  tell somebody  else  about  it, we translate  those  images  back  out  into  our  own  equivalent  words.\nto  do  something.  You  tell  him  how  to do  it in a series  of  sentences  -  in  strings  of  words.  But,  in  his  mind,  he  decodes  those words  and  sentences  back  into  images.  And  then  he  follows those  images  to  accomplish  what  you've  taught  him.\nThe  same  memory  trick  takes  over  if  you  tell  someone  how\nNow,  if  you  want  to  discover  whether  he's  understood  how to  perform  this  task  correctly, you're not  going  to ask  him  to\n_\neR\na\na\nree repeat  back to you  the  words  you  spoke  to  him. Because  repeating  those  words  means  nothing.\nIf he can  -  if  he does  it right  -  he  understood  you.  If  he does it  wrong, it  doesn't  matter  how  correctly  he can  repeat your  words  back  to  you;  those  words  just  aren't  giving  him  the images  he  needs.\nWhat really counts  -  the only thing that counts  - is whether  he  can  do  what  you  want  him  to  do.  Whether  he  can follow  the  images  your  words  have  built  in  his  mind,  and  perform  the  string  of  necessary  actions correctly.\nEven  in  definitions, his  words  don't  have  to  be  exactly  the same  as  yours.  You  may  tell  him  that  the  definition  of  boy  is  a young  man.  And  he  may  then  tell  you  that  the  definition  of  boy is a child of  the male  sex. His  vocabulary  uses different  words than  yours,  but  you  both  now  share  the  same  image.\nUnderstanding  is  therefore  image-sharing.  When  you  and  another  person  understand  each  other,  you  share  the  same  images. When  the two of  you talk about  the same  things,  you both see the same  things. When  the two of  you  talk  about doing  the  same  actions,  you  both  see  how  to  do  those  actions.",
+  "enriched_text": "How  to  Build Understanding  into Every  Sentence  You  Use\ngood  reason:  One  image  can  be  memorized  as  easily  as four  or  six or  eight or  even ten words. So  instead of storing  ten separate facts  at  once  in  our  memory,  we  have  to  store  only  one.\nWhy  do  we  memorize  images  instead  of  words?  For  a  very\nThink  how  effective  this  mental  trick  is.  One  simple  transla-\nWe  see  what  people  tell us. Even  if  it's abstract, we see an tion  -~  from  words to images  -  and we cut the amount  of memory  work  needed  by  as  much  as  90%.\nabstract  image.  We  see  what  they  have  seen,  and  told  us  about. And  then, when  we  want  to  tell somebody  else  about  it, we translate  those  images  back  out  into  our  own  equivalent  words.\nto  do  something.  You  tell  him  how  to do  it in a series  of  sentences  -  in  strings  of  words.  But,  in  his  mind,  he  decodes  those words  and  sentences  back  into  images.  And  then  he  follows those  images  to  accomplish  what  you've  taught  him.\nThe  same  memory  trick  takes  over  if  you  tell  someone  how\nNow,  if  you  want  to  discover  whether  he's  understood  how to  perform  this  task  correctly, you're not  going  to ask  him  to\n_\neR\na\na\nree repeat  back to you  the  words  you  spoke  to  him. Because  repeating  those  words  means  nothing.\nIf he can  -  if  he does  it right  -  he  understood  you.  If  he does it  wrong, it  doesn't  matter  how  correctly  he can  repeat your  words  back  to  you;  those  words  just  aren't  giving  him  the images  he  needs.\nWhat really counts  -  the only thing that counts  - is whether  he  can  do  what  you  want  him  to  do.  Whether  he  can follow  the  images  your  words  have  built  in  his  mind,  and  perform  the  string  of  necessary  actions correctly.\nEven  in  definitions, his  words  don't  have  to  be  exactly  the same  as  yours.  You  may  tell  him  that  the  definition  of  boy  is  a young  man.  And  he  may  then  tell  you  that  the  definition  of  boy is a child of  the male  sex. His  vocabulary  uses different  words than  yours,  but  you  both  now  share  the  same  image.\nUnderstanding  is  therefore  image-sharing.  When  you  and  another  person  understand  each  other,  you  share  the  same  images. When  the two of  you talk about  the same  things,  you both see the same  things. When  the two of  you  talk  about doing  the  same  actions,  you  both  see  how  to  do  those  actions.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/914",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 63,
+            "bbox": {
+              "l": 56.680569999999605,
+              "t": 264.33178758312505,
+              "r": 358.31782599999957,
+              "b": 221.58359638312498,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              209
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/915",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 63,
+            "bbox": {
+              "l": 69.15676599999962,
+              "t": 278.01351758312506,
+              "r": 356.8740339999994,
+              "b": 262.42591838312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              64
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/916",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 63,
+            "bbox": {
+              "l": 68.20522799999964,
+              "t": 223.04906558312496,
+              "r": 356.39988199999965,
+              "b": 207.41377494312496,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              70
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/917",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 63,
+            "bbox": {
+              "l": 67.25012599999951,
+              "t": 182.76234358312485,
+              "r": 355.94512199999946,
+              "b": 166.86138978312493,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              66
+            ]
+          },
+          {
+            "page_no": 63,
+            "bbox": {
+              "l": 55.726097999999524,
+              "t": 209.605765583125,
+              "r": 357.3629579999995,
+              "b": 181.26478278312499,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              67,
+              173
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/918",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 63,
+            "bbox": {
+              "l": 54.531383999999434,
+              "t": 169.32068358312495,
+              "r": 354.98039199999954,
+              "b": 126.01651854312485,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              211
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/919",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 63,
+            "bbox": {
+              "l": 53.10094799999942,
+              "t": 113.83868958312479,
+              "r": 354.0197239999994,
+              "b": 57.89246478312532,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              272
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/920",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 63,
+            "bbox": {
+              "l": 65.81690599999936,
+              "t": 128.0416815831249,
+              "r": 354.9867239999994,
+              "b": 111.87702990312482,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              66
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/921",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 63,
+            "bbox": {
+              "l": 63.90410599999942,
+              "t": 59.354191583125385,
+              "r": 353.54031399999934,
+              "b": 44.18981542312531,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              65
+            ]
+          },
+          {
+            "page_no": 63,
+            "bbox": {
+              "l": 52.14530399999939,
+              "t": 45.673101583125344,
+              "r": 352.1028039999995,
+              "b": 30.7823092631254,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              66,
+              136
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/922",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 63,
+            "bbox": {
+              "l": 40.35072999999965,
+              "t": 319.35082358312513,
+              "r": 41.23889799999965,
+              "b": 307.3287435831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/925",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 64,
+            "bbox": {
+              "l": 11.203995120000002,
+              "t": 602.359376623125,
+              "r": 24.798307119999997,
+              "b": 594.095975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/926",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 64,
+            "bbox": {
+              "l": 39.77199512,
+              "t": 602.984976703125,
+              "r": 57.724627119999994,
+              "b": 594.6387675831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/927",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 64,
+            "bbox": {
+              "l": 168.44799512,
+              "t": 605.296811583125,
+              "r": 179.40014711999999,
+              "b": 597.083611583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/928",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 64,
+            "bbox": {
+              "l": 257.49499512,
+              "t": 607.0160645831251,
+              "r": 269.88714712,
+              "b": 598.775504583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              3
+            ]
+          },
+          {
+            "page_no": 64,
+            "bbox": {
+              "l": 13.201995120000007,
+              "t": 550.5199755831251,
+              "r": 312.55999512,
+              "b": 505.547453583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              4,
+              107
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/929",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 64,
+            "bbox": {
+              "l": 11.722785120000044,
+              "t": 451.429044863125,
+              "r": 311.0876491200002,
+              "b": 395.87046958312493,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              229
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/930",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 64,
+            "bbox": {
+              "l": 12.694811119999983,
+              "t": 506.960917823125,
+              "r": 311.59952111999996,
+              "b": 450.585461583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              249
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/931",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 64,
+            "bbox": {
+              "l": 11.208229120000048,
+              "t": 397.25403534312494,
+              "r": 310.11060512000006,
+              "b": 328.6691535831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              349
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/932",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 64,
+            "bbox": {
+              "l": 10.705639119999997,
+              "t": 327.92580310312485,
+              "r": 309.1107951199998,
+              "b": 260.98866958312493,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              327
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How  to  Build Understanding  into Every  Sentence  You  Use"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

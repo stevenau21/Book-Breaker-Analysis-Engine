@@ -1,0 +1,99 @@
+{
+  "chunk_id": 27,
+  "text": "But  this  Amplification  Effect  takes  place  only  when  advertis­ ing  exploits  already-existing  desire.  When  it  tries  to  create  this  de­ sire,  it  is  no  longer  advertising  but  education.  And,  as  education. it  can  produce  at  best  only  one dollar  in sales for  every  dollar spent  on advertising. No  single advertiser  can afford  to  educate the  American  public.  He  must  rely  on  forces  far  greater  than  any advertising  budget  to build this mass desire. And  then he can make  those  forces  work  for  him-by  directing  that  desire  onto  his particular  product.\nWhat are these nation-wide forces that create this mass desire?  There  are  many  of  them. But  they  fall  into  two  general\ncategories-each presenting its distinct problem to the copy writer. Here  are  these  two  categories,  with  a  few  specific  examples  of each.",
+  "enriched_text": "What  Is  This  Mass  Desire-and  How  Is  It  Created?\nBut  this  Amplification  Effect  takes  place  only  when  advertis­ ing  exploits  already-existing  desire.  When  it  tries  to  create  this  de­ sire,  it  is  no  longer  advertising  but  education.  And,  as  education. it  can  produce  at  best  only  one dollar  in sales for  every  dollar spent  on advertising. No  single advertiser  can afford  to  educate the  American  public.  He  must  rely  on  forces  far  greater  than  any advertising  budget  to build this mass desire. And  then he can make  those  forces  work  for  him-by  directing  that  desire  onto  his particular  product.\nWhat are these nation-wide forces that create this mass desire?  There  are  many  of  them. But  they  fall  into  two  general\ncategories-each presenting its distinct problem to the copy writer. Here  are  these  two  categories,  with  a  few  specific  examples  of each.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/190",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 21,
+            "bbox": {
+              "l": 116.64,
+              "t": 338.9899829101563,
+              "r": 429.1756199999999,
+              "b": 218.6299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              609
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/191",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 21,
+            "bbox": {
+              "l": 116.4,
+              "t": 211.78998291015637,
+              "r": 427.6179899999999,
+              "b": 188.8699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              128
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/194",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 22,
+            "bbox": {
+              "l": 200.88,
+              "t": 675.1929829101563,
+              "r": 512.5339800000003,
+              "b": 637.9329829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              146
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "What  Is  This  Mass  Desire-and  How  Is  It  Created?"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

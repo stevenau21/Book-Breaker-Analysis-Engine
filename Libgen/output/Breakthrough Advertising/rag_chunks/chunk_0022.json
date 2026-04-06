@@ -1,0 +1,73 @@
+{
+  "chunk_id": 22,
+  "text": "185\nHow  to  Borrow  Conviction  for Your  Copy Let's  Look  at  a  Few  Examples 186 The  Second Way  to  Borrow  Believability 190 Believability-Borrowing  Strategy  #3 191",
+  "enriched_text": "13 THE SEVENTH TECHNIQUE OF BREAKTHROUGH COPY: CAMOUFLAGE  185\n185\nHow  to  Borrow  Conviction  for Your  Copy Let's  Look  at  a  Few  Examples 186 The  Second Way  to  Borrow  Believability 190 Believability-Borrowing  Strategy  #3 191",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/164",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 17,
+            "bbox": {
+              "l": 320.64014999999984,
+              "t": 650.5099829101563,
+              "r": 337.9651499999998,
+              "b": 641.5099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/165",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 17,
+            "bbox": {
+              "l": 138.0,
+              "t": 650.5099829101563,
+              "r": 333.49275,
+              "b": 602.6299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              170
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "13 THE SEVENTH TECHNIQUE OF BREAKTHROUGH COPY: CAMOUFLAGE  185"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

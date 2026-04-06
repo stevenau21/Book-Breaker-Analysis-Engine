@@ -1,0 +1,99 @@
+{
+  "chunk_id": 15,
+  "text": "Desires 72\nIdentifications 73\nBeliefs 74",
+  "enriched_text": "6  INSDDE  YOUR PROSPECT'S MIND-WHAT MAKES PEOPLE READ, WANT, BELDZVE 71\nDesires 72\nIdentifications 73\nBeliefs 74",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/119",
+        "parent": {
+          "cref": "#/groups/3"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 14,
+            "bbox": {
+              "l": 139.68,
+              "t": 227.6299829101563,
+              "r": 190.70163,
+              "b": 218.6299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/120",
+        "parent": {
+          "cref": "#/groups/3"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 14,
+            "bbox": {
+              "l": 139.68,
+              "t": 213.46998291015632,
+              "r": 217.25045999999986,
+              "b": 204.46998291015632,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              18
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/121",
+        "parent": {
+          "cref": "#/groups/3"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 14,
+            "bbox": {
+              "l": 139.2,
+              "t": 200.26998291015627,
+              "r": 188.3633999999999,
+              "b": 191.26998291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              10
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "6  INSDDE  YOUR PROSPECT'S MIND-WHAT MAKES PEOPLE READ, WANT, BELDZVE 71"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "chunk_id": 121,
+  "text": "1. First present the product or the satisfaction it gives di­ rectly -bluntly -by a thorough, completely detailed description of its  appearance  or  the results it  gives. For  example,  this rose ad:",
+  "enriched_text": "Your  First  Presentation  of  Your  Claims\n1. First present the product or the satisfaction it gives di­ rectly -bluntly -by a thorough, completely detailed description of its  appearance  or  the results it  gives. For  example,  this rose ad:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/897",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 94,
+            "bbox": {
+              "l": 150.96,
+              "t": 416.5099829101563,
+              "r": 461.82338999999996,
+              "b": 379.1899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              201
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Your  First  Presentation  of  Your  Claims"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

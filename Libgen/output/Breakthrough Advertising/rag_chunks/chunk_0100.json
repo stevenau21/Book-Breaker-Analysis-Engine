@@ -1,0 +1,73 @@
+{
+  "chunk_id": 100,
+  "text": "5 4 38  WAYS  TO  STRENGTHEN  YOUR  HEADLINE 9. Remove  limitations  from  the  claim: \"SHRINKS HEMORRHOIDS WITHOUT SUR­ GERY!\" \"YOU BREATHE NO DUSTY  ODORS WHEN YOU  DO  IT  WITH  LEWYT!\" 10.  Associate  the  claim  with  values  or  people  with  whom the  prospect  wishes  to  be  identified: \"MICKEY MANTLE SAYS: CAMELS NEVER BOTHER  MY THROAT!\" \"9 OUT  OF  10  DECORATORS USE  WUNDAWEAVE CARPETS FOR LONG LIFE AT LOW COST!\" 11.  Show  how  much  work,  in  detail,  the  claim  does: \"NOW!  RELIEF  FROM ALL  5  ACID-CAUSED STOMACH TROUBLES-IK SECONDS!\" \"RELIEVES  CONGESTION  IN ALL 7  NASAL PASSAGES INSTANTLY!\" 12.  State  the  claim  as  a  question: \"WHO ELSE WANTS  A  WHITER  WASH-WITH NO  HARD  WORK?\" \"COULD  YOU  USE $25  A  WEEK  EXTRA  IN­ COME?\" 13.  Offer  information  about  how  to  accomplish  the  claim: \"HOW  TO WIN  FRIENDS  AND  INFLUENCE PEOPLE!\" \"HERE'S WHAT TO  DO TO GET RID OF PIMPLES  FAST!\" 14.  Tie  authority  into  the  claim: \"BOSS  MECHANIC  SHOWS HOW  TO  AVOID\nENGINE  REPAIR  BILLS!\"",
+  "enriched_text": "1. Measure  the  size  of the  claim:\n5 4 38  WAYS  TO  STRENGTHEN  YOUR  HEADLINE 9. Remove  limitations  from  the  claim: \"SHRINKS HEMORRHOIDS WITHOUT SUR­ GERY!\" \"YOU BREATHE NO DUSTY  ODORS WHEN YOU  DO  IT  WITH  LEWYT!\" 10.  Associate  the  claim  with  values  or  people  with  whom the  prospect  wishes  to  be  identified: \"MICKEY MANTLE SAYS: CAMELS NEVER BOTHER  MY THROAT!\" \"9 OUT  OF  10  DECORATORS USE  WUNDAWEAVE CARPETS FOR LONG LIFE AT LOW COST!\" 11.  Show  how  much  work,  in  detail,  the  claim  does: \"NOW!  RELIEF  FROM ALL  5  ACID-CAUSED STOMACH TROUBLES-IK SECONDS!\" \"RELIEVES  CONGESTION  IN ALL 7  NASAL PASSAGES INSTANTLY!\" 12.  State  the  claim  as  a  question: \"WHO ELSE WANTS  A  WHITER  WASH-WITH NO  HARD  WORK?\" \"COULD  YOU  USE $25  A  WEEK  EXTRA  IN­ COME?\" 13.  Offer  information  about  how  to  accomplish  the  claim: \"HOW  TO WIN  FRIENDS  AND  INFLUENCE PEOPLE!\" \"HERE'S WHAT TO  DO TO GET RID OF PIMPLES  FAST!\" 14.  Tie  authority  into  the  claim: \"BOSS  MECHANIC  SHOWS HOW  TO  AVOID\nENGINE  REPAIR  BILLS!\"",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/707",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 70,
+            "bbox": {
+              "l": 154.56,
+              "t": 706.1186329101563,
+              "r": 466.2921600000008,
+              "b": 196.33298291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1003
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/708",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 70,
+            "bbox": {
+              "l": 171.12,
+              "t": 192.7929829101563,
+              "r": 308.9388900000001,
+              "b": 182.89298291015632,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              23
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "1. Measure  the  size  of the  claim:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

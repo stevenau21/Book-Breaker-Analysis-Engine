@@ -1,0 +1,151 @@
+{
+  "chunk_id": 19,
+  "text": "153\nHow to  Remove  Objections  to Your  Product 153\nSimplification 155\nEscalation 160\nPrice  Reduction 162",
+  "enriched_text": "BREAKTHROUGH COPY: REDEFINITION\n153\nHow to  Remove  Objections  to Your  Product 153\nSimplification 155\nEscalation 160\nPrice  Reduction 162",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/145",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 16,
+            "bbox": {
+              "l": 390.76842000000016,
+              "t": 497.3899829101563,
+              "r": 406.97076000000015,
+              "b": 488.3899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/146",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 16,
+            "bbox": {
+              "l": 188.88,
+              "t": 484.4299829101563,
+              "r": 396.29193,
+              "b": 475.4299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              48
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/147",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 16,
+            "bbox": {
+              "l": 188.64,
+              "t": 471.46998291015626,
+              "r": 270.52389,
+              "b": 462.46998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              18
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/148",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 16,
+            "bbox": {
+              "l": 188.16,
+              "t": 458.5099829101563,
+              "r": 255.49386,
+              "b": 449.5099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/149",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 16,
+            "bbox": {
+              "l": 188.16,
+              "t": 445.5499829101563,
+              "r": 279.0231899999999,
+              "b": 436.5499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              20
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "BREAKTHROUGH COPY: REDEFINITION"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

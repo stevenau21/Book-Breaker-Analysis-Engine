@@ -1,0 +1,567 @@
+{
+  "chunk_id": 116,
+  "text": "In  this  chapter,  you  learned  how  to  write  a  simple  sentence. Now  you  will  prove  that  you  can  do  it.\nIn these exercises, fill in the blanks or circle the correct choices.\nYou  also  learned  how  to  simplify  sentences  that  somehow came  out  too  complicated.  Now  you  will  prove  that  you  can do  this  too.\nLet  us  first  review  the  rules  for  writing  a  simple  sentence.  As you  remember,  there  are,  essentially,  just  two  of  them.\n1. To  make  an  idea  more  simple,  break  it  up  into  a  number  of (short/long)  sentences.\nThe  first of  them  is this:\n2. In  other  words, the pler  it is. your  sentence,  the  sim-\n4. Therefore, to express a  complicated  idea  to  someone else, your  first step in  making  it simple  is  to break  it  up into  a  number  of sentences.\n3. Simple  sentences  are sentences.\n4. 5, Even  dependent  sentences (for  example, 'If  you touch me, I'll  scream.')  should  be  kept  as  (short/ long)  as  possible.\n5. To  relate  the  images  within  that  sentence,  use  as  many (Connectors/details) as necessary  to make  sure  that  your reader  understands  those  relations.\n6. So  that's  the first  rule  to  help  you  write  a  simple  sentence.  The  second  rule  is  this:\n7. And,  to  link  up one  sentence  to  another,  use  as  many __ as  you  need  to  make  sure  that  your  reader  understands  the  way  these  two  sentences  relate.\n9. Your  reader  can't  tell  how the parts of a sentence  go together  if  you  don't  give him  the  right .\n9. 8 You  relate  Picture  Words,  and  sentences,  and  ideas  by using .\n1\nHow  To  Write  Simply\n10. And  your  reader  can't  tell  how  two  adjoining  sentences go  together  if  you  don't  give  her  the  right .\n2. 12, Now,  when  you  use a  number  of  sentences  together, you  add  another  rule. That  rule  has to  do  with  the  order in  which  you  place  these  sentences.\n11. So  you make  sentences  simple  by  first  making  them and  then  by  putting  in  the  right\nYou want  to place your  sentences in (logical/random) order,",
+  "enriched_text": "Exercises  and  Applications for  Chapter  6\nIn  this  chapter,  you  learned  how  to  write  a  simple  sentence. Now  you  will  prove  that  you  can  do  it.\nIn these exercises, fill in the blanks or circle the correct choices.\nYou  also  learned  how  to  simplify  sentences  that  somehow came  out  too  complicated.  Now  you  will  prove  that  you  can do  this  too.\nLet  us  first  review  the  rules  for  writing  a  simple  sentence.  As you  remember,  there  are,  essentially,  just  two  of  them.\n1. To  make  an  idea  more  simple,  break  it  up  into  a  number  of (short/long)  sentences.\nThe  first of  them  is this:\n2. In  other  words, the pler  it is. your  sentence,  the  sim-\n4. Therefore, to express a  complicated  idea  to  someone else, your  first step in  making  it simple  is  to break  it  up into  a  number  of sentences.\n3. Simple  sentences  are sentences.\n4. 5, Even  dependent  sentences (for  example, 'If  you touch me, I'll  scream.')  should  be  kept  as  (short/ long)  as  possible.\n5. To  relate  the  images  within  that  sentence,  use  as  many (Connectors/details) as necessary  to make  sure  that  your reader  understands  those  relations.\n6. So  that's  the first  rule  to  help  you  write  a  simple  sentence.  The  second  rule  is  this:\n7. And,  to  link  up one  sentence  to  another,  use  as  many __ as  you  need  to  make  sure  that  your  reader  understands  the  way  these  two  sentences  relate.\n9. Your  reader  can't  tell  how the parts of a sentence  go together  if  you  don't  give him  the  right .\n9. 8 You  relate  Picture  Words,  and  sentences,  and  ideas  by using .\n1\nHow  To  Write  Simply\n10. And  your  reader  can't  tell  how  two  adjoining  sentences go  together  if  you  don't  give  her  the  right .\n2. 12, Now,  when  you  use a  number  of  sentences  together, you  add  another  rule. That  rule  has to  do  with  the  order in  which  you  place  these  sentences.\n11. So  you make  sentences  simple  by  first  making  them and  then  by  putting  in  the  right\nYou want  to place your  sentences in (logical/random) order,",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2139",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 147,
+            "bbox": {
+              "l": 41.15501,
+              "t": 467.4223535831251,
+              "r": 340.4529899999999,
+              "b": 431.86301558312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              117
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2140",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 147,
+            "bbox": {
+              "l": 43.06978999999998,
+              "t": 398.7283435831249,
+              "r": 342.84710999999993,
+              "b": 363.432875583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              69
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2141",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 147,
+            "bbox": {
+              "l": 42.56103999999999,
+              "t": 440.05984678312507,
+              "r": 342.39394000000004,
+              "b": 390.566925583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              146
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2142",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 147,
+            "bbox": {
+              "l": 43.03602999999998,
+              "t": 371.0912907831249,
+              "r": 342.8437099999999,
+              "b": 336.29936558312494,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              138
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2143",
+        "parent": {
+          "cref": "#/groups/266"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 147,
+            "bbox": {
+              "l": 56.00090999999998,
+              "t": 330.5818540831247,
+              "r": 342.8400099999999,
+              "b": 295.72089558312484,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              97
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2144",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 147,
+            "bbox": {
+              "l": 55.04184999999998,
+              "t": 339.44399478312494,
+              "r": 172.12556999999993,
+              "b": 322.8531255831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              29
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2145",
+        "parent": {
+          "cref": "#/groups/267"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 147,
+            "bbox": {
+              "l": 56.479369999999925,
+              "t": 305.7403438331251,
+              "r": 344.2162149999999,
+              "b": 268.8300555831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              64
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2146",
+        "parent": {
+          "cref": "#/groups/267"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 147,
+            "bbox": {
+              "l": 56.98564999999994,
+              "t": 261.20472518312465,
+              "r": 344.75544999999994,
+              "b": 214.08384558312486,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              156
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2147",
+        "parent": {
+          "cref": "#/groups/267"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 147,
+            "bbox": {
+              "l": 56.98662999999992,
+              "t": 273.5519923831247,
+              "r": 286.17301999999984,
+              "b": 254.42398558312487,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              36
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2148",
+        "parent": {
+          "cref": "#/groups/267"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 147,
+            "bbox": {
+              "l": 58.42242999999991,
+              "t": 220.3462911831249,
+              "r": 345.2315300000001,
+              "b": 186.4693155831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              131
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2149",
+        "parent": {
+          "cref": "#/groups/267"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 147,
+            "bbox": {
+              "l": 71.83058999999987,
+              "t": 167.47899708312485,
+              "r": 346.6702399999998,
+              "b": 118.51459558312507,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              163
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2150",
+        "parent": {
+          "cref": "#/groups/267"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 147,
+            "bbox": {
+              "l": 59.38039999999988,
+              "t": 193.14226158312482,
+              "r": 345.7123199999999,
+              "b": 159.33666558312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              104
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2151",
+        "parent": {
+          "cref": "#/groups/267"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 147,
+            "bbox": {
+              "l": 60.81424999999989,
+              "t": 125.42033358312489,
+              "r": 347.14583999999996,
+              "b": 77.69852558312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              172
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2152",
+        "parent": {
+          "cref": "#/groups/267"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 147,
+            "bbox": {
+              "l": 61.7981599999999,
+              "t": 56.47939288312489,
+              "r": 347.61794,
+              "b": 22.951975583124977,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              110
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2153",
+        "parent": {
+          "cref": "#/groups/267"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 147,
+            "bbox": {
+              "l": 61.31989999999984,
+              "t": 84.09151478312504,
+              "r": 347.8612699999998,
+              "b": 50.08565558312512,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              71
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2154",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 147,
+            "bbox": {
+              "l": 292.56000000000006,
+              "t": 20.239975583124988,
+              "r": 293.7600000000001,
+              "b": 15.234975583124992,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2156",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 148,
+            "bbox": {
+              "l": 17.11970712,
+              "t": 586.359975583125,
+              "r": 356.71999512,
+              "b": 542.027975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              22
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2157",
+        "parent": {
+          "cref": "#/groups/268"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 148,
+            "bbox": {
+              "l": 22.399743120000007,
+              "t": 519.239975583125,
+              "r": 315.2815951200002,
+              "b": 488.597696583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              120
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2158",
+        "parent": {
+          "cref": "#/groups/268"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 148,
+            "bbox": {
+              "l": 20.499172119999972,
+              "t": 466.70627158312493,
+              "r": 313.88495511999986,
+              "b": 421.80547610312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              167
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2159",
+        "parent": {
+          "cref": "#/groups/268"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 148,
+            "bbox": {
+              "l": 21.44916711999997,
+              "t": 494.793711583125,
+              "r": 314.35303312,
+              "b": 462.52689078312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              99
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2160",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 148,
+            "bbox": {
+              "l": 35.39990811999991,
+              "t": 423.46909758312495,
+              "r": 311.95364911999997,
+              "b": 397.18720106312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              61
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Exercises  and  Applications for  Chapter  6"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

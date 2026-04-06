@@ -1,0 +1,203 @@
+{
+  "chunk_id": 9,
+  "text": "Writing  copy  is like  playing  the  stock  market, or  being  an atomic  physicist.\nBasically  all  three  of  these  professions-eopv  writing,  spec­ ulation  and  science-are  exactly  alike.  The  same  keys  make  each one  of  them  work. And  if  you realize  win. vou can  double  the effectiveness of  your  copy  overnight.\nConsider  these  facts:\nAll  three of  them  deal  with  immense  natural forces gar­ gantuan  forces  thousands  of  times more  powerful  than  the  men who  use  them.  In  science,  they  are  the  fundamental  energies  of the  universe.  In  speculation,  they  are  the  billion-dollar  tides  and currents  of  the  market  place. In copy writing thetj  are  the  hopes and fears and  desires of  millions upon millions of  men and  women, all over the world.\nThe men  who  use  these forces did not create them; thev can  neither  turn  them  on  nor  shut  them  off  thev  can  neither  di­ minish  them nor  add to  them. But they ran harness them! The scientist  did  not  create  the  energy  of  the  sun; hut  he  can direct that  energy into  the  explosion  of  an  atom bomb.  The  speculator did  not  create  the  enormous  growth  of  the  electronics  industry after  the  war:  but  he  can ride  that  growth to  produce  a  fifty  times increase  in  his  capital.  And  the  copy  writer  does  not  create  the desire  of  millions  of women  all  over  America  to  lose  weight;  but he can channel that desire onto a particular  product, and make its  owner  a  millionaire.\nThis, then, is  the  end  goal-to  take  these gigantic  natural forces  and  harness  them  to  our  own  uses. But  how  do  we  do  it? No  two  of  these  forces  are  alike.  Each  is  unique;  each  operates in  a  different  way  The  same  formula,  earefullv  worked  out  to  re­ lease atomic energy, fails complete])to solve the  problem of rocket  propulsion.  The  same  pattern  of investment,  that  spots  the upturn  in  electronics  and  makes  a  fortune,  loses  that  fortune  in uranium. And  the same advertising appeal, that builds an in-\nINTRODUCTION",
+  "enriched_text": "Basic  Facts of  Life for  Copy  Writers\nWriting  copy  is like  playing  the  stock  market, or  being  an atomic  physicist.\nBasically  all  three  of  these  professions-eopv  writing,  spec­ ulation  and  science-are  exactly  alike.  The  same  keys  make  each one  of  them  work. And  if  you realize  win. vou can  double  the effectiveness of  your  copy  overnight.\nConsider  these  facts:\nAll  three of  them  deal  with  immense  natural forces gar­ gantuan  forces  thousands  of  times more  powerful  than  the  men who  use  them.  In  science,  they  are  the  fundamental  energies  of the  universe.  In  speculation,  they  are  the  billion-dollar  tides  and currents  of  the  market  place. In copy writing thetj  are  the  hopes and fears and  desires of  millions upon millions of  men and  women, all over the world.\nThe men  who  use  these forces did not create them; thev can  neither  turn  them  on  nor  shut  them  off  thev  can  neither  di­ minish  them nor  add to  them. But they ran harness them! The scientist  did  not  create  the  energy  of  the  sun; hut  he  can direct that  energy into  the  explosion  of  an  atom bomb.  The  speculator did  not  create  the  enormous  growth  of  the  electronics  industry after  the  war:  but  he  can ride  that  growth to  produce  a  fifty  times increase  in  his  capital.  And  the  copy  writer  does  not  create  the desire  of  millions  of women  all  over  America  to  lose  weight;  but he can channel that desire onto a particular  product, and make its  owner  a  millionaire.\nThis, then, is  the  end  goal-to  take  these gigantic  natural forces  and  harness  them  to  our  own  uses. But  how  do  we  do  it? No  two  of  these  forces  are  alike.  Each  is  unique;  each  operates in  a  different  way  The  same  formula,  earefullv  worked  out  to  re­ lease atomic energy, fails complete])to solve the  problem of rocket  propulsion.  The  same  pattern  of investment,  that  spots  the upturn  in  electronics  and  makes  a  fortune,  loses  that  fortune  in uranium. And  the same advertising appeal, that builds an in-\nINTRODUCTION",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/65",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 11,
+            "bbox": {
+              "l": 161.28,
+              "t": 634.1899829101563,
+              "r": 472.68453000000005,
+              "b": 612.4699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              85
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/66",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 11,
+            "bbox": {
+              "l": 160.32,
+              "t": 605.6299829101563,
+              "r": 471.9767999999999,
+              "b": 554.8699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              249
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/67",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 11,
+            "bbox": {
+              "l": 182.16,
+              "t": 549.9499829101563,
+              "r": 284.09634000000005,
+              "b": 540.9499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              23
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/68",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 11,
+            "bbox": {
+              "l": 157.92,
+              "t": 533.6299829101563,
+              "r": 470.90168999999986,
+              "b": 441.10998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              443
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/69",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 11,
+            "bbox": {
+              "l": 155.52,
+              "t": 433.0699829101563,
+              "r": 469.8522,
+              "b": 282.4699829101562,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              737
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/70",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 11,
+            "bbox": {
+              "l": 153.36,
+              "t": 274.66998291015625,
+              "r": 466.5930300000001,
+              "b": 166.54998291015636,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              562
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/72",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 12,
+            "bbox": {
+              "l": 129.12,
+              "t": 702.7009829101562,
+              "r": 190.8356100000001,
+              "b": 696.4009829101562,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              12
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Basic  Facts of  Life for  Copy  Writers"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

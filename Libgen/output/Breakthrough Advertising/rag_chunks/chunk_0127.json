@@ -1,0 +1,177 @@
+{
+  "chunk_id": 127,
+  "text": "3. Or,  if  vour  product  lends  itself  to  this  kind  of  treatment, put your  reader  right  smack in the middle of this product-in-action story, and give him a verbal demonstration of  icJiat will happen to  him  the first day  he  owns  that  product. For  example,  this  pas­ sage  from  an  ad  selling  a  power  booster  for  the  average  car:\n2. .  .  .  Picture this to  yourself! Next  weekend  vou  go down to vour car-the  same  tired  car that you've  been  driv­ ing  for  years.  You've  made  only  one  simple  change  to  that car,  so  easy  that  vour  sixteen  year  old  son  could  do  it.  But now,  when  you  turn  on  the  ignition,  a  modern  miracle  of engineering  science  comes  to  life  under  your  hood!\n3. From  the  very  first  moment,  you'll  see  and  feel  the difference  in  that  engine!  .  .  . When  vou  release  the  emer­ gency  brake,  vour  car  will  glide  out  of  its  parking  spaceroll  down  the  street  with  vour  foot  hardlv  touching  the  gas pedal.  Every  30  or  40  seconds,  you'll  give  that  car  an  extra shot  of  gas-feeling  it  spurt  ahead-testing  the  new  power that's  singing  underneath  vour  foot!\n4. We  ask vou  to  pull  up  to  another  car  at  the  stop  light, of  approximately  the  same  year  and  make  as  your  own! Wait  until  the light  changes  from  red  to  green. Let  the other  car  start  first.  Wait  till  the  other  car  gets half  way across  the  street.  And  then  slam  your  foot  down  on  the  gas pedal!\n5. Before  that  other  car  has  even  crossed  the  street,  vou will  have  caught  up  with  him. For  one  brief  second,  vou and  that  other  car  will  race  fender  to  fender.  And  then  vou\nwill  flash  away  from  him  .  .  . you  will  leave  him  a  full  block behind .  .  . you  will  look  in  your  rear  view  mirror  and  see the startled look of amazement on the other drivers face!  .  .  .",
+  "enriched_text": "Bring  In  the  Reader\n3. Or,  if  vour  product  lends  itself  to  this  kind  of  treatment, put your  reader  right  smack in the middle of this product-in-action story, and give him a verbal demonstration of  icJiat will happen to  him  the first day  he  owns  that  product. For  example,  this  pas­ sage  from  an  ad  selling  a  power  booster  for  the  average  car:\n2. .  .  .  Picture this to  yourself! Next  weekend  vou  go down to vour car-the  same  tired  car that you've  been  driv­ ing  for  years.  You've  made  only  one  simple  change  to  that car,  so  easy  that  vour  sixteen  year  old  son  could  do  it.  But now,  when  you  turn  on  the  ignition,  a  modern  miracle  of engineering  science  comes  to  life  under  your  hood!\n3. From  the  very  first  moment,  you'll  see  and  feel  the difference  in  that  engine!  .  .  . When  vou  release  the  emer­ gency  brake,  vour  car  will  glide  out  of  its  parking  spaceroll  down  the  street  with  vour  foot  hardlv  touching  the  gas pedal.  Every  30  or  40  seconds,  you'll  give  that  car  an  extra shot  of  gas-feeling  it  spurt  ahead-testing  the  new  power that's  singing  underneath  vour  foot!\n4. We  ask vou  to  pull  up  to  another  car  at  the  stop  light, of  approximately  the  same  year  and  make  as  your  own! Wait  until  the light  changes  from  red  to  green. Let  the other  car  start  first.  Wait  till  the  other  car  gets half  way across  the  street.  And  then  slam  your  foot  down  on  the  gas pedal!\n5. Before  that  other  car  has  even  crossed  the  street,  vou will  have  caught  up  with  him. For  one  brief  second,  vou and  that  other  car  will  race  fender  to  fender.  And  then  vou\nwill  flash  away  from  him  .  .  . you  will  leave  him  a  full  block behind .  .  . you  will  look  in  your  rear  view  mirror  and  see the startled look of amazement on the other drivers face!  .  .  .",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/940",
+        "parent": {
+          "cref": "#/groups/35"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 99,
+            "bbox": {
+              "l": 143.52,
+              "t": 533.1499829101564,
+              "r": 454.8927000000002,
+              "b": 468.46998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              356
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/941",
+        "parent": {
+          "cref": "#/groups/35"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 99,
+            "bbox": {
+              "l": 167.76,
+              "t": 457.3099829101563,
+              "r": 431.6648399999999,
+              "b": 388.3099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              387
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/942",
+        "parent": {
+          "cref": "#/groups/35"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 99,
+            "bbox": {
+              "l": 167.28,
+              "t": 384.34998291015626,
+              "r": 430.68225,
+              "b": 303.3499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              445
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/943",
+        "parent": {
+          "cref": "#/groups/35"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 99,
+            "bbox": {
+              "l": 167.04,
+              "t": 299.6299829101563,
+              "r": 430.77245999999985,
+              "b": 230.6299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              340
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/944",
+        "parent": {
+          "cref": "#/groups/35"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 99,
+            "bbox": {
+              "l": 166.8,
+              "t": 227.14998291015627,
+              "r": 429.92657999999966,
+              "b": 194.14998291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              199
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/947",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 100,
+            "bbox": {
+              "l": 178.8,
+              "t": 689.6299829101563,
+              "r": 442.09347000000037,
+              "b": 656.1499829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              213
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Bring  In  the  Reader"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

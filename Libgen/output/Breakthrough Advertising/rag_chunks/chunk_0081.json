@@ -1,0 +1,47 @@
+{
+  "chunk_id": 81,
+  "text": "Now  new leaders emerge-avoiding the competition of claims-stressing  mechanism  instead,  like  this:",
+  "enriched_text": "\"I  AM  61  POUNDS  LIGHTER . . . NEVER A HUNGRY MINUTE.\"\nNow  new leaders emerge-avoiding the competition of claims-stressing  mechanism  instead,  like  this:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/571",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 58,
+            "bbox": {
+              "l": 165.84,
+              "t": 415.51298291015627,
+              "r": 477.05189999999953,
+              "b": 391.45298291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              102
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "\"I  AM  61  POUNDS  LIGHTER . . . NEVER A HUNGRY MINUTE.\""
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

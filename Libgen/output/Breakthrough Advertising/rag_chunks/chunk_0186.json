@@ -1,0 +1,125 @@
+{
+  "chunk_id": 186,
+  "text": "This is the ad's first  claim. Its content  alone  is  extremelv powerful.  But  that  powerful  content-which  otherwise  might  drive many  readers  awav  as  being  just  too  fantastic  to  be  believedhas  been  given  extra  belief-has  been loaned, as it  were,  extra belief-not  only  by  the  first  two  sentences  that  preceded  it-but by  these deliberate constructions in the statement  itself:\n1. By  the  grammatical  construction, \"Was  your.  .  .\" in  the second  sentence,  and \"Then  .  .  .\" in  the  third  which  by  its  very form generates  belief. It  does  this  by  implying  exclusion. It  says that  the  promise  will  come  true  only  in  certain  cases;  that  it  will only  work  for  television sets  purchased  after  1947;  that  the ad cannot  make  this  promise  for  sets  purchased  earlier.  Thus  it  adds\ncredence to whatever statement follows it.  Yon can feel this added believability  yourself  by  taking  out  the  lead-word  \"Then\"  from the  sentence  and  reading  it  again.  Immediately,  it  loses  half  its force-force added to the content of the statement by the grammatical-bridge  tying  it  in  to  the  first  two  acceptances.\n2.  The  second  attempt  at  adding  believabilitv  is  bv  the  de­ scriptive  nature  of  the  promise.  It  is  not  onlv  a  promise  of  re­ ward  (the  money  saved),  but  a  catalog  of almost-universal  symp­ toms (repair bills and service fees). Since the overwhelming majority  of  set  owners  are  suffering  from  these  problems,  their descriptions  evoke  two  more  \"Yes-I  have  them\"  reactions  from the reader, and  carry  these reactions over  to  the  save-monev claims  that  immediately  follow  them.  If  these  descriptions  were eliminated, the money-saving  claims  would be much  weaker: \"Then  here  is  the  full, uncensored  story  of  liow you can save $15-$20-save  $30-$60-save  $90-$  100  on  your'  TY  set-and still  get  the  perfect, movie-clear  pictures  you've  dreamed  about!\"",
+  "enriched_text": "How  Belief  Was  Built  Into  the  Opening\nThis is the ad's first  claim. Its content  alone  is  extremelv powerful.  But  that  powerful  content-which  otherwise  might  drive many  readers  awav  as  being  just  too  fantastic  to  be  believedhas  been  given  extra  belief-has  been loaned, as it  were,  extra belief-not  only  by  the  first  two  sentences  that  preceded  it-but by  these deliberate constructions in the statement  itself:\n1. By  the  grammatical  construction, \"Was  your.  .  .\" in  the second  sentence,  and \"Then  .  .  .\" in  the  third  which  by  its  very form generates  belief. It  does  this  by  implying  exclusion. It  says that  the  promise  will  come  true  only  in  certain  cases;  that  it  will only  work  for  television sets  purchased  after  1947;  that  the ad cannot  make  this  promise  for  sets  purchased  earlier.  Thus  it  adds\ncredence to whatever statement follows it.  Yon can feel this added believability  yourself  by  taking  out  the  lead-word  \"Then\"  from the  sentence  and  reading  it  again.  Immediately,  it  loses  half  its force-force added to the content of the statement by the grammatical-bridge  tying  it  in  to  the  first  two  acceptances.\n2.  The  second  attempt  at  adding  believabilitv  is  bv  the  de­ scriptive  nature  of  the  promise.  It  is  not  onlv  a  promise  of  re­ ward  (the  money  saved),  but  a  catalog  of almost-universal  symp­ toms (repair bills and service fees). Since the overwhelming majority  of  set  owners  are  suffering  from  these  problems,  their descriptions  evoke  two  more  \"Yes-I  have  them\"  reactions  from the reader, and  carry  these reactions over  to  the  save-monev claims  that  immediately  follow  them.  If  these  descriptions  were eliminated, the money-saving  claims  would be much  weaker: \"Then  here  is  the  full, uncensored  story  of  liow you can save $15-$20-save  $30-$60-save  $90-$  100  on  your'  TY  set-and still  get  the  perfect, movie-clear  pictures  you've  dreamed  about!\"",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1405",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 151,
+            "bbox": {
+              "l": 172.32,
+              "t": 352.90998291015626,
+              "r": 484.2575699999998,
+              "b": 274.30998291015635,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              409
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1406",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 151,
+            "bbox": {
+              "l": 169.92,
+              "t": 267.9499829101562,
+              "r": 483.73044000000004,
+              "b": 189.3499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              443
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1408",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 152,
+            "bbox": {
+              "l": 158.64,
+              "t": 689.5929829101564,
+              "r": 470.45223000000016,
+              "b": 624.0129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              340
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1409",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 152,
+            "bbox": {
+              "l": 156.48,
+              "t": 618.5529829101563,
+              "r": 469.7288399999998,
+              "b": 455.5329829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              826
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How  Belief  Was  Built  Into  the  Opening"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

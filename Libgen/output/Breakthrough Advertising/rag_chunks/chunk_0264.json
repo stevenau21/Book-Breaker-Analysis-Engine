@@ -1,0 +1,229 @@
+{
+  "chunk_id": 264,
+  "text": "Let  me  say  this.  Although  I  have  not  pointed  out  everv  tran­ sition, nor  everv  blending  of  different  tvpes  of  copv, I  have, 1 hope,  given  you  enough  material  to  see  clearlv  how  ads  differ  in overall structure, as they  differ in content, as  the  demands  of their  material differ.\nThey  range  from  the  simplest  promise-elaboration (example 3),  to  the  most  subtle  blending  of  all  the  various  elements  of  de­ sire,  image,  proof,  definition  and  what  have  vou  (example  2),  to the most complicated promise-and-proof.  .  .  promise-and-proof reinforcement  (example  4).\nEach  problem  demands  a  different  structure. Each  signals. as  you  write  it,  that  here-at  this  precise  pointyour  copy  has left your reader. You  have gone on straight  when  lie  wants to turn  left. You  are  piling  on  promise  after  promise,  when  lie  no longer  believes  you.  You  are  burving  him under  a  sea  of  statis­ tics,  when  he  is  convinced  you  are  telling  the  truth,  and  wants you  to  make  those  delicious  promises  all  over  again.\nThis  is  what  you  feel  when  you  are  writing  the  ad.  Probablv a  kind  of  irritating  confusion.  A  blockage.  A  sense  that  the  copv has  suddenly  gone  dead,  and  all  you  are  writing  now  is  words.\nSo  you  stop,  and  think,  and  look  for  a  new  direction.  I  hope. in  this section,  that  I  have  given  you  a  faint  indication of  what some  of  these  directions  might  be.\nWhat,  on  the  other  hand,  can  vou  learn  from  analvzing  the structure  of  your  ads (or  other  writers') after  vou  have  finished them?\nPrimarilywhat  kind of  ad you have written. Is it straight promise?  Too  much  documentation?  Too  little  definition  of  the new  world  of  possibilities  vour  product  has  created?\nDoes  it  still  sound  too  much  like  evervone  else's  copv. Or",
+  "enriched_text": "See How  the  Structure  Differs\nLet  me  say  this.  Although  I  have  not  pointed  out  everv  tran­ sition, nor  everv  blending  of  different  tvpes  of  copv, I  have, 1 hope,  given  you  enough  material  to  see  clearlv  how  ads  differ  in overall structure, as they  differ in content, as  the  demands  of their  material differ.\nThey  range  from  the  simplest  promise-elaboration (example 3),  to  the  most  subtle  blending  of  all  the  various  elements  of  de­ sire,  image,  proof,  definition  and  what  have  vou  (example  2),  to the most complicated promise-and-proof.  .  .  promise-and-proof reinforcement  (example  4).\nEach  problem  demands  a  different  structure. Each  signals. as  you  write  it,  that  here-at  this  precise  pointyour  copy  has left your reader. You  have gone on straight  when  lie  wants to turn  left. You  are  piling  on  promise  after  promise,  when  lie  no longer  believes  you.  You  are  burving  him under  a  sea  of  statis­ tics,  when  he  is  convinced  you  are  telling  the  truth,  and  wants you  to  make  those  delicious  promises  all  over  again.\nThis  is  what  you  feel  when  you  are  writing  the  ad.  Probablv a  kind  of  irritating  confusion.  A  blockage.  A  sense  that  the  copv has  suddenly  gone  dead,  and  all  you  are  writing  now  is  words.\nSo  you  stop,  and  think,  and  look  for  a  new  direction.  I  hope. in  this section,  that  I  have  given  you  a  faint  indication of  what some  of  these  directions  might  be.\nWhat,  on  the  other  hand,  can  vou  learn  from  analvzing  the structure  of  your  ads (or  other  writers') after  vou  have  finished them?\nPrimarilywhat  kind of  ad you have written. Is it straight promise?  Too  much  documentation?  Too  little  definition  of  the new  world  of  possibilities  vour  product  has  created?\nDoes  it  still  sound  too  much  like  evervone  else's  copv. Or",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2131",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 226,
+            "bbox": {
+              "l": 158.4,
+              "t": 614.2699829101564,
+              "r": 469.7627699999998,
+              "b": 549.5899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              312
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2132",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 226,
+            "bbox": {
+              "l": 158.16,
+              "t": 543.4699829101563,
+              "r": 469.3589999999998,
+              "b": 478.78998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              310
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2133",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 226,
+            "bbox": {
+              "l": 156.96,
+              "t": 472.66998291015625,
+              "r": 469.01564999999937,
+              "b": 380.14998291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              485
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2134",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 226,
+            "bbox": {
+              "l": 156.96,
+              "t": 373.3099829101563,
+              "r": 468.52035,
+              "b": 336.46998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              220
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2135",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 226,
+            "bbox": {
+              "l": 156.72,
+              "t": 331.3099829101563,
+              "r": 467.81946000000005,
+              "b": 294.4699829101562,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              189
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2136",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 226,
+            "bbox": {
+              "l": 156.24,
+              "t": 288.5899829101563,
+              "r": 467.40453,
+              "b": 251.7499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              147
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2137",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 226,
+            "bbox": {
+              "l": 155.76,
+              "t": 246.3499829101563,
+              "r": 466.9199699999999,
+              "b": 209.50998291015628,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              189
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2138",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 226,
+            "bbox": {
+              "l": 178.08,
+              "t": 204.1099829101563,
+              "r": 466.00755,
+              "b": 192.46998291015632,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              67
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "See How  the  Structure  Differs"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

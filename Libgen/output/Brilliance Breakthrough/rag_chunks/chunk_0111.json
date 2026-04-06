@@ -1,0 +1,113 @@
+{
+  "chunk_id": 111,
+  "text": "Now  let  us  look  at  a  few  others,  that  depend  on  differ- more  teadily  available to  yout  reader. They  are built-in simplification  structures that your  reader  is used to, expects,  and  will  understand  immediately.\nent,  but  equally  accepted,  structures  of  though  and  communication:\nsimply  the  use  of  numbers  to tell  your  reader:",
+  "enriched_text": "4. Dependent  Sentence  Structure.\nNow  let  us  look  at  a  few  others,  that  depend  on  differ- more  teadily  available to  yout  reader. They  are built-in simplification  structures that your  reader  is used to, expects,  and  will  understand  immediately.\nent,  but  equally  accepted,  structures  of  though  and  communication:\nsimply  the  use  of  numbers  to tell  your  reader:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2067",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 143,
+            "bbox": {
+              "l": 79.00205900000006,
+              "t": 473.57591898312506,
+              "r": 342.16605776,
+              "b": 451.808027583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              66
+            ]
+          },
+          {
+            "page_no": 143,
+            "bbox": {
+              "l": 66.99753800000002,
+              "t": 513.811317383125,
+              "r": 342.13953492,
+              "b": 465.239585583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              67,
+              232
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2068",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 143,
+            "bbox": {
+              "l": 67.97009100000011,
+              "t": 460.56243808312513,
+              "r": 342.6360487000001,
+              "b": 423.97621358312506,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              74
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2069",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 143,
+            "bbox": {
+              "l": 119.80772100000006,
+              "t": 419.3217729831252,
+              "r": 343.36869576000026,
+              "b": 398.6082995831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              53
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "4. Dependent  Sentence  Structure."
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

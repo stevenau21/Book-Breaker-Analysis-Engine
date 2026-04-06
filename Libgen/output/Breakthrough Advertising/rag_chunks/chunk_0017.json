@@ -1,0 +1,47 @@
+{
+  "chunk_id": 17,
+  "text": "How  to  Build  a  Saleable  Personality  Into Your  Product 107 A Personal  Note 108 The  Roles Your  Prospect  Desires 109 Character  Roles 110 Achievement  Roles 113 How  to  Put  These  Longings  for Identification  to  Work  for Your  Product 114 The  Primary  Image  of Your  Product 117 How  to  Build  New  Images  Into Your  Product 119 On  the  Limits  to  the  Images Your  Prospects  Will  Identify  With On  Saleable  Identifications  Springing  From the  Physical  Product  Itself 125",
+  "enriched_text": "8  THE  SECOND TECHNIQUE OF BREAKTHROUGH COPY: IDENTIFICATION 107\nHow  to  Build  a  Saleable  Personality  Into Your  Product 107 A Personal  Note 108 The  Roles Your  Prospect  Desires 109 Character  Roles 110 Achievement  Roles 113 How  to  Put  These  Longings  for Identification  to  Work  for Your  Product 114 The  Primary  Image  of Your  Product 117 How  to  Build  New  Images  Into Your  Product 119 On  the  Limits  to  the  Images Your  Prospects  Will  Identify  With On  Saleable  Identifications  Springing  From the  Physical  Product  Itself 125",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/127",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 15,
+            "bbox": {
+              "l": 138.96,
+              "t": 428.7499829101563,
+              "r": 397.0099799999998,
+              "b": 277.66998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              498
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "8  THE  SECOND TECHNIQUE OF BREAKTHROUGH COPY: IDENTIFICATION 107"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

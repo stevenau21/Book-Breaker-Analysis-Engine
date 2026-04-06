@@ -1,0 +1,47 @@
+{
+  "chunk_id": 190,
+  "text": "Thus  the  ad  has  now  proved-bv  using  the  Mechanism  of In­ tensification-by  repeating  the same  theme-content  seven  differ­ ent  times  in  seven  different  wavs-that  vour  TV  set  is  dependable.",
+  "enriched_text": "Goal Conclusions\nThus  the  ad  has  now  proved-bv  using  the  Mechanism  of In­ tensification-by  repeating  the same  theme-content  seven  differ­ ent  times  in  seven  different  wavs-that  vour  TV  set  is  dependable.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1430",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 155,
+            "bbox": {
+              "l": 165.6,
+              "t": 444.8299829101563,
+              "r": 476.4574499999998,
+              "b": 407.9899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              210
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Goal Conclusions"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

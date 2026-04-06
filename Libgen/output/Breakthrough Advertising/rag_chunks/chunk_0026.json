@@ -1,0 +1,151 @@
+{
+  "chunk_id": 26,
+  "text": "We  can  define  this  Mass  Desire  quite  simply. It  is  the  pub­ lic spread of  a private want.\nAdvertising  is  a  business  of  statistics.  We  deal  with  percent­ ages of  population. We  address  our  ads  to  individuals; and  yet the  success  of our  advertising  depends  on  thousands,  or  even  mil­ lions, of  these individuals sharing  the same response to these ads-the  response  of  wanting  our  product  enough  to  pav  us  the price  we  ask  for  it.\n5\nBefore these individuals can share this buying response, they  must  first share the desire  upon  which our ad is based. Privately, each of  them  wants the same  thing. Puhliclx. there are  enough  of  them  to  repay  us  the  cost  of  advertising,  manu­ facturing  and  selling,  plus  a  profit. It  is  the  moment  alien a  pri­ vate desire is shared by a statistically significant number of people, large enough to profitably repay selling these people, that  a  market  is  born. This  market  mav  consist  of a  desire  shared by  only  a  few  thousand  people, such as the urge to own  fine antiques.  Or  it  may  be  shared  by  tens  of millions,  as  the  desire to  lose  weight. But  it  is  there,  demanding  to  be  satisfied,  wait­ ing  only  for  the  information  that  will direct it  onto  a  particular product.\nSince  these  mass  desires are shared  bv  millions  of  people. they  take  years  to  develop,  and  thev  are  created b\\ social,  eco­ nomic  and  technological  forces  far  greater  than advertising  itself can  command.  It  is  this  fact,  when  used  correctly  that  gives  ad­ vertising its enormous  potential for profit. Bv simplv directing this  gigantic,  already-existing  mass  desire-rather  than  being  re­ quired  to  create  itadvertising thus  commands  an economic force hundreds of  times more poiveifnl Hum the mere number of  dol­ lars that the advertiser  can spend  on it. This is the Amplification Effect of  successful  advertising-the  reason  that  $1  spent  on  such advertising  can  create  850  or  even SI00  in  sales.",
+  "enriched_text": "What  Is  This  Mass  Desire-and  How  Is  It  Created?\nWe  can  define  this  Mass  Desire  quite  simply. It  is  the  pub­ lic spread of  a private want.\nAdvertising  is  a  business  of  statistics.  We  deal  with  percent­ ages of  population. We  address  our  ads  to  individuals; and  yet the  success  of our  advertising  depends  on  thousands,  or  even  mil­ lions, of  these individuals sharing  the same response to these ads-the  response  of  wanting  our  product  enough  to  pav  us  the price  we  ask  for  it.\n5\nBefore these individuals can share this buying response, they  must  first share the desire  upon  which our ad is based. Privately, each of  them  wants the same  thing. Puhliclx. there are  enough  of  them  to  repay  us  the  cost  of  advertising,  manu­ facturing  and  selling,  plus  a  profit. It  is  the  moment  alien a  pri­ vate desire is shared by a statistically significant number of people, large enough to profitably repay selling these people, that  a  market  is  born. This  market  mav  consist  of a  desire  shared by  only  a  few  thousand  people, such as the urge to own  fine antiques.  Or  it  may  be  shared  by  tens  of millions,  as  the  desire to  lose  weight. But  it  is  there,  demanding  to  be  satisfied,  wait­ ing  only  for  the  information  that  will direct it  onto  a  particular product.\nSince  these  mass  desires are shared  bv  millions  of  people. they  take  years  to  develop,  and  thev  are  created b\\ social,  eco­ nomic  and  technological  forces  far  greater  than advertising  itself can  command.  It  is  this  fact,  when  used  correctly  that  gives  ad­ vertising its enormous  potential for profit. Bv simplv directing this  gigantic,  already-existing  mass  desire-rather  than  being  re­ quired  to  create  itadvertising thus  commands  an economic force hundreds of  times more poiveifnl Hum the mere number of  dol­ lars that the advertiser  can spend  on it. This is the Amplification Effect of  successful  advertising-the  reason  that  $1  spent  on  such advertising  can  create  850  or  even SI00  in  sales.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/184",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 20,
+            "bbox": {
+              "l": 180.48,
+              "t": 292.18998291015623,
+              "r": 489.21294,
+              "b": 270.7099829101562,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              100
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/185",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 20,
+            "bbox": {
+              "l": 178.8,
+              "t": 263.8699829101563,
+              "r": 491.33462999999955,
+              "b": 187.66998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              377
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/187",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 21,
+            "bbox": {
+              "l": 428.75379,
+              "t": 697.9009829101562,
+              "r": 433.95129,
+              "b": 691.6009829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/188",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 21,
+            "bbox": {
+              "l": 120.48,
+              "t": 679.3099829101564,
+              "r": 434.0081699999998,
+              "b": 503.2699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              842
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/189",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 21,
+            "bbox": {
+              "l": 118.56,
+              "t": 495.46998291015626,
+              "r": 431.57607000000024,
+              "b": 347.2699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              760
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "What  Is  This  Mass  Desire-and  How  Is  It  Created?"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

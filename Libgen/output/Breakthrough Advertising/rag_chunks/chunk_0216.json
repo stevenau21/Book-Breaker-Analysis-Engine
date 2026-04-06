@@ -1,0 +1,125 @@
+{
+  "chunk_id": 216,
+  "text": "To  write good  copv,  you  have  to  play  a  dual role. At  the same  time,  you  have  to  be  copywriter and prospect.  You  have  to develop  an  almost  foolproof  sensitivity  to  these  inevitable reac­ tions. You  have  to  know  the  exact  point  that  they  are  going  to come  in.  You  have  to  anticipate  them.  You  have  to  switch  copv direction, fill in the  wanted  material, at the  precise  point that your  prospect  loses  interest  in  one  theme  and  demands  the  other.\nThis  is one  of  the most  difficult  parts  of  writing  copv,  and the  exact  spot  where  many  good  ads  break  down  and  lose  their prospect.  And-since  such anticipation  points occur  several  times in  a  single  ad-you  will  find  yourself working  over  the  same  para­ graph of  \"unimportant\"  copy  hour  after hour. All  vou  know  is that at this point something went wrong-at this point vour prospect  is  dissatisfied.\nWe  will  discuss  these  problems  of copy direction  .  .  .  antici­ pation points  .  . . etc. in Chapter 14, on Interweaving. At this\npoint,  however,  let's  look  more  eloselv  at  the  third  demand:  the demand  for  Mechanism.",
+  "enriched_text": "How  to  Verbally  Prove  That  Your Product  Does  What  You  Claim\nTo  write good  copv,  you  have  to  play  a  dual role. At  the same  time,  you  have  to  be  copywriter and prospect.  You  have  to develop  an  almost  foolproof  sensitivity  to  these  inevitable reac­ tions. You  have  to  know  the  exact  point  that  they  are  going  to come  in.  You  have  to  anticipate  them.  You  have  to  switch  copv direction, fill in the  wanted  material, at the  precise  point that your  prospect  loses  interest  in  one  theme  and  demands  the  other.\nThis  is one  of  the most  difficult  parts  of  writing  copv,  and the  exact  spot  where  many  good  ads  break  down  and  lose  their prospect.  And-since  such anticipation  points occur  several  times in  a  single  ad-you  will  find  yourself working  over  the  same  para­ graph of  \"unimportant\"  copy  hour  after hour. All  vou  know  is that at this point something went wrong-at this point vour prospect  is  dissatisfied.\nWe  will  discuss  these  problems  of copy direction  .  .  .  antici­ pation points  .  . . etc. in Chapter 14, on Interweaving. At this\npoint,  however,  let's  look  more  eloselv  at  the  third  demand:  the demand  for  Mechanism.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1693",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 179,
+            "bbox": {
+              "l": 155.28,
+              "t": 417.22998291015625,
+              "r": 467.6825400000002,
+              "b": 324.7099829101562,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              502
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1694",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 179,
+            "bbox": {
+              "l": 154.08,
+              "t": 317.8699829101563,
+              "r": 466.3306499999998,
+              "b": 225.3499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              442
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1695",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 179,
+            "bbox": {
+              "l": 153.36,
+              "t": 218.7499829101563,
+              "r": 465.0595199999999,
+              "b": 195.82998291015633,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              138
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1698",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 180,
+            "bbox": {
+              "l": 147.12,
+              "t": 689.6299829101563,
+              "r": 458.2839299999997,
+              "b": 666.7099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              98
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How  to  Verbally  Prove  That  Your Product  Does  What  You  Claim"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

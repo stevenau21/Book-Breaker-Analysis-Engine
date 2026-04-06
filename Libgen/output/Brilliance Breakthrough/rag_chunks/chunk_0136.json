@@ -1,0 +1,295 @@
+{
+  "chunk_id": 136,
+  "text": "As  for  the  world's  longest  simple  sentence,  it  probably  would occur  in  fiction.  Why?  For  the  reason  we  gave  before.  That  the simpler  and  more  visual  the  images, and  the  more  apparent the  relationships  between  them,  the  longer  the  sentences  can be.\nProbably  the classic example  of  this fact  is the writing  of\nErnest  Hemingway.  To  illustrate  it,  I'm  going  to  reproduce  here\nan  incredibly  long  {and  magnificent)  sentence  from  'The  Short Happy  Life  of  Francis  Macomber.'\nI  don't  advocate  that  you  write  like  this.  But  there  is  much to  be  learned  from  the  absolute  simplicity  and  beauty  of  this man's  style.\nHere  it  is:\n'The  car  was  going  a wild forty-five miles an  hour across  the  open  and  as  Macomber  watched,  the  buffalo got  bigger  and  bigger  until  he  could  see  the  grey,  hairless, scabby look  of  one  huge  bull  and  how  his  neck  was  part  of his shoulders and the shiny black of his horns as he galloped  a little  behind  the  others  that  were  strung  out  in that steady  plunging  gait; and  then, the car  swaying  as though  it  had  just  jumped  a  road,  they  drew  up  close  and he  could  see  the  plunging  hugeness  of  the  bull, and  the dust  in  his  sparsely  haired  hide,  the  wide  boss  of  horn  and his outstretched, wide-nostrilled muzzle, and he was raising  his  rifle  when  Wilson  shouted,  'Not  from  the  car you fool,' and  he had no fear, only  hatred of  Wilson, while  the  brakes  clamped  on  and  the  car  skidded,  plowing sideways  to  an  almost-stop  and  Wilson  was  out  on  one side  and  he  on  the  other,  stumbling  as  his  feet  hit  the  still speeding-by of  the  earth,  and  then  he  was  shooting  at  the bull  as  he  moved  away,  hearing  the  bullets  whunk  into him,  emptying  his  rifle  at  him  as  he  moved  steadily  away, finally  remembering  to get his shots forward into the shoulder,  and  as  he  fumbled  to  reload,  he  saw  the  bull  was down.'\nAmazing!  A  single  sentence, that  happens  to  be  a  masterpiece  of  one  man's  style.\nBut  our  problem  is  this:  How  does  Hemingway  put  so  very many  words  in  this  sentence, and  still  retain  his  reader's instant  understanding?\nThe  answer  is  quite  simple  really: The  entire  sentence  hinges on  time  order.  You,  the  reader,  are  seeing  the  sequence  exactly as  though  it  were  being  shown  to  you  on  a  movie  screen.",
+  "enriched_text": "Like  this:\nAs  for  the  world's  longest  simple  sentence,  it  probably  would occur  in  fiction.  Why?  For  the  reason  we  gave  before.  That  the simpler  and  more  visual  the  images, and  the  more  apparent the  relationships  between  them,  the  longer  the  sentences  can be.\nProbably  the classic example  of  this fact  is the writing  of\nErnest  Hemingway.  To  illustrate  it,  I'm  going  to  reproduce  here\nan  incredibly  long  {and  magnificent)  sentence  from  'The  Short Happy  Life  of  Francis  Macomber.'\nI  don't  advocate  that  you  write  like  this.  But  there  is  much to  be  learned  from  the  absolute  simplicity  and  beauty  of  this man's  style.\nHere  it  is:\n'The  car  was  going  a wild forty-five miles an  hour across  the  open  and  as  Macomber  watched,  the  buffalo got  bigger  and  bigger  until  he  could  see  the  grey,  hairless, scabby look  of  one  huge  bull  and  how  his  neck  was  part  of his shoulders and the shiny black of his horns as he galloped  a little  behind  the  others  that  were  strung  out  in that steady  plunging  gait; and  then, the car  swaying  as though  it  had  just  jumped  a  road,  they  drew  up  close  and he  could  see  the  plunging  hugeness  of  the  bull, and  the dust  in  his  sparsely  haired  hide,  the  wide  boss  of  horn  and his outstretched, wide-nostrilled muzzle, and he was raising  his  rifle  when  Wilson  shouted,  'Not  from  the  car you fool,' and  he had no fear, only  hatred of  Wilson, while  the  brakes  clamped  on  and  the  car  skidded,  plowing sideways  to  an  almost-stop  and  Wilson  was  out  on  one side  and  he  on  the  other,  stumbling  as  his  feet  hit  the  still speeding-by of  the  earth,  and  then  he  was  shooting  at  the bull  as  he  moved  away,  hearing  the  bullets  whunk  into him,  emptying  his  rifle  at  him  as  he  moved  steadily  away, finally  remembering  to get his shots forward into the shoulder,  and  as  he  fumbled  to  reload,  he  saw  the  bull  was down.'\nAmazing!  A  single  sentence, that  happens  to  be  a  masterpiece  of  one  man's  style.\nBut  our  problem  is  this:  How  does  Hemingway  put  so  very many  words  in  this  sentence, and  still  retain  his  reader's instant  understanding?\nThe  answer  is  quite  simple  really: The  entire  sentence  hinges on  time  order.  You,  the  reader,  are  seeing  the  sequence  exactly as  though  it  were  being  shown  to  you  on  a  movie  screen.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2535",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 172,
+            "bbox": {
+              "l": 73.6003271199999,
+              "t": 119.43025958312523,
+              "r": 376.5649911199999,
+              "b": 104.33093038312529,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              70
+            ]
+          },
+          {
+            "page_no": 172,
+            "bbox": {
+              "l": 61.129163119999994,
+              "t": 105.26873758312524,
+              "r": 376.57132112,
+              "b": 49.20670198312553,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              71,
+              283
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2536",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 172,
+            "bbox": {
+              "l": 73.61110511999999,
+              "t": 48.390637583125454,
+              "r": 377.05687112000004,
+              "b": 33.50042940312551,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              64
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2537",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 172,
+            "bbox": {
+              "l": 61.13424912,
+              "t": 33.988977583125575,
+              "r": 376.58030712000004,
+              "b": 18.873762143125532,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              72
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2540",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 173,
+            "bbox": {
+              "l": 43.67553500000004,
+              "t": 541.359975583125,
+              "r": 357.6702399999999,
+              "b": 513.378638633125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              106
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2541",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 173,
+            "bbox": {
+              "l": 43.17813000000008,
+              "t": 513.514340583125,
+              "r": 357.17871499999995,
+              "b": 471.76786788312506,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              157
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2542",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 173,
+            "bbox": {
+              "l": 55.17241000000007,
+              "t": 470.795750583125,
+              "r": 104.91951500000006,
+              "b": 457.334335383125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2543",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 173,
+            "bbox": {
+              "l": 53.85483199999994,
+              "t": 453.279975583125,
+              "r": 345.2010939999999,
+              "b": 142.7365329031249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1352
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2544",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 173,
+            "bbox": {
+              "l": 41.28408700000004,
+              "t": 139.11997558312498,
+              "r": 355.7223199999999,
+              "b": 111.7428317031248,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              92
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2545",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 173,
+            "bbox": {
+              "l": 41.292130000000036,
+              "t": 111.27970258312496,
+              "r": 356.69106000000005,
+              "b": 69.58181623312578,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              156
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2546",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 173,
+            "bbox": {
+              "l": 40.82296399999995,
+              "t": 68.559722583125,
+              "r": 356.70700199999993,
+              "b": 25.897703213125283,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              210
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Like  this:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

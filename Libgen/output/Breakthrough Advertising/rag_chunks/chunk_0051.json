@@ -1,0 +1,47 @@
+{
+  "chunk_id": 51,
+  "text": "This,  then,  is  the general  strategy of dealing with  an  unaware market.  The  application  of this  strategy,  when  all  direct  methods have  failed,  has  produced  hundreds  of great  headlines.  It  would be  impossible  to  classify  all  of  them,  since  each  solution  estab­ lishes  its  own  new pattern.  However,  there  are  definite  landmarks and  directions  we  can  distinguish.  Here  are  some  of them-start­ ing  with  the  general  principle  they  used,  then  the  problem  thev solved, then the headline  itself, and  then  the most  important structural  paragraph  of  body  copy:",
+  "enriched_text": "5.  How  to  Open  Up  a  Completely  Unaware  Market\nThis,  then,  is  the general  strategy of dealing with  an  unaware market.  The  application  of this  strategy,  when  all  direct  methods have  failed,  has  produced  hundreds  of great  headlines.  It  would be  impossible  to  classify  all  of  them,  since  each  solution  estab­ lishes  its  own  new pattern.  However,  there  are  definite  landmarks and  directions  we  can  distinguish.  Here  are  some  of them-start­ ing  with  the  general  principle  they  used,  then  the  problem  thev solved, then the headline  itself, and  then  the most  important structural  paragraph  of  body  copy:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/387",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 42,
+            "bbox": {
+              "l": 176.64,
+              "t": 416.95298291015627,
+              "r": 491.43719999999973,
+              "b": 295.6929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              615
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "5.  How  to  Open  Up  a  Completely  Unaware  Market"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

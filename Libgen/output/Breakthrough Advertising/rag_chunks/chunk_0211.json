@@ -1,0 +1,255 @@
+{
+  "chunk_id": 211,
+  "text": "For  example,  in  an  ad  for  spark  plugs,  this  fact  was  pointed out  to  the  reader:\nYes. You pay $2,000 . . . 83.000 . . . $4,000 for your car. And  a  single  99c  part  robs  i/ou of  the  real  power  and  en­ joyment  that  car  should  give  you.\nOr  here,  in  an  advertisement  for  a  speed  math  course:\nIf  you  want  to  get  ahead  fast...  if  vou  want  a  posi­ tion  of  real  importance  and  responsibilitythen  a  knowl­ edge of  this kind of  super-fast, super-accurate mathematics is 'AN  ABSOLUTE NECESSITY  for your  future!\nOr  escalation can be used  to show  the  prospect  that  your product  is  not  something  to  be  put  to  work  just  once  or  twice  a\nweek-but  that  it  will  be  needed,  and  used,  by  him  almost  even waking  minute.  Here's  how  this  was  done,  in  a  single  sub  head­ line,  in  an  ad  for  a  course  on  handling  people:\nYour  Entire  Life  is  Spent  Trying  to  Get  Others  to  Do What  You  Want-Without  Fricti  Oil:\nYou  must  agree  with  this  statement.  And  therefore  you  must redefine  the  importance  to  yourself  of  a  technique  which  allows you to  accomplish  the all-pervading  task more  easily, more  ef­ fectively  and  more rapidly\nThis  is  the  second  use  of  Redefinition-escalation.  Now  let's look  at  the  third.",
+  "enriched_text": "2. Escalation\nFor  example,  in  an  ad  for  spark  plugs,  this  fact  was  pointed out  to  the  reader:\nYes. You pay $2,000 . . . 83.000 . . . $4,000 for your car. And  a  single  99c  part  robs  i/ou of  the  real  power  and  en­ joyment  that  car  should  give  you.\nOr  here,  in  an  advertisement  for  a  speed  math  course:\nIf  you  want  to  get  ahead  fast...  if  vou  want  a  posi­ tion  of  real  importance  and  responsibilitythen  a  knowl­ edge of  this kind of  super-fast, super-accurate mathematics is 'AN  ABSOLUTE NECESSITY  for your  future!\nOr  escalation can be used  to show  the  prospect  that  your product  is  not  something  to  be  put  to  work  just  once  or  twice  a\nweek-but  that  it  will  be  needed,  and  used,  by  him  almost  even waking  minute.  Here's  how  this  was  done,  in  a  single  sub  head­ line,  in  an  ad  for  a  course  on  handling  people:\nYour  Entire  Life  is  Spent  Trying  to  Get  Others  to  Do What  You  Want-Without  Fricti  Oil:\nYou  must  agree  with  this  statement.  And  therefore  you  must redefine  the  importance  to  yourself  of  a  technique  which  allows you to  accomplish  the all-pervading  task more  easily, more  ef­ fectively  and  more rapidly\nThis  is  the  second  use  of  Redefinition-escalation.  Now  let's look  at  the  third.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1643",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 174,
+            "bbox": {
+              "l": 155.52,
+              "t": 386.9899829101563,
+              "r": 466.60871999999983,
+              "b": 362.8699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              93
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1644",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 174,
+            "bbox": {
+              "l": 178.8,
+              "t": 354.34998291015626,
+              "r": 442.8507000000007,
+              "b": 321.3499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              167
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1645",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 174,
+            "bbox": {
+              "l": 177.6,
+              "t": 309.4699829101562,
+              "r": 445.13859,
+              "b": 300.4699829101562,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              62
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1646",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 174,
+            "bbox": {
+              "l": 179.28,
+              "t": 290.2699829101563,
+              "r": 442.6437599999999,
+              "b": 245.26998291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              234
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1647",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 174,
+            "bbox": {
+              "l": 155.28,
+              "t": 233.38998291015628,
+              "r": 466.8963600000003,
+              "b": 210.2299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              139
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1649",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 175,
+            "bbox": {
+              "l": 165.6,
+              "t": 686.0299829101564,
+              "r": 475.56546000000026,
+              "b": 648.7099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              203
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1650",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 175,
+            "bbox": {
+              "l": 189.12,
+              "t": 635.8699829101563,
+              "r": 453.04257000000024,
+              "b": 614.8009829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              100
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1651",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 175,
+            "bbox": {
+              "l": 164.64,
+              "t": 600.5899829101563,
+              "r": 476.1002099999997,
+              "b": 549.8299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              237
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1652",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 175,
+            "bbox": {
+              "l": 164.64,
+              "t": 543.7099829101563,
+              "r": 475.6213799999997,
+              "b": 521.7499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              90
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "2. Escalation"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

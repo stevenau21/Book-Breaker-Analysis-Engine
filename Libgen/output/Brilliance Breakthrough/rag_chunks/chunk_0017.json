@@ -1,0 +1,463 @@
+{
+  "chunk_id": 17,
+  "text": "'Go  straight  ahead - no contradiction coming.'  For  example: 'Yesterday  I  hit  Harry, and  then  J  hit  him  again.'\nOther  road-sign  Connectors  (like  but  and  however)  give your listener  an  entirely  different  message.  They  say,  'Warning!  Contradiction  coming. Thought-flow  about  to  change  direction.'\nFor  example:  'Yesterday  I  hit  Harry,  but  today  we're  friends.'\nEqually  important,  these  road-sign  Connectors  not  only  tell your  listener  the  direction  in  which  your  pictures,  and  thoughts, flow  within  your  sentence;  they  also  tell  her  the  direction  yout thoughts  flow  from  one  sentence  to  the  next.\nSo  you  use  them,  not  only  to  connect  pictures  together,  but also  to  connect  sentences  together.  They  do  double  duty.  And you  will  learn to  value them  as  one  of  the  most  powerful  instruments  you  have  to  make  sure  other  people  understand  yout thourhts\nWhat,  then,  is  their  use?  Very  simple.  They  tell  us  how  the Picture  Words  go  together.\nThey  put  the  Picture  Words  in  their  correct  places.  They  sort the  Picture  Words  out  for  us.\nThey  tell us  how  the Picture Words  are connected to each other.  In  time.  In  space.  In  meaning.  And  in  sequence.\nThey  arrange  them  in  logical  order -  with  sentences,  and between  sentences. .\nThat's  why  we  call  them  Connecting  Words.  A Connecting Word  is  a  word  that  shows us  the  connection  between  our  Picture Words.\nPicture  Words  alone  don't  do  this.  To  use  a  classic  example, take  the  Picture  Words  'Ship  sails  tomorrow.'\nThis  is  ambiguous;  it  can  mean  two  things.  And  it  needs  an almost-invisible  Connecting  Word,  'the,'  to  sort  out  these  two meanings,\nPut the 'the' in one place, and  you have: 'The ship sails tomorrow.'  But  put  it  in  another  place  between  the  same  Picture  Words,  and  you  have:  'Ship  the  sails  tomorrow.'\nTherefore,  to get  our  meaning  precise -to avoid  confusion when  we  talk  to  someone --we need  both kinds of words.\nWe  need  Picture  Words.  And  we  need  Connecting  Words.\nAnd  grammar  is the  way  we  put  these  two kinds of  words together, to  make  our  meanings  precise.\nWe  have  to  point things out.  And  we  have  to  show  how they  fit  together.  How  they  connect,  or  relate,  to  each  other.",
+  "enriched_text": "How  to  Put  These Two  Word-Parts  Together to  Write  a  Single  Sentence\n'Go  straight  ahead - no contradiction coming.'  For  example: 'Yesterday  I  hit  Harry, and  then  J  hit  him  again.'\nOther  road-sign  Connectors  (like  but  and  however)  give your listener  an  entirely  different  message.  They  say,  'Warning!  Contradiction  coming. Thought-flow  about  to  change  direction.'\nFor  example:  'Yesterday  I  hit  Harry,  but  today  we're  friends.'\nEqually  important,  these  road-sign  Connectors  not  only  tell your  listener  the  direction  in  which  your  pictures,  and  thoughts, flow  within  your  sentence;  they  also  tell  her  the  direction  yout thoughts  flow  from  one  sentence  to  the  next.\nSo  you  use  them,  not  only  to  connect  pictures  together,  but also  to  connect  sentences  together.  They  do  double  duty.  And you  will  learn to  value them  as  one  of  the  most  powerful  instruments  you  have  to  make  sure  other  people  understand  yout thourhts\nWhat,  then,  is  their  use?  Very  simple.  They  tell  us  how  the Picture  Words  go  together.\nThey  put  the  Picture  Words  in  their  correct  places.  They  sort the  Picture  Words  out  for  us.\nThey  tell us  how  the Picture Words  are connected to each other.  In  time.  In  space.  In  meaning.  And  in  sequence.\nThey  arrange  them  in  logical  order -  with  sentences,  and between  sentences. .\nThat's  why  we  call  them  Connecting  Words.  A Connecting Word  is  a  word  that  shows us  the  connection  between  our  Picture Words.\nPicture  Words  alone  don't  do  this.  To  use  a  classic  example, take  the  Picture  Words  'Ship  sails  tomorrow.'\nThis  is  ambiguous;  it  can  mean  two  things.  And  it  needs  an almost-invisible  Connecting  Word,  'the,'  to  sort  out  these  two meanings,\nPut the 'the' in one place, and  you have: 'The ship sails tomorrow.'  But  put  it  in  another  place  between  the  same  Picture  Words,  and  you  have:  'Ship  the  sails  tomorrow.'\nTherefore,  to get  our  meaning  precise -to avoid  confusion when  we  talk  to  someone --we need  both kinds of words.\nWe  need  Picture  Words.  And  we  need  Connecting  Words.\nAnd  grammar  is the  way  we  put  these  two kinds of  words together, to  make  our  meanings  precise.\nWe  have  to  point things out.  And  we  have  to  show  how they  fit  together.  How  they  connect,  or  relate,  to  each  other.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/399",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 26,
+            "bbox": {
+              "l": 37.44005711999969,
+              "t": 210.84629158312543,
+              "r": 343.3188111199998,
+              "b": 183.6973625831253,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              122
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/400",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 26,
+            "bbox": {
+              "l": 36.96534511999963,
+              "t": 182.9193993831252,
+              "r": 343.80437211999947,
+              "b": 142.41407758312522,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              202
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/401",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 26,
+            "bbox": {
+              "l": 48.48053011999965,
+              "t": 143.00950588312503,
+              "r": 342.85096311999956,
+              "b": 128.9723575831252,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              71
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/402",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 26,
+            "bbox": {
+              "l": 36.494807119999656,
+              "t": 127.9233997831252,
+              "r": 342.85481911999966,
+              "b": 74.53584742312512,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              268
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/403",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 26,
+            "bbox": {
+              "l": 36.490087119999714,
+              "t": 74.23367194312482,
+              "r": 342.37719711999966,
+              "b": 6.980051583124919,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              287
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/406",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 27,
+            "bbox": {
+              "l": 73.91194400000006,
+              "t": 528.879975583125,
+              "r": 377.3757600000001,
+              "b": 500.96083548312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              100
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/407",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 27,
+            "bbox": {
+              "l": 72.93115600000007,
+              "t": 472.71810558312495,
+              "r": 377.3541870000001,
+              "b": 445.0347681431249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              106
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/408",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 27,
+            "bbox": {
+              "l": 73.42167600000012,
+              "t": 501.04006158312495,
+              "r": 377.36631300000016,
+              "b": 471.819309683125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              124
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/409",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 27,
+            "bbox": {
+              "l": 72.43887400000018,
+              "t": 444.87818458312495,
+              "r": 376.38299100000006,
+              "b": 417.17516686312496,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              86
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/410",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 27,
+            "bbox": {
+              "l": 67.62033000000021,
+              "t": 417.036263583125,
+              "r": 376.85207599999995,
+              "b": 375.929145033125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              142
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/411",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 27,
+            "bbox": {
+              "l": 70.9696250000003,
+              "t": 374.51371258312497,
+              "r": 374.4264480000002,
+              "b": 346.612212163125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              122
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/412",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 27,
+            "bbox": {
+              "l": 70.47271000000025,
+              "t": 346.67678458312497,
+              "r": 374.89577900000023,
+              "b": 307.14667408312494,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              150
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/413",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 27,
+            "bbox": {
+              "l": 69.49365600000023,
+              "t": 305.63361458312494,
+              "r": 373.91730600000005,
+              "b": 264.16643146312526,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              188
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/414",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 27,
+            "bbox": {
+              "l": 68.51734100000013,
+              "t": 264.87605658312503,
+              "r": 373.9011590000001,
+              "b": 224.51531469312522,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              122
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/415",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 27,
+            "bbox": {
+              "l": 80.03175300000012,
+              "t": 223.5948725831251,
+              "r": 358.5296579999999,
+              "b": 208.55502106312508,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              60
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/416",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 27,
+            "bbox": {
+              "l": 66.56610400000004,
+              "t": 181.31332858312499,
+              "r": 371.94327400000003,
+              "b": 154.41012906312517,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              106
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/417",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 27,
+            "bbox": {
+              "l": 68.01869400000014,
+              "t": 208.91424258312503,
+              "r": 372.91546500000004,
+              "b": 181.17628526312507,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              134
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How  to  Put  These Two  Word-Parts  Together to  Write  a  Single  Sentence"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

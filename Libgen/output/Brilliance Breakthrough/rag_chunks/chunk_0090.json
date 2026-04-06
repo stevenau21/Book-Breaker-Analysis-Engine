@@ -1,0 +1,333 @@
+{
+  "chunk_id": 90,
+  "text": "Once  again,  your  primary  goal  is  always  to  be  immediately understood.  You  want  your  reader  to  understand  every  sentence  you  write.\nFirst,  the  real  reason  you  learn  how  to  write  short  sentences is this: Because, as  you'll see in the next  chapter, short sentences  are  simple  sentences.  And  simple  sentences  are  easily understood.\nAnd  when  your  ideas  are  complicated  (have  many  elements), or difficult (are unfamiliar  to your  reader), then  you  have  to shorten  your sentences to:  make sure  she  understands their every  step.. prefer\nAnd  the  next  chapter will 6yplain to  you,  in  detail,  how  these\nYou  do not use these short  sentences  because  you them  over  longer  sentences.  It  is  not  a  matter  of  taste at all. It is  a  matter  of efficiency.  Of  being  understood.\nHow  To  Choose  The  Right  Length\nAnd, as  a final caution, you  don't  want  to  write  too  many short  sentences, one after  another, anyway.  If  you did, your writing  would  be  too  choppy.  And  too  boring.\nAnd  you  want  to  mix  them  up  with  longer  sentences  for  the easy  stretches.\n50 you  want to save these short sentences for the rough points in  your  discourse. For  the  hard  thoughts. For the important  ideas  that  you  want  to  slam  home.\nThis technique  -  of  building  variety  into your  sentenceflow  -  will  be  shown  to  you  in  Chapter  7.\nBut  right  now,  let's  turn  back  to  the  text  itself,  And  learn  the simple  art  of  simplicity...\nChapter  6",
+  "enriched_text": "Now,  two  words  of  caution:\nOnce  again,  your  primary  goal  is  always  to  be  immediately understood.  You  want  your  reader  to  understand  every  sentence  you  write.\nFirst,  the  real  reason  you  learn  how  to  write  short  sentences is this: Because, as  you'll see in the next  chapter, short sentences  are  simple  sentences.  And  simple  sentences  are  easily understood.\nAnd  when  your  ideas  are  complicated  (have  many  elements), or difficult (are unfamiliar  to your  reader), then  you  have  to shorten  your sentences to:  make sure  she  understands their every  step.. prefer\nAnd  the  next  chapter will 6yplain to  you,  in  detail,  how  these\nYou  do not use these short  sentences  because  you them  over  longer  sentences.  It  is  not  a  matter  of  taste at all. It is  a  matter  of efficiency.  Of  being  understood.\nHow  To  Choose  The  Right  Length\nAnd, as  a final caution, you  don't  want  to  write  too  many short  sentences, one after  another, anyway.  If  you did, your writing  would  be  too  choppy.  And  too  boring.\nAnd  you  want  to  mix  them  up  with  longer  sentences  for  the easy  stretches.\n50 you  want to save these short sentences for the rough points in  your  discourse. For  the  hard  thoughts. For the important  ideas  that  you  want  to  slam  home.\nThis technique  -  of  building  variety  into your  sentenceflow  -  will  be  shown  to  you  in  Chapter  7.\nBut  right  now,  let's  turn  back  to  the  text  itself,  And  learn  the simple  art  of  simplicity...\nChapter  6",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1697",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 119,
+            "bbox": {
+              "l": 48.629481999999896,
+              "t": 171.51989934312462,
+              "r": 348.084154,
+              "b": 124.8764935831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              149
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1698",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 119,
+            "bbox": {
+              "l": 48.15228399999994,
+              "t": 225.2734651831247,
+              "r": 348.0888679999998,
+              "b": 165.45006758312496,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              216
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1699",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 119,
+            "bbox": {
+              "l": 49.582663999999895,
+              "t": 131.88433466312478,
+              "r": 349.03821999999974,
+              "b": 64.54956958312493,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              217
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1700",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 119,
+            "bbox": {
+              "l": 63.50400000000004,
+              "t": 36.906426783125426,
+              "r": 349.07073599999995,
+              "b": 16.907975583125108,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              70
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1701",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 119,
+            "bbox": {
+              "l": 50.53251399999987,
+              "t": 77.38566766312476,
+              "r": 349.51173399999993,
+              "b": 29.565115583124793,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              183
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1703",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 120,
+            "bbox": {
+              "l": 17.359851120000002,
+              "t": 592.359975583125,
+              "r": 358.15999512,
+              "b": 545.147975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              35
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1704",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 120,
+            "bbox": {
+              "l": 16.396200119999857,
+              "t": 524.999975583125,
+              "r": 318.0521951200001,
+              "b": 482.741802383125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              181
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1705",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 120,
+            "bbox": {
+              "l": 15.427510119999866,
+              "t": 444.15129058312505,
+              "r": 315.65806011999985,
+              "b": 415.823012783125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              85
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1706",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 120,
+            "bbox": {
+              "l": 15.43225011999989,
+              "t": 484.47669058312505,
+              "r": 316.6232451199999,
+              "b": 441.6764097831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              169
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1707",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 120,
+            "bbox": {
+              "l": 14.943650119999855,
+              "t": 415.3082955831251,
+              "r": 314.6770551199998,
+              "b": 387.14899708312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              111
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1708",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 120,
+            "bbox": {
+              "l": 14.46074511999984,
+              "t": 388.22302558312504,
+              "r": 314.21005511999994,
+              "b": 360.69021313312487,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              107
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1709",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 122,
+            "bbox": {
+              "l": 14.439995120000006,
+              "t": 592.6399755831251,
+              "r": 358.64001512,
+              "b": 504.579975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              10
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Now,  two  words  of  caution:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

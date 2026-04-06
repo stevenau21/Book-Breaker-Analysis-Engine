@@ -1,0 +1,151 @@
+{
+  "chunk_id": 155,
+  "text": "Let  me just  inject  a  personal  note  here  on  the  names  I  have given  these  Techniques-or  processes-I  believe  you  should  use to  cumulatively  strengthen  your  copy.  As  I  mention  in  the  In­ troduction,  I  have  never  heard,  or  read,  a  discussion  of  mam-  of these  techniques  before.  Therefore,  they  are  not  part  of the  com­ mon  advertising  terminology,  and  in  case  after  case  actually  have no  names.\n^ Because of this fact,  I've had to invent names  for them.  Some of these  names  convey  their  meaning  at  first  glance,  such  as In­ tensification. Other  names  I've  put  together  out  of  two  or  more ordinary  words,  such  as Gradaalization, to  try  to  convey  an  idea that  has  purposely  been  left  ambiguous  when  you  first  encounter it.  And  in  still  other  cases,  such  as  the Identification technique discussed  in  this  chapter,  I've  used  terms  you' already  know  and stretched  their  meaning.\nIdentification here,  for  example,  means  more  than  the  cus­ tomer's  process  of identifying with  a  product  personalitv,  or  even with  a  group  of prestige  users  of that  product.  Here,  in  this  new context  I  have  given  it,  it  means  at  the  same  time the  active process by  which  the  copy  writer  capitalizes  on  this need  for\nidentification  by  building  its  realization  through  his  copv  into  his product.\nThe  stress  is  always,  in  all  these  techniques,  on  the  word ac­ tive. These  are  the  activities  vou  must  accomplish .  .  . the  pro­ cesses  vou must  utilize  .  .  .  the psychological  effects  vou  must achieve  to  give  your  copy  the  maximum  possible  strength.  It  is this  active,  deliberate,  ongoing  process-this  building of effectsthat  I  have  tried  to  convey  bv  these  terms.",
+  "enriched_text": "A  Personal  Note\nLet  me just  inject  a  personal  note  here  on  the  names  I  have given  these  Techniques-or  processes-I  believe  you  should  use to  cumulatively  strengthen  your  copy.  As  I  mention  in  the  In­ troduction,  I  have  never  heard,  or  read,  a  discussion  of  mam-  of these  techniques  before.  Therefore,  they  are  not  part  of the  com­ mon  advertising  terminology,  and  in  case  after  case  actually  have no  names.\n^ Because of this fact,  I've had to invent names  for them.  Some of these  names  convey  their  meaning  at  first  glance,  such  as In­ tensification. Other  names  I've  put  together  out  of  two  or  more ordinary  words,  such  as Gradaalization, to  try  to  convey  an  idea that  has  purposely  been  left  ambiguous  when  you  first  encounter it.  And  in  still  other  cases,  such  as  the Identification technique discussed  in  this  chapter,  I've  used  terms  you' already  know  and stretched  their  meaning.\nIdentification here,  for  example,  means  more  than  the  cus­ tomer's  process  of identifying with  a  product  personalitv,  or  even with  a  group  of prestige  users  of that  product.  Here,  in  this  new context  I  have  given  it,  it  means  at  the  same  time the  active process by  which  the  copy  writer  capitalizes  on  this need  for\nidentification  by  building  its  realization  through  his  copv  into  his product.\nThe  stress  is  always,  in  all  these  techniques,  on  the  word ac­ tive. These  are  the  activities  vou  must  accomplish .  .  . the  pro­ cesses  vou must  utilize  .  .  .  the psychological  effects  vou  must achieve  to  give  your  copy  the  maximum  possible  strength.  It  is this  active,  deliberate,  ongoing  process-this  building of effectsthat  I  have  tried  to  convey  bv  these  terms.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1147",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 122,
+            "bbox": {
+              "l": 160.32,
+              "t": 488.2329829101563,
+              "r": 473.1976200000002,
+              "b": 396.2529829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              447
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1148",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 122,
+            "bbox": {
+              "l": 157.92,
+              "t": 388.8729829101563,
+              "r": 471.4718999999998,
+              "b": 283.21298291015637,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              535
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1149",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 122,
+            "bbox": {
+              "l": 155.76,
+              "t": 275.35298291015624,
+              "r": 468.65315999999996,
+              "b": 209.77298291015632,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              358
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1152",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 123,
+            "bbox": {
+              "l": 149.76,
+              "t": 686.7129829101564,
+              "r": 461.5044900000002,
+              "b": 662.6529829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              86
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1153",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 123,
+            "bbox": {
+              "l": 149.52,
+              "t": 657.9129829101563,
+              "r": 461.0971800000001,
+              "b": 577.2129829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              416
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "A  Personal  Note"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

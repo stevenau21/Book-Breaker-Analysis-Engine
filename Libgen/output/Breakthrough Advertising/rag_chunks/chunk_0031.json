@@ -1,0 +1,125 @@
+{
+  "chunk_id": 31,
+  "text": "This  headline  is  the  bridge  between  vour  prospect  and  your product.  It  touches  your  prospect  at  the  point  of  awareness  that he  has  arrived  at  today.  If  he  is  aware  of  vour  product,  and  re­ alizes  that  it  can  satisfy  his  desire,  vour  headline  starts  with  vour product.  If he  is  not  aware  of your  product,  but  only  of the  de­ sire  itself,  your  headline  starts  with  the  desire.  And,  if he  is  not yet  aware  of what  he  really  seeks,  but  is  concerned  only  with  a general problem, your headline  starts  with  that problem  and  crys­ tallizes  it  into  a  specific  need.\nIn  any  case,  your  headline-though  it  mav  never  mention your  product-is  the  first  vital  step  in  recognizing  this  mass  de­ sire-justifying and intensifying it-and directing its  solution  along one  specific  path.\n3. And  then you take the series of  performances that are\nbuilt into your product -what your product does -and you show your prospect how these product performances inevitably satisfy that desire. Here's  how:",
+  "enriched_text": "How  to  Channel  Mass  Desire Onto  Your  Particular  Product\nThis  headline  is  the  bridge  between  vour  prospect  and  your product.  It  touches  your  prospect  at  the  point  of  awareness  that he  has  arrived  at  today.  If  he  is  aware  of  vour  product,  and  re­ alizes  that  it  can  satisfy  his  desire,  vour  headline  starts  with  vour product.  If he  is  not  aware  of your  product,  but  only  of the  de­ sire  itself,  your  headline  starts  with  the  desire.  And,  if he  is  not yet  aware  of what  he  really  seeks,  but  is  concerned  only  with  a general problem, your headline  starts  with  that problem  and  crys­ tallizes  it  into  a  specific  need.\nIn  any  case,  your  headline-though  it  mav  never  mention your  product-is  the  first  vital  step  in  recognizing  this  mass  de­ sire-justifying and intensifying it-and directing its  solution  along one  specific  path.\n3. And  then you take the series of  performances that are\nbuilt into your product -what your product does -and you show your prospect how these product performances inevitably satisfy that desire. Here's  how:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/214",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 24,
+            "bbox": {
+              "l": 198.72,
+              "t": 380.95298291015627,
+              "r": 511.9357800000001,
+              "b": 259.6929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              641
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/215",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 24,
+            "bbox": {
+              "l": 198.0,
+              "t": 253.75298291015633,
+              "r": 510.14078999999975,
+              "b": 202.81298291015628,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              230
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/216",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 24,
+            "bbox": {
+              "l": 220.08,
+              "t": 196.87298291015634,
+              "r": 509.27285999999987,
+              "b": 186.97298291015636,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              58
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/219",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 25,
+            "bbox": {
+              "l": 129.84,
+              "t": 679.3099829101564,
+              "r": 440.76419999999985,
+              "b": 641.5099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              151
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How  to  Channel  Mass  Desire Onto  Your  Particular  Product"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

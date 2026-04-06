@@ -1,0 +1,47 @@
+{
+  "chunk_id": 41,
+  "text": "\"Steinway-The  Instrument  of the  Immortals.\" \"Jov-The  Costliest  Perfume  in  the  World.\"",
+  "enriched_text": "ASSOCIATION:\n\"Steinway-The  Instrument  of the  Immortals.\" \"Jov-The  Costliest  Perfume  in  the  World.\"",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/300",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 33,
+            "bbox": {
+              "l": 145.2,
+              "t": 203.11298291015623,
+              "r": 358.86081000000013,
+              "b": 179.0529829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              93
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "ASSOCIATION:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "chunk_id": 233,
+  "text": "- And  so  vou  tried  another  passive  plan.  And  another. And another.  And then if vou were  like  the  men  and women whose fantastic case histories w ere reported by leading med­ ical  journals-perhaps  vou  went  to  vour  doctor  and  asked him for an easy way out -without torture -and without sliding hack!\n- These  doctors  had  the  answer  in  a  tiny  grey  pill-and a  common-sense  plan.\n- In  their  hands-so  tinv  that  thev  could  balance  it  on the tip of  their little finger-was perhaps the greatest weapon  ever  discovered  against  deadlv,  excess  fat.  It  was a miraculous compound called LECITHIN-brandnew-whose  amazing  fat-dissolving  properties  had  been discovered  bv  a  Nobel prize  winner-the  co-discoverer of insulin. .  .  .\n- Because  this  product  was  perfectly  safe-and  as  easy to  take  as  an  aspirin-main had  used  it  themselves  when they wanted  to  lose  weight.  .  .  .\n- Thev were not given am  starvation diets .  .  . thev never experienced  a  single  hungry  moment .  .  .  they  reported,  in case  after  case,  that  thev  felt  more  pep.  more  energy,  more youth  and  vitality  than  thev  had  known  in  years!\n- And  then,  dav  after  dav faster  and  easier  and  safer than thev had  ever known  before,  the  ugly excess  fat  around their bodies  melted  awav!  While  thev were  eating  three  de­ licious  meals  a dav, thev were  shedding as  much  as 5 pounds a week. While steaks. . . . thev were feasting on mouth-watering\nAnd so  on.  Right back into  Intensification  copy,  with  its  strong picture-image  sell.\n- Here are vour contrast-vour mechanization-your docu­ mentation-your  reference  to  authority-and  then  your  return  to promise,  in  the  form  of  case  history,  which  now  has  many  times its  original  power,  based  on  both  the  elimination  of  alternate  chan­ nels of  fulfillment, and  the  strong  supporting  mechanism  which documents  its  claims.",
+  "enriched_text": "A  Second  Strategy\n- And  so  vou  tried  another  passive  plan.  And  another. And another.  And then if vou were  like  the  men  and women whose fantastic case histories w ere reported by leading med­ ical  journals-perhaps  vou  went  to  vour  doctor  and  asked him for an easy way out -without torture -and without sliding hack!\n- These  doctors  had  the  answer  in  a  tiny  grey  pill-and a  common-sense  plan.\n- In  their  hands-so  tinv  that  thev  could  balance  it  on the tip of  their little finger-was perhaps the greatest weapon  ever  discovered  against  deadlv,  excess  fat.  It  was a miraculous compound called LECITHIN-brandnew-whose  amazing  fat-dissolving  properties  had  been discovered  bv  a  Nobel prize  winner-the  co-discoverer of insulin. .  .  .\n- Because  this  product  was  perfectly  safe-and  as  easy to  take  as  an  aspirin-main had  used  it  themselves  when they wanted  to  lose  weight.  .  .  .\n- Thev were not given am  starvation diets .  .  . thev never experienced  a  single  hungry  moment .  .  .  they  reported,  in case  after  case,  that  thev  felt  more  pep.  more  energy,  more youth  and  vitality  than  thev  had  known  in  years!\n- And  then,  dav  after  dav faster  and  easier  and  safer than thev had  ever known  before,  the  ugly excess  fat  around their bodies  melted  awav!  While  thev were  eating  three  de­ licious  meals  a dav, thev were  shedding as  much  as 5 pounds a week. While steaks. . . . thev were feasting on mouth-watering\nAnd so  on.  Right back into  Intensification  copy,  with  its  strong picture-image  sell.\n- Here are vour contrast-vour mechanization-your docu­ mentation-your  reference  to  authority-and  then  your  return  to promise,  in  the  form  of  case  history,  which  now  has  many  times its  original  power,  based  on  both  the  elimination  of  alternate  chan­ nels of  fulfillment, and  the  strong  supporting  mechanism  which documents  its  claims.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1867",
+        "parent": {
+          "cref": "#/groups/55"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 195,
+            "bbox": {
+              "l": 201.12,
+              "t": 649.5499829101564,
+              "r": 464.68557000000004,
+              "b": 580.5499829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              315
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1868",
+        "parent": {
+          "cref": "#/groups/55"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 195,
+            "bbox": {
+              "l": 201.84,
+              "t": 577.0699829101563,
+              "r": 464.68617000000023,
+              "b": 556.0699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              84
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1869",
+        "parent": {
+          "cref": "#/groups/55"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 195,
+            "bbox": {
+              "l": 201.36,
+              "t": 552.5899829101563,
+              "r": 465.13488000000046,
+              "b": 471.58998291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              363
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1870",
+        "parent": {
+          "cref": "#/groups/55"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 195,
+            "bbox": {
+              "l": 202.08,
+              "t": 467.8699829101563,
+              "r": 465.2511600000004,
+              "b": 434.8699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              161
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1871",
+        "parent": {
+          "cref": "#/groups/55"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 195,
+            "bbox": {
+              "l": 201.84,
+              "t": 431.6299829101563,
+              "r": 465.2408100000002,
+              "b": 386.6299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              254
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1872",
+        "parent": {
+          "cref": "#/groups/55"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 195,
+            "bbox": {
+              "l": 202.08,
+              "t": 382.66998291015625,
+              "r": 465.6224099999996,
+              "b": 313.66998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              321
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1873",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 195,
+            "bbox": {
+              "l": 178.32,
+              "t": 293.8699829101563,
+              "r": 489.6251100000001,
+              "b": 270.7099829101562,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              92
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1874",
+        "parent": {
+          "cref": "#/groups/56"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 195,
+            "bbox": {
+              "l": 178.32,
+              "t": 265.54998291015636,
+              "r": 489.75858000000005,
+              "b": 185.7499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              367
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "A  Second  Strategy"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

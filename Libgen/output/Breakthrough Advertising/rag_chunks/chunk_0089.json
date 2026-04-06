@@ -1,0 +1,177 @@
+{
+  "chunk_id": 89,
+  "text": "This  Fourth  Stage  strategy  can  be  summarized  like  this:\nIf  a competitor has  just introduced a new mechanism to achieve  the  same  claim  as  that  performed  by  your  product,  and that  new-mechanism  announcement  is  producing  sales,  then you counter  in  this  way. Simply  elaborate  or  enlarge  upon  the  suc­ cessful  mechanism.  Make  it easier,  quicker,  surer;  allow  it to solve more of the problem;  overcome  old limitations; promise  extra  bene­ fits.  You are  beginning  a stage of  embellishment  similar  to the Second  Stage  of  Sophistication  described  above. The  same  strat­ egy  will  be  effective  here.\nBut,  unfortunately,  so  will  the  same  limitations.  The  Fourth\nStage  of  Sophistication,  like  the  Second  Stage  which  it  resem­ bles,  eventually  pushes  itself out  of the  realm  of  believabilitv.  At this  point,  further  elaborations  become  ineffective.  You  are  then faced  with  two  alternatives:\nFirst,  discovering  a  new,  acceptable  mechanism  to  make  the promise  fresh  and  believable  again.  But  remember,  the  mecha­ nism  vou  use  must  not  only  be  new  and  legitimate,  but  it  must be  accepted  as  believable  and  significant  by  vour  market.  Each Third  and  Fourth  Stage  ad  that  precedes  you,  makes  this  prob­ lem  of  acceptance  more  and  more  difficult.\nEventually,  of  course,  no  new  mechanism  will  gain  accep­ tance.  The  market  will  have  grown  tired  of  your  promises  and the  mechanisms  bv which  thev  are  accomplished.  Your  prospects will  have  been  glutted  bv  advertising.  You  will  have  reached  the Fifth  Stage  of  Sophistication-the  most  difficult-where  the  field is  said  to  be  exhausted-where  competitors  are  dropping  out  of the  market  en  masse.",
+  "enriched_text": "\"FIRST NO-DIET REDUCING WONDER  DRUG!\"\nThis  Fourth  Stage  strategy  can  be  summarized  like  this:\nIf  a competitor has  just introduced a new mechanism to achieve  the  same  claim  as  that  performed  by  your  product,  and that  new-mechanism  announcement  is  producing  sales,  then you counter  in  this  way. Simply  elaborate  or  enlarge  upon  the  suc­ cessful  mechanism.  Make  it easier,  quicker,  surer;  allow  it to solve more of the problem;  overcome  old limitations; promise  extra  bene­ fits.  You are  beginning  a stage of  embellishment  similar  to the Second  Stage  of  Sophistication  described  above. The  same  strat­ egy  will  be  effective  here.\nBut,  unfortunately,  so  will  the  same  limitations.  The  Fourth\nStage  of  Sophistication,  like  the  Second  Stage  which  it  resem­ bles,  eventually  pushes  itself out  of the  realm  of  believabilitv.  At this  point,  further  elaborations  become  ineffective.  You  are  then faced  with  two  alternatives:\nFirst,  discovering  a  new,  acceptable  mechanism  to  make  the promise  fresh  and  believable  again.  But  remember,  the  mecha­ nism  vou  use  must  not  only  be  new  and  legitimate,  but  it  must be  accepted  as  believable  and  significant  by  vour  market.  Each Third  and  Fourth  Stage  ad  that  precedes  you,  makes  this  prob­ lem  of  acceptance  more  and  more  difficult.\nEventually,  of  course,  no  new  mechanism  will  gain  accep­ tance.  The  market  will  have  grown  tired  of  your  promises  and the  mechanisms  bv which  thev  are  accomplished.  Your  prospects will  have  been  glutted  bv  advertising.  You  will  have  reached  the Fifth  Stage  of  Sophistication-the  most  difficult-where  the  field is  said  to  be  exhausted-where  competitors  are  dropping  out  of the  market  en  masse.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/596",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 60,
+            "bbox": {
+              "l": 181.68,
+              "t": 355.9929829101563,
+              "r": 455.0704799999997,
+              "b": 346.0929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              63
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/597",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 60,
+            "bbox": {
+              "l": 156.96,
+              "t": 342.07298291015627,
+              "r": 471.1362,
+              "b": 220.81298291015628,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              587
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/598",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 60,
+            "bbox": {
+              "l": 181.44,
+              "t": 215.11298291015623,
+              "r": 470.30516999999986,
+              "b": 205.21298291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              68
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/601",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 61,
+            "bbox": {
+              "l": 159.12,
+              "t": 687.9129829101563,
+              "r": 470.45717999999994,
+              "b": 635.5329829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              254
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/602",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 61,
+            "bbox": {
+              "l": 159.12,
+              "t": 631.0329829101563,
+              "r": 470.5625699999996,
+              "b": 550.3329829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              402
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/603",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 61,
+            "bbox": {
+              "l": 159.12,
+              "t": 546.0729829101563,
+              "r": 470.86194000000006,
+              "b": 451.2129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              446
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "\"FIRST NO-DIET REDUCING WONDER  DRUG!\""
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

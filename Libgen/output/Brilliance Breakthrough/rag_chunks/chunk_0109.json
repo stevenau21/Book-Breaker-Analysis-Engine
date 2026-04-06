@@ -1,0 +1,609 @@
+{
+  "chunk_id": 109,
+  "text": "These  are  sentences  that  signal  the  reader, with  their first  word, that  they  are  going  to  have  at  least  two  main parts.  And  that  the  first  of  these  parts  will  be  dependent for  its  full  meaning  on  the  second.\nIn  other  words  -  to  review  again  the  material  we  first touched  on  in  Chapter  3  -  dependent  sentences  have  this sort  of  structure:\n'If  you  touch  me,  I'll  scream.'\n'After  the  party,  we  had  a  drink  together.'\n'When  you  go  out,  close  the  door.'\n'Unless  I'm  paid  by  tomorrow,  I'll  sue.'\nThe  reader  is  signaled that  he is  encountering  such  a dependent  sentence  by  its  first  word.  Some  of  these  firstword  signals  are:  If...  When... Unless...  Before...  Affer...  and  so on.\nsince it  was  born.  They  are therefore automatic, natural language  devices  that  show  two  main  types  of  relationships:\nSuch  dependent  sentences  have  existed  in  our  language\nTime  (When...  After...  Before...  etc.).\nThey  are therefore additional tools for  you to use in\nCause  and  Effect (If... Unless...  Because... etc.).\nsimplifying  your  thoughts  for  your  reader.  But  there  are certain  rules  for  employing  them  most  effectively.  They are:\nimages  that  one  blocks  another.\nFirst,  keep  them  simple. Don't  overload  them  so  much  with\nHere's  an  example  of  such  overloading:\nfifteen minutes,  and  still don't get the go-ahead  signal, then come  back  here  and  ring  the  bell three times and wait  for  me  to  come  downstairs  and  tell  you  what  to  do next.'\n'}£  you  go  down  the  street  and  turn  the  corner  and  wait pretty  simple language  - very  visual. But it's\nHere's  how  it  should  be  rewritten:\nThis is still almost  impossible to understand, or  to  remember, because  there  are  no  pauses  in  it.  The  listener  can't  stop between  images,  set  the  first  step  in  her  mind, and  then go  on  to  the  next.\n'Go  down  the  street.  Turn  the  corner.  Wait  fifteen  minutes.  If  you  still  don't  get  the  go-ahead  signal,  then  come back  here.  Ring  the  bell  three times. And  wait  for  me  to come  downstairs  and  tell  you  what  to  do  next.'",
+  "enriched_text": "4. Dependent  Sentence  Structure.\nThese  are  sentences  that  signal  the  reader, with  their first  word, that  they  are  going  to  have  at  least  two  main parts.  And  that  the  first  of  these  parts  will  be  dependent for  its  full  meaning  on  the  second.\nIn  other  words  -  to  review  again  the  material  we  first touched  on  in  Chapter  3  -  dependent  sentences  have  this sort  of  structure:\n'If  you  touch  me,  I'll  scream.'\n'After  the  party,  we  had  a  drink  together.'\n'When  you  go  out,  close  the  door.'\n'Unless  I'm  paid  by  tomorrow,  I'll  sue.'\nThe  reader  is  signaled that  he is  encountering  such  a dependent  sentence  by  its  first  word.  Some  of  these  firstword  signals  are:  If...  When... Unless...  Before...  Affer...  and  so on.\nsince it  was  born.  They  are therefore automatic, natural language  devices  that  show  two  main  types  of  relationships:\nSuch  dependent  sentences  have  existed  in  our  language\nTime  (When...  After...  Before...  etc.).\nThey  are therefore additional tools for  you to use in\nCause  and  Effect (If... Unless...  Because... etc.).\nsimplifying  your  thoughts  for  your  reader.  But  there  are certain  rules  for  employing  them  most  effectively.  They are:\nimages  that  one  blocks  another.\nFirst,  keep  them  simple. Don't  overload  them  so  much  with\nHere's  an  example  of  such  overloading:\nfifteen minutes,  and  still don't get the go-ahead  signal, then come  back  here  and  ring  the  bell three times and wait  for  me  to  come  downstairs  and  tell  you  what  to  do next.'\n'}£  you  go  down  the  street  and  turn  the  corner  and  wait pretty  simple language  - very  visual. But it's\nHere's  how  it  should  be  rewritten:\nThis is still almost  impossible to understand, or  to  remember, because  there  are  no  pauses  in  it.  The  listener  can't  stop between  images,  set  the  first  step  in  her  mind, and  then go  on  to  the  next.\n'Go  down  the  street.  Turn  the  corner.  Wait  fifteen  minutes.  If  you  still  don't  get  the  go-ahead  signal,  then  come back  here.  Ring  the  bell  three times. And  wait  for  me  to come  downstairs  and  tell  you  what  to  do  next.'",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2026",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 140,
+            "bbox": {
+              "l": 100.87213512,
+              "t": 176.53824558312505,
+              "r": 379.89469511999994,
+              "b": 160.87133478312512,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              61
+            ]
+          },
+          {
+            "page_no": 140,
+            "bbox": {
+              "l": 88.86933512000006,
+              "t": 162.61685558312507,
+              "r": 379.41494512000014,
+              "b": 119.88017438312511,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              62,
+              240
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2027",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 140,
+            "bbox": {
+              "l": 100.39052512000009,
+              "t": 119.37544558312504,
+              "r": 378.9245051200002,
+              "b": 104.48929798312514,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              64
+            ]
+          },
+          {
+            "page_no": 140,
+            "bbox": {
+              "l": 88.38931512000009,
+              "t": 105.97400558312495,
+              "r": 378.4544651200002,
+              "b": 78.35698468312489,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              65,
+              150
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2028",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 140,
+            "bbox": {
+              "l": 100.39111512000011,
+              "t": 78.13121558312457,
+              "r": 253.89030512000005,
+              "b": 63.478514383124775,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              36
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2029",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 140,
+            "bbox": {
+              "l": 100.39231512000005,
+              "t": 50.04839558312449,
+              "r": 319.4148651200004,
+              "b": 34.318418583124526,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              50
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2030",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 140,
+            "bbox": {
+              "l": 100.39150512000008,
+              "t": 63.96879558312446,
+              "r": 281.9720251200002,
+              "b": 48.65724328312467,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              40
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2031",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 140,
+            "bbox": {
+              "l": 100.3909251200001,
+              "t": 35.407945583124615,
+              "r": 304.5315051200003,
+              "b": 20.249830583124663,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              46
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2034",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 141,
+            "bbox": {
+              "l": 101.342766,
+              "t": 537.3497655831251,
+              "r": 377.545168,
+              "b": 479.85691758312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              206
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2035",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 141,
+            "bbox": {
+              "l": 98.96304600000003,
+              "t": 468.10959158312505,
+              "r": 378.0746560000003,
+              "b": 425.13048958312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              128
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2036",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 141,
+            "bbox": {
+              "l": 113.84101000000004,
+              "t": 483.5414302231252,
+              "r": 377.574114,
+              "b": 466.42163558312507,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              60
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2037",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 141,
+            "bbox": {
+              "l": 113.86366000000002,
+              "t": 428.522386643125,
+              "r": 309.18485799999996,
+              "b": 411.93627558312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              43
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2038",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 141,
+            "bbox": {
+              "l": 113.87531199999998,
+              "t": 401.53520632312507,
+              "r": 378.56332,
+              "b": 384.81312358312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              55
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2039",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 141,
+            "bbox": {
+              "l": 114.34926400000003,
+              "t": 415.60043574312516,
+              "r": 362.23677599999996,
+              "b": 398.2543915831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              54
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2040",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 141,
+            "bbox": {
+              "l": 102.855078,
+              "t": 386.8486315831251,
+              "r": 379.06308399999995,
+              "b": 343.5244855831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              132
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2041",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 141,
+            "bbox": {
+              "l": 103.35920000000003,
+              "t": 330.5066054231251,
+              "r": 244.902972,
+              "b": 316.16127758312507,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              35
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2042",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 141,
+            "bbox": {
+              "l": 114.38078000000004,
+              "t": 346.56811638312513,
+              "r": 378.6120080000001,
+              "b": 329.8474275831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              65
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2043",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 141,
+            "bbox": {
+              "l": 114.87190400000004,
+              "t": 319.04052330312464,
+              "r": 307.79822200000007,
+              "b": 302.4829395831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              43
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2044",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 141,
+            "bbox": {
+              "l": 103.82717600000008,
+              "t": 293.6852591031251,
+              "r": 379.5814020000002,
+              "b": 234.55119158312516,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              193
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2045",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 141,
+            "bbox": {
+              "l": 115.35816200000002,
+              "t": 305.98385638312493,
+              "r": 379.09017000000006,
+              "b": 289.040111583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              66
+            ]
+          },
+          {
+            "page_no": 141,
+            "bbox": {
+              "l": 153.78906800000027,
+              "t": 238.74971388312508,
+              "r": 379.5926120000002,
+              "b": 221.78585958312516,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              67,
+              116
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2046",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 141,
+            "bbox": {
+              "l": 116.85436600000024,
+              "t": 168.91814962312537,
+              "r": 285.2969940000004,
+              "b": 152.94838558312517,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              39
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2047",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 141,
+            "bbox": {
+              "l": 104.36918800000024,
+              "t": 234.6890424031251,
+              "r": 380.0908240000003,
+              "b": 166.38566758312516,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              223
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2048",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 141,
+            "bbox": {
+              "l": 105.36019400000026,
+              "t": 157.28698838312522,
+              "r": 380.59939000000026,
+              "b": 98.45949358312532,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              253
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "4. Dependent  Sentence  Structure."
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

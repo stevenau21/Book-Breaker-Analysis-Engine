@@ -1,0 +1,255 @@
+{
+  "chunk_id": 205,
+  "text": "Our  first  category  is  the  overcomplicated  product-the  prod­ uct  that  sounds  too  hard.  To  see  how to  replace  this  image  with a  more  favorable  one, let's look again at the  Television Repair Book  ad  that  we  discussed  in  the  last  chapter.\nAs  vou  remember,  the  original  ad  for  this  product  failed  be­ cause  it  promised  \"Do  your  own  TV  repairs\"  in  its  headline.  This was  considered  too  difficult  by  the  average  set  owner  (even  though the  ad said \"It's  easy,  its  simple,  it's  quick\"  in  the  next  paragraph). Therefore-since  the ad confronted  the prospect  with the fact that  he  would  have  to  make  repairs before it  made  those  repairs easy  and  simple  and  quick-he  simply-  turned  the  page  and  tuned the ad  out.\nThe  second  ad  did not discuss repairs. It  discussed  break­ downs  and  expenses.  And,  as  we  have  seen,  it  spent  its  first  sev­ eral  paragraphs  showing  that  these  breakdowns  and  expenses  did not  have  to  occur  at  all,  if  the  sets  were  given  the  proper  care.\nUp to this point, the ad has talked about the prospect's world-and  compared  it  with  a  far  more  promising  world  where expert  care  produces  trouble-free  TV  viewing. Now  the  two  worlds must be  joined through the product.\nThis  joining  is called  by  the  pitchman,  \"the  turn.\" It is a transition of  great delicacy. It must  be  accomplished  without  a jar. In  this  ad,  it  begins  in  this  paragraph:\nAnd  most  important, these experts have discovered that  vou  do  not  have  to  be  a  handyman  or  a  mechanic  in\norder  to coax this performance  out  of  vour  set! Here's why.  . . .\nWe  have  already  seen  how  the  repetition  (  .  .  .  these  experts have  discovered .  .  .  )  and  the  paragraph  parallelism  tie  this  state­ ment  into  the  stream  of  belief  that  has been  built  up  before  it. Now,  however,  we  are  going  to  look  at  this  same  paragraph  from another  point  of  view-to  see  how  it  provides  the  first  step in eliminating  any  fear  of  making  your  own repairs.\nNotice,  of  course, that  the  very  fear  of  the  average  owner. that  he is not a  repairman, is here  brought  out  in the o p e n specifically statedbut now  framed as a promise.",
+  "enriched_text": "1. Simplification\nOur  first  category  is  the  overcomplicated  product-the  prod­ uct  that  sounds  too  hard.  To  see  how to  replace  this  image  with a  more  favorable  one, let's look again at the  Television Repair Book  ad  that  we  discussed  in  the  last  chapter.\nAs  vou  remember,  the  original  ad  for  this  product  failed  be­ cause  it  promised  \"Do  your  own  TV  repairs\"  in  its  headline.  This was  considered  too  difficult  by  the  average  set  owner  (even  though the  ad said \"It's  easy,  its  simple,  it's  quick\"  in  the  next  paragraph). Therefore-since  the ad confronted  the prospect  with the fact that  he  would  have  to  make  repairs before it  made  those  repairs easy  and  simple  and  quick-he  simply-  turned  the  page  and  tuned the ad  out.\nThe  second  ad  did not discuss repairs. It  discussed  break­ downs  and  expenses.  And,  as  we  have  seen,  it  spent  its  first  sev­ eral  paragraphs  showing  that  these  breakdowns  and  expenses  did not  have  to  occur  at  all,  if  the  sets  were  given  the  proper  care.\nUp to this point, the ad has talked about the prospect's world-and  compared  it  with  a  far  more  promising  world  where expert  care  produces  trouble-free  TV  viewing. Now  the  two  worlds must be  joined through the product.\nThis  joining  is called  by  the  pitchman,  \"the  turn.\" It is a transition of  great delicacy. It must  be  accomplished  without  a jar. In  this  ad,  it  begins  in  this  paragraph:\nAnd  most  important, these experts have discovered that  vou  do  not  have  to  be  a  handyman  or  a  mechanic  in\norder  to coax this performance  out  of  vour  set! Here's why.  . . .\nWe  have  already  seen  how  the  repetition  (  .  .  .  these  experts have  discovered .  .  .  )  and  the  paragraph  parallelism  tie  this  state­ ment  into  the  stream  of  belief  that  has been  built  up  before  it. Now,  however,  we  are  going  to  look  at  this  same  paragraph  from another  point  of  view-to  see  how  it  provides  the  first  step in eliminating  any  fear  of  making  your  own repairs.\nNotice,  of  course, that  the  very  fear  of  the  average  owner. that  he is not a  repairman, is here  brought  out  in the o p e n specifically statedbut now  framed as a promise.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1572",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 168,
+            "bbox": {
+              "l": 155.52,
+              "t": 547.3099829101564,
+              "r": 466.92491999999976,
+              "b": 495.8299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              264
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1573",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 168,
+            "bbox": {
+              "l": 155.76,
+              "t": 490.66998291015625,
+              "r": 467.5671299999998,
+              "b": 382.5499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              528
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1574",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 168,
+            "bbox": {
+              "l": 157.2,
+              "t": 377.3899829101563,
+              "r": 468.04416000000015,
+              "b": 325.90998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              291
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1575",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 168,
+            "bbox": {
+              "l": 157.2,
+              "t": 320.7499829101563,
+              "r": 468.42179999999973,
+              "b": 269.2699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              235
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1576",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 168,
+            "bbox": {
+              "l": 157.44,
+              "t": 263.8699829101563,
+              "r": 469.0587900000001,
+              "b": 226.06998291015634,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              188
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1577",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 168,
+            "bbox": {
+              "l": 182.4,
+              "t": 217.30998291015635,
+              "r": 445.48319999999956,
+              "b": 195.82998291015633,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              118
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1580",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 169,
+            "bbox": {
+              "l": 183.12,
+              "t": 682.4299829101564,
+              "r": 446.58063,
+              "b": 663.8299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              71
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1581",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 169,
+            "bbox": {
+              "l": 157.2,
+              "t": 644.9899829101563,
+              "r": 469.61883000000006,
+              "b": 567.5899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              432
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1582",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 169,
+            "bbox": {
+              "l": 156.48,
+              "t": 560.7499829101563,
+              "r": 467.8164899999997,
+              "b": 524.8699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              185
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "1. Simplification"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

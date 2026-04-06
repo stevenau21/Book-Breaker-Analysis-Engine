@@ -1,0 +1,73 @@
+{
+  "chunk_id": 16,
+  "text": "Thirteen Ways  to  Strengthen  Desire 77 Your First Presentation  of Your Claims HO Put  the  Claims  in  Action 83 Bring  In  the  Reader 85 Show  Him  How  to  Test Your Claims 86 Stretch  Out Your  Benefits  in  Time 87 Bring  In  an  Audience 89 Show  Experts  Approving 90 Compare,  Contrast,  Prove  Superiority 91 Picture  the  Black  Side,  Too 92 Show  How  Easy  It  Is  To  Get  These  Benefits 94 Use  Metaphor,  Analogy.  Imagination 94 Before You're  Done,  Summarize 95 Put Your  Guarantee  to  Work 99 How to Apply  These  Principles  of  Intensification  to  the  Campaign\n101",
+  "enriched_text": "7  THE  FTRST TECHNIQUE OF BREAKTHROUGH COPY: INTENSIFICATION 77\nThirteen Ways  to  Strengthen  Desire 77 Your First Presentation  of Your Claims HO Put  the  Claims  in  Action 83 Bring  In  the  Reader 85 Show  Him  How  to  Test Your Claims 86 Stretch  Out Your  Benefits  in  Time 87 Bring  In  an  Audience 89 Show  Experts  Approving 90 Compare,  Contrast,  Prove  Superiority 91 Picture  the  Black  Side,  Too 92 Show  How  Easy  It  Is  To  Get  These  Benefits 94 Use  Metaphor,  Analogy.  Imagination 94 Before You're  Done,  Summarize 95 Put Your  Guarantee  to  Work 99 How to Apply  These  Principles  of  Intensification  to  the  Campaign\n101",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/124",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 15,
+            "bbox": {
+              "l": 136.08,
+              "t": 659.6299829101563,
+              "r": 408.66089999999946,
+              "b": 464.3899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              589
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/125",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 15,
+            "bbox": {
+              "l": 419.17172999999946,
+              "t": 473.3899829101563,
+              "r": 436.49672999999945,
+              "b": 464.3899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "7  THE  FTRST TECHNIQUE OF BREAKTHROUGH COPY: INTENSIFICATION 77"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,463 @@
+{
+  "chunk_id": 219,
+  "text": "'I'm  sorry,'  he  said.  'T  don't  mean  to  intrude. But  I do  have  a  problem.'\n'I  don't  understand,'  she  said.\nBut  I  can't, unless  you  do.'\n'l''m  European,  And  I'd  like  to  have  my  dinner  now.\n'I'm afraid  that  I...'\n'Don't  know  European  customs. Of  course. May  I explain?'\nShe  nodded  weakly.\n'You  see,'  he  went  on,  '  because  you're  sitting  there, and  I'm  sitting  here,  we  are,  in  a  sense,  having  dinner together. For  example,'  and  he  lifted  his  plastic  fork, 'there's  simply  no  way  I  could  raise  this  rather  cheap utensil  to  my  mouth,  without  noticing  that  you  are  not raising  your  rather  cheap  utensil  to  your  mouth.'\nShe  smiled.\n'Good,'  he  said. 'You're  beginning  to  understand the  delicacy  of the  situation,  Now,  think  deeply  about this  for  a moment.  Are  you  really  prepared  to let  me starve?  Are you,  shall  we  say,  prepared  to take the  responsibility for  having  the  airline  carry  this  oversized body  off the  plane,  when, just  as  easily,  you  could  have allowed  it to  propel  itself  off  under  its  own  power?'\nHer  smile  grew  broader. 'What  in the world  do you  do?'  she  asked.\n'If  it's  a  noble  profession, will  you  feed  me?' 'Yes,  Alright.  I  give  in'  .0 6 oo oe ooone\n286 THE  BRILLIANCE  BREAKTHROUGH\n'Then  I'm  afraid  I  really will  starve.'\nWhat  has  this man  done to  be  so  charming and give his  new  acquaintance  so  much  fun?  He  has  set  up  a  metaphorical  universe,  and  persuaded  her  to  come  into  it  with him.  It  is  a  universe  where  having  an  isolated  dinner  is  a problem,  where  a  fork  is a  cheap  utensil,  where  not  eating is starving,  where  not  having eaten  is being  carried  off  the plane, and  where  being  fed  depends  on pursuing  a noble profession.\nHe  has  spoken  to  her  in  the  form  of  a  metaphor  chain.\nWhat  would  have  been  otherwise  everyday  and  banal,  is now  filled  with  smiles, intrigues,  and  possible  romance.",
+  "enriched_text": "'I  kissed  her. She  slapped  me.'\n'I'm  sorry,'  he  said.  'T  don't  mean  to  intrude. But  I do  have  a  problem.'\n'I  don't  understand,'  she  said.\nBut  I  can't, unless  you  do.'\n'l''m  European,  And  I'd  like  to  have  my  dinner  now.\n'I'm afraid  that  I...'\n'Don't  know  European  customs. Of  course. May  I explain?'\nShe  nodded  weakly.\n'You  see,'  he  went  on,  '  because  you're  sitting  there, and  I'm  sitting  here,  we  are,  in  a  sense,  having  dinner together. For  example,'  and  he  lifted  his  plastic  fork, 'there's  simply  no  way  I  could  raise  this  rather  cheap utensil  to  my  mouth,  without  noticing  that  you  are  not raising  your  rather  cheap  utensil  to  your  mouth.'\nShe  smiled.\n'Good,'  he  said. 'You're  beginning  to  understand the  delicacy  of the  situation,  Now,  think  deeply  about this  for  a moment.  Are  you  really  prepared  to let  me starve?  Are you,  shall  we  say,  prepared  to take the  responsibility for  having  the  airline  carry  this  oversized body  off the  plane,  when, just  as  easily,  you  could  have allowed  it to  propel  itself  off  under  its  own  power?'\nHer  smile  grew  broader. 'What  in the world  do you  do?'  she  asked.\n'If  it's  a  noble  profession, will  you  feed  me?' 'Yes,  Alright.  I  give  in'  .0 6 oo oe ooone\n286 THE  BRILLIANCE  BREAKTHROUGH\n'Then  I'm  afraid  I  really will  starve.'\nWhat  has  this man  done to  be  so  charming and give his  new  acquaintance  so  much  fun?  He  has  set  up  a  metaphorical  universe,  and  persuaded  her  to  come  into  it  with him.  It  is  a  universe  where  having  an  isolated  dinner  is  a problem,  where  a  fork  is a  cheap  utensil,  where  not  eating is starving,  where  not  having eaten  is being  carried  off  the plane, and  where  being  fed  depends  on pursuing  a noble profession.\nHe  has  spoken  to  her  in  the  form  of  a  metaphor  chain.\nWhat  would  have  been  otherwise  everyday  and  banal,  is now  filled  with  smiles, intrigues,  and  possible  romance.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/4159",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 286,
+            "bbox": {
+              "l": 51.012259119999854,
+              "t": 392.2663905831251,
+              "r": 294.8512401199999,
+              "b": 365.576419583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              85
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4160",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 286,
+            "bbox": {
+              "l": 63.01902911999987,
+              "t": 364.66256758312505,
+              "r": 202.68169811999994,
+              "b": 351.10501210312515,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              35
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4161",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 286,
+            "bbox": {
+              "l": 50.06524911999985,
+              "t": 337.5348805831251,
+              "r": 173.40733011999987,
+              "b": 323.61058898312524,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              32
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4162",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 286,
+            "bbox": {
+              "l": 63.023486119999866,
+              "t": 351.98053858312505,
+              "r": 291.7572611199997,
+              "b": 335.845045383125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              60
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4163",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 286,
+            "bbox": {
+              "l": 62.071145119999855,
+              "t": 324.61581758312514,
+              "r": 163.8274901199999,
+              "b": 310.28883954312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              24
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4164",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 286,
+            "bbox": {
+              "l": 49.596501119999935,
+              "t": 309.9327885831251,
+              "r": 292.95543111999996,
+              "b": 283.7608855831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              61
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4165",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 286,
+            "bbox": {
+              "l": 61.12229511999994,
+              "t": 282.5690845831251,
+              "r": 159.49770011999996,
+              "b": 269.20126462312527,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4166",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 286,
+            "bbox": {
+              "l": 47.701847119999854,
+              "t": 267.8860555831251,
+              "r": 291.76570211999996,
+              "b": 185.9634083431252,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              377
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4167",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 286,
+            "bbox": {
+              "l": 59.71321711999988,
+              "t": 187.03142958312498,
+              "r": 115.36141211999984,
+              "b": 174.25993462312493,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4168",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 286,
+            "bbox": {
+              "l": 45.340719119999996,
+              "t": 173.829753583125,
+              "r": 289.8742291199999,
+              "b": 77.45705662312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              427
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4169",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 286,
+            "bbox": {
+              "l": 44.390332120000046,
+              "t": 79.77751458312491,
+              "r": 287.28256012,
+              "b": 51.53963138312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              73
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4170",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 286,
+            "bbox": {
+              "l": 56.400782120000066,
+              "t": 50.93332058312501,
+              "r": 257.99396112000005,
+              "b": 22.829130983124855,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              102
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4171",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 287,
+            "bbox": {
+              "l": 38.399961000000005,
+              "t": 585.839975583125,
+              "r": 396.00018,
+              "b": 552.412721543125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              33
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4172",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 287,
+            "bbox": {
+              "l": 84.708,
+              "t": 532.609655343125,
+              "r": 254.39977199999996,
+              "b": 520.427975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              44
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4173",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 287,
+            "bbox": {
+              "l": 59.21911899999991,
+              "t": 519.766475583125,
+              "r": 335.99403800000005,
+              "b": 410.2833765831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              466
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4174",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 287,
+            "bbox": {
+              "l": 71.21257699999991,
+              "t": 408.84935658312486,
+              "r": 334.0294229999997,
+              "b": 396.10616042312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              64
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4175",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 287,
+            "bbox": {
+              "l": 58.72291899999989,
+              "t": 396.1748585831249,
+              "r": 334.5049669999999,
+              "b": 369.2157997031249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              124
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "'I  kissed  her. She  slapped  me.'"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

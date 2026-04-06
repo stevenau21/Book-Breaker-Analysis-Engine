@@ -1,0 +1,125 @@
+{
+  "chunk_id": 29,
+  "text": "The  beginning, the  fulfillment, and  the reversal  of  a  trend. Style.  The  sudden  mass  decision  to  show  off  a  pay  raise  bv  in­ stalling  a  swimming  pool  in  the  back  yard,  instead  of  buying  a bigger  car.  The  horsepower  appeal  of the  Fifties,  and  its  sudden subordination  to  gas  economy.  Here  the  copv  writer  is  dealing with  the  straws  in  the  wind  that  may  indicate  a  hurricane.  Here he  needs  sensitivity,  foresight,  intuition.  He  must  be  able  to  see and  catch  the  rising  tide  when  it's  almost  imperceptible-sense which  of  the  several  appeals  that  are  built  into  his  product  he should  stress  at  any  particular  moment,  and  when  to  shift  to  an­ other-and,  always,  how  to  be  there  first.\nMass  Education. The  school  primer  and  the  movie  screen. The  tastes  and  appearances  of  society  women,  television  stars, presidential candidates, trickling down to every hamlet in America.  Group  pressure;  back-yard  gossip;  community  product pioneers.  And  equally  important,  the  sum  total  of all advertis­ ing-in  its  unconscious,  unplanned  and  overall  effect  of  multi­ plying  people's  dreams  and  desires,  and  thus  raising  their  stan­ dard  of living.  Here  again  the  problem  is  timing.  When  does  the shift become  statistically significant? When do enough people make the  change?  When  should  the  automotive  powerhouse,  for  ex­ ample,  change  its  image  to  become  the  common  man's  gas  saver?\nThe  copy writer  is  faced  with  a  society  containing  dozenseven  hundreds-of  these  already-existing  mass  desires. His  first joh  therefore  is  to  detect  them -inventory them-chart  their  force and direction.  This  is  a  study that  will  occupy part  of every work­ ing  dav  for  the  rest  of  his  life.\nHis  second  job  is  to  harness  his  products  onto  their  backs. He  does  this  in  this  wav:",
+  "enriched_text": "2.  The  Forces  of  Change\nThe  beginning, the  fulfillment, and  the reversal  of  a  trend. Style.  The  sudden  mass  decision  to  show  off  a  pay  raise  bv  in­ stalling  a  swimming  pool  in  the  back  yard,  instead  of  buying  a bigger  car.  The  horsepower  appeal  of the  Fifties,  and  its  sudden subordination  to  gas  economy.  Here  the  copv  writer  is  dealing with  the  straws  in  the  wind  that  may  indicate  a  hurricane.  Here he  needs  sensitivity,  foresight,  intuition.  He  must  be  able  to  see and  catch  the  rising  tide  when  it's  almost  imperceptible-sense which  of  the  several  appeals  that  are  built  into  his  product  he should  stress  at  any  particular  moment,  and  when  to  shift  to  an­ other-and,  always,  how  to  be  there  first.\nMass  Education. The  school  primer  and  the  movie  screen. The  tastes  and  appearances  of  society  women,  television  stars, presidential candidates, trickling down to every hamlet in America.  Group  pressure;  back-yard  gossip;  community  product pioneers.  And  equally  important,  the  sum  total  of all advertis­ ing-in  its  unconscious,  unplanned  and  overall  effect  of  multi­ plying  people's  dreams  and  desires,  and  thus  raising  their  stan­ dard  of living.  Here  again  the  problem  is  timing.  When  does  the shift become  statistically significant? When do enough people make the  change?  When  should  the  automotive  powerhouse,  for  ex­ ample,  change  its  image  to  become  the  common  man's  gas  saver?\nThe  copy writer  is  faced  with  a  society  containing  dozenseven  hundreds-of  these  already-existing  mass  desires. His  first joh  therefore  is  to  detect  them -inventory them-chart  their  force and direction.  This  is  a  study that  will  occupy part  of every work­ ing  dav  for  the  rest  of  his  life.\nHis  second  job  is  to  harness  his  products  onto  their  backs. He  does  this  in  this  wav:",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/199",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 22,
+            "bbox": {
+              "l": 197.04,
+              "t": 335.35298291015624,
+              "r": 509.6197499999998,
+              "b": 186.25298291015633,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              782
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/201",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 23,
+            "bbox": {
+              "l": 135.6,
+              "t": 645.6729829101563,
+              "r": 447.6488399999998,
+              "b": 496.57298291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              756
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/202",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 23,
+            "bbox": {
+              "l": 135.12,
+              "t": 490.39298291015626,
+              "r": 447.34311000000014,
+              "b": 424.8129829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              323
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/203",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 23,
+            "bbox": {
+              "l": 136.8,
+              "t": 419.83298291015626,
+              "r": 447.49541999999997,
+              "b": 396.01298291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              100
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "2.  The  Forces  of  Change"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

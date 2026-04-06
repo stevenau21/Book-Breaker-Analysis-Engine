@@ -1,0 +1,439 @@
+{
+  "chunk_id": 189,
+  "text": "'Last night, in Hamlet, Mr. 5 played the king  as though  he  expected  someone  to  play  the  ace.'  -  George  G,  Nathan. Here,  in  this  stinging  one-sentence  review,  the  contrast  de-_\nbetween  two  meanings  of  the  same  word. In  other  words, a word  whose  meaning  changes  in  mid-sentence.  Like  this:\n_\npends  on  the  difference between the  two  meanings  of  the  word\nSo  we  can  diagram  this  contrast  like  this:\n'play.' The first meaning  of  'play,' of  course, is 'to play a role.' And  the second  meaning  of  'play' is 'to play cards,' And  what  Mr.  Nathan  does,  to  slash  poor  Mr.  S to ribbons, is simply  to change the meaning  of 'play' in the middle  of  this  sentence.\nplay  a  role-play  a  card ably  something  like  this:\nAnd  what  search-command  did  Mr.  Nathan  use  here?  Prob-\nWhat  word's meaning  can  I  switch to man's  acting  really  is? ;\nexpress how lousy this\nAnd  his  further  thought  process,  in  response  to  that  search-\nAn  actor  plays a  role.  That  gives me  the  word  play,  with  all its  accompanying  images.  So  can  I  use  play  in  a  different  way to get the  effect  J  want?  Sure, if  1 switch  its  meaning  to play cards...  then  to  play  bridge  ...  and  then  narrow  it  right  down to  playing  the  ace  on  someone  else's king.\nquestion,  was  probably  something  like  this:\nOf  course,  all  this  took  place  unconsciously,  and  almost  in-\nIt's  almost  exactly  like learning a  tennis  swing.  Let's  say  you stantly,  because  Nathan  was  already  an  accomplished  and  practiced  phrase-maker. But  you, who are just learning  how  to operate  these  search-mechanisms,  will  have  to  go  through  the same  process  quite  consciously,  step  by  step, till  you  become as  familiar  with  it  as  he  was.",
+  "enriched_text": "Les  START  WITH  a  fundamental  definition:\n'Last night, in Hamlet, Mr. 5 played the king  as though  he  expected  someone  to  play  the  ace.'  -  George  G,  Nathan. Here,  in  this  stinging  one-sentence  review,  the  contrast  de-_\nbetween  two  meanings  of  the  same  word. In  other  words, a word  whose  meaning  changes  in  mid-sentence.  Like  this:\n_\npends  on  the  difference between the  two  meanings  of  the  word\nSo  we  can  diagram  this  contrast  like  this:\n'play.' The first meaning  of  'play,' of  course, is 'to play a role.' And  the second  meaning  of  'play' is 'to play cards,' And  what  Mr.  Nathan  does,  to  slash  poor  Mr.  S to ribbons, is simply  to change the meaning  of 'play' in the middle  of  this  sentence.\nplay  a  role-play  a  card ably  something  like  this:\nAnd  what  search-command  did  Mr.  Nathan  use  here?  Prob-\nWhat  word's meaning  can  I  switch to man's  acting  really  is? ;\nexpress how lousy this\nAnd  his  further  thought  process,  in  response  to  that  search-\nAn  actor  plays a  role.  That  gives me  the  word  play,  with  all its  accompanying  images.  So  can  I  use  play  in  a  different  way to get the  effect  J  want?  Sure, if  1 switch  its  meaning  to play cards...  then  to  play  bridge  ...  and  then  narrow  it  right  down to  playing  the  ace  on  someone  else's king.\nquestion,  was  probably  something  like  this:\nOf  course,  all  this  took  place  unconsciously,  and  almost  in-\nIt's  almost  exactly  like learning a  tennis  swing.  Let's  say  you stantly,  because  Nathan  was  already  an  accomplished  and  practiced  phrase-maker. But  you, who are just learning  how  to operate  these  search-mechanisms,  will  have  to  go  through  the same  process  quite  consciously,  step  by  step, till  you  become as  familiar  with  it  as  he  was.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/3673",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 246,
+            "bbox": {
+              "l": 72.15099512000003,
+              "t": 73.45460680312499,
+              "r": 387.4675641200001,
+              "b": 28.426975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              195
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3674",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 246,
+            "bbox": {
+              "l": 70.70129911999997,
+              "t": 101.96269130312521,
+              "r": 387.47489312000005,
+              "b": 70.90274358312524,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              126
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3675",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 246,
+            "bbox": {
+              "l": 394.4969951200001,
+              "t": 144.29543306312502,
+              "r": 395.1461241200001,
+              "b": 131.27619358312506,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3678",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 247,
+            "bbox": {
+              "l": 53.37700000000001,
+              "t": 532.127486333125,
+              "r": 348.74839300000014,
+              "b": 515.8669755831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              68
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3679",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 247,
+            "bbox": {
+              "l": 64.93554900000001,
+              "t": 450.577067723125,
+              "r": 264.051582,
+              "b": 434.02520258312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              49
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3680",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 247,
+            "bbox": {
+              "l": 52.916025000000026,
+              "t": 519.571322583125,
+              "r": 349.22429199999993,
+              "b": 447.462775583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              274
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3681",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 247,
+            "bbox": {
+              "l": 63.99253699999999,
+              "t": 433.9253215831251,
+              "r": 168.05336499999996,
+              "b": 420.106025583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              27
+            ]
+          },
+          {
+            "page_no": 247,
+            "bbox": {
+              "l": 52.953908000000055,
+              "t": 408.09545056312504,
+              "r": 171.906115,
+              "b": 393.219483583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              28,
+              56
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3682",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 247,
+            "bbox": {
+              "l": 64.48978100000001,
+              "t": 421.15075790312505,
+              "r": 348.78984499999996,
+              "b": 406.90677658312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              62
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3683",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 247,
+            "bbox": {
+              "l": 52.49516200000007,
+              "t": 392.958831923125,
+              "r": 242.00281900000004,
+              "b": 366.098035583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              68
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3684",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 247,
+            "bbox": {
+              "l": 246.68359300000003,
+              "t": 394.2605990331251,
+              "r": 348.79843199999993,
+              "b": 382.015654583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              22
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3685",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 247,
+            "bbox": {
+              "l": 64.02098400000007,
+              "t": 368.50849582312526,
+              "r": 348.8105720000001,
+              "b": 352.42114958312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              69
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3686",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 247,
+            "bbox": {
+              "l": 52.991955000000125,
+              "t": 341.5564167031249,
+              "r": 349.31258300000013,
+              "b": 270.8084855831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              338
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3687",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 247,
+            "bbox": {
+              "l": 52.97519900000013,
+              "t": 355.310258623125,
+              "r": 264.57135300000004,
+              "b": 338.73212558312514,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              48
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3688",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 247,
+            "bbox": {
+              "l": 67.88757300000013,
+              "t": 275.018468543125,
+              "r": 348.8473720000001,
+              "b": 257.85235658312513,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              69
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3689",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 247,
+            "bbox": {
+              "l": 65.53411200000029,
+              "t": 192.82904770312524,
+              "r": 348.8839010000004,
+              "b": 175.76841958312514,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              71
+            ]
+          },
+          {
+            "page_no": 247,
+            "bbox": {
+              "l": 53.50983900000014,
+              "t": 260.5169074231252,
+              "r": 349.34543300000024,
+              "b": 189.4433055831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              72,
+              377
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Les  START  WITH  a  fundamental  definition:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

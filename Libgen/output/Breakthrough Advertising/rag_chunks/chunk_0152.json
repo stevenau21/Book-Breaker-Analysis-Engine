@@ -1,0 +1,229 @@
+{
+  "chunk_id": 152,
+  "text": "(A  car  that  shows  no  difference,  but  has  dozens  of essential engineering  changes  inside  the  car,  where  thev won't  make  pres­ ent  models  obsolete.)\n\"Why  you  should open  the  icindoio  before  you  close  the  door of a  Volkswagen.\"\n(Discussing  the  fact  that  the  car  is  airtight,  and  the  quality that  this  fact  symbolizes.)\n\"Our  number  one  salesman.\"\n(The  serviceman,  of  course, hpifying  the  quality  of  care\nthe  VW  owner  gets,  and  combatting  the  conception  that  for­ eign  cars  give  sparse  service.)\nAnd  so  on.  A  series  of building-block  advertisements,  mak­ ing  no  attempt  to  tell  the  complete  storv  in  themselves,  relying on  their  ability  to  grasp  the  prospective  buver  and  carrv  him through  a  procession  of short,  sharply  focussed  sales  stories  that combine  to  give  an  informed  desire  of tremendous  depth.\nNotice,  incidentally,  that  each  of  these  headlines  fulfills  the requirements  necessary  to  place  it  at  the  top  of  an  ad.  Each  of them  reaches  out  and  touches  the  prospect  at  the  point  of  his dominant  desire  (to  get  more  value  for  his  car  monev).  Each  ex­ presses  the  common  theme  of  the  campaign  (this  is  an  honest car). And  each moves  the  prospect  into  the  body  copy-it  gets him  to  read  the  complete,  though  brief,  selling  message (The  first second,  third  and  fifth  headline  do  this  through  presenting  the reader  with  an  apparent  contradiction-in  the  first  case,  with  his accepted  notion  of  \"thinking  big,\"  and  in  the  remaining  adver­ tisements,  between  the  message  of the  headline  and  the  content of  the  photograph  above  it-thus  compelling  the  reader  to  go through  the  body  copy  to  resolve  the  contradiction.  The  fourth does  it  In-  promising  the  reader  information  explaining  an  un­ usual  and  provocative  request).",
+  "enriched_text": "\"Gardol-the Invisible Shield that Protects Your Teeth.\"\n(A  car  that  shows  no  difference,  but  has  dozens  of essential engineering  changes  inside  the  car,  where  thev won't  make  pres­ ent  models  obsolete.)\n\"Why  you  should open  the  icindoio  before  you  close  the  door of a  Volkswagen.\"\n(Discussing  the  fact  that  the  car  is  airtight,  and  the  quality that  this  fact  symbolizes.)\n\"Our  number  one  salesman.\"\n(The  serviceman,  of  course, hpifying  the  quality  of  care\nthe  VW  owner  gets,  and  combatting  the  conception  that  for­ eign  cars  give  sparse  service.)\nAnd  so  on.  A  series  of building-block  advertisements,  mak­ ing  no  attempt  to  tell  the  complete  storv  in  themselves,  relying on  their  ability  to  grasp  the  prospective  buver  and  carrv  him through  a  procession  of short,  sharply  focussed  sales  stories  that combine  to  give  an  informed  desire  of tremendous  depth.\nNotice,  incidentally,  that  each  of  these  headlines  fulfills  the requirements  necessary  to  place  it  at  the  top  of  an  ad.  Each  of them  reaches  out  and  touches  the  prospect  at  the  point  of  his dominant  desire  (to  get  more  value  for  his  car  monev).  Each  ex­ presses  the  common  theme  of  the  campaign  (this  is  an  honest car). And  each moves  the  prospect  into  the  body  copy-it  gets him  to  read  the  complete,  though  brief,  selling  message (The  first second,  third  and  fifth  headline  do  this  through  presenting  the reader  with  an  apparent  contradiction-in  the  first  case,  with  his accepted  notion  of  \"thinking  big,\"  and  in  the  remaining  adver­ tisements,  between  the  message  of the  headline  and  the  content of  the  photograph  above  it-thus  compelling  the  reader  to  go through  the  body  copy  to  resolve  the  contradiction.  The  fourth does  it  In-  promising  the  reader  information  explaining  an  un­ usual  and  provocative  request).",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1127",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 119,
+            "bbox": {
+              "l": 153.36,
+              "t": 321.4329829101563,
+              "r": 464.6996100000001,
+              "b": 283.6929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              165
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1128",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 119,
+            "bbox": {
+              "l": 152.88,
+              "t": 278.71298291015626,
+              "r": 464.5515299999999,
+              "b": 254.8929829101562,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              87
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1129",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 119,
+            "bbox": {
+              "l": 153.12,
+              "t": 250.63298291015633,
+              "r": 464.5506899999998,
+              "b": 226.81298291015628,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              103
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1130",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 119,
+            "bbox": {
+              "l": 175.68,
+              "t": 222.7929829101563,
+              "r": 314.13347999999996,
+              "b": 212.89298291015632,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              29
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1131",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 119,
+            "bbox": {
+              "l": 175.2,
+              "t": 208.39298291015632,
+              "r": 464.07606,
+              "b": 198.49298291015634,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              63
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1133",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 120,
+            "bbox": {
+              "l": 172.08,
+              "t": 685.7529829101563,
+              "r": 480.9029999999995,
+              "b": 663.3729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              103
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1134",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 120,
+            "bbox": {
+              "l": 170.4,
+              "t": 656.9529829101564,
+              "r": 482.9308200000001,
+              "b": 591.3729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              350
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1135",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 120,
+            "bbox": {
+              "l": 165.36,
+              "t": 586.6329829101563,
+              "r": 481.3550699999996,
+              "b": 381.8529829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1049
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "\"Gardol-the Invisible Shield that Protects Your Teeth.\""
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,529 @@
+{
+  "chunk_id": 46,
+  "text": "So the easiest  way  of  correcting  this sentence  is  just to remove  those  blocks,  and  put  them  somewhere  else.  Here's  one way  to do  it:\nStart  with  Images  1  and  2:  Yesterday  morning  at  eleven  o'clock, 1. Cut  out  Image 3, and  continue  with  Image  4: Decided  that. Cut out Image  5, and continue  with Image  6: I  was going  to\n:\nb\n;\nn\n\\\nhaul  off and  hit  that  low-down,  miserable  son-of-a-gun,  Harry.\nYesterday  morning  at  eleven  o'clock,  I  decided  that  Iwas  going  to haul  off  and  hit  that  low-down, miserable, son-of-a-gun,  Harry.\n50  now  you  have  a  new  two-image  sentence  that  reads:\nThere  are  still a  few  too  many  details  in  it  to be  effortlessly clear, but  it  still  is  understandable.  The  risk of  boredom does enter  into  it,  though,  because  you  may  have  given  your  readey more  of those  details  than  she  wants.  Jt  would  probably  have  more punch  if  you  pared  it  down  like  this:\nHither  way, the  rest  of  the  original  sentence (Images  3  and  5} can now  be  put  into-a  second, three-image  sentence, like this:\nYesterday,  I  hit  that  miserable  son-of-a-gun, Harry.\nI  decided  to  do  it  because  I  was  at  my  wit's  end,  and  to  hit  him  no matter  what  the  consequences.\nWhat  have  we seen here?  First, that the shorter  your  images,  the  easier  they  are  to  understand.  Too  much  detail  overloads  them.  It  prevents  your  reader  from  completing  them  fast enough  to be comfortable  with them. This overload-detail, therefore, should  be  split  off  into  another  image  or  sentence.\nimages  become  impossible  to  understand.  When  you  find  that happening  in  your  first  draft,  pull  out  the  blocking  image,  and put  it  by  itself.  Give  it  a  separate  place  in  that  sentence, or  put it  in  a  new  sentence  of  its  own.\nSecond,  if  one  image  blocks  the  completion  of  another,  both\nAlways  make  sure  an  image  or  sentence  is  complete  before\nIf  you  send  incomplete  images,  you  get  back  incomplete  un- you go on to the next  one. Never  allow  an  image  to  remain incomplete.  Never  allow  one  image  to  block  another. Arrange them  as  a  continuing  series  of  completions,  so  your  reader  can understand  you  every  step  of  the  way.",
+  "enriched_text": "How  to  Build Understanding  into Every  Sentence  You  Use\nSo the easiest  way  of  correcting  this sentence  is  just to remove  those  blocks,  and  put  them  somewhere  else.  Here's  one way  to do  it:\nStart  with  Images  1  and  2:  Yesterday  morning  at  eleven  o'clock, 1. Cut  out  Image 3, and  continue  with  Image  4: Decided  that. Cut out Image  5, and continue  with Image  6: I  was going  to\n:\nb\n;\nn\n\\\nhaul  off and  hit  that  low-down,  miserable  son-of-a-gun,  Harry.\nYesterday  morning  at  eleven  o'clock,  I  decided  that  Iwas  going  to haul  off  and  hit  that  low-down, miserable, son-of-a-gun,  Harry.\n50  now  you  have  a  new  two-image  sentence  that  reads:\nThere  are  still a  few  too  many  details  in  it  to be  effortlessly clear, but  it  still  is  understandable.  The  risk of  boredom does enter  into  it,  though,  because  you  may  have  given  your  readey more  of those  details  than  she  wants.  Jt  would  probably  have  more punch  if  you  pared  it  down  like  this:\nHither  way, the  rest  of  the  original  sentence (Images  3  and  5} can now  be  put  into-a  second, three-image  sentence, like this:\nYesterday,  I  hit  that  miserable  son-of-a-gun, Harry.\nI  decided  to  do  it  because  I  was  at  my  wit's  end,  and  to  hit  him  no matter  what  the  consequences.\nWhat  have  we seen here?  First, that the shorter  your  images,  the  easier  they  are  to  understand.  Too  much  detail  overloads  them.  It  prevents  your  reader  from  completing  them  fast enough  to be comfortable  with them. This overload-detail, therefore, should  be  split  off  into  another  image  or  sentence.\nimages  become  impossible  to  understand.  When  you  find  that happening  in  your  first  draft,  pull  out  the  blocking  image,  and put  it  by  itself.  Give  it  a  separate  place  in  that  sentence, or  put it  in  a  new  sentence  of  its  own.\nSecond,  if  one  image  blocks  the  completion  of  another,  both\nAlways  make  sure  an  image  or  sentence  is  complete  before\nIf  you  send  incomplete  images,  you  get  back  incomplete  un- you go on to the next  one. Never  allow  an  image  to  remain incomplete.  Never  allow  one  image  to  block  another. Arrange them  as  a  continuing  series  of  completions,  so  your  reader  can understand  you  every  step  of  the  way.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1005",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 68,
+            "bbox": {
+              "l": 8.263287119999944,
+              "t": 106.9188155831248,
+              "r": 304.95609111999994,
+              "b": 67.51684614312478,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              149
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1006",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 68,
+            "bbox": {
+              "l": 8.263687119999902,
+              "t": 66.83907958312477,
+              "r": 303.99855512,
+              "b": 23.494027583124762,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              205
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1007",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 7.704201999999955,
+              "t": 414.640857583125,
+              "r": 10.116373999999954,
+              "b": 400.587979023125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1008",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 8.667997999999992,
+              "t": 399.439239583125,
+              "r": 14.40949399999999,
+              "b": 387.327784543125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1009",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 8.19131200000002,
+              "t": 385.516307583125,
+              "r": 10.567528000000019,
+              "b": 373.465427583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1010",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 7.715262000000022,
+              "t": 371.794753583125,
+              "r": 13.433480000000023,
+              "b": 360.68439322312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1011",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 104.39983000000001,
+              "t": 553.959975583125,
+              "r": 107.93,
+              "b": 543.892855583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1012",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 66.47978400000001,
+              "t": 535.319975583125,
+              "r": 355.7056400000001,
+              "b": 518.105802063125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              69
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1013",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 65.05308199999995,
+              "t": 507.71918358312496,
+              "r": 365.316058,
+              "b": 476.57520206312506,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              145
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1014",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 78.006058,
+              "t": 521.401061583125,
+              "r": 351.86882600000007,
+              "b": 504.427411983125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              61
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1015",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 62.669855999999974,
+              "t": 480.35508558312495,
+              "r": 364.8439380000002,
+              "b": 410.5447437431251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              337
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1016",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 61.24762400000002,
+              "t": 398.178591583125,
+              "r": 365.34443799999997,
+              "b": 358.86599806312506,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              139
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1017",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 75.14921799999995,
+              "t": 413.53888358312497,
+              "r": 311.3663879999999,
+              "b": 395.61862554312506,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              57
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1018",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 60.29391200000001,
+              "t": 357.13174158312495,
+              "r": 360.560558,
+              "b": 329.19914654312487,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              116
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1019",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 58.87040600000006,
+              "t": 328.8456875831249,
+              "r": 359.1106,
+              "b": 257.91461418312514,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              332
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1020",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 56.96065400000019,
+              "t": 247.74892358312496,
+              "r": 357.46236000000005,
+              "b": 192.7533919831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              260
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1021",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 70.39637800000006,
+              "t": 262.19471158312496,
+              "r": 357.477596,
+              "b": 243.98145388312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              68
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1022",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 68.00927800000024,
+              "t": 193.26466358312496,
+              "r": 355.7952700000002,
+              "b": 176.2684698231248,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              65
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1023",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 66.10830400000035,
+              "t": 126.334867583125,
+              "r": 353.6699120000004,
+              "b": 108.57311190312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              67
+            ]
+          },
+          {
+            "page_no": 69,
+            "bbox": {
+              "l": 55.05968000000025,
+              "t": 180.05889358312498,
+              "r": 355.07988400000033,
+              "b": 124.16538998312501,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              68,
+              315
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How  to  Build Understanding  into Every  Sentence  You  Use"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

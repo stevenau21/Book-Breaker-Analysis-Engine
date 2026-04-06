@@ -1,0 +1,463 @@
+{
+  "chunk_id": 43,
+  "text": "A  sentence, of  course, can be made  up  of  several  images, but  each  one of  them  has  to  be complete.  The  rule  is  simple: At  the  end  of  each word  image, the  reader  must  have  enough information  to  create  a  visual  image.  And  he  has  to  be  able  to do  it  within  ten  words, .\nYou  can  see  this  quite clearly  in  our 'Yesterday,  I  hit  Harry' example. Here's how  your  reader's mind  reacts to this  sentence:\nSo the solution to the second problem  fits right into the solution to  the first  problem. You make  each word  image  less than ten  words, and  you  make  it  complete.\nIt frst  hears Yesterday, and  converts  it  into an  image.  The mind  registers  the  fact  that  you  are  not  talking  about  today,  or\n64 THE  BRILLIANCE  BREAKTHROUGH\nlimited  number  of  words at one time. When  it  reaches that limit, it must  translate those  words  into an  image, and  file  that  image  away,  before  you  can  go  on  to  give  it\n2. To  file one  of  these  images  away, his  mind  has  to  be able to see  it  fully.  A  part  of  that  image  can't  be  missing, because  then  he  can  see  only  part  of  it.  And  a  part  image is a hazy  image, an  unclear  image, a  forgettable  image, and  a  misunderstood  image.\nmore  words, .\nNow  let's  examine these two problems  more  closely, and see  how  we  can  overcome  them.\nThe first  problem, again, is this: Your  reader's  mind can't handle  too  many  words  at  one  gulp,  without  converting  them into  an  easier-to~remember  image.\n'Yesterday,  I  hit  Harry'  sentence.  Here  it  is  again:\nWe  can  prove  this  with  the  self-destructive  expansion  of  our\n'Yesterday  morning at  eleven  o'clock,  I,  because  I  was  at  my  wit's\nWhat's the  first  thing  wrong  with  this  sentence?  Simply  that there  are  too  many  words  between  I  and  hit  and  Harry.  Let's count  them.  In  this  sentence,  J  is  introduced  in  word  6 . . . hit is  word  28...  and  Harry  is  word  33.\nend, decided  that, no  matter  what  the  consequences,  I  was  going  to haul  off  and  hit  that  low-down,  miserable,  son-of-a-gun  Harry.'\nThink  of  it.  After  you  say  J,  your  reader  has  to  wade  through\nAgain,  there  are  33  words  in  all  until  your  reader  gets  a full",
+  "enriched_text": "How  to  Build Understanding  into Every  Sentence  You  Use\nA  sentence, of  course, can be made  up  of  several  images, but  each  one of  them  has  to  be complete.  The  rule  is  simple: At  the  end  of  each word  image, the  reader  must  have  enough information  to  create  a  visual  image.  And  he  has  to  be  able  to do  it  within  ten  words, .\nYou  can  see  this  quite clearly  in  our 'Yesterday,  I  hit  Harry' example. Here's how  your  reader's mind  reacts to this  sentence:\nSo the solution to the second problem  fits right into the solution to  the first  problem. You make  each word  image  less than ten  words, and  you  make  it  complete.\nIt frst  hears Yesterday, and  converts  it  into an  image.  The mind  registers  the  fact  that  you  are  not  talking  about  today,  or\n64 THE  BRILLIANCE  BREAKTHROUGH\nlimited  number  of  words at one time. When  it  reaches that limit, it must  translate those  words  into an  image, and  file  that  image  away,  before  you  can  go  on  to  give  it\n2. To  file one  of  these  images  away, his  mind  has  to  be able to see  it  fully.  A  part  of  that  image  can't  be  missing, because  then  he  can  see  only  part  of  it.  And  a  part  image is a hazy  image, an  unclear  image, a  forgettable  image, and  a  misunderstood  image.\nmore  words, .\nNow  let's  examine these two problems  more  closely, and see  how  we  can  overcome  them.\nThe first  problem, again, is this: Your  reader's  mind can't handle  too  many  words  at  one  gulp,  without  converting  them into  an  easier-to~remember  image.\n'Yesterday,  I  hit  Harry'  sentence.  Here  it  is  again:\nWe  can  prove  this  with  the  self-destructive  expansion  of  our\n'Yesterday  morning at  eleven  o'clock,  I,  because  I  was  at  my  wit's\nWhat's the  first  thing  wrong  with  this  sentence?  Simply  that there  are  too  many  words  between  I  and  hit  and  Harry.  Let's count  them.  In  this  sentence,  J  is  introduced  in  word  6 . . . hit is  word  28...  and  Harry  is  word  33.\nend, decided  that, no  matter  what  the  consequences,  I  was  going  to haul  off  and  hit  that  low-down,  miserable,  son-of-a-gun  Harry.'\nThink  of  it.  After  you  say  J,  your  reader  has  to  wade  through\nAgain,  there  are  33  words  in  all  until  your  reader  gets  a full",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/948",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 65,
+            "bbox": {
+              "l": 10.296663120000078,
+              "t": 196.5459643831253,
+              "r": 307.6985221200001,
+              "b": 127.9951335831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              306
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/949",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 65,
+            "bbox": {
+              "l": 10.279620120000112,
+              "t": 88.66999858312522,
+              "r": 307.6828691200001,
+              "b": 50.259503583125365,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              139
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/950",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 65,
+            "bbox": {
+              "l": 10.285780120000103,
+              "t": 129.54138996312508,
+              "r": 307.2094151200002,
+              "b": 88.24265418312518,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              171
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/951",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 65,
+            "bbox": {
+              "l": 9.310842120000128,
+              "t": 48.65176222312516,
+              "r": 306.7054161200001,
+              "b": 18.44738756312529,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              141
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/952",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 66,
+            "bbox": {
+              "l": 60.95990400000001,
+              "t": 584.239975583125,
+              "r": 395.99976000000004,
+              "b": 542.765697183125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              32
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/953",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 66,
+            "bbox": {
+              "l": 86.64543999999997,
+              "t": 525.519975583125,
+              "r": 363.02851000000004,
+              "b": 482.8664023831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              188
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/954",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 66,
+            "bbox": {
+              "l": 74.66337000000004,
+              "t": 470.78905558312505,
+              "r": 361.61732,
+              "b": 401.437480883125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              296
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/955",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 66,
+            "bbox": {
+              "l": 86.65782000000004,
+              "t": 484.715515583125,
+              "r": 244.71660000000003,
+              "b": 470.09222598312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/956",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 66,
+            "bbox": {
+              "l": 61.25543999999993,
+              "t": 401.90529558312494,
+              "r": 360.67587,
+              "b": 373.62717298312486,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              93
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/957",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 66,
+            "bbox": {
+              "l": 60.31295999999989,
+              "t": 373.544645583125,
+              "r": 360.6777,
+              "b": 332.3456808831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              167
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/958",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 66,
+            "bbox": {
+              "l": 60.56299999999993,
+              "t": 318.5769255831249,
+              "r": 300.9356699999998,
+              "b": 304.2574095831248,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              60
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/959",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 66,
+            "bbox": {
+              "l": 71.83896999999993,
+              "t": 333.2635455831249,
+              "r": 359.7440499999999,
+              "b": 317.2637851831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              69
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/960",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 66,
+            "bbox": {
+              "l": 72.08999999999992,
+              "t": 304.6602755831248,
+              "r": 358.7863699999998,
+              "b": 289.6635011831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              76
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/961",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 66,
+            "bbox": {
+              "l": 58.67842999999982,
+              "t": 265.0972555831248,
+              "r": 358.33073999999976,
+              "b": 209.87957558312507,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              258
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/962",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 66,
+            "bbox": {
+              "l": 59.62088999999995,
+              "t": 291.4532855831248,
+              "r": 358.79195999999985,
+              "b": 262.7757123831248,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              147
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/963",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 66,
+            "bbox": {
+              "l": 70.20585999999987,
+              "t": 209.85563558312498,
+              "r": 357.3818099999998,
+              "b": 194.86806678312496,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              73
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/964",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 66,
+            "bbox": {
+              "l": 69.02897,
+              "t": 156.3739555831251,
+              "r": 356.45862000000017,
+              "b": 140.59997158312518,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              73
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How  to  Build Understanding  into Every  Sentence  You  Use"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

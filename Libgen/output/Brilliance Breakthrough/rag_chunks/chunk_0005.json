@@ -1,0 +1,635 @@
+{
+  "chunk_id": 5,
+  "text": "A  Picture  Word  is  a word  that  carries  a built-in  picture  within it,\nWhen  you  say  a  Picture  Word  by  itself, you  see or  hear  or feel or  imagine  something. Like Rose. Tree. Boy. Harry. Hit. lich. Thump. Blue. Swim. Slowly. Explosion. Truth. And  all the rest,\nEach  one  of  these  words  carries  a  picture  inside  itself,  That\nAnd, above all, you  can be sure when  you  say  it that the other  person  sees  just  about  the  same  picture,  too.\npicture stands  out  by  itself.  You  need  no  other  words  to  support it, it is there. It exists. You  can  see it. Smell it. Taste  it. Touch  it.  Draw  it. Show  it  on  movie  film.\nNow,  when  we  want  to  tell  other  people  our  thoughts,  we can  use  several  different  kinds  of  Picture  Words,  Here  are  some of  them:\nThere  are Picture  Words  that  show  us things. Ship,\nWorld. Betty. Julius Caesar.  Rifle. Forest. Road. New  York  City. And  all the  rest.\nThere  are  Picture Words that  show  us  actions.  Hit,  Sleep,  Run. Argue,  Make. Transfer.  Procrastinate, And  all  the  rest.\nGreen,  Orange, Lavender.  Fuchsia.  And  all  the  rest.\nThere  are  Picture  Words  that  show  us  colors.  Red,\nThere  are  Picture  Words  that  show  us size. Tall. Fat. Long. Microscopic. Gargantuan.  And  all  the  rest.\ndetails of  other pictures. Torn. Embroidered. Tearful. Slowly. Laughingly. And  all the rest.\nThere  are  Picture  Words  that  show  us\nThere  are  Picture  Words  that  show  us feelings.  Joy.  Hate.  Love. Lust. And  all  the  rest. .\nBad. Good. Right. Wrong.  Interesting,  Dull.\nThere  are  Picture  Words  that  show  us  judgments.\nThere  are  Picture  Words  that  show  us ideas. Truth.  Justice.\nLiberty. Democracy. Parameter. Id. Ego. Antidisestablishmentarianism, And  all  the rest.\nAnd  -  as  the  most  powerful  tool  of  all  -  there  are  Picture\nWords  that  show  us more  than one  kind  of  picture,  depending on  how  they  are  used  in  a  sentence,\nFor  example,  the  Picture  Word  sail  can  give  you  more  than one  picture. If  you  say, 'Hoist  the  sail,'  you  see  one  thing.  But if  you  say, 'I'm  going  out  to  sail  my  boat,'  you  see  an  entirely different  picture.",
+  "enriched_text": "Here  are  their  definitions:\nA  Picture  Word  is  a word  that  carries  a built-in  picture  within it,\nWhen  you  say  a  Picture  Word  by  itself, you  see or  hear  or feel or  imagine  something. Like Rose. Tree. Boy. Harry. Hit. lich. Thump. Blue. Swim. Slowly. Explosion. Truth. And  all the rest,\nEach  one  of  these  words  carries  a  picture  inside  itself,  That\nAnd, above all, you  can be sure when  you  say  it that the other  person  sees  just  about  the  same  picture,  too.\npicture stands  out  by  itself.  You  need  no  other  words  to  support it, it is there. It exists. You  can  see it. Smell it. Taste  it. Touch  it.  Draw  it. Show  it  on  movie  film.\nNow,  when  we  want  to  tell  other  people  our  thoughts,  we can  use  several  different  kinds  of  Picture  Words,  Here  are  some of  them:\nThere  are Picture  Words  that  show  us things. Ship,\nWorld. Betty. Julius Caesar.  Rifle. Forest. Road. New  York  City. And  all the  rest.\nThere  are  Picture Words that  show  us  actions.  Hit,  Sleep,  Run. Argue,  Make. Transfer.  Procrastinate, And  all  the  rest.\nGreen,  Orange, Lavender.  Fuchsia.  And  all  the  rest.\nThere  are  Picture  Words  that  show  us  colors.  Red,\nThere  are  Picture  Words  that  show  us size. Tall. Fat. Long. Microscopic. Gargantuan.  And  all  the  rest.\ndetails of  other pictures. Torn. Embroidered. Tearful. Slowly. Laughingly. And  all the rest.\nThere  are  Picture  Words  that  show  us\nThere  are  Picture  Words  that  show  us feelings.  Joy.  Hate.  Love. Lust. And  all  the  rest. .\nBad. Good. Right. Wrong.  Interesting,  Dull.\nThere  are  Picture  Words  that  show  us  judgments.\nThere  are  Picture  Words  that  show  us ideas. Truth.  Justice.\nLiberty. Democracy. Parameter. Id. Ego. Antidisestablishmentarianism, And  all  the rest.\nAnd  -  as  the  most  powerful  tool  of  all  -  there  are  Picture\nWords  that  show  us more  than one  kind  of  picture,  depending on  how  they  are  used  in  a  sentence,\nFor  example,  the  Picture  Word  sail  can  give  you  more  than one  picture. If  you  say, 'Hoist  the  sail,'  you  see  one  thing.  But if  you  say, 'I'm  going  out  to  sail  my  boat,'  you  see  an  entirely different  picture.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/197",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 11,
+            "bbox": {
+              "l": 65.51570000000011,
+              "t": 439.359975583125,
+              "r": 370.54864000000015,
+              "b": 412.78732518312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              76
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/198",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 11,
+            "bbox": {
+              "l": 76.55296000000011,
+              "t": 411.237175583125,
+              "r": 273.79116,
+              "b": 396.2733061831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              45
+            ]
+          },
+          {
+            "page_no": 11,
+            "bbox": {
+              "l": 64.05992000000015,
+              "t": 408.22146058312507,
+              "r": 370.52476500000006,
+              "b": 357.1575130831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              46,
+              200
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/199",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 11,
+            "bbox": {
+              "l": 75.57705500000014,
+              "t": 356.31323058312506,
+              "r": 369.08251500000017,
+              "b": 339.121626333125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              71
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/200",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 11,
+            "bbox": {
+              "l": 62.592480000000066,
+              "t": 300.1068805831251,
+              "r": 367.12921500000016,
+              "b": 270.94452658312525,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              120
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/201",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 11,
+            "bbox": {
+              "l": 62.6020350000001,
+              "t": 342.63521558312505,
+              "r": 368.1173400000001,
+              "b": 299.50091468312513,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              190
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/202",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 11,
+            "bbox": {
+              "l": 73.62912500000009,
+              "t": 273.2617605831252,
+              "r": 366.65521500000006,
+              "b": 256.30539818312513,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              65
+            ]
+          },
+          {
+            "page_no": 11,
+            "bbox": {
+              "l": 61.61971500000012,
+              "t": 259.20263558312524,
+              "r": 366.6366700000002,
+              "b": 232.54951258312514,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              66,
+              149
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/203",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 11,
+            "bbox": {
+              "l": 72.65776000000012,
+              "t": 231.9760405831252,
+              "r": 328.00287,
+              "b": 215.69691808312513,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              55
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/204",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 11,
+            "bbox": {
+              "l": 60.64833500000008,
+              "t": 228.6915255831252,
+              "r": 366.14686500000005,
+              "b": 191.29536828312513,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              87
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/205",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 11,
+            "bbox": {
+              "l": 59.20263500000011,
+              "t": 191.17042558312517,
+              "r": 364.2342100000002,
+              "b": 160.79178038312506,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              131
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/206",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 11,
+            "bbox": {
+              "l": 59.6768150000002,
+              "t": 159.76348558312503,
+              "r": 364.2288850000001,
+              "b": 134.155362383125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              57
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/207",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 11,
+            "bbox": {
+              "l": 71.20113500000015,
+              "t": 163.80755058312508,
+              "r": 309.7425050000001,
+              "b": 146.8542758331251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              57
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/208",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 11,
+            "bbox": {
+              "l": 58.2269300000002,
+              "t": 135.72454058312508,
+              "r": 362.77879000000036,
+              "b": 106.08621448312493,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              112
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/209",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 11,
+            "bbox": {
+              "l": 57.73667000000029,
+              "t": 104.3353955831252,
+              "r": 362.7690300000004,
+              "b": 67.31618518312507,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              94
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/210",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 11,
+            "bbox": {
+              "l": 70.22501500000021,
+              "t": 107.60077058312504,
+              "r": 261.22638000000023,
+              "b": 92.42138418312527,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              42
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/211",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 11,
+            "bbox": {
+              "l": 57.248225000000254,
+              "t": 66.59488558312523,
+              "r": 361.3201850000003,
+              "b": 37.68472058312511,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              101
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/212",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 11,
+            "bbox": {
+              "l": 55.80094000000027,
+              "t": 35.78669558312515,
+              "r": 360.3530550000004,
+              "b": 10.37493083312529,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              45
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/213",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 11,
+            "bbox": {
+              "l": 68.28625500000024,
+              "t": 39.2312405831251,
+              "r": 305.86714000000006,
+              "b": 22.797486733125766,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              54
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/216",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 12,
+            "bbox": {
+              "l": 58.63999512000001,
+              "t": 525.439975583125,
+              "r": 352.88002511999974,
+              "b": 514.4289755831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              66
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/217",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 12,
+            "bbox": {
+              "l": 47.119995120000006,
+              "t": 513.357975583125,
+              "r": 353.3596951200001,
+              "b": 486.106975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              89
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/218",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 12,
+            "bbox": {
+              "l": 58.63999512,
+              "t": 485.67997558312504,
+              "r": 353.3604751199998,
+              "b": 472.666975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              70
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/219",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 12,
+            "bbox": {
+              "l": 46.63999511999993,
+              "t": 470.715975583125,
+              "r": 354.31999511999976,
+              "b": 444.585975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              110
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/220",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 12,
+            "bbox": {
+              "l": 58.161995119999965,
+              "t": 444.580975583125,
+              "r": 353.36394512,
+              "b": 430.9059755831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              67
+            ]
+          },
+          {
+            "page_no": 12,
+            "bbox": {
+              "l": 46.160995119999896,
+              "t": 428.970975583125,
+              "r": 353.84141511999997,
+              "b": 388.90297558312494,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              68,
+              240
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Here  are  their  definitions:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

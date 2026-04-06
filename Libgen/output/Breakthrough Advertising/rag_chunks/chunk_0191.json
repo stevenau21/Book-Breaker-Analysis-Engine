@@ -1,0 +1,281 @@
+{
+  "chunk_id": 191,
+  "text": "This  was  the  first  goal-conclusion. At  this  point  the  reader is  convinced  that  it  is  true.  The  ad  is  now  ready  to  go  on  to  prove the second  goal conclusion: that the owner  can correct  minor breakdowns himself.\nIt  begins  this  proof  in  the  verv  next  paragraph,  in  this  way:\n\"And, most important, these experts have discovered that  you  do  not  have  to  he  a  handyman  or  a  mechanic  in order  to  coax  this  performance  out  of your  set!  Here's  why\"\nNotice  that  it  is  in  this  paragraph  that  the  entirely-new  (to the  reader)  assumption-that  vou  can  fix  your  own  minor  break­ downs-is  first  introduced. Yet its novelty  is deliberately  con-\ncealed;  it is  presented as  though  it  were simply  another rephrasing of  the  bv-now  already  accepted  dependability  conclusion.  There is  therefore  no  break  in  the  logical  flow  of proof.  Acceptance  is built  into  this  entirely  new  statement  in  these  four  different ways:\n1.  By paragraph parallelism.  By framing the  statement as  the last  of a  series  of similar paragraphs-all  the  others  of which  have already  been  accepted-instead  of  physically  setting  it  off  as  a new point with  its  own  sub  head  and  a  different  construction,  as the  reader  would  ordinarily  expect.\n2.  By the  lead  word,  \"And,\"  a  tie-in  phrase,  which  indicates that  the  sentence  accompanying  it  is  the  same  as  those  that  have gone  before.\n3.  By immediately following \"And\" by a second tie-in phrase, \"most  important,\"  which  again  implies  that  the  remainder  of the statement  is  part  of the  series  that  has  gone  before.\n4.  And  finally,  by  repeating  the  phrase,  \"these  experts  have discovered,\"  which  echoes  the  identifying  subhead  at  the  begin­ ning  of  the  series,  and  carries  on  the  acceptance-momentum  of the  series  as  a  whole.\nAll  these  deliberate  constructions  combine  to  give  this  short, but  vital,  transitional  paragraph  the  acceptance,  and  therefore  the believability,  of  all  the  careful  planning  that  has  gone  before  it. They  allow  the  reader  to  make  what  otherwise  might  be  a  jar­ ring  transition  from  already-established  proof  to  an  entirely  new promise  with  a  minimum  of  effort.",
+  "enriched_text": "The  Ultimate  Objective\nThis  was  the  first  goal-conclusion. At  this  point  the  reader is  convinced  that  it  is  true.  The  ad  is  now  ready  to  go  on  to  prove the second  goal conclusion: that the owner  can correct  minor breakdowns himself.\nIt  begins  this  proof  in  the  verv  next  paragraph,  in  this  way:\n\"And, most important, these experts have discovered that  you  do  not  have  to  he  a  handyman  or  a  mechanic  in order  to  coax  this  performance  out  of your  set!  Here's  why\"\nNotice  that  it  is  in  this  paragraph  that  the  entirely-new  (to the  reader)  assumption-that  vou  can  fix  your  own  minor  break­ downs-is  first  introduced. Yet its novelty  is deliberately  con-\ncealed;  it is  presented as  though  it  were simply  another rephrasing of  the  bv-now  already  accepted  dependability  conclusion.  There is  therefore  no  break  in  the  logical  flow  of proof.  Acceptance  is built  into  this  entirely  new  statement  in  these  four  different ways:\n1.  By paragraph parallelism.  By framing the  statement as  the last  of a  series  of similar paragraphs-all  the  others  of which  have already  been  accepted-instead  of  physically  setting  it  off  as  a new point with  its  own  sub  head  and  a  different  construction,  as the  reader  would  ordinarily  expect.\n2.  By the  lead  word,  \"And,\"  a  tie-in  phrase,  which  indicates that  the  sentence  accompanying  it  is  the  same  as  those  that  have gone  before.\n3.  By immediately following \"And\" by a second tie-in phrase, \"most  important,\"  which  again  implies  that  the  remainder  of the statement  is  part  of the  series  that  has  gone  before.\n4.  And  finally,  by  repeating  the  phrase,  \"these  experts  have discovered,\"  which  echoes  the  identifying  subhead  at  the  begin­ ning  of  the  series,  and  carries  on  the  acceptance-momentum  of the  series  as  a  whole.\nAll  these  deliberate  constructions  combine  to  give  this  short, but  vital,  transitional  paragraph  the  acceptance,  and  therefore  the believability,  of  all  the  careful  planning  that  has  gone  before  it. They  allow  the  reader  to  make  what  otherwise  might  be  a  jar­ ring  transition  from  already-established  proof  to  an  entirely  new promise  with  a  minimum  of  effort.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1432",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 155,
+            "bbox": {
+              "l": 165.6,
+              "t": 353.6299829101563,
+              "r": 476.6546399999999,
+              "b": 302.14998291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              235
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1433",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 155,
+            "bbox": {
+              "l": 187.92,
+              "t": 296.9899829101563,
+              "r": 476.57529000000005,
+              "b": 287.9899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              72
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1434",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 155,
+            "bbox": {
+              "l": 189.12,
+              "t": 277.78998291015625,
+              "r": 452.15804999999995,
+              "b": 244.78998291015637,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              187
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1435",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 155,
+            "bbox": {
+              "l": 165.6,
+              "t": 232.66998291015625,
+              "r": 476.56440000000026,
+              "b": 195.3499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              210
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1437",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 156,
+            "bbox": {
+              "l": 164.88,
+              "t": 687.1929829101563,
+              "r": 476.55956999999995,
+              "b": 635.5329829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              297
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1438",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 156,
+            "bbox": {
+              "l": 163.92,
+              "t": 630.0729829101563,
+              "r": 475.83690000000007,
+              "b": 564.4929829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              326
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1439",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 156,
+            "bbox": {
+              "l": 163.2,
+              "t": 559.2729829101563,
+              "r": 474.7043700000002,
+              "b": 523.4529829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              159
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1440",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 156,
+            "bbox": {
+              "l": 162.72,
+              "t": 517.0329829101563,
+              "r": 474.1477200000004,
+              "b": 479.7729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              195
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1441",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 156,
+            "bbox": {
+              "l": 161.76,
+              "t": 474.79298291015624,
+              "r": 473.4366299999998,
+              "b": 423.8529829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              239
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1442",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 156,
+            "bbox": {
+              "l": 160.32,
+              "t": 418.15298291015625,
+              "r": 472.70631000000003,
+              "b": 338.6529829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              409
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The  Ultimate  Objective"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

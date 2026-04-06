@@ -1,0 +1,463 @@
+{
+  "chunk_id": 53,
+  "text": "12. And  if  the  action  is  not  complete  by  itself,  then  your reader  wants  you  to (repeat  it/complete  it)  as  soon  as  possible.\n13. | Sonow we  know  why  the  original  sentence  above  gave the feeling  of  being  blocked, and  therefore  was hard  to understand.  Because  once  we  had  read  the  word  he  in  it, we  wanted  to  know  what  it  was  he  was  (claiming/doing).\n14. So  this  too  is  an  easy  and  evident  rule  to  follow.  Once you  introduce  an  actor,  then  immediately  introduce  your\n15. And  if  the action isn't  complete,  then it as soon  as  possible.\n16. And  don't let any other  images  come  in  between. If they  do,  put  them  somewhere  else.\n6. 17, So that's our second  rule. And  now  we  go  on  to our third. The  third  rule talks  about  the  fact  that  each  image has  to  be  connected  to  the  image  in  front  of  it.  You  make this  connection  -  naturally  enough  -  with  a  Connector.\n7. So our  third  rule says  this:  Every  two  images  must  be\n18. And  that  Connector  should  come  as  close  to  the  (front/ back)  of  the  second  image  as  possible,\nlinked  together  with  a  (Picture  Word/Connector).\n19. Why  do  you  want  that  Connector  as  close  to  the  previous as  possible?  Because, that  way,  you\ntroductory  Connectors.  Which  shows  us  another  marvelous  property  of our  Connecting  Words:  That  they  can  serve double  duty  for  us,  depending  on  how  we  choose  to  use them. -\nFor  example,  take  this  sentence: 'I  saw  Helen  when  I  went  downtown.'\nHere  you  have  a  sentence  with  two  images:  I  saw  Helen, and  when  I  went  downtown.  They  are  connected  by  when, which  starts  the  second  image.\nBut  there  is, of  course, another  way  to  write  this sentence, so that  you start it  with when, Write that  second way  here:\n25. This  way,  you  have  told  your  reader  about  the  setting first  (When  I  went  downtown),  and  then  about  the  event  (I saw  Helen).  Before,  you  told  her  about  the  event  first,  and then  put  it  in  its  setting.\nEither  way  is  correct.  It  all  depends  on  the  sequence  of events  that  you  want  your  reader  to  see  in  your  story.\nIn the first  sentence, you  use when as a  straight  time Connector. In  the  second  sentence,  you  use when  as  an introductory  Connector.",
+  "enriched_text": "Exercises  and  Applications for  Chapter  3\n12. And  if  the  action  is  not  complete  by  itself,  then  your reader  wants  you  to (repeat  it/complete  it)  as  soon  as  possible.\n13. | Sonow we  know  why  the  original  sentence  above  gave the feeling  of  being  blocked, and  therefore  was hard  to understand.  Because  once  we  had  read  the  word  he  in  it, we  wanted  to  know  what  it  was  he  was  (claiming/doing).\n14. So  this  too  is  an  easy  and  evident  rule  to  follow.  Once you  introduce  an  actor,  then  immediately  introduce  your\n15. And  if  the action isn't  complete,  then it as soon  as  possible.\n16. And  don't let any other  images  come  in  between. If they  do,  put  them  somewhere  else.\n6. 17, So that's our second  rule. And  now  we  go  on  to our third. The  third  rule talks  about  the  fact  that  each  image has  to  be  connected  to  the  image  in  front  of  it.  You  make this  connection  -  naturally  enough  -  with  a  Connector.\n7. So our  third  rule says  this:  Every  two  images  must  be\n18. And  that  Connector  should  come  as  close  to  the  (front/ back)  of  the  second  image  as  possible,\nlinked  together  with  a  (Picture  Word/Connector).\n19. Why  do  you  want  that  Connector  as  close  to  the  previous as  possible?  Because, that  way,  you\ntroductory  Connectors.  Which  shows  us  another  marvelous  property  of our  Connecting  Words:  That  they  can  serve double  duty  for  us,  depending  on  how  we  choose  to  use them. -\nFor  example,  take  this  sentence: 'I  saw  Helen  when  I  went  downtown.'\nHere  you  have  a  sentence  with  two  images:  I  saw  Helen, and  when  I  went  downtown.  They  are  connected  by  when, which  starts  the  second  image.\nBut  there  is, of  course, another  way  to  write  this sentence, so that  you start it  with when, Write that  second way  here:\n25. This  way,  you  have  told  your  reader  about  the  setting first  (When  I  went  downtown),  and  then  about  the  event  (I saw  Helen).  Before,  you  told  her  about  the  event  first,  and then  put  it  in  its  setting.\nEither  way  is  correct.  It  all  depends  on  the  sequence  of events  that  you  want  your  reader  to  see  in  your  story.\nIn the first  sentence, you  use when as a  straight  time Connector. In  the  second  sentence,  you  use when  as  an introductory  Connector.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1133",
+        "parent": {
+          "cref": "#/groups/173"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 76,
+            "bbox": {
+              "l": 15.13718712000009,
+              "t": 341.65025558312516,
+              "r": 305.82256712000003,
+              "b": 302.6545680231253,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              142
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1134",
+        "parent": {
+          "cref": "#/groups/173"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 76,
+            "bbox": {
+              "l": 14.161975120000072,
+              "t": 300.85050358312526,
+              "r": 307.73349112000005,
+              "b": 247.03017294312525,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              255
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1135",
+        "parent": {
+          "cref": "#/groups/173"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 76,
+            "bbox": {
+              "l": 13.665979120000134,
+              "t": 246.8526235831253,
+              "r": 307.2319511200002,
+              "b": 219.84733078312524,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              133
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1136",
+        "parent": {
+          "cref": "#/groups/173"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 76,
+            "bbox": {
+              "l": 13.279959120000026,
+              "t": 206.279975583125,
+              "r": 306.83911512000003,
+              "b": 180.48307458312536,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              72
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1137",
+        "parent": {
+          "cref": "#/groups/173"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 76,
+            "bbox": {
+              "l": 13.288319119999999,
+              "t": 179.39970858312512,
+              "r": 307.3283551199999,
+              "b": 153.02523822312514,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              98
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1138",
+        "parent": {
+          "cref": "#/groups/173"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 76,
+            "bbox": {
+              "l": 12.819227119999962,
+              "t": 152.0368695831251,
+              "r": 306.37890111999985,
+              "b": 97.91819275312571,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              260
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1139",
+        "parent": {
+          "cref": "#/groups/173"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 76,
+            "bbox": {
+              "l": 40.68161411999998,
+              "t": 97.08178858312522,
+              "r": 305.44181612,
+              "b": 83.95761322312535,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              61
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1140",
+        "parent": {
+          "cref": "#/groups/173"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 76,
+            "bbox": {
+              "l": 11.891415120000028,
+              "t": 71.43591858312527,
+              "r": 306.4145611199999,
+              "b": 43.49244468312486,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              112
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1141",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 76,
+            "bbox": {
+              "l": 28.20789411999998,
+              "t": 84.88009058312525,
+              "r": 259.84939812,
+              "b": 70.72727918312478,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              53
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1142",
+        "parent": {
+          "cref": "#/groups/174"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 76,
+            "bbox": {
+              "l": 11.42049212000001,
+              "t": 43.7950915831251,
+              "r": 304.50293412,
+              "b": 16.745824943124944,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              109
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1145",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 77,
+            "bbox": {
+              "l": 35.13475312000003,
+              "t": 513.959975583125,
+              "r": 311.6560341200001,
+              "b": 462.022455063125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              195
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1146",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 77,
+            "bbox": {
+              "l": 46.189230119999976,
+              "t": 459.683728583125,
+              "r": 238.47776312000002,
+              "b": 434.4538573231249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              78
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1147",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 77,
+            "bbox": {
+              "l": 33.736932120000006,
+              "t": 433.562880583125,
+              "r": 310.24920111999984,
+              "b": 393.3360230731249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              162
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1148",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 77,
+            "bbox": {
+              "l": 33.27140612,
+              "t": 392.2808855831249,
+              "r": 310.27201512000016,
+              "b": 335.87797558312496,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              131
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1149",
+        "parent": {
+          "cref": "#/groups/175"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 77,
+            "bbox": {
+              "l": 15.91993912000002,
+              "t": 320.599975583125,
+              "r": 310.22410912,
+              "b": 257.56741654312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              237
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1150",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 77,
+            "bbox": {
+              "l": 32.25245112000005,
+              "t": 257.201631583125,
+              "r": 309.74614712000005,
+              "b": 229.82306658312513,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              131
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1151",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 77,
+            "bbox": {
+              "l": 31.30024312000008,
+              "t": 229.3221755831251,
+              "r": 308.31118312,
+              "b": 189.5853573431251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              144
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Exercises  and  Applications for  Chapter  3"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

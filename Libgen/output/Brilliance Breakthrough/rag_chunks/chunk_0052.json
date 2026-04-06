@@ -1,0 +1,437 @@
+{
+  "chunk_id": 52,
+  "text": "6. So  that's our  first  rule. Now  let's  go  on  to  our  second. Our  second  rule  deals  with  this  possibility:  That  one  image  can  sometimes  end  up  in  the  middle  of  another  one, and  therefore  block  its  full  meaning. _\n2. 7, And  your  reader  wants  your  images  to  be (visual/complete), Because  only  when  they  are  complete  can  she  truly understand  them.\nThus  the  first  image  interrupts  the  second,  It  prevents the  second  image  from  being  (complete/short),\n8. So our  second  rule is this: Don't  let  one  image  intertupt  another.  Always  make  each  image (interesting/complete),\nFor  example:  'And  then  he  saw,  as  the  carriage  turned the corner  of  the  road,  Melinda  running  up  the  road  toward  him.'\n9. We  have  already  seen  what  to  do  when  one  image  interrupts  another.  We  simply  remove  the  interrupting  image, and  place  it  somewhere  else.\nRewrite  this  sentence  here, to  remove  the  block:\n10. There  are several  ways  to do this of  course.  Here  are two:\n'And  then,  as  the  carriage  tumed  the  corner  of the  road,  he saw  Melinda  running  up  the  road  toward  him.'\n'And  then  the  carriage  turned  the  corner  of  the  road. ea And  he  saw  Melinda tunning up  the  road  toward  him.'\noe\na\nBoth  are correct. Both contain  complete  images,  with no  blockage  or  interruptions.  Both  are  therefore  easier  to understand  than  the  original  sentence  I  gave  you.  Which one  you  choose  is  a  matter  of  your  own  personal  taste,\nThe  nice thing  about  language,  as  about  life,  is  that  it has  so  many  ways  to  be  right.\n11. Now,  it's  important  that  we  ask  what  causes  blockage. Expectation,  of  course.  The  fact  that  we're  used  to  a  certain  type  of  sentence  structure:  Actor...  action...  thing acted  upon.  And  once  you  start  that  structure,  yourreader expects  you  to  complete  it  as  soon  as  possible.\nSo, when  you  introduce  an actor,  your  reader  wants (the  action/his  name)  right  away.",
+  "enriched_text": "Exercises  and  Applications for  Chapter  3\n6. So  that's our  first  rule. Now  let's  go  on  to  our  second. Our  second  rule  deals  with  this  possibility:  That  one  image  can  sometimes  end  up  in  the  middle  of  another  one, and  therefore  block  its  full  meaning. _\n2. 7, And  your  reader  wants  your  images  to  be (visual/complete), Because  only  when  they  are  complete  can  she  truly understand  them.\nThus  the  first  image  interrupts  the  second,  It  prevents the  second  image  from  being  (complete/short),\n8. So our  second  rule is this: Don't  let  one  image  intertupt  another.  Always  make  each  image (interesting/complete),\nFor  example:  'And  then  he  saw,  as  the  carriage  turned the corner  of  the  road,  Melinda  running  up  the  road  toward  him.'\n9. We  have  already  seen  what  to  do  when  one  image  interrupts  another.  We  simply  remove  the  interrupting  image, and  place  it  somewhere  else.\nRewrite  this  sentence  here, to  remove  the  block:\n10. There  are several  ways  to do this of  course.  Here  are two:\n'And  then,  as  the  carriage  tumed  the  corner  of the  road,  he saw  Melinda  running  up  the  road  toward  him.'\n'And  then  the  carriage  turned  the  corner  of  the  road. ea And  he  saw  Melinda tunning up  the  road  toward  him.'\noe\na\nBoth  are correct. Both contain  complete  images,  with no  blockage  or  interruptions.  Both  are  therefore  easier  to understand  than  the  original  sentence  I  gave  you.  Which one  you  choose  is  a  matter  of  your  own  personal  taste,\nThe  nice thing  about  language,  as  about  life,  is  that  it has  so  many  ways  to  be  right.\n11. Now,  it's  important  that  we  ask  what  causes  blockage. Expectation,  of  course.  The  fact  that  we're  used  to  a  certain  type  of  sentence  structure:  Actor...  action...  thing acted  upon.  And  once  you  start  that  structure,  yourreader expects  you  to  complete  it  as  soon  as  possible.\nSo, when  you  introduce  an actor,  your  reader  wants (the  action/his  name)  right  away.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1115",
+        "parent": {
+          "cref": "#/groups/169"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 75,
+            "bbox": {
+              "l": 56.87075799999995,
+              "t": 405.6771645831249,
+              "r": 345.059809,
+              "b": 346.60274058312484,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              243
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1116",
+        "parent": {
+          "cref": "#/groups/169"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 75,
+            "bbox": {
+              "l": 53.98624799999979,
+              "t": 323.56517358312476,
+              "r": 342.6813299999997,
+              "b": 281.3122492431248,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              144
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1117",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 75,
+            "bbox": {
+              "l": 65.51136299999983,
+              "t": 351.21476258312487,
+              "r": 343.1645639999997,
+              "b": 319.003717263125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              114
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1118",
+        "parent": {
+          "cref": "#/groups/170"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 75,
+            "bbox": {
+              "l": 52.064208999999806,
+              "t": 282.02977358312484,
+              "r": 340.2540649999996,
+              "b": 242.15576882312484,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              127
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1119",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 75,
+            "bbox": {
+              "l": 59.26308699999982,
+              "t": 200.1600805831248,
+              "r": 337.8478609999998,
+              "b": 159.78646186312466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              137
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1120",
+        "parent": {
+          "cref": "#/groups/171"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 75,
+            "bbox": {
+              "l": 50.6229339999998,
+              "t": 242.2149265831248,
+              "r": 339.319085,
+              "b": 197.70725802312472,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              160
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1121",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 75,
+            "bbox": {
+              "l": 70.30646799999981,
+              "t": 158.86486958312474,
+              "r": 307.59631599999994,
+              "b": 140.58689666312466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              54
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1122",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "footnote",
+        "prov": [
+          {
+            "page_no": 75,
+            "bbox": {
+              "l": 39.119688000000025,
+              "t": 112.27997558312501,
+              "r": 335.0400000000001,
+              "b": 78.27540698312487,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              68
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1123",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "footnote",
+        "prov": [
+          {
+            "page_no": 75,
+            "bbox": {
+              "l": 54.967510000000104,
+              "t": 77.39155958312483,
+              "r": 333.0536300000001,
+              "b": 46.381598463124874,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              121
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1124",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "footnote",
+        "prov": [
+          {
+            "page_no": 75,
+            "bbox": {
+              "l": 53.03963600000004,
+              "t": 50.50277358312485,
+              "r": 331.61580999999995,
+              "b": 14.545777343124996,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              124
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1125",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 75,
+            "bbox": {
+              "l": 376.9206360000001,
+              "t": 27.299069583124947,
+              "r": 392.6449600000001,
+              "b": 12.885710623124965,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1128",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 76,
+            "bbox": {
+              "l": 183.67999512,
+              "t": 606.239975583125,
+              "r": 210.31999512,
+              "b": 591.224975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1129",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 76,
+            "bbox": {
+              "l": 33.90365912000007,
+              "t": 519.719975583125,
+              "r": 311.17019512000013,
+              "b": 465.807900223125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              252
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1130",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 76,
+            "bbox": {
+              "l": 32.93516712000002,
+              "t": 466.483035583125,
+              "r": 310.67412512000004,
+              "b": 439.31381958312494,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              101
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1131",
+        "parent": {
+          "cref": "#/groups/172"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 76,
+            "bbox": {
+              "l": 16.609123120000014,
+              "t": 439.130911583125,
+              "r": 310.1724271200002,
+              "b": 370.77958358312515,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              319
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1132",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 76,
+            "bbox": {
+              "l": 32.422111120000096,
+              "t": 369.47946358312504,
+              "r": 308.71771112000016,
+              "b": 343.3948203031251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              94
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Exercises  and  Applications for  Chapter  3"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

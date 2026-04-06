@@ -1,0 +1,385 @@
+{
+  "chunk_id": 4,
+  "text": "i FIRST  THING you  have  to  do  with  this  book  is  forget everything  you  were  ever  taught  about  grammar!\nFirst  of  all,  you  have  to  throw  away  its  definitions.  You  have to realize that  there are no such  things  as  nouns,  pronouns, verbs, adjectives,  and  all  the  rest.  (They  never  did  make  sense, did  they?)\nIf  you  were  taught  grammar  in  school,  your  ability  to  speak well,  and  write  well,  was  crippled.  Because  the  old  grammar  the  school  grammar  -~  is  not  only  wrong,  but  disastrous.  And you  simply  have  to  forget  all  of  it  now.\nForget  even  their  names. No more  nouns.  No  more  pronouns. No  more  verbs, None  of  them  work. None  of  them show  you  how  to  take  your  thoughts, put  them  into  words, and link the  words  together  into sentences  that are simple, that  are  clear,  and  that  make  other  people  think  the  way  you do.\nHere,  instead,  are  some  definitions, and  rules, that  do  just that.\nThe  first of  these is  what  we  will call  Picture  Words. (Or, if you  wish,  Image  Words.)\nWe  can  say,  as  our  first  tule,  that  all  language  is  made  up  of two  -  and  just  two  -  working  parts.  Two  different  kinds  of words.\nAnd  the  second  is  what  we  will  call  Connecting  Words.  (Or,  if you  wish,  Relation  Words.)\nMeas:\nll\nTT\n_\n_\nThese  are  our  two  main  parts  -  the  only  two  elements  that we  will  use  to  construct  our  flow  of  sentences.  They  replace  all the old  useless  parts.  And  they  do  things  for  you  that  nouns, verbs, adjectives, etc. could  never  dream  of  doing.",
+  "enriched_text": "The  Two  Main Parts  of  Grammar\ni FIRST  THING you  have  to  do  with  this  book  is  forget everything  you  were  ever  taught  about  grammar!\nFirst  of  all,  you  have  to  throw  away  its  definitions.  You  have to realize that  there are no such  things  as  nouns,  pronouns, verbs, adjectives,  and  all  the  rest.  (They  never  did  make  sense, did  they?)\nIf  you  were  taught  grammar  in  school,  your  ability  to  speak well,  and  write  well,  was  crippled.  Because  the  old  grammar  the  school  grammar  -~  is  not  only  wrong,  but  disastrous.  And you  simply  have  to  forget  all  of  it  now.\nForget  even  their  names. No more  nouns.  No  more  pronouns. No  more  verbs, None  of  them  work. None  of  them show  you  how  to  take  your  thoughts, put  them  into  words, and link the  words  together  into sentences  that are simple, that  are  clear,  and  that  make  other  people  think  the  way  you do.\nHere,  instead,  are  some  definitions, and  rules, that  do  just that.\nThe  first of  these is  what  we  will call  Picture  Words. (Or, if you  wish,  Image  Words.)\nWe  can  say,  as  our  first  tule,  that  all  language  is  made  up  of two  -  and  just  two  -  working  parts.  Two  different  kinds  of words.\nAnd  the  second  is  what  we  will  call  Connecting  Words.  (Or,  if you  wish,  Relation  Words.)\nMeas:\nll\nTT\n_\n_\nThese  are  our  two  main  parts  -  the  only  two  elements  that we  will  use  to  construct  our  flow  of  sentences.  They  replace  all the old  useless  parts.  And  they  do  things  for  you  that  nouns, verbs, adjectives, etc. could  never  dream  of  doing.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/179",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 9,
+            "bbox": {
+              "l": 41.70678512000001,
+              "t": 359.6273243831249,
+              "r": 348.57500512000007,
+              "b": 329.8665755831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              115
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/180",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 9,
+            "bbox": {
+              "l": 41.69060511999999,
+              "t": 276.586202083125,
+              "r": 347.59300511999993,
+              "b": 219.69307558312482,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              225
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/181",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 9,
+            "bbox": {
+              "l": 41.690205120000044,
+              "t": 331.034707583125,
+              "r": 348.0891651199999,
+              "b": 274.41886558312484,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              259
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/182",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 9,
+            "bbox": {
+              "l": 42.14303512000006,
+              "t": 220.84261758312493,
+              "r": 348.06047512000004,
+              "b": 136.64638558312475,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              324
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/183",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 9,
+            "bbox": {
+              "l": 42.62426512000011,
+              "t": 136.57390208312478,
+              "r": 348.0430151200001,
+              "b": 108.80654558312466,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              73
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/184",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 9,
+            "bbox": {
+              "l": 42.119785120000046,
+              "t": 68.70346678312467,
+              "r": 348.98822512000004,
+              "b": 40.6417855831246,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              96
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/185",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 9,
+            "bbox": {
+              "l": 37.57520512000012,
+              "t": 110.9786916831248,
+              "r": 348.99801512000016,
+              "b": 67.95797558312472,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              152
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/186",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 9,
+            "bbox": {
+              "l": 42.123565120000066,
+              "t": 41.341864383124516,
+              "r": 348.50152512000005,
+              "b": 13.762035583124543,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              102
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/188",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 10,
+            "bbox": {
+              "l": 318.69000000000005,
+              "t": 596.345135183125,
+              "r": 336.24663000000015,
+              "b": 591.234975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/189",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 10,
+            "bbox": {
+              "l": 343.41300000000007,
+              "t": 596.450233583125,
+              "r": 353.76303,
+              "b": 591.3833135831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/190",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 10,
+            "bbox": {
+              "l": 388.2950000000001,
+              "t": 596.7023382831251,
+              "r": 395.78048,
+              "b": 591.652605583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/193",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 11,
+            "bbox": {
+              "l": 54.902615000000104,
+              "t": 259.3046805831252,
+              "r": 55.56279500000011,
+              "b": 247.2854805831252,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/194",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 11,
+            "bbox": {
+              "l": 57.804955000000106,
+              "t": 328.23343558312513,
+              "r": 58.4801100000001,
+              "b": 315.21323618312516,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/195",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 11,
+            "bbox": {
+              "l": 66.48982799999989,
+              "t": 533.199975583125,
+              "r": 372.89719999999994,
+              "b": 475.4050639031251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              272
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "The  Two  Main Parts  of  Grammar"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "chunk_id": 196,
+  "text": "1.  Do  you  find  it  increasinglv  difficult  to  cope  with the  world  around  you. .  .  .\n2.  Is  your  business  or  career  a  source  of  annoyance and  frustration.  .  .  .\n3.  Are  you  tormented  by  inadequacies,  fear  and  em­ barrassments  in  your  sex  life.  .  .  .\nAnd  so  on.",
+  "enriched_text": "ASK  YOURSELF  THESE  NINE  QUESTIONS\n1.  Do  you  find  it  increasinglv  difficult  to  cope  with the  world  around  you. .  .  .\n2.  Is  your  business  or  career  a  source  of  annoyance and  frustration.  .  .  .\n3.  Are  you  tormented  by  inadequacies,  fear  and  em­ barrassments  in  your  sex  life.  .  .  .\nAnd  so  on.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1478",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 159,
+            "bbox": {
+              "l": 183.6,
+              "t": 444.10998291015625,
+              "r": 446.7749700000005,
+              "b": 423.34998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              95
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1479",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 159,
+            "bbox": {
+              "l": 183.6,
+              "t": 420.10998291015625,
+              "r": 446.76084000000003,
+              "b": 399.34998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              87
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1480",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 159,
+            "bbox": {
+              "l": 183.12,
+              "t": 395.6299829101563,
+              "r": 444.1468200000004,
+              "b": 374.6299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              102
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1481",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 159,
+            "bbox": {
+              "l": 205.2,
+              "t": 371.6299829101563,
+              "r": 256.37904,
+              "b": 362.6299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              12
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "ASK  YOURSELF  THESE  NINE  QUESTIONS"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

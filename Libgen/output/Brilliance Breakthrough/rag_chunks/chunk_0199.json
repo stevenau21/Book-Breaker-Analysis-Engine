@@ -1,0 +1,373 @@
+{
+  "chunk_id": 199,
+  "text": "Well,  first  of  all, quite  obviously,  not  by  using  the  actual  word 'enemy,'  because  'enemy'  is  the  final  image, and  therefore must  end  up  in  the  audience's  mind.  And  therefore  it  is  taboo in  the  speaker's  words.\nWhat  phrase,  one  step  removed from  the Jmnal  image, will  force that  man  to  realize  that  he  cannot  be  his  own  worst  enemy  as  long as  Iam  around?\nAnd  since  the  implication  that  expresses  this  contradiction must  be  one  step  removed  from  that  final  blunt  statement,  it must  then  express  the  conditions  for  my  existence  as  an  enemy. Like  this:\nThis  is, in other  words,  a  contradiction  of  the  other  man's opening  statement.  This  contradiction,  if  it  were  bluntly  stated in  words,  would  go  something  like  this,  'You  are  not  your  own worst  enemy,  I  am  your  worst  enemy.'\n'Not,  sir, as long  as  I  am  alive.'\nAnd  the full  structure  of  the  reply -  both stated  and unstated  -  is  this: 'As  long  as  I  am  still  alive  (1  am  your  worst  enemy).'\nUhave  put  the  unstated  part  of  this  total  structure  in  paren-\ntheses, to mark  it off  from the stated part.  The stated part, once  again,  appears  in  the  speaker's  words.  The  unstated  part appears  in  the  audience's  mind.\n'By  George, Oscar, I  wish  I'd  said  that.'\nThis  is  shown  quite  clearly  in  our  next  example  -  that  between  Oscar  Wilde  and  James  Whistler.  Here  Whistler  said:\nAnd  Wilde  instantly  took  'had  said'  and  transformed  it  in his  mind  into its  opposite,  'will  say,'  and  then  gained  his  onestep-removed  implication  by  simply  dropping  the  final  image, 'say'  out  of  his  reply.  Like  this:\n'You  will,  James. You  will.' And  the  total  structure  of  this  reply  is  simply:\n'You  will  (say  it).'",
+  "enriched_text": "Les  START  WITH  a  fundamental  definition:\nWell,  first  of  all, quite  obviously,  not  by  using  the  actual  word 'enemy,'  because  'enemy'  is  the  final  image, and  therefore must  end  up  in  the  audience's  mind.  And  therefore  it  is  taboo in  the  speaker's  words.\nWhat  phrase,  one  step  removed from  the Jmnal  image, will  force that  man  to  realize  that  he  cannot  be  his  own  worst  enemy  as  long as  Iam  around?\nAnd  since  the  implication  that  expresses  this  contradiction must  be  one  step  removed  from  that  final  blunt  statement,  it must  then  express  the  conditions  for  my  existence  as  an  enemy. Like  this:\nThis  is, in other  words,  a  contradiction  of  the  other  man's opening  statement.  This  contradiction,  if  it  were  bluntly  stated in  words,  would  go  something  like  this,  'You  are  not  your  own worst  enemy,  I  am  your  worst  enemy.'\n'Not,  sir, as long  as  I  am  alive.'\nAnd  the full  structure  of  the  reply -  both stated  and unstated  -  is  this: 'As  long  as  I  am  still  alive  (1  am  your  worst  enemy).'\nUhave  put  the  unstated  part  of  this  total  structure  in  paren-\ntheses, to mark  it off  from the stated part.  The stated part, once  again,  appears  in  the  speaker's  words.  The  unstated  part appears  in  the  audience's  mind.\n'By  George, Oscar, I  wish  I'd  said  that.'\nThis  is  shown  quite  clearly  in  our  next  example  -  that  between  Oscar  Wilde  and  James  Whistler.  Here  Whistler  said:\nAnd  Wilde  instantly  took  'had  said'  and  transformed  it  in his  mind  into its  opposite,  'will  say,'  and  then  gained  his  onestep-removed  implication  by  simply  dropping  the  final  image, 'say'  out  of  his  reply.  Like  this:\n'You  will,  James. You  will.' And  the  total  structure  of  this  reply  is  simply:\n'You  will  (say  it).'",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/3828",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 261,
+            "bbox": {
+              "l": 53.03074000000019,
+              "t": 386.04957558312503,
+              "r": 367.03375000000017,
+              "b": 329.461407383125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              241
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3829",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 261,
+            "bbox": {
+              "l": 50.14570000000031,
+              "t": 259.0658955831251,
+              "r": 364.38966000000033,
+              "b": 216.34984998312507,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              165
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3830",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 261,
+            "bbox": {
+              "l": 47.26260000000036,
+              "t": 159.924475583125,
+              "r": 361.5082200000003,
+              "b": 103.74443278312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              222
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3831",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 261,
+            "bbox": {
+              "l": 48.70354000000031,
+              "t": 216.81779558312508,
+              "r": 362.94924000000015,
+              "b": 157.31188518312513,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              256
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3832",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 261,
+            "bbox": {
+              "l": 59.74444000000037,
+              "t": 103.27545558312511,
+              "r": 212.43672000000046,
+              "b": 86.96071398312506,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              39
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3833",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 261,
+            "bbox": {
+              "l": 45.339060000000366,
+              "t": 89.11257558312514,
+              "r": 359.8238400000004,
+              "b": 47.37107638312534,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              149
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3834",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 261,
+            "bbox": {
+              "l": 57.82130000000036,
+              "t": 46.38415558312511,
+              "r": 358.8626600000004,
+              "b": 27.147450383125374,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              71
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3837",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 262,
+            "bbox": {
+              "l": 64.68499512000001,
+              "t": 551.800478983125,
+              "r": 377.87770512,
+              "b": 506.263055583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              171
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3838",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 262,
+            "bbox": {
+              "l": 78.15124511999984,
+              "t": 479.29270753312505,
+              "r": 270.1256701199998,
+              "b": 463.54305058312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              46
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3839",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 262,
+            "bbox": {
+              "l": 65.20104011999986,
+              "t": 509.332547183125,
+              "r": 377.88872511999983,
+              "b": 477.69980058312495,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              133
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3840",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 262,
+            "bbox": {
+              "l": 77.19542011999981,
+              "t": 466.833590633125,
+              "r": 378.8625151199997,
+              "b": 449.380530583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              66
+            ]
+          },
+          {
+            "page_no": 262,
+            "bbox": {
+              "l": 65.19875011999979,
+              "t": 452.44845533312514,
+              "r": 378.87444011999986,
+              "b": 406.65158558312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              67,
+              248
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3841",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 262,
+            "bbox": {
+              "l": 77.70240511999981,
+              "t": 405.52946163312504,
+              "r": 309.7625201199999,
+              "b": 378.57320558312506,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              88
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3842",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 262,
+            "bbox": {
+              "l": 78.68300011999985,
+              "t": 377.8714757831251,
+              "r": 168.3933001199998,
+              "b": 364.41250058312505,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              23
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Les  START  WITH  a  fundamental  definition:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

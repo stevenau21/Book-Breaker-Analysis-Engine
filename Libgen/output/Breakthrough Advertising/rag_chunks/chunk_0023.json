@@ -1,0 +1,73 @@
+{
+  "chunk_id": 23,
+  "text": "Verification-How  to  Offer  Authorities  and  Proof 196 Reinforcement-How  to  Make  Two  Claims  Do  the  Work of Four 200 Interweaving-How  to  Blend  Emotion, Image  and  Logic  Into  the  Same  Sentence Sensitivity-How  to  Give Your  Reader What He  Demands  Step  by  Step  Throughout  the  Copy 20o Sample Ad #1 206 Sample Ad #2 210 Sample Ad #3 210 Sample Ad #4 211 See  How  the  Structure  Differs 214 Momentum-How  to  Draw Your Reader  Deeper  and  Deeper  Into Your  Copy 215 Mood-How to  Pack Your  Copy  With  Drama, 202\nExcitement,  Sincerity  or Any  Other  Emotion You Wish 222",
+  "enriched_text": "14  THE FINAL TOUCHES 195\nVerification-How  to  Offer  Authorities  and  Proof 196 Reinforcement-How  to  Make  Two  Claims  Do  the  Work of Four 200 Interweaving-How  to  Blend  Emotion, Image  and  Logic  Into  the  Same  Sentence Sensitivity-How  to  Give Your  Reader What He  Demands  Step  by  Step  Throughout  the  Copy 20o Sample Ad #1 206 Sample Ad #2 210 Sample Ad #3 210 Sample Ad #4 211 See  How  the  Structure  Differs 214 Momentum-How  to  Draw Your Reader  Deeper  and  Deeper  Into Your  Copy 215 Mood-How to  Pack Your  Copy  With  Drama, 202\nExcitement,  Sincerity  or Any  Other  Emotion You Wish 222",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/167",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 17,
+            "bbox": {
+              "l": 138.96,
+              "t": 578.2699829101564,
+              "r": 391.40870999999987,
+              "b": 397.1899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              536
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/168",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 17,
+            "bbox": {
+              "l": 141.6,
+              "t": 398.2699829101563,
+              "r": 393.645,
+              "b": 386.14998291015627,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              59
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "14  THE FINAL TOUCHES 195"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

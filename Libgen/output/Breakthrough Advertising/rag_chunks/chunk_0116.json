@@ -1,0 +1,125 @@
+{
+  "chunk_id": 116,
+  "text": "These  are  the roles vour  prospect  wants  to  play  in  life,  and the personality  traits he  wants  vour  product  to  help  him  build, or  project.\nThese longings for identification-longings for a sharplydefined personality-longings  for social  status-are,  of course,  not materia]  or  physical  or  sensual  at  all.  Thev  complement  and  in­ tensify  the  physical  desires-add  another  dimension  to  thembv  making  each  purchase  serve  a  double  duty.  Thus,  not  only does  a  woman  buy  a  low-calorie  food  to  become  thin,  but  in  so doing  she  also  builds again  a  radiant, attractive,  youthful  per­ sonality.  And  not  only  does  a  man  buy a  car  for  the  power,  speed and  transportation  it  will  give  him,  but  equally  as  much  for  the projection of  prestige, success and  readv-cash-to-burn  that  this purchase  communicates  to  his  neighbors.\nCall  them  what  you  will-goals,  hopes,  dreams,  ambitions, envies,  admirations,  phantasies  or  objectives-these  subtle,  svm-\nbolic,  never-openly-spoken  projections  of our  own  self-images  are immensely  powerful  sales  forces. Your  task is  to  put  them  directly behind  your  product. To make  him feel the prestigious and se­ lect  group  he  joins  when  he  becomes  a  user  of  that  product.  To picture  for  him  the  people  who  live  in  vour  product's  world  todav.",
+  "enriched_text": "2. Identifications\nThese  are  the roles vour  prospect  wants  to  play  in  life,  and the personality  traits he  wants  vour  product  to  help  him  build, or  project.\nThese longings for identification-longings for a sharplydefined personality-longings  for social  status-are,  of course,  not materia]  or  physical  or  sensual  at  all.  Thev  complement  and  in­ tensify  the  physical  desires-add  another  dimension  to  thembv  making  each  purchase  serve  a  double  duty.  Thus,  not  only does  a  woman  buy  a  low-calorie  food  to  become  thin,  but  in  so doing  she  also  builds again  a  radiant, attractive,  youthful  per­ sonality.  And  not  only  does  a  man  buy a  car  for  the  power,  speed and  transportation  it  will  give  him,  but  equally  as  much  for  the projection of  prestige, success and  readv-cash-to-burn  that  this purchase  communicates  to  his  neighbors.\nCall  them  what  you  will-goals,  hopes,  dreams,  ambitions, envies,  admirations,  phantasies  or  objectives-these  subtle,  svm-\nbolic,  never-openly-spoken  projections  of our  own  self-images  are immensely  powerful  sales  forces. Your  task is  to  put  them  directly behind  your  product. To make  him feel the prestigious and se­ lect  group  he  joins  when  he  becomes  a  user  of  that  product.  To picture  for  him  the  people  who  live  in  vour  product's  world  todav.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/854",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 88,
+            "bbox": {
+              "l": 150.96,
+              "t": 419.59298291015625,
+              "r": 462.04887000000014,
+              "b": 381.3729829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              154
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/855",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 88,
+            "bbox": {
+              "l": 150.72,
+              "t": 376.6329829101563,
+              "r": 462.3862800000002,
+              "b": 225.13298291015633,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              747
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/856",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 88,
+            "bbox": {
+              "l": 150.96,
+              "t": 220.87298291015634,
+              "r": 461.90672999999987,
+              "b": 196.81298291015628,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              134
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/858",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 89,
+            "bbox": {
+              "l": 176.16,
+              "t": 687.4699829101563,
+              "r": 487.59858000000014,
+              "b": 621.8299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              364
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "2. Identifications"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

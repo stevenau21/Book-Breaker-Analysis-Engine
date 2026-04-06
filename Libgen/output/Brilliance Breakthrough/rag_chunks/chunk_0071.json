@@ -1,0 +1,307 @@
+{
+  "chunk_id": 71,
+  "text": "In  this  chapter,  you  have  gained  two  vital  new  tools:  First,  a new  use  for  the  linking  Connectors. How  to  use  them  to  link together  two  sentences,  just  as  you  have  already  used  them  to link  together  two  word-pictures.\nThis is merely  an extension  of  what  you  have  learned  before.  The  same  rules and  techniques  apply.  In  fact, you  have already  practiced  this  kind  of  sentence-linking  in  the  exercises for  Chapter  2.\nSo  you  need  no  further  practice  with  them  here. For  each exercise, either  fill  in  the  blank  line  or  circle the  correct  word or  phrase.\nWe  can  assume  that  you  already  know  what  these linking Connectors  are,  and  how  you  use  them  to  join  together  your sentences.\nSo  we'll  go  on  now  to  the  new  Connectors  that  you  have  not used  before,  The  first  of  these  is  the  condensing  Connectors.\n1. As  you  know,  a  condensing  Connector  takes  a  thought from  one  sentence,  condenses  that into  a  single word,  and  then  uses  that  word  as  a  part  of  the next  sentence,\nThis  is  terribly  important,  because  we  cannot  retain  too many  fully stated thoughts in our  minds at one time. Therefore, we  have  to  condense them  continually.  And use  these  condensing  Connectors  to  carry  forward  our  core thought  into  wider  and  wider  elaborations  of  that  thought.\n3. Now, our  first task in learning  to use a  new  kind  of word  is  simply  to  see  it. If  we can't  see it, we  can't  use  it.\n2. So  we  understand  the  full  core  thought  in  the  first  sentence,  And  then  we  (condense/expand)  it  into  a  single  word in  the  second  sentence.  And  use  that  word  to  carry  it  forward, and  learn  more  about  it,  from  that  moment  on.\nSo let's take a series of  double-sentences  right  now, and  find out  what  kinds  of  thoughts we can condense Into a  single  word.  _\nO96 THE  BRILLIANCE  BREAKTHROUGH",
+  "enriched_text": "Exercises  and  Applications for  Chapter  4\nIn  this  chapter,  you  have  gained  two  vital  new  tools:  First,  a new  use  for  the  linking  Connectors. How  to  use  them  to  link together  two  sentences,  just  as  you  have  already  used  them  to link  together  two  word-pictures.\nThis is merely  an extension  of  what  you  have  learned  before.  The  same  rules and  techniques  apply.  In  fact, you  have already  practiced  this  kind  of  sentence-linking  in  the  exercises for  Chapter  2.\nSo  you  need  no  further  practice  with  them  here. For  each exercise, either  fill  in  the  blank  line  or  circle the  correct  word or  phrase.\nWe  can  assume  that  you  already  know  what  these linking Connectors  are,  and  how  you  use  them  to  join  together  your sentences.\nSo  we'll  go  on  now  to  the  new  Connectors  that  you  have  not used  before,  The  first  of  these  is  the  condensing  Connectors.\n1. As  you  know,  a  condensing  Connector  takes  a  thought from  one  sentence,  condenses  that into  a  single word,  and  then  uses  that  word  as  a  part  of  the next  sentence,\nThis  is  terribly  important,  because  we  cannot  retain  too many  fully stated thoughts in our  minds at one time. Therefore, we  have  to  condense them  continually.  And use  these  condensing  Connectors  to  carry  forward  our  core thought  into  wider  and  wider  elaborations  of  that  thought.\n3. Now, our  first task in learning  to use a  new  kind  of word  is  simply  to  see  it. If  we can't  see it, we  can't  use  it.\n2. So  we  understand  the  full  core  thought  in  the  first  sentence,  And  then  we  (condense/expand)  it  into  a  single  word in  the  second  sentence.  And  use  that  word  to  carry  it  forward, and  learn  more  about  it,  from  that  moment  on.\nSo let's take a series of  double-sentences  right  now, and  find out  what  kinds  of  thoughts we can condense Into a  single  word.  _\nO96 THE  BRILLIANCE  BREAKTHROUGH",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1388",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 96,
+            "bbox": {
+              "l": 12.08477012000005,
+              "t": 485.199975583125,
+              "r": 312.63136012000007,
+              "b": 430.0724895831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              251
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1389",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 96,
+            "bbox": {
+              "l": 11.611565120000046,
+              "t": 429.99936558312504,
+              "r": 311.2009101200002,
+              "b": 375.46989558312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              220
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1390",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 96,
+            "bbox": {
+              "l": 11.134165120000073,
+              "t": 375.52037058312504,
+              "r": 310.72280012,
+              "b": 334.8654613831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              153
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1391",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 96,
+            "bbox": {
+              "l": 10.660765120000118,
+              "t": 334.4791305831251,
+              "r": 310.7263651200001,
+              "b": 293.3909797331248,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              142
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1392",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 96,
+            "bbox": {
+              "l": 10.182350120000123,
+              "t": 292.68008058312506,
+              "r": 309.29005512000015,
+              "b": 265.4983059831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              141
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1393",
+        "parent": {
+          "cref": "#/groups/188"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 96,
+            "bbox": {
+              "l": 21.224015120000104,
+              "t": 267.03780058312515,
+              "r": 309.2945801199999,
+              "b": 212.84655528312527,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              189
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1394",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 96,
+            "bbox": {
+              "l": 30.35184012000017,
+              "t": 211.79682558312516,
+              "r": 307.86089512000007,
+              "b": 143.50701313312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              310
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1395",
+        "parent": {
+          "cref": "#/groups/189"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 96,
+            "bbox": {
+              "l": 18.83216512000012,
+              "t": 89.87435558312518,
+              "r": 306.89628012000014,
+              "b": 61.830568783125614,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              133
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1396",
+        "parent": {
+          "cref": "#/groups/189"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "list_item",
+        "prov": [
+          {
+            "page_no": 96,
+            "bbox": {
+              "l": 19.31176012000015,
+              "t": 145.5933255831252,
+              "r": 306.90210012000017,
+              "b": 88.98644498312524,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              263
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1397",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 96,
+            "bbox": {
+              "l": 24.112060120000216,
+              "t": 63.75168058312556,
+              "r": 305.4614101200003,
+              "b": 19.41066963312585,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              138
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1398",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 97,
+            "bbox": {
+              "l": 49.55900000000001,
+              "t": 587.679975583125,
+              "r": 395.99992000000003,
+              "b": 542.340975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              33
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Exercises  and  Applications for  Chapter  4"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

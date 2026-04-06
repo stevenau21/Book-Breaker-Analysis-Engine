@@ -1,0 +1,229 @@
+{
+  "chunk_id": 270,
+  "text": "Certain  classes  of  readers will notice  these  emotion  definers. When  they  do,  your  copy  becomes  either  questionable  or  corny  to them,  and  vou  have  lost  them.  Therefore,  vou  have  to  know  always  whom  you  are  writing  for.  What  their  level  of  sophistication is-in  tone  as  well  as  product-awareness. And  vou  may  have  to\nchange  your  tone  when  you  take  the  same  ad  from  one  class  of media  to  another-down  as  well  as  up.\nOf  course,  when  everybody  sees  vour  emotion  words,  then you've  got  a  bad  ad,  and  you'd  better  rewrite,  fast.\nAnd  don't  forget the rhythms. Read  the ad out loud. See how  you  can almost  scan it, as though  it  were close to blankverse.  This  richness  of  rhythm  parallels  the  richness  of  imagehelps  build  the  excitement  and  sensuousness  of  the  mood.\nNow  let's  look  at  another  piece  of  pounding  copv, and  see how  words  and  rhvthms  add  to  the  power  and  momentum  that are  put  behind  its  staccato  stream  of  claims:\n\"This letter  says that if  you could  onlv liberate the exact  same talent  and  intelligence  and  abilitv  that  vou  have tied  up inside  you today -then  you  could:\n\"read anything  you  wish,  twice  as fast as  vou  can  read it t o d a y . . . \" \"absorb facts like  a  sponge, and  repeat  them almost word for  word years  later  .  .  . \"flash through math, business,  financial  problems  that have  you stopped  cold todav.  .  . \"hold people spellbound with  the power of vour  speech and  your  written  word .  .  . tower  over  them\n\"out-think others  when  you  have  to. in  judgement, outshine  them  completely in  imagination  .  .  .\"",
+  "enriched_text": "Mood-How  to  Pack  Your  Copy  With  Drama,  Excitement, Sincerity  or  Any  Other  Emotion  You  Wish\nCertain  classes  of  readers will notice  these  emotion  definers. When  they  do,  your  copy  becomes  either  questionable  or  corny  to them,  and  vou  have  lost  them.  Therefore,  vou  have  to  know  always  whom  you  are  writing  for.  What  their  level  of  sophistication is-in  tone  as  well  as  product-awareness. And  vou  may  have  to\nchange  your  tone  when  you  take  the  same  ad  from  one  class  of media  to  another-down  as  well  as  up.\nOf  course,  when  everybody  sees  vour  emotion  words,  then you've  got  a  bad  ad,  and  you'd  better  rewrite,  fast.\nAnd  don't  forget the rhythms. Read  the ad out loud. See how  you  can almost  scan it, as though  it  were close to blankverse.  This  richness  of  rhythm  parallels  the  richness  of  imagehelps  build  the  excitement  and  sensuousness  of  the  mood.\nNow  let's  look  at  another  piece  of  pounding  copv, and  see how  words  and  rhvthms  add  to  the  power  and  momentum  that are  put  behind  its  staccato  stream  of  claims:\n\"This letter  says that if  you could  onlv liberate the exact  same talent  and  intelligence  and  abilitv  that  vou  have tied  up inside  you today -then  you  could:\n\"read anything  you  wish,  twice  as fast as  vou  can  read it t o d a y . . . \" \"absorb facts like  a  sponge, and  repeat  them almost word for  word years  later  .  .  . \"flash through math, business,  financial  problems  that have  you stopped  cold todav.  .  . \"hold people spellbound with  the power of vour  speech and  your  written  word .  .  . tower  over  them\n\"out-think others  when  you  have  to. in  judgement, outshine  them  completely in  imagination  .  .  .\"",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2192",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 235,
+            "bbox": {
+              "l": 156.96,
+              "t": 258.82998291015633,
+              "r": 468.64155000000034,
+              "b": 193.18998291015635,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              359
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2195",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 236,
+            "bbox": {
+              "l": 165.84,
+              "t": 686.7499829101563,
+              "r": 475.2249,
+              "b": 664.0699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              115
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2196",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 236,
+            "bbox": {
+              "l": 165.12,
+              "t": 657.9499829101563,
+              "r": 475.80465,
+              "b": 635.0299829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              125
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2197",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 236,
+            "bbox": {
+              "l": 164.64,
+              "t": 629.6299829101563,
+              "r": 476.27802000000014,
+              "b": 578.8699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              259
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2198",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 236,
+            "bbox": {
+              "l": 164.4,
+              "t": 573.4699829101563,
+              "r": 475.56324,
+              "b": 536.6299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              186
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2199",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 236,
+            "bbox": {
+              "l": 187.68,
+              "t": 519.9499829101563,
+              "r": 451.07757000000004,
+              "b": 487.4299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              171
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2200",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 236,
+            "bbox": {
+              "l": 186.72,
+              "t": 483.46998291015626,
+              "r": 450.5250299999999,
+              "b": 377.2699829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              377
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2201",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 236,
+            "bbox": {
+              "l": 186.48,
+              "t": 386.2699829101563,
+              "r": 449.98830000000004,
+              "b": 365.02998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              107
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Mood-How  to  Pack  Your  Copy  With  Drama,  Excitement, Sincerity  or  Any  Other  Emotion  You  Wish"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

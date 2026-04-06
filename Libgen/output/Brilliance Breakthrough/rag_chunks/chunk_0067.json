@@ -1,0 +1,411 @@
+{
+  "chunk_id": 67,
+  "text": "The  second  is sentence-structure  expectation,  It  is  simply  the fact, once  again, that  your  reader  expects  your  sentence  to  take  a certain  form.  And  you  can  use  that  expectation  ~~  you  can  deliberately  exploit  it  -  to  connect  two  or  more  sentences together  so  that she  will  immediately  understand  them.\nSo  the  first  way  we  use  the  sentence  structure  itself  to  connect  our  sentences  together  is  repetition.\nHere  are  some  examples:\n'If  I  understand  her  correctly, she  must  have had  at least one  lover  before  you. Or  two. Or  three. Or four.'\nBecause  they  exploit a thought-structure  that  is  firmly  imprinted  on  your  mind:  That  one  is  followed  by  two.  And  then three.  And  then  four.\nHere  you  have  one  long  sentence,  followed  by  three  short ones.  The  three  short  sentences  have  no  actor-word,  and  no action-word,  and  yet  you  understand  them  immediately.  Why?\nIt  is  this  known  thought-structure,  this  accepted  numerical thought-structure,  that  allows  these  sentences  to  be  separated -  emphasized  by  their  separation  -  and  yet  immediately  understood.\nAlso,  of  course,  the  three  later  sentences  are  prepared  for  in the  first  sentence  by  the  phraseat  least.  And  each  of  them  starts with  the  road-sign  Connector  Or.\nHe  simply  cannot  go  wrong,  He  understands  immediately, effortlessly.  And  then  is  ready  to  go  on.\n50 everything  is  laid out  for  the  reader.  He  is  tipped  off  in advance  about  what  is coming.  He  is  directed  by  a  road-sign at  each  sentence-interval.  And  the  numerical  structure  he  has followed  all  his  life  is  reinforced  by  the  sequence  and  content of  the  four  sentences. .\nHere  is  another  example:\n'Each  one  of  these  words  carries  a  picture  inside  itself.  That Picture  stands out  by  itself.  You  need  no  other  words  to  support it. It is there. It exists. You can see it, Smell it, Taste it. Touch  it. Draw  it. Show  it  on  movie  film.'\n92 THE  BRILLIANCE  BREAKTHROUGH\nHere,  you exploit  another  expectation  on  the part of  your reader:  That  of  the  normal  sentence  structure  -  actor...  action...  thing  acted  upon.\nAnd  then  you  can go on  to repeat  that structure  over  and over  again (Taste it. Touch it. Draw  it, Show  it on  movie  film.) And  she  will  understand  that  all  of  these  continuing  sentences still  have  the  same  actor.",
+  "enriched_text": "Or:\nThe  second  is sentence-structure  expectation,  It  is  simply  the fact, once  again, that  your  reader  expects  your  sentence  to  take  a certain  form.  And  you  can  use  that  expectation  ~~  you  can  deliberately  exploit  it  -  to  connect  two  or  more  sentences together  so  that she  will  immediately  understand  them.\nSo  the  first  way  we  use  the  sentence  structure  itself  to  connect  our  sentences  together  is  repetition.\nHere  are  some  examples:\n'If  I  understand  her  correctly, she  must  have had  at least one  lover  before  you. Or  two. Or  three. Or four.'\nBecause  they  exploit a thought-structure  that  is  firmly  imprinted  on  your  mind:  That  one  is  followed  by  two.  And  then three.  And  then  four.\nHere  you  have  one  long  sentence,  followed  by  three  short ones.  The  three  short  sentences  have  no  actor-word,  and  no action-word,  and  yet  you  understand  them  immediately.  Why?\nIt  is  this  known  thought-structure,  this  accepted  numerical thought-structure,  that  allows  these  sentences  to  be  separated -  emphasized  by  their  separation  -  and  yet  immediately  understood.\nAlso,  of  course,  the  three  later  sentences  are  prepared  for  in the  first  sentence  by  the  phraseat  least.  And  each  of  them  starts with  the  road-sign  Connector  Or.\nHe  simply  cannot  go  wrong,  He  understands  immediately, effortlessly.  And  then  is  ready  to  go  on.\n50 everything  is  laid out  for  the  reader.  He  is  tipped  off  in advance  about  what  is coming.  He  is  directed  by  a  road-sign at  each  sentence-interval.  And  the  numerical  structure  he  has followed  all  his  life  is  reinforced  by  the  sequence  and  content of  the  four  sentences. .\nHere  is  another  example:\n'Each  one  of  these  words  carries  a  picture  inside  itself.  That Picture  stands out  by  itself.  You  need  no  other  words  to  support it. It is there. It exists. You can see it, Smell it, Taste it. Touch  it. Draw  it. Show  it  on  movie  film.'\n92 THE  BRILLIANCE  BREAKTHROUGH\nHere,  you exploit  another  expectation  on  the part of  your reader:  That  of  the  normal  sentence  structure  -  actor...  action...  thing  acted  upon.\nAnd  then  you  can go on  to repeat  that structure  over  and over  again (Taste it. Touch it. Draw  it, Show  it on  movie  film.) And  she  will  understand  that  all  of  these  continuing  sentences still  have  the  same  actor.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1340",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 92,
+            "bbox": {
+              "l": 11.348738119999862,
+              "t": 465.956566583125,
+              "r": 311.23575912,
+              "b": 397.85677894312494,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              343
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1341",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 92,
+            "bbox": {
+              "l": 13.756473119999974,
+              "t": 493.01276658312497,
+              "r": 311.72045011999995,
+              "b": 465.9317634231252,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              118
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1342",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 92,
+            "bbox": {
+              "l": 21.907624119999863,
+              "t": 397.07833858312495,
+              "r": 142.50327711999986,
+              "b": 384.486991583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              26
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1343",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 92,
+            "bbox": {
+              "l": 10.382795119999907,
+              "t": 383.398249583125,
+              "r": 308.3460681199999,
+              "b": 356.01066091312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              120
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1344",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 92,
+            "bbox": {
+              "l": 8.451100119999955,
+              "t": 315.95448558312495,
+              "r": 306.41371612000006,
+              "b": 275.76071522312486,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              159
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1345",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 92,
+            "bbox": {
+              "l": 9.41705211999991,
+              "t": 357.755085583125,
+              "r": 307.87272411999993,
+              "b": 313.9841837831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              199
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1346",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 92,
+            "bbox": {
+              "l": 7.483886119999945,
+              "t": 276.152858583125,
+              "r": 305.46053412,
+              "b": 221.7121425831249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              212
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1347",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 92,
+            "bbox": {
+              "l": 6.519423119999981,
+              "t": 220.91148958312493,
+              "r": 304.00272812,
+              "b": 179.94905330312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              186
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1348",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 92,
+            "bbox": {
+              "l": 4.584408120000056,
+              "t": 112.90648558312489,
+              "r": 299.6729881199999,
+              "b": 84.47756514312482,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              110
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1349",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 92,
+            "bbox": {
+              "l": 5.067346120000022,
+              "t": 182.58858758312505,
+              "r": 303.05556812,
+              "b": 111.44744866312493,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              312
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1350",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 92,
+            "bbox": {
+              "l": 14.183071120000069,
+              "t": 86.50569958312497,
+              "r": 134.31094112000005,
+              "b": 72.39143894312531,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              27
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1351",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 92,
+            "bbox": {
+              "l": 3.1349711200000714,
+              "t": 73.58458358312498,
+              "r": 300.63242412000017,
+              "b": 16.433466783124913,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              260
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1352",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 93,
+            "bbox": {
+              "l": 41.18400000000001,
+              "t": 584.199975583125,
+              "r": 396.71996,
+              "b": 532.667975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              32
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1353",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 93,
+            "bbox": {
+              "l": 41.16379100000008,
+              "t": 522.602447483125,
+              "r": 341.4014770000001,
+              "b": 473.618586583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              160
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1354",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 93,
+            "bbox": {
+              "l": 43.04157600000021,
+              "t": 424.66210546312516,
+              "r": 342.82655400000016,
+              "b": 363.41426358312503,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              236
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Or:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

@@ -1,0 +1,385 @@
+{
+  "chunk_id": 60,
+  "text": "'Yes,  I like  you. But  such a feeling  is so foreign  to me  that I'm  frightened.'\nHere, again, we have  two Connectors  in the  second  sentence.  But,  showing  contrast.  And  such,  tying  the  Picture  Word feeling,  in  the  second  sentence  into  the  Picture  Word  like  in  the first  sentence.\nAnd  so  on. As  we have  seen, you  have literally  dozens of such  linking  Connectors  as  these to  choose  from,  when  you want  to  link  any  two  sentences  together.  They  are,  indeed,  our first  type  of  sentence  Connector.\nBut  now  we  go  on  to  a  new  type of  Connecting  Word. A second  kind of  sentence Connector.  A  kind of  Connecting Word  that  you  have  not  encountered  before,  which  joins  two sentences  together  in a  different  way.\nThis  new  kind of  Connecting  Word  is  not  simply  a  way  to link  two  word-pictures together, like the other  Connecting Words  we  have  already  examined.\nInstead,  our  second  kind  of  Connecting  Word  does  this: It condenses  the  thought  in  the first  sentence  (or  a  part  of that  thought) into a single  word, and  then carries that  condensed thought forward  in  the  second  sentence.\nThis  is  why  we  call  it  a  condensing  Connector. For  example:\n'The  handsome  young  knight  in  shining  white  armor  rode up  to  the  castle. Then  he  imperiously  knocked  at  the  gate.'\nWhy  is  this  done? Once  again,  to  help  your  listener's  mind understand  your  developing  thought,  as  you  carry  it  along from Sentence  to sentence.\nThe  condensation  here  is  of  the  image  'The  handsome  young knight  in  shining  white  armor.'  And  in  the  second  sentence  this entite  image  is  summarized  in  the  condensing  Connector  he\n84 THE  BRILLIANCE  BREAKTHROUGH\nAs  we  said  before,  the  human  mind  cannot  hold  too  many words,  or  too  many  thoughts,  in  conscious  focus  at  one  time. Therefore,  you  should  think  of  your  listener's  mind as a  kind of  movie  screen, upon  which  you  flash  one  thought, let her understand  it, and  then  flash  another.\nThis  is  what  we  have  done  in  the  example  above.  We  started out  with  a  long  and  complicated  word-picture, The  handsome young  knight  in  the  shining  white  armor.  We  paused  long  enough at  the  end  of  this sentence  to  let  our  listener  understand  it.\nBut  - since  you  do  not  want  her  to  forget  the  first  thought when  you  give  her  the  second  you  condense  some  part  of that first thought  into a  single word, and include that condensing  word  in  your  second  thought.",
+  "enriched_text": "Or:\n'Yes,  I like  you. But  such a feeling  is so foreign  to me  that I'm  frightened.'\nHere, again, we have  two Connectors  in the  second  sentence.  But,  showing  contrast.  And  such,  tying  the  Picture  Word feeling,  in  the  second  sentence  into  the  Picture  Word  like  in  the first  sentence.\nAnd  so  on. As  we have  seen, you  have literally  dozens of such  linking  Connectors  as  these to  choose  from,  when  you want  to  link  any  two  sentences  together.  They  are,  indeed,  our first  type  of  sentence  Connector.\nBut  now  we  go  on  to  a  new  type of  Connecting  Word. A second  kind of  sentence Connector.  A  kind of  Connecting Word  that  you  have  not  encountered  before,  which  joins  two sentences  together  in a  different  way.\nThis  new  kind of  Connecting  Word  is  not  simply  a  way  to link  two  word-pictures together, like the other  Connecting Words  we  have  already  examined.\nInstead,  our  second  kind  of  Connecting  Word  does  this: It condenses  the  thought  in  the first  sentence  (or  a  part  of that  thought) into a single  word, and  then carries that  condensed thought forward  in  the  second  sentence.\nThis  is  why  we  call  it  a  condensing  Connector. For  example:\n'The  handsome  young  knight  in  shining  white  armor  rode up  to  the  castle. Then  he  imperiously  knocked  at  the  gate.'\nWhy  is  this  done? Once  again,  to  help  your  listener's  mind understand  your  developing  thought,  as  you  carry  it  along from Sentence  to sentence.\nThe  condensation  here  is  of  the  image  'The  handsome  young knight  in  shining  white  armor.'  And  in  the  second  sentence  this entite  image  is  summarized  in  the  condensing  Connector  he\n84 THE  BRILLIANCE  BREAKTHROUGH\nAs  we  said  before,  the  human  mind  cannot  hold  too  many words,  or  too  many  thoughts,  in  conscious  focus  at  one  time. Therefore,  you  should  think  of  your  listener's  mind as a  kind of  movie  screen, upon  which  you  flash  one  thought, let her understand  it, and  then  flash  another.\nThis  is  what  we  have  done  in  the  example  above.  We  started out  with  a  long  and  complicated  word-picture, The  handsome young  knight  in  the  shining  white  armor.  We  paused  long  enough at  the  end  of  this sentence  to  let  our  listener  understand  it.\nBut  - since  you  do  not  want  her  to  forget  the  first  thought when  you  give  her  the  second  you  condense  some  part  of that first thought  into a  single word, and include that condensing  word  in  your  second  thought.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1234",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 84,
+            "bbox": {
+              "l": 8.022165119999974,
+              "t": 447.27092183312504,
+              "r": 310.15977511999995,
+              "b": 420.58081558312506,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              85
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1235",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 84,
+            "bbox": {
+              "l": 5.603920119999962,
+              "t": 417.340622783125,
+              "r": 309.18338011999987,
+              "b": 364.895545583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              222
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1236",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 84,
+            "bbox": {
+              "l": 6.0619051200000875,
+              "t": 365.19505258312506,
+              "r": 309.64696012,
+              "b": 311.37198558312497,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              239
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1237",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 84,
+            "bbox": {
+              "l": 5.548295120000105,
+              "t": 310.938265583125,
+              "r": 308.18778512000006,
+              "b": 256.6591455831248,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              234
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1238",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 84,
+            "bbox": {
+              "l": 5.525605120000011,
+              "t": 256.1726455831248,
+              "r": 307.1933851199999,
+              "b": 216.80076058312483,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              163
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1239",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 84,
+            "bbox": {
+              "l": 4.544735120000062,
+              "t": 215.1269805831248,
+              "r": 306.70713012,
+              "b": 162.59681208312475,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              246
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1240",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 84,
+            "bbox": {
+              "l": 15.100950120000073,
+              "t": 162.11913058312484,
+              "r": 229.63465012000023,
+              "b": 135.90607058312486,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              68
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1241",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 84,
+            "bbox": {
+              "l": 4.043925120000065,
+              "t": 134.2369205831249,
+              "r": 304.7559651200001,
+              "b": 106.79403803312482,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              131
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1242",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 84,
+            "bbox": {
+              "l": 2.060555120000006,
+              "t": 67.54787558312489,
+              "r": 303.76765512,
+              "b": 24.679446583125127,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              161
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1243",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 84,
+            "bbox": {
+              "l": 4.026650120000027,
+              "t": 107.35349558312487,
+              "r": 305.2238701200002,
+              "b": 65.74278923312488,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              206
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1244",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 85,
+            "bbox": {
+              "l": 46.87200000000001,
+              "t": 591.879975583125,
+              "r": 396.24,
+              "b": 539.387975583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              32
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1245",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 85,
+            "bbox": {
+              "l": 46.85508999999998,
+              "t": 525.7392622831251,
+              "r": 348.50923199999994,
+              "b": 453.70460758312504,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              314
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1246",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 85,
+            "bbox": {
+              "l": 46.856133999999905,
+              "t": 400.99518102312504,
+              "r": 348.4934640000001,
+              "b": 344.9751455831251,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              281
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1247",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 85,
+            "bbox": {
+              "l": 46.850057999999954,
+              "t": 456.534996303125,
+              "r": 348.98147199999994,
+              "b": 399.459883583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              238
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Or:"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

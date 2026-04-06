@@ -1,0 +1,375 @@
+{
+  "chunk_id": 13,
+  "text": "Harry.'  You  have  used  them  to transmit  a simple, direct, visual  thought.  You  have gained  your  listener's attention.  You have  set  a  stage  for  your  story.  You  can  now  go  on  with  your next sentence,  to  continue  that  story.\nBut  let's not  go on  yet. Instead, let's look  at  that  first  sen- tence  again, more  carefully.\nIn  the  first  place,  you  have  built  this  sentence  using  nothing but  Picture Words,  You  were able  to do this because  your thought  was  so  direct,  and  so  simple,  that  you  needed  no  ex~ tra  Connecting  Words  to  make  it  perfectly  clear.\nHowever,  it  is  only  rarely  that  you can  write any  sentence without  Connectors.  As  we  shall  see  in  a  moment,  if  you  want express  more  complicated  thoughts,  you  will  have  to  use 'them,\n(In  fact,  one  of  the  great  differences  between  early  man  and\nthe  civilized  person  is  that  early  man  did  not  use  Connectors, and the civilized  person does. Early man  said, for  example, 'Me want  drink  water.' The civilized person adds two Connectives,  and  says,  'I  want  a  drink  of water.'  This  speech is  not  only  more  'proper.'  It  is  clearer.  We  understand  it  more easily, and  more  immediately.)\nYou can, for  example, take any of the four  words  in this sentence,  and  make  them  much  more  detailed  and  more  vivid. Like  this:\nSecondly,  the  thought  you  have  transmitted  using  these  Picture  Words, 'Yesterday,  I  hit  Harry'  - is  still  rather  bare. It is almost an outline-thought.  You  can  use  many  more  Picture Words,  if  you  so  choose, to put  more  details  into  it.\nYou  can  make  Yesterday  more  detailed  by  saying  Yesterday morning, Or  Gf  you  want  to  add  a  Connecting  Word)  you  can say, Yesterday  morning  at  eleven  o'clock.\nYou  can  take  Fand  elaborate  on  it  in  several  ways.  You  can express  cause-and-effect  by  saying  Yesterday, because  I  was  at my  wit's  end,  I... (Notice  again  that  you  are  not  only  adding more  Picture  Words,  but  also  Connecting  Words.)\nOr  you  can  emphasize  your  determination  by  starting  out this  way:  Yesterday,  I decided  that  no  matter  what  the  consequences, I  was  going  to...\nOr,  you  can  add  inner  emotion  by  saying  Yesterday  I finally  ..  .",
+  "enriched_text": "How  to  Put  These Two  Word-Parts  Together to  Write  a  Single  Sentence\nHarry.'  You  have  used  them  to transmit  a simple, direct, visual  thought.  You  have gained  your  listener's attention.  You have  set  a  stage  for  your  story.  You  can  now  go  on  with  your next sentence,  to  continue  that  story.\nBut  let's not  go on  yet. Instead, let's look  at  that  first  sen- tence  again, more  carefully.\nIn  the  first  place,  you  have  built  this  sentence  using  nothing but  Picture Words,  You  were able  to do this because  your thought  was  so  direct,  and  so  simple,  that  you  needed  no  ex~ tra  Connecting  Words  to  make  it  perfectly  clear.\nHowever,  it  is  only  rarely  that  you can  write any  sentence without  Connectors.  As  we  shall  see  in  a  moment,  if  you  want express  more  complicated  thoughts,  you  will  have  to  use 'them,\n(In  fact,  one  of  the  great  differences  between  early  man  and\nthe  civilized  person  is  that  early  man  did  not  use  Connectors, and the civilized  person does. Early man  said, for  example, 'Me want  drink  water.' The civilized person adds two Connectives,  and  says,  'I  want  a  drink  of water.'  This  speech is  not  only  more  'proper.'  It  is  clearer.  We  understand  it  more easily, and  more  immediately.)\nYou can, for  example, take any of the four  words  in this sentence,  and  make  them  much  more  detailed  and  more  vivid. Like  this:\nSecondly,  the  thought  you  have  transmitted  using  these  Picture  Words, 'Yesterday,  I  hit  Harry'  - is  still  rather  bare. It is almost an outline-thought.  You  can  use  many  more  Picture Words,  if  you  so  choose, to put  more  details  into  it.\nYou  can  make  Yesterday  more  detailed  by  saying  Yesterday morning, Or  Gf  you  want  to  add  a  Connecting  Word)  you  can say, Yesterday  morning  at  eleven  o'clock.\nYou  can  take  Fand  elaborate  on  it  in  several  ways.  You  can express  cause-and-effect  by  saying  Yesterday, because  I  was  at my  wit's  end,  I... (Notice  again  that  you  are  not  only  adding more  Picture  Words,  but  also  Connecting  Words.)\nOr  you  can  emphasize  your  determination  by  starting  out this  way:  Yesterday,  I decided  that  no  matter  what  the  consequences, I  was  going  to...\nOr,  you  can  add  inner  emotion  by  saying  Yesterday  I finally  ..  .",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/339",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 22,
+            "bbox": {
+              "l": 41.771426120000044,
+              "t": 222.54338014312475,
+              "r": 350.06169112000003,
+              "b": 167.36980358312445,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              248
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/340",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 22,
+            "bbox": {
+              "l": 53.2980021200002,
+              "t": 167.5911585831243,
+              "r": 349.10690712000024,
+              "b": 153.4490565831245,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              70
+            ]
+          },
+          {
+            "page_no": 22,
+            "bbox": {
+              "l": 41.78036412000022,
+              "t": 152.94928789312428,
+              "r": 178.46144212000033,
+              "b": 139.5262785831244,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              71,
+              101
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/341",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 22,
+            "bbox": {
+              "l": 53.30355312000024,
+              "t": 139.4382195831244,
+              "r": 349.5893021200002,
+              "b": 125.60785158312439,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              72
+            ]
+          },
+          {
+            "page_no": 22,
+            "bbox": {
+              "l": 41.303639120000234,
+              "t": 125.49836186312422,
+              "r": 349.5903981200002,
+              "b": 84.66129822312473,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              73,
+              262
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/342",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 22,
+            "bbox": {
+              "l": 37.01958112000029,
+              "t": 84.371172553125,
+              "r": 349.11851912000026,
+              "b": 30.564366583124524,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              209
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/343",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 22,
+            "bbox": {
+              "l": 53.3067971200003,
+              "t": 29.696058583124568,
+              "r": 348.64505112000023,
+              "b": 15.226715663124423,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              70
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/346",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 23,
+            "bbox": {
+              "l": 74.13084599999995,
+              "t": 520.719975583125,
+              "r": 379.5235600000001,
+              "b": 436.879330263125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              369
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/347",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 23,
+            "bbox": {
+              "l": 72.17026000000008,
+              "t": 380.54968958312475,
+              "r": 377.54514800000004,
+              "b": 339.6731472231247,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              139
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/348",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 23,
+            "bbox": {
+              "l": 72.66583199999995,
+              "t": 436.9509335831249,
+              "r": 378.527246,
+              "b": 379.9103931831248,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              265
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/349",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 23,
+            "bbox": {
+              "l": 71.67299600000011,
+              "t": 339.02905158312467,
+              "r": 377.5268080000001,
+              "b": 297.8338410431249,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              178
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/350",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 23,
+            "bbox": {
+              "l": 83.18686000000014,
+              "t": 296.98555758312483,
+              "r": 376.5459460000001,
+              "b": 283.38284158312484,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              69
+            ]
+          },
+          {
+            "page_no": 23,
+            "bbox": {
+              "l": 71.17077200000028,
+              "t": 283.0710835831248,
+              "r": 377.0198180000001,
+              "b": 242.55285918312472,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              70,
+              265
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/351",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 23,
+            "bbox": {
+              "l": 69.7075180000003,
+              "t": 229.10410958312468,
+              "r": 376.0444100000003,
+              "b": 187.81425658312452,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              162
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/352",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 23,
+            "bbox": {
+              "l": 82.68564200000029,
+              "t": 242.7845775831247,
+              "r": 375.0908780000003,
+              "b": 228.1906208631247,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              75
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How  to  Put  These Two  Word-Parts  Together to  Write  a  Single  Sentence"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

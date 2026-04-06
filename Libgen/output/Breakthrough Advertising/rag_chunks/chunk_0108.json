@@ -1,0 +1,99 @@
+{
+  "chunk_id": 108,
+  "text": "Many  copy  writers  believe  that no prevention  headline  (be­ cause  it  treats  a  problem  that may occur  and  that  is  not  actually plaguing  your  prospect  at  this  moment)  can  ever  be  effective. The reason  they give  for this  failure  is  the  inability of the prospect to  identify  himself with  a  problem  that  has  not  already  forced  it­ self  upon  him.\nThis  is  truebut  only for  those  problems  which  affect  him personally. He  is  perfectly  capable  of  imagining  such  problems afflicting  his  loved  ones,  his  friends,  his  wife  and  children,  even his  nation.  This  is  why  decay-preventing  toothpaste  sold  so  well when  the  ads  focussed  the  decay,  not  on  the  parent,  but  on  the children.  This  is  why  life  insurance  can  be  sold,  not  by  picturing the  prospects  death,  but  the  horrors  inflicted  upon  his  wife  and children  if  insufficient  money  is  left  over  to  take  care  of  them.\nTo  sum  up:  A  man  will  not  visualize  future  disasters  occur­ ring  to  himself, but  he  is  perfectly  capable of  visualizing,  and buying  preventatives from,  the  image  of  such  future  problems affecting  others  around  him.",
+  "enriched_text": "On  the  Only  Type  of  Prevention  Headline  That  Will  Sell\nMany  copy  writers  believe  that no prevention  headline  (be­ cause  it  treats  a  problem  that may occur  and  that  is  not  actually plaguing  your  prospect  at  this  moment)  can  ever  be  effective. The reason  they give  for this  failure  is  the  inability of the prospect to  identify  himself with  a  problem  that  has  not  already  forced  it­ self  upon  him.\nThis  is  truebut  only for  those  problems  which  affect  him personally. He  is  perfectly  capable  of  imagining  such  problems afflicting  his  loved  ones,  his  friends,  his  wife  and  children,  even his  nation.  This  is  why  decay-preventing  toothpaste  sold  so  well when  the  ads  focussed  the  decay,  not  on  the  parent,  but  on  the children.  This  is  why  life  insurance  can  be  sold,  not  by  picturing the  prospects  death,  but  the  horrors  inflicted  upon  his  wife  and children  if  insufficient  money  is  left  over  to  take  care  of  them.\nTo  sum  up:  A  man  will  not  visualize  future  disasters  occur­ ring  to  himself, but  he  is  perfectly  capable of  visualizing,  and buying  preventatives from,  the  image  of  such  future  problems affecting  others  around  him.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/795",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 80,
+            "bbox": {
+              "l": 164.4,
+              "t": 457.03298291015625,
+              "r": 476.78685,
+              "b": 378.7329829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              382
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/796",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 80,
+            "bbox": {
+              "l": 162.72,
+              "t": 371.83298291015626,
+              "r": 475.2482999999999,
+              "b": 264.49298291015634,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              591
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/797",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 80,
+            "bbox": {
+              "l": 161.76,
+              "t": 258.7929829101563,
+              "r": 473.3286900000002,
+              "b": 207.13298291015633,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              242
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "On  the  Only  Type  of  Prevention  Headline  That  Will  Sell"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

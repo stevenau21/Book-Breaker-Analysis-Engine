@@ -1,0 +1,193 @@
+{
+  "chunk_id": 160,
+  "text": "So  there  you  have  them.  We  started  with  the  clarity  princi- ple.  We  explored  various  twists  on  that  principle.  And  we  came up  with  wit...  puns  ...metaphors...symbolism...allegory... and  suspense  to  your  writing.\nOnce  again,  the  use  of  such  devices  adds  style  to  your  writ- ing.  They  win  friends  and  influence  people.  They  can  express deep  emotions  or  subtle  fun.\nThey  add spice to  your  communication. They  heighten, rather  than  detract  from  its  overall  clarity.  They  show  instantly that  you  can  master  words,  and  combinations  of  words, and the  many  different  effects  they  can  give.\nYet they all derive from specialized  uses of  your  Picture\nWords.They  are  the  frosting  on  the  cake  of  your  thought.  And now  let's  turn  to  the  main  body  of  that  thought.  And, as our last step in  the  communication  process,  see  how  to develop that  thought  from  beginning  to  end.",
+  "enriched_text": "How  to  Use the  Clarity  Principle to  Build  Wit,  Symbolism, and  Suspense  into  Your  Writing\nSo  there  you  have  them.  We  started  with  the  clarity  princi- ple.  We  explored  various  twists  on  that  principle.  And  we  came up  with  wit...  puns  ...metaphors...symbolism...allegory... and  suspense  to  your  writing.\nOnce  again,  the  use  of  such  devices  adds  style  to  your  writ- ing.  They  win  friends  and  influence  people.  They  can  express deep  emotions  or  subtle  fun.\nThey  add spice to  your  communication. They  heighten, rather  than  detract  from  its  overall  clarity.  They  show  instantly that  you  can  master  words,  and  combinations  of  words, and the  many  different  effects  they  can  give.\nYet they all derive from specialized  uses of  your  Picture\nWords.They  are  the  frosting  on  the  cake  of  your  thought.  And now  let's  turn  to  the  main  body  of  that  thought.  And, as our last step in  the  communication  process,  see  how  to develop that  thought  from  beginning  to  end.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/3066",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 206,
+            "bbox": {
+              "l": 83.50394712000015,
+              "t": 271.1238595831248,
+              "r": 385.72065512000006,
+              "b": 257.2462064631247,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              69
+            ]
+          },
+          {
+            "page_no": 206,
+            "bbox": {
+              "l": 70.55203112000017,
+              "t": 257.19644358312485,
+              "r": 386.20883112,
+              "b": 215.40335842312476,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              70,
+              239
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3067",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 206,
+            "bbox": {
+              "l": 83.05528712000009,
+              "t": 214.95975558312477,
+              "r": 385.27266711999994,
+              "b": 200.87509646312475,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              71
+            ]
+          },
+          {
+            "page_no": 206,
+            "bbox": {
+              "l": 70.10437512000006,
+              "t": 201.03333558312477,
+              "r": 385.7614911200002,
+              "b": 173.18465878312486,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              72,
+              174
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3068",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 206,
+            "bbox": {
+              "l": 82.12034712000005,
+              "t": 172.47781558312477,
+              "r": 385.2945151200002,
+              "b": 158.7813355831247,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              56
+            ]
+          },
+          {
+            "page_no": 206,
+            "bbox": {
+              "l": 69.66421111999996,
+              "t": 158.31156358312472,
+              "r": 386.26449512000005,
+              "b": 116.5461538231246,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              57,
+              245
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3069",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 206,
+            "bbox": {
+              "l": 81.67090711999997,
+              "t": 115.11869558312458,
+              "r": 385.32690712000004,
+              "b": 101.23828534312457,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              60
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/3070",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 206,
+            "bbox": {
+              "l": 69.19907912000004,
+              "t": 100.71135158312461,
+              "r": 385.8152031199999,
+              "b": 45.504831423124756,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              247
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How  to  Use the  Clarity  Principle to  Build  Wit,  Symbolism, and  Suspense  into  Your  Writing"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

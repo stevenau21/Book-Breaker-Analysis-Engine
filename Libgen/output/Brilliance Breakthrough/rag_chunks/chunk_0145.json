@@ -1,0 +1,549 @@
+{
+  "chunk_id": 145,
+  "text": "When  your  relationships are  immediately  understood  by  your reader  (i.e.,  when  they  are  adequately  expressed  by  the  proper Connectors,  and  when  there  are  not  too  many  of  them  to  be absorbed  at  once), then  your  sentences  are  simple.\nAnd when  your  images are immediately  understood  by your reader,  then  your  sentences  are  clear.\nSo  you  have  two  conditions  a  sentence  must  achieve  to  be adequately  understood.  It  must  be  simple.  And  it  must  be  clear.\nIts  relationships  must  be  understood.  And  its  images  must be  understood.\nOne  without  the  other  is  not  enough.  We  have  already  seen that  the  images  in  a  sentence  may  be  perfectly  clear, but  that there  may be  so  many  of them  in  that  sentence,  or  the  relationships  between  them  may  be  so  poorly  expressed,  that  the  reader may  have  to  go  over  that  sentence  two  or  three  times  to  understand  it  -  if  she  ever  does  at  all.\nWe  have  already  seen  how to  correct  these  unnecessary  com- plications.  First,  by  breaking  up  the  overloaded  sentence  into a  series  of  smaller  sentences, each  of  which  can  be  absorbed instantly.\nAnd,  second,  by  strengthening the  Connectors,  adding  more of  them, or  making  them  more  visible, so that  the relationships  are  instantly  apparent  to  the  reader  when  she  encounters  them.\nNow,  in this chapter, we  turn to our  second  and  equally important  problem:  The  sentence  in  which  the  relationships are  completely understood,  but  where  the  images  are  not  clear. What  do  we  mean  by  clear?  We  mean  this:\nA  Picture  Word,  or  phrase,  is  clear  when  it  has  only  one  possible meaning  in  the  sentence  in  which  it  is  used.\nA  Picture  Word  is  unclear  (ambiguous)  when  it  has  more  than one  meaning  in that  sentence. And  when  you  did  not  intend  it  to have  those  extra  meanings.\nNow  let's  put  this  definition  to  work. To  do  so,  we  have  to look  more  deeply  into  the  nature  of  Picture  Words.\nThe  big  problem  with  Picture  Words  is  that  most  of  them have  more  than  one  meaning.  And  they  shift  from  one  of  these meanings  to  another  almost  invisibly,  before  you're  even  aware of  it.\nFor  instance,  take  the  example  we  used  some  time  ago: 'Ship  sails  tomorrow.'\nThis is a truly  tricky  sentence. Because it has  two  Picture\nWords  in  it  -  ship  and  sails  -  that  can  each  have  two  different  possible  meanings  in  this  exact  same  sentence.\nAs  we  have  seen,  this  sentence  can  either  mean: 'Ship  the  sails  tomorrow.'",
+  "enriched_text": "How  to  Write  Clearly  So  that Your  Reader  Doesn't Think You  Mean  One  Thing, When You Really  Mean  Another\nWhen  your  relationships are  immediately  understood  by  your reader  (i.e.,  when  they  are  adequately  expressed  by  the  proper Connectors,  and  when  there  are  not  too  many  of  them  to  be absorbed  at  once), then  your  sentences  are  simple.\nAnd when  your  images are immediately  understood  by your reader,  then  your  sentences  are  clear.\nSo  you  have  two  conditions  a  sentence  must  achieve  to  be adequately  understood.  It  must  be  simple.  And  it  must  be  clear.\nIts  relationships  must  be  understood.  And  its  images  must be  understood.\nOne  without  the  other  is  not  enough.  We  have  already  seen that  the  images  in  a  sentence  may  be  perfectly  clear, but  that there  may be  so  many  of them  in  that  sentence,  or  the  relationships  between  them  may  be  so  poorly  expressed,  that  the  reader may  have  to  go  over  that  sentence  two  or  three  times  to  understand  it  -  if  she  ever  does  at  all.\nWe  have  already  seen  how to  correct  these  unnecessary  com- plications.  First,  by  breaking  up  the  overloaded  sentence  into a  series  of  smaller  sentences, each  of  which  can  be  absorbed instantly.\nAnd,  second,  by  strengthening the  Connectors,  adding  more of  them, or  making  them  more  visible, so that  the relationships  are  instantly  apparent  to  the  reader  when  she  encounters  them.\nNow,  in this chapter, we  turn to our  second  and  equally important  problem:  The  sentence  in  which  the  relationships are  completely understood,  but  where  the  images  are  not  clear. What  do  we  mean  by  clear?  We  mean  this:\nA  Picture  Word,  or  phrase,  is  clear  when  it  has  only  one  possible meaning  in  the  sentence  in  which  it  is  used.\nA  Picture  Word  is  unclear  (ambiguous)  when  it  has  more  than one  meaning  in that  sentence. And  when  you  did  not  intend  it  to have  those  extra  meanings.\nNow  let's  put  this  definition  to  work. To  do  so,  we  have  to look  more  deeply  into  the  nature  of  Picture  Words.\nThe  big  problem  with  Picture  Words  is  that  most  of  them have  more  than  one  meaning.  And  they  shift  from  one  of  these meanings  to  another  almost  invisibly,  before  you're  even  aware of  it.\nFor  instance,  take  the  example  we  used  some  time  ago: 'Ship  sails  tomorrow.'\nThis is a truly  tricky  sentence. Because it has  two  Picture\nWords  in  it  -  ship  and  sails  -  that  can  each  have  two  different  possible  meanings  in  this  exact  same  sentence.\nAs  we  have  seen,  this  sentence  can  either  mean: 'Ship  the  sails  tomorrow.'",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/2720",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 185,
+            "bbox": {
+              "l": 45.466719999999974,
+              "t": 246.15598358312496,
+              "r": 358.94799200000006,
+              "b": 190.16604030312493,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              262
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2721",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 185,
+            "bbox": {
+              "l": 57.46095799999997,
+              "t": 189.75371758312497,
+              "r": 358.930302,
+              "b": 175.69682918312492,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              59
+            ]
+          },
+          {
+            "page_no": 185,
+            "bbox": {
+              "l": 44.977597999999965,
+              "t": 175.598627583125,
+              "r": 220.204432,
+              "b": 162.06422528312498,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              60,
+              103
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2722",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 185,
+            "bbox": {
+              "l": 44.96896,
+              "t": 161.67366158312495,
+              "r": 357.960726,
+              "b": 133.66256870312515,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              140
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2723",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 185,
+            "bbox": {
+              "l": 56.96416199999995,
+              "t": 133.3564855831251,
+              "r": 358.43331200000006,
+              "b": 119.30259758312519,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              65
+            ]
+          },
+          {
+            "page_no": 185,
+            "bbox": {
+              "l": 44.48131999999995,
+              "t": 118.9603935831251,
+              "r": 122.02775799999999,
+              "b": 105.8183528631252,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              66,
+              81
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2724",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 185,
+            "bbox": {
+              "l": 57.43552199999995,
+              "t": 105.03542958312505,
+              "r": 358.4245700000001,
+              "b": 90.98150178312528,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              67
+            ]
+          },
+          {
+            "page_no": 185,
+            "bbox": {
+              "l": 44.46020199999995,
+              "t": 91.36230158312503,
+              "r": 358.4225459999999,
+              "b": 20.45037942312524,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              68,
+              402
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2727",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 186,
+            "bbox": {
+              "l": 79.27996911999999,
+              "t": 542.319975583125,
+              "r": 380.74724512000006,
+              "b": 528.704093083125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              66
+            ]
+          },
+          {
+            "page_no": 186,
+            "bbox": {
+              "l": 67.26341112000001,
+              "t": 528.4049295831251,
+              "r": 381.22370512,
+              "b": 487.458720863125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              67,
+              218
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2728",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 186,
+            "bbox": {
+              "l": 78.77760512,
+              "t": 486.63875758312497,
+              "r": 380.24820311999997,
+              "b": 472.583866683125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              63
+            ]
+          },
+          {
+            "page_no": 186,
+            "bbox": {
+              "l": 66.27960511999999,
+              "t": 472.72271158312503,
+              "r": 380.23898512000005,
+              "b": 431.150583583125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              64,
+              206
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2729",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 186,
+            "bbox": {
+              "l": 66.26264511999986,
+              "t": 429.998577583125,
+              "r": 381.66399312,
+              "b": 374.14116146312506,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              245
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2730",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 186,
+            "bbox": {
+              "l": 77.77103911999984,
+              "t": 373.357317583125,
+              "r": 381.1577631199997,
+              "b": 360.1615978831252,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              77
+            ]
+          },
+          {
+            "page_no": 186,
+            "bbox": {
+              "l": 66.24612711999983,
+              "t": 358.92331358312504,
+              "r": 271.95088311999973,
+              "b": 346.36595158312514,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              78,
+              130
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2731",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 186,
+            "bbox": {
+              "l": 66.2286871199999,
+              "t": 345.5202275831251,
+              "r": 381.1446691199999,
+              "b": 304.06329878312516,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              173
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2732",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 186,
+            "bbox": {
+              "l": 78.2234051199999,
+              "t": 303.0391315831252,
+              "r": 381.1297131199999,
+              "b": 289.6513719431252,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              70
+            ]
+          },
+          {
+            "page_no": 186,
+            "bbox": {
+              "l": 66.21804311999989,
+              "t": 288.8820855831252,
+              "r": 328.80385112000005,
+              "b": 275.289965803125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              71,
+              129
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2733",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 186,
+            "bbox": {
+              "l": 78.21127911999996,
+              "t": 274.4760415831252,
+              "r": 381.11893311999995,
+              "b": 261.2962800831253,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              65
+            ]
+          },
+          {
+            "page_no": 186,
+            "bbox": {
+              "l": 66.19480112000004,
+              "t": 260.0799955831252,
+              "r": 381.5863331200001,
+              "b": 218.7479035831252,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              66,
+              216
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2734",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 186,
+            "bbox": {
+              "l": 78.18899912000003,
+              "t": 217.83585958312517,
+              "r": 362.37701711999983,
+              "b": 190.53137140312498,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              87
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2735",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 186,
+            "bbox": {
+              "l": 77.69835711999994,
+              "t": 189.5157275831251,
+              "r": 381.08611311999977,
+              "b": 176.32100582312523,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              63
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2736",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 186,
+            "bbox": {
+              "l": 65.21299711999997,
+              "t": 175.36064158312513,
+              "r": 381.0791771199999,
+              "b": 147.61431878312493,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              130
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/2737",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 186,
+            "bbox": {
+              "l": 77.68040111999994,
+              "t": 146.03659358312495,
+              "r": 325.8649391200001,
+              "b": 119.72759026312525,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              85
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How  to  Write  Clearly  So  that Your  Reader  Doesn't Think You  Mean  One  Thing, When You Really  Mean  Another"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 16121521634482054134,
+      "filename": "Brilliance Breakthrough -- Eugene Schwartz -- bc8db19965656cad1466aed8630d4574 -- Anna’s Archive.pdf",
+      "uri": null
+    }
+  }
+}

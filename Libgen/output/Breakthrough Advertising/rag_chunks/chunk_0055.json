@@ -1,0 +1,307 @@
+{
+  "chunk_id": 55,
+  "text": "An  authority  of  international  standing  recently  wrote; \"You  have  overeaten  and  plugged  vour  organs  with  mod­ erate  stimulants,  the  worst  of  which  are  not  onlv  alcohol and  tobacco,  but  caffeine  and  sugar  ...\"\nYou  know  them. Strong  men.  vigorous  men,  robust men-men  who  have  never  had  a  sick  dav  in  their  lives. They  drive.  They  drive  themselves  to  the  limit.  They  lash themselves over the limit with stimulants.  Thev crack.  Often, the\\-  crash.\nYou have  seen  them  afterwards.  Pitiful  shells.  The  zest gone,  the  fire  gone.  Burnt-out  furnaces  of  energy.\n\"He  was  such  a  healthy-looking  man \"\nHe  was.  His  health  was  his  undoing.  His  constitution absorbed punishment. Otherwise he might have been warned  in  time.\n\"For  every  action  there  is  an  equal  and  contrary  reac­ tion.\" You  learned  the  law  in  physics.  It  applies  to  bodies.\nFor  every  ounce  of  energy  gained  bv  stimulation,  bv whipping the  nerves  to  action,  an  ounce  of reserve  strength is  drained  . . .  But repeated withdrawals  exhaust anv reserve. Physical  bankruptcy.  Then  the  crash  . . .\nIt's  time  to  get  back  to  normal,  to  close  the  drafts,  to bank some of  the fires...\nAvoid stimulants.  What  is  good  for  the  bov is  good  for the man  . . .\nBorrowed  Energy Must Be Repaid!\nTwo  million  American  families  avoid  caffeine  bv  drink­ ing  Postum.  And  two  million  American  families  are  better off for  it.  .  .",
+  "enriched_text": "WHY  MEN  CRACK..  .\nAn  authority  of  international  standing  recently  wrote; \"You  have  overeaten  and  plugged  vour  organs  with  mod­ erate  stimulants,  the  worst  of  which  are  not  onlv  alcohol and  tobacco,  but  caffeine  and  sugar  ...\"\nYou  know  them. Strong  men.  vigorous  men,  robust men-men  who  have  never  had  a  sick  dav  in  their  lives. They  drive.  They  drive  themselves  to  the  limit.  They  lash themselves over the limit with stimulants.  Thev crack.  Often, the\\-  crash.\nYou have  seen  them  afterwards.  Pitiful  shells.  The  zest gone,  the  fire  gone.  Burnt-out  furnaces  of  energy.\n\"He  was  such  a  healthy-looking  man \"\nHe  was.  His  health  was  his  undoing.  His  constitution absorbed punishment. Otherwise he might have been warned  in  time.\n\"For  every  action  there  is  an  equal  and  contrary  reac­ tion.\" You  learned  the  law  in  physics.  It  applies  to  bodies.\nFor  every  ounce  of  energy  gained  bv  stimulation,  bv whipping the  nerves  to  action,  an  ounce  of reserve  strength is  drained  . . .  But repeated withdrawals  exhaust anv reserve. Physical  bankruptcy.  Then  the  crash  . . .\nIt's  time  to  get  back  to  normal,  to  close  the  drafts,  to bank some of  the fires...\nAvoid stimulants.  What  is  good  for  the  bov is  good  for the man  . . .\nBorrowed  Energy Must Be Repaid!\nTwo  million  American  families  avoid  caffeine  bv  drink­ ing  Postum.  And  two  million  American  families  are  better off for  it.  .  .",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/405",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 44,
+            "bbox": {
+              "l": 195.36,
+              "t": 663.9499829101563,
+              "r": 459.0968700000005,
+              "b": 619.6699829101564,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              236
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/406",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 44,
+            "bbox": {
+              "l": 193.92,
+              "t": 615.4699829101563,
+              "r": 457.9735199999999,
+              "b": 560.3899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              262
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/407",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 44,
+            "bbox": {
+              "l": 193.44,
+              "t": 554.5099829101563,
+              "r": 456.5335200000001,
+              "b": 533.9899829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              120
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/408",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 44,
+            "bbox": {
+              "l": 216.0,
+              "t": 531.2299829101563,
+              "r": 397.4303699999999,
+              "b": 522.2299829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              41
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/409",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 44,
+            "bbox": {
+              "l": 192.0,
+              "t": 518.5099829101563,
+              "r": 455.6445000000003,
+              "b": 487.90998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              128
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/410",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 44,
+            "bbox": {
+              "l": 191.52,
+              "t": 482.2699829101563,
+              "r": 452.25645,
+              "b": 461.5099829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              133
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/411",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 44,
+            "bbox": {
+              "l": 190.8,
+              "t": 457.78998291015625,
+              "r": 454.9733100000003,
+              "b": 414.22998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              240
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/412",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 44,
+            "bbox": {
+              "l": 190.08,
+              "t": 409.78998291015625,
+              "r": 453.51831000000027,
+              "b": 390.22998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              94
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/413",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 44,
+            "bbox": {
+              "l": 189.6,
+              "t": 385.0699829101563,
+              "r": 452.89250999999985,
+              "b": 366.46998291015626,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              77
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/414",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 44,
+            "bbox": {
+              "l": 211.2,
+              "t": 361.5499829101563,
+              "r": 371.7512699999999,
+              "b": 352.5499829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              32
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/415",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 44,
+            "bbox": {
+              "l": 188.64,
+              "t": 348.58998291015627,
+              "r": 451.9364400000001,
+              "b": 318.4699829101562,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              145
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "WHY  MEN  CRACK..  ."
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}

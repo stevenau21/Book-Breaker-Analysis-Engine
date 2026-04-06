@@ -1,0 +1,125 @@
+{
+  "chunk_id": 187,
+  "text": "3.  And  finally,  even  though  the causes of  the set  owner's problems  are  specifically  described,  the cures for  them  are  de­ liberately  left  ambiguous.  The  fact  that  thev  will  save  otherwise wasted money, that they will  get improved reception,  is includedhow they will do this  is  not.  The  mechanism  bv which  these  goals will  be  accomplished  is  left  out.  It  is  left  out  because  the  reader has  not  yet  been  prepared  for  it.  If he  were  to  learn,  at  this  mo­ ment  in  the  ad,  that  he  had  to make  repairs on  his  set  to  save this  money,  the  average  reader  would  turn  the  page. So  he  is given  specific  symptoms,  that  he  will  agree  he  has,  and  specific savings  by  eliminating  them,  that  are  certainly  logical  to  expect. He  may  or  may  not  accept  all  these  three  claims  in  the  sentence completely;  but  the  strength  of  their  promise,  the  two  or  three or  four  acceptances  that  he  has  already  given,  and  the  implied disclosures  still  remaining in the body of the  ad,  should be enough to  carry  him  on,  to  this  next  paragraph:\n\"How  many  times  this  week  have  you  had  to  get  up  to  fix\na  jumpy TV picture?  . .  .  How many times have you had to put up  with  ghosts?  .  .  .  How many  times.  .  .  .\" Here again is reinforcement of belief-the description of universal  symptoms-the  coaxing  out  of  a  stream  of  agreements. \"Yes  .  .  .  Yes  .  .  .  Yes\"-he  must  answer  if  he  has  had  trouble  with his  set.  A  habit  of  acceptance  is  being  built  inside  him.  Trust  is being  formed,  layer  by  laver-as  each  question  poses  a  test,  and each  ves  answer  proves  to  the  reader  that  the  ad  is  talking  about him. Already  the  ad  is  beginning  to  weave  its  pattern  of  promise and  belief  and  then  promise  again. Now,  with  as  many  as  seven or  eight  agreements  behind  it  to  establish a  firm  foundation  of belief,  the  ad  moves  on  to  its  next  great  promise: \"90% Of  These  Breakdowns  Are Unnecessary!\" may  have  seemed  tragic  to real tragedy!  Do  you  know  that  the  same  exact  set  that  you  now\n\"All  of  these  breakdowns you at the moment  they happened -but here is the have in your front room  .  .  .  has been playing in manu­ facturer's test rooms for months -and  playing perfectly!\"",
+  "enriched_text": "How  Belief  Was  Built  Into  the  Opening\n3.  And  finally,  even  though  the causes of  the set  owner's problems  are  specifically  described,  the cures for  them  are  de­ liberately  left  ambiguous.  The  fact  that  thev  will  save  otherwise wasted money, that they will  get improved reception,  is includedhow they will do this  is  not.  The  mechanism  bv which  these  goals will  be  accomplished  is  left  out.  It  is  left  out  because  the  reader has  not  yet  been  prepared  for  it.  If he  were  to  learn,  at  this  mo­ ment  in  the  ad,  that  he  had  to make  repairs on  his  set  to  save this  money,  the  average  reader  would  turn  the  page. So  he  is given  specific  symptoms,  that  he  will  agree  he  has,  and  specific savings  by  eliminating  them,  that  are  certainly  logical  to  expect. He  may  or  may  not  accept  all  these  three  claims  in  the  sentence completely;  but  the  strength  of  their  promise,  the  two  or  three or  four  acceptances  that  he  has  already  given,  and  the  implied disclosures  still  remaining in the body of the  ad,  should be enough to  carry  him  on,  to  this  next  paragraph:\n\"How  many  times  this  week  have  you  had  to  get  up  to  fix\na  jumpy TV picture?  . .  .  How many times have you had to put up  with  ghosts?  .  .  .  How many  times.  .  .  .\" Here again is reinforcement of belief-the description of universal  symptoms-the  coaxing  out  of  a  stream  of  agreements. \"Yes  .  .  .  Yes  .  .  .  Yes\"-he  must  answer  if  he  has  had  trouble  with his  set.  A  habit  of  acceptance  is  being  built  inside  him.  Trust  is being  formed,  layer  by  laver-as  each  question  poses  a  test,  and each  ves  answer  proves  to  the  reader  that  the  ad  is  talking  about him. Already  the  ad  is  beginning  to  weave  its  pattern  of  promise and  belief  and  then  promise  again. Now,  with  as  many  as  seven or  eight  agreements  behind  it  to  establish a  firm  foundation  of belief,  the  ad  moves  on  to  its  next  great  promise: \"90% Of  These  Breakdowns  Are Unnecessary!\" may  have  seemed  tragic  to real tragedy!  Do  you  know  that  the  same  exact  set  that  you  now\n\"All  of  these  breakdowns you at the moment  they happened -but here is the have in your front room  .  .  .  has been playing in manu­ facturer's test rooms for months -and  playing perfectly!\"",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/1410",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 152,
+            "bbox": {
+              "l": 154.56,
+              "t": 448.6329829101563,
+              "r": 468.22254000000015,
+              "b": 229.93298291015628,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              1148
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1411",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 152,
+            "bbox": {
+              "l": 177.12,
+              "t": 222.5529829101563,
+              "r": 465.5089800000001,
+              "b": 212.6529829101563,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              67
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1414",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 153,
+            "bbox": {
+              "l": 154.56,
+              "t": 681.4699829101563,
+              "r": 465.9451200000001,
+              "b": 451.66998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              991
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/1415",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 153,
+            "bbox": {
+              "l": 176.16,
+              "t": 484.66998291015625,
+              "r": 438.57671999999997,
+              "b": 427.66998291015625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              196
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "How  Belief  Was  Built  Into  the  Opening"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 1491872298643164137,
+      "filename": "Breakthrough Advertising -- Eugene M_ Schwartz, Eugene Schwartz, eugene m_ schwartz, -- Stamford, CT, ©2004 -- Bottomline Books; Bottom Line Books; -- 9780887232985 -- d0aff19fff6195e1f5cb3caa40f20a6b -- Anna’s Arc.pdf",
+      "uri": null
+    }
+  }
+}
