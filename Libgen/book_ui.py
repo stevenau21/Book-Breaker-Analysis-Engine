@@ -44,6 +44,20 @@ try:
 except ImportError:
     PYPDF2_AVAILABLE = False
 
+try:
+    from ebooklib import epub
+    from bs4 import BeautifulSoup
+    EPUB_AVAILABLE = True
+except ImportError:
+    EPUB_AVAILABLE = False
+
+try:
+    import mobi
+    import html2text as html2text_mod
+    MOBI_AVAILABLE = True
+except ImportError:
+    MOBI_AVAILABLE = False
+
 
 # ─── Colours & Styling ──────────────────────────────────────────────────────
 
@@ -62,7 +76,7 @@ BORDER       = "#3a3c5c"
 # ─── Pipeline Functions ─────────────────────────────────────────────────────
 
 def extract_text_from_file(file_path: str) -> tuple:
-    """Extract text using GPU-accelerated Docling, with PyPDF2 fallback.
+    """Extract text using GPU-accelerated Docling, with EPUB/MOBI/PyPDF2 fallback.
     Returns (plain_text, docling_document_or_None).
     """
     if not os.path.exists(file_path):
@@ -70,8 +84,40 @@ def extract_text_from_file(file_path: str) -> tuple:
 
     text = ""
     dl_doc = None
+    ext = os.path.splitext(file_path)[1].lower()
 
-    if DOCLING_AVAILABLE:
+    # ── EPUB support ──
+    if ext == ".epub" and EPUB_AVAILABLE:
+        try:
+            book = epub.read_epub(file_path)
+            parts = []
+            for item in book.get_items():
+                if isinstance(item, epub.EpubHtml):
+                    soup = BeautifulSoup(item.get_content(), "html.parser")
+                    parts.append(soup.get_text())
+            text = "\n".join(parts)
+            text = text.replace("\x00", "").replace("\0", "")
+            if text:
+                return text, None
+        except Exception as e:
+            print(f"EPUB extraction failed: {e}")
+
+    # ── MOBI support ──
+    if ext == ".mobi" and MOBI_AVAILABLE:
+        try:
+            book = mobi.read(file_path)
+            html_content = book.main
+            h = html2text_mod.HTML2Text()
+            h.ignore_links = True
+            text = h.handle(html_content)
+            text = text.replace("\x00", "").replace("\0", "")
+            if text:
+                return text, None
+        except Exception as e:
+            print(f"MOBI extraction failed: {e}")
+
+    # ── PDF: Docling (GPU) then PyPDF2 fallback ──
+    if ext == ".pdf" and DOCLING_AVAILABLE:
         # GPU-accelerated pipeline – conservative memory settings to avoid
         # std::bad_alloc / ArrayMemoryError on large or image-heavy PDFs.
         #
@@ -138,13 +184,11 @@ def extract_text_from_file(file_path: str) -> tuple:
             except Exception:
                 pass
 
-    elif PYPDF2_AVAILABLE:
+    elif ext == ".pdf" and PYPDF2_AVAILABLE:
         # Fallback: basic PyPDF2 extraction
-        ext = os.path.splitext(file_path)[1].lower()
-        if ext == ".pdf":
-            with open(file_path, "rb") as f:
-                reader = PdfReader(f)
-                text = " ".join(page.extract_text() or "" for page in reader.pages)
+        with open(file_path, "rb") as f:
+            reader = PdfReader(f)
+            text = " ".join(page.extract_text() or "" for page in reader.pages)
 
     if text:
         text = text.replace("\x00", "").replace("\0", "")
@@ -368,7 +412,7 @@ class BookBreakerApp:
         self.file_var = tk.StringVar(value="No file selected")
         self.output_var = tk.StringVar(value=self.output_dir)
         self.push_to_on_var = tk.BooleanVar(value=True)
-        self.notebook_var = tk.StringVar(value="Select a notebook...")
+        self.notebook_var = tk.StringVar(value="Select or type a notebook name...")
         self.prefix_var = tk.StringVar(value="")
         
         # Trace file selection to auto-set prefix
@@ -504,9 +548,17 @@ class BookBreakerApp:
         nb_row.pack(fill=tk.X, padx=20, pady=(0, 14))
 
         self.nb_dropdown = ttk.Combobox(
-            nb_row, textvariable=self.notebook_var, state="readonly", font=("Segoe UI", 10)
+            nb_row, textvariable=self.notebook_var, font=("Segoe UI", 10)
         )
-        self.nb_dropdown.pack(side=tk.LEFT, fill=tk.X, expand=True, padx=(0, 10))
+        self.nb_dropdown.pack(side=tk.LEFT, fill=tk.X, expand=True, padx=(0, 5))
+
+        create_nb_btn = tk.Button(
+            nb_row, text="➕ New", font=("Segoe UI", 9, "bold"),
+            bg=ACCENT, fg="white", relief=tk.FLAT, cursor="hand2",
+            activebackground=ACCENT_HOVER, activeforeground="white",
+            command=self._create_notebook, padx=8, pady=2
+        )
+        create_nb_btn.pack(side=tk.RIGHT, padx=(5, 0))
 
         refresh_btn = tk.Button(
             nb_row, text="🔄", font=("Segoe UI", 10),
@@ -615,6 +667,53 @@ class BookBreakerApp:
             self._log(f"API Error: {e}", "error")
             self.notebook_var.set("Error fetching notebooks.")
 
+    def _create_notebook(self):
+        """Create a new notebook via a simple dialog."""
+        dialog = tk.Toplevel(self.root)
+        dialog.title("Create Notebook")
+        dialog.geometry("380x140")
+        dialog.configure(bg=BG_DARK)
+        dialog.resizable(False, False)
+        dialog.transient(self.root)
+        dialog.grab_set()
+
+        tk.Label(
+            dialog, text="Notebook Name:", font=("Segoe UI", 10),
+            bg=BG_DARK, fg=TEXT_LIGHT
+        ).pack(pady=(15, 5))
+
+        name_var = tk.StringVar()
+        name_entry = tk.Entry(
+            dialog, textvariable=name_var, font=("Segoe UI", 11),
+            bg=BG_INPUT, fg=TEXT_LIGHT, insertbackground=TEXT_LIGHT,
+            relief=tk.FLAT, bd=0
+        )
+        name_entry.pack(fill=tk.X, padx=25, ipady=6)
+        name_entry.focus_set()
+
+        def on_create():
+            name = name_var.get().strip()
+            if not name:
+                return
+            try:
+                client = OpenNotebookClient()
+                result = client.create_notebook(name)
+                self._log(f"Created notebook: {name}", "success")
+                dialog.destroy()
+                self.root.after(200, self._refresh_notebooks)
+                self.notebook_var.set(name)
+            except Exception as e:
+                self._log(f"Failed to create notebook: {e}", "error")
+
+        tk.Button(
+            dialog, text="Create", font=("Segoe UI", 10, "bold"),
+            bg=ACCENT, fg="white", relief=tk.FLAT, cursor="hand2",
+            activebackground=ACCENT_HOVER, activeforeground="white",
+            command=on_create, padx=20, pady=4
+        ).pack(pady=(12, 0))
+
+        name_entry.bind("<Return>", lambda e: on_create())
+
     def _run_pipeline(self):
         file_path = self.file_var.get()
         if not file_path or file_path == "No file selected" or not os.path.exists(file_path):
@@ -640,7 +739,7 @@ class BookBreakerApp:
             notebook_id = None
             on_client = None
             if push_to_on:
-                current_nb = self.notebook_var.get()
+                current_nb = self.notebook_var.get().strip()
                 for nb in self.notebooks:
                     # Match against the same display name logic used in _refresh_notebooks
                     display_name = nb.get('title', nb.get('name', nb.get('id', 'Untitled')))
@@ -648,12 +747,22 @@ class BookBreakerApp:
                         notebook_id = nb['id']
                         break
                 
-                if not notebook_id:
+                if not notebook_id and current_nb and current_nb != "Select or type a notebook name...":
+                    on_progress("0/8", f"Creating notebook '{current_nb}' in Open Notebook...")
+                    on_client = OpenNotebookClient()
+                    try:
+                        result = on_client.create_notebook(current_nb)
+                        notebook_id = result.get('id')
+                        on_progress("0/8", f"Created notebook '{current_nb}' ({notebook_id})")
+                        self.root.after(0, lambda: self._refresh_notebooks())
+                    except Exception as e:
+                        on_progress("0/8", f"Failed to create notebook: {e}")
+                        push_to_on = False
+                elif notebook_id:
+                    on_client = OpenNotebookClient()
+                else:
                     self._log("Warning: No valid notebook selected. Skipping upload.", "error")
                     push_to_on = False
-                else:
-                    # Fresh client
-                    on_client = OpenNotebookClient()
 
             results = run_full_pipeline(
                 file_path=file_path,
